@@ -1,0 +1,905 @@
+{
+  "schemaVersion": 1,
+  "slug": "carte-cadeau-expiration",
+  "frPath": "/blog/carte-cadeau-expiration",
+  "enPath": "/en/blog/gift-card-expiry-canada",
+  "datePublished": "2026-11-29T09:00:00-05:00",
+  "dateModified": "2026-11-29T09:00:00-05:00",
+  "lastFactCheck": "2026-11-29",
+  "cover": {
+    "src": "/images/blog/carte-cadeau-expiration/cover.png",
+    "width": 1200,
+    "height": 630
+  },
+  "assets": [
+    "cover.png",
+    "cartes-canadian-tire-fr.png",
+    "cartes-canadian-tire-en.png",
+    "provinces-fr.png",
+    "provinces-en.png"
+  ],
+  "fr": {
+    "metaTitle": "Carte-cadeau : expiration et frais au Québec et au Canada | ReFound",
+    "metaDescription": "Au Québec, une carte-cadeau ne peut pas expirer ni coûter des frais d'utilisation. Mais une carte de remboursement remise après un retour, si : exemple réel.",
+    "keywords": "carte-cadeau expiration Québec, carte cadeau date d'expiration, frais carte-cadeau, carte prépayée OPC, carte de remboursement Canadian Tire, crédit en magasin expiration, solde carte-cadeau 5 $, carte-cadeau centre commercial frais",
+    "category": "Guide",
+    "date": "29 novembre 2026",
+    "readingTime": "8 min de lecture",
+    "breadcrumb": "Carte-cadeau : expiration et frais",
+    "eyebrow": "Cartes-cadeaux",
+    "h1": "Carte-cadeau : peut-elle expirer au Québec? Règles, frais et crédit en magasin",
+    "card": {
+      "title": "Carte-cadeau : peut-elle expirer? Règles au Québec et au Canada (2026)",
+      "subtitle": "Pas de date d'expiration ni de frais d'utilisation, sauf exceptions. Et pourquoi une carte de remboursement, elle, peut expirer."
+    },
+    "coverAlt": "Deux cartes : une carte-cadeau verte marquée du symbole infini et une carte de remboursement avec un sablier",
+    "intro": [
+      "Réponse courte : au Québec, un commerçant n'a pas le droit d'inscrire une date d'expiration sur une carte-cadeau utilisable comme de l'argent dans son commerce, ni de fixer une période après laquelle elle devient inutilisable. Une carte payée 50 $ garde cette valeur tant qu'elle n'est pas utilisée, selon l'Office de la protection du consommateur (OPC). Les frais d'activation et d'utilisation sont aussi interdits, sauf pour les cartes émises par une institution financière et les cartes de centre commercial.",
+      "Un point est souvent oublié : la carte que vous recevez après un retour n'est pas toujours une carte-cadeau. Chez Canadian Tire, la carte-cadeau n'expire jamais, mais la carte de remboursement remise lors de certains retours expire un an après son émission. Ce guide explique les règles, les frais permis, le solde de 5 $ et cette différence, avec les sources officielles consultées le 29 novembre 2026."
+    ],
+    "sections": [
+      {
+        "heading": "Une carte-cadeau peut-elle expirer au Québec?",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Non, dans la grande majorité des cas. Pour une carte prépayée utilisable comme de l'argent, la loi interdit au commerçant **d'indiquer une date d'expiration** et de **déterminer une période après laquelle la carte devient inutilisable**, par exemple deux ans après l'achat. L'OPC donne l'exemple d'une carte de 100 $ utilisable dans une quincaillerie : elle ne peut pas expirer."
+          },
+          {
+            "type": "p",
+            "text": "La même règle vaut pour une carte échangeable contre un bien ou un service précis, comme une carte-cadeau pour un massage ou une nuit d'hôtel. La seule exception prévue : une carte qui donne un **usage illimité d'un service pendant une période**, comme un laissez-passer mensuel d'autobus ou de métro, ou l'accès à un parc d'attractions pour un été."
+          },
+          {
+            "type": "table",
+            "caption": "Peut-elle avoir une date d'expiration? Exemples tirés des pages de l'OPC",
+            "headers": [
+              "Type de carte",
+              "Exemple",
+              "Date d'expiration permise?"
+            ],
+            "rows": [
+              [
+                "Carte utilisable comme de l'argent chez un commerçant",
+                "Carte de 100 $ d'une quincaillerie",
+                "Non"
+              ],
+              [
+                "Carte pour un bien ou un service précis",
+                "Carte-cadeau de 50 $ pour un massage, nuit d'hôtel",
+                "Non"
+              ],
+              [
+                "Usage illimité d'un service pour une période",
+                "Laissez-passer d'un mois pour l'autobus ou le métro",
+                "Oui"
+              ],
+              [
+                "Carte d'appels pour cellulaire",
+                "Carte prépayée de minutes",
+                "Oui"
+              ],
+              [
+                "Carte d'appels interurbains",
+                "Carte de minutes interurbaines",
+                "Non"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Selon la version anglaise des pages de l'OPC, cette règle est en vigueur depuis le **30 juin 2010** : une carte dont la date d'expiration tombe le 30 juin 2010 ou après reste utilisable malgré la date imprimée."
+          },
+          {
+            "type": "callout",
+            "tone": "info",
+            "title": "Le prix peut augmenter, la valeur de la carte non",
+            "text": "Pour une carte liée à un service précis, le commerçant peut réclamer un supplément si le prix a augmenté, mais seulement si la carte indique sa valeur au moment de la vente et la date à partir de laquelle un supplément peut s'appliquer. L'OPC donne l'exemple d'un massage payé 50 $ qui coûte 60 $ deux ans plus tard : le commerçant peut alors réclamer la différence de 10 $."
+          }
+        ]
+      },
+      {
+        "heading": "Quels frais un commerçant peut-il exiger sur une carte-cadeau?",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Pour une carte utilisable comme de l'argent, les frais d'activation et d'utilisation sont interdits au Québec, sauf dans deux situations : la carte est émise par une institution financière et utilisable partout où son réseau est accepté, ou la carte est utilisable dans tous les commerces d'un centre commercial ou d'une région."
+          },
+          {
+            "type": "table",
+            "caption": "Frais sur une carte prépayée au Québec (OPC)",
+            "headers": [
+              "Situation",
+              "Frais permis?"
+            ],
+            "rows": [
+              [
+                "Carte d'un commerçant ou d'une chaîne",
+                "Non : ni activation ni utilisation"
+              ],
+              [
+                "Carte de centre commercial ou d'une région",
+                "Oui : 3,50 $ à la délivrance, ou 2,50 $ par mois à partir du 15e mois si la carte n'a pas été utilisée"
+              ],
+              [
+                "Carte émise par une institution financière",
+                "Oui, si les frais ont été annoncés"
+              ],
+              [
+                "Remplacement demandé par le commerçant",
+                "Non : gratuit, et le solde reste intact"
+              ],
+              [
+                "Remplacement d'une carte perdue ou volée",
+                "Oui, seulement si le commerçant vous en avait informé avant l'achat"
+              ],
+              [
+                "Personnalisation (nom, photo) à votre demande",
+                "Oui"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Pour une carte de centre commercial, si vous en faites la demande avant la fin du 14e mois, les frais mensuels ne peuvent commencer qu'au 18e mois. La carte ou un document remis avec elle doit aussi indiquer comment vérifier le solde."
+          }
+        ]
+      },
+      {
+        "heading": "Le solde de 5 $ ou moins : vous pouvez le demander en argent",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Quand il reste 5 $ ou moins sur une carte utilisable comme de l'argent, le commerçant doit vous rembourser ce solde si vous le demandez. Si le nom du commerçant est sur la carte, seul ce commerçant est tenu de le faire. Les cartes émises par une institution financière font exception : le commerçant n'a pas à rembourser le solde, quel qu'il soit."
+          },
+          {
+            "type": "p",
+            "text": "Pour une carte liée à un bien ou un service qui n'est plus offert, le commerçant doit vous offrir une compensation équivalente au prix payé : un remboursement en argent, une autre carte de même valeur, ou un bien ou service de remplacement. L'OPC conseille aussi de ne pas trop attendre pour utiliser une carte, puisque le commerce pourrait fermer ou faire faillite."
+          }
+        ]
+      },
+      {
+        "heading": "Carte-cadeau ou carte de remboursement : deux règles différentes",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Une carte de remboursement remise après un retour n'est pas présentée comme une carte-cadeau par les magasins, et elle peut avoir ses propres règles, dont une date d'expiration. Canadian Tire en est un bon exemple : ses pages officielles décrivent deux cartes très différentes."
+          },
+          {
+            "type": "figure",
+            "src": "/images/blog/carte-cadeau-expiration/cartes-canadian-tire-fr.png",
+            "width": 1200,
+            "height": 675,
+            "alt": "Comparaison à l'échelle chez Canadian Tire : la carte-cadeau n'expire jamais, la carte de remboursement expire après un an, le retour et la recherche de reçu durent 90 jours et le retour d'électronique 30 jours",
+            "caption": "Chez Canadian Tire, la carte reçue après un retour n'a pas la même durée de vie qu'une carte-cadeau. Sources : canadiantire.ca, vérifié le 29 novembre 2026."
+          },
+          {
+            "type": "table",
+            "caption": "Deux cartes chez Canadian Tire, selon ses pages officielles",
+            "headers": [
+              "Critère",
+              "Carte-cadeau",
+              "Carte de remboursement"
+            ],
+            "rows": [
+              [
+                "Comment on l'obtient",
+                "On l'achète ou on la reçoit en cadeau",
+                "Lors de certains retours"
+              ],
+              [
+                "Expiration",
+                "N'expire jamais",
+                "Un an après la date d'émission (sauf si émise en Saskatchewan)"
+              ],
+              [
+                "Solde après l'expiration",
+                "Sans objet",
+                "Le solde restant n'est pas remis"
+              ],
+              [
+                "Retournable ou remboursable?",
+                "Non : les ventes de cartes-cadeaux sont finales",
+                "Non échangeable contre de l'argent ou une carte-cadeau"
+              ],
+              [
+                "Où l'utiliser",
+                "En magasin",
+                "En magasin Canadian Tire, pas en ligne ni aux postes d'essence"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Concrètement, une carte de remboursement émise le 27 décembre 2026, au lendemain du Boxing Day, expire le 27 décembre 2027. Un article acheté avec cette carte puis retourné est crédité seulement sur une autre carte de remboursement, selon la politique. Et si le reçu d'origine est perdu, la recherche de reçu offerte par Canadian Tire ne vise que les achats payés par carte de crédit ou de débit, dans les 90 jours suivant l'achat."
+          },
+          {
+            "type": "h3",
+            "text": "La règle québécoise s'applique-t-elle à une carte de remboursement?"
+          },
+          {
+            "type": "p",
+            "text": "Les pages officielles ne le disent pas. L'OPC définit une carte prépayée comme « un instrument d'échange obtenu à la suite d'un paiement effectué à l'avance », mais aucune des pages consultées ne parle des notes de crédit ou du crédit en magasin remis après un retour. La page de Canadian Tire ne prévoit pas d'exception pour le Québec, seulement pour la Saskatchewan."
+          },
+          {
+            "type": "p",
+            "text": "La Colombie-Britannique est la seule province, parmi celles que nous avons vérifiées, à trancher : un crédit remis comme geste commercial, pour un article qui n'était pas remboursable, peut expirer parce qu'il n'est pas considéré comme une carte-cadeau. Mais si vous aviez droit à un remboursement et qu'on vous remet plutôt un crédit, ce crédit peut être considéré comme une carte-cadeau en vertu de la loi de cette province. Au Québec, en cas de doute sur une carte expirée, la démarche est de communiquer avec l'OPC."
+          },
+          {
+            "type": "callout",
+            "tone": "warning",
+            "title": "Notez la date d'émission",
+            "text": "Rien sur la carte de remboursement elle-même ne vous rappelle qu'elle a une échéance. Le reçu du retour, lui, porte la date. C'est ce papier qui permet de savoir jusqu'à quand utiliser le crédit."
+          }
+        ]
+      },
+      {
+        "heading": "Et dans les autres provinces?",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Les règles se ressemblent d'une province à l'autre : la plupart des cartes-cadeaux n'expirent pas, rappelle l'Agence de la consommation en matière financière du Canada, et les territoires n'ont pas de règlement propre aux cartes-cadeaux. Les exceptions et les frais permis changent selon la province."
+          },
+          {
+            "type": "figure",
+            "src": "/images/blog/carte-cadeau-expiration/provinces-fr.png",
+            "width": 1200,
+            "height": 675,
+            "alt": "Tableau comparant Québec, Ontario, Colombie-Britannique et Alberta : date d'expiration, frais des cartes de centre commercial et crédit remis après un retour",
+            "caption": "Résumé des pages officielles de quatre provinces. D'autres exceptions s'appliquent ; vérifié le 29 novembre 2026."
+          },
+          {
+            "type": "table",
+            "caption": "Cartes-cadeaux : règles de quatre provinces",
+            "headers": [
+              "Province",
+              "Expiration",
+              "Frais",
+              "Crédit après un retour"
+            ],
+            "rows": [
+              [
+                "Québec",
+                "Interdite, sauf usage illimité d'un service pour une période",
+                "Interdits, sauf carte d'institution financière ou de centre commercial (3,50 $ ou 2,50 $ par mois dès le 15e mois)",
+                "Non précisé"
+              ],
+              [
+                "Ontario",
+                "Interdite pour la plupart des cartes, sauf service précis ou bienfaisance",
+                "Activation et inactivité interdites ; centre commercial : 1,50 $ à l'achat, puis jusqu'à 2,50 $ par mois après 15 mois",
+                "Non précisé"
+              ],
+              [
+                "Colombie-Britannique",
+                "Interdite, sauf bien ou service précis, carte vendue à rabais ou bienfaisance",
+                "Personnalisation, remplacement, centre commercial (1,50 $, puis 2,50 $ par mois au plus)",
+                "Peut expirer s'il est remis comme geste commercial"
+              ],
+              [
+                "Alberta",
+                "Interdite, sauf carte émise par une institution financière",
+                "Frais unique à l'achat, remplacement, personnalisation ; aucuns frais d'inactivité",
+                "Non précisé ; les cartes promotionnelles sans valeur en argent sont exclues"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Une carte-cadeau pour les Fêtes : ce qu'il faut garder",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Gardez le reçu d'achat de la carte-cadeau jusqu'à ce que tout le solde soit utilisé. C'est le conseil de l'Agence de la consommation en matière financière du Canada : en cas de carte perdue, de carte non activée ou de solde contesté, ce reçu est la preuve du montant payé et de la date."
+          },
+          {
+            "type": "steps",
+            "items": [
+              "À l'achat, gardez le reçu qui montre le montant chargé sur la carte.",
+              "Notez où et comment vérifier le solde (la loi québécoise exige que cette information accompagne la carte).",
+              "Si vous recevez une carte de remboursement après un retour, gardez le reçu du retour : il porte la date d'émission.",
+              "Utilisez d'abord les cartes qui ont une échéance, comme une carte de remboursement.",
+              "Pour un solde de 5 $ ou moins sur une carte utilisable comme de l'argent au Québec, demandez-le en argent."
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Retenez aussi qu'une carte-cadeau n'est pas un article qu'on retourne. Chez Canadian Tire, les ventes de cartes-cadeaux sont finales. Et au Québec, la loi n'oblige pas un commerçant à avoir une politique de retour ; s'il en a une, il doit la respecter, rappelle l'OPC. Pour les cadeaux eux-mêmes, voyez [comment retourner un cadeau de Noël](/blog/retourner-cadeau-noel)."
+          },
+          {
+            "type": "h3",
+            "text": "Ce que ReFound fait, et ne fait pas"
+          },
+          {
+            "type": "p",
+            "text": "ReFound ne suit pas le solde d'une carte-cadeau. Ce qu'il fait : numériser n'importe quel reçu, dont celui de l'achat d'une carte-cadeau ou celui d'un retour, et le retrouver par magasin, date ou montant. Le reçu reste lisible même si le papier thermique pâlit."
+          },
+          {
+            "type": "p",
+            "text": "Une précision : la date limite de retour que ReFound estime sur un reçu suit la politique générale du marchand (90 jours chez Canadian Tire). Elle ne s'applique pas à une carte-cadeau, qui est une vente finale chez ce marchand, ni à la date d'expiration d'une carte de remboursement."
+          }
+        ]
+      }
+    ],
+    "faqTitle": "Questions fréquentes",
+    "faq": [
+      {
+        "q": "Une carte-cadeau peut-elle expirer au Québec?",
+        "a": "Non, sauf exceptions. Un commerçant ne peut pas inscrire de date d'expiration sur une carte utilisable comme de l'argent, ni sur une carte pour un bien ou un service précis. L'exception principale : une carte qui donne un usage illimité d'un service pour une période, comme un laissez-passer mensuel d'autobus."
+      },
+      {
+        "q": "Un magasin peut-il exiger des frais sur une carte-cadeau au Québec?",
+        "a": "Les frais d'activation et d'utilisation sont interdits, sauf pour une carte émise par une institution financière et une carte de centre commercial ou d'une région (3,50 $ à la délivrance, ou 2,50 $ par mois à partir du 15e mois si elle n'a pas été utilisée)."
+      },
+      {
+        "q": "Peut-on se faire rembourser le reste d'une carte-cadeau?",
+        "a": "Au Québec, si le solde d'une carte utilisable comme de l'argent est de 5 $ ou moins, le commerçant doit le rembourser à votre demande. Les cartes émises par une institution financière font exception."
+      },
+      {
+        "q": "La carte de remboursement Canadian Tire expire-t-elle?",
+        "a": "Oui. Selon Canadian Tire, elle expire un an après sa date d'émission, sauf si elle a été émise en Saskatchewan, et le solde restant n'est pas remis après l'expiration. La carte-cadeau Canadian Tire, elle, n'expire jamais."
+      }
+    ],
+    "ctaTitle": "Gardez le reçu de la carte-cadeau avec vos autres reçus",
+    "ctaBody": "Numérisez le reçu d'achat de la carte, et celui de tout retour payé en crédit : dans ReFound, vous le retrouvez par magasin, date ou montant le jour où vous en avez besoin.",
+    "relatedTitle": "Pour aller plus loin",
+    "related": [
+      {
+        "label": "Retourner un cadeau de Noël",
+        "href": "/blog/retourner-cadeau-noel",
+        "desc": "Reçu-cadeau et vraies dates limites des magasins."
+      },
+      {
+        "label": "Retour sans reçu",
+        "href": "/blog/retour-sans-recu",
+        "desc": "Pourquoi on vous rembourse parfois en crédit plutôt qu'en argent."
+      },
+      {
+        "label": "Politique de retour Canadian Tire",
+        "href": "/blog/politique-retour-canadian-tire",
+        "desc": "Délais de 90, 30 et 14 jours, et garanties."
+      },
+      {
+        "label": "Combien de temps garder ses reçus",
+        "href": "/blog/combien-de-temps-garder-recus",
+        "desc": "Les durées selon le type d'achat."
+      }
+    ],
+    "sourcesTitle": "Sources",
+    "sources": [
+      {
+        "label": "Date d'expiration : cartes prépayées utilisables comme de l'argent",
+        "publisher": "Office de la protection du consommateur",
+        "url": "https://www.opc.gouv.qc.ca/consommateur/bien-service/carte-prepayee/argent/expiration",
+        "accessed": "2026-11-29"
+      },
+      {
+        "label": "Règles encadrant les cartes prépayées et les programmes de récompenses",
+        "publisher": "Office de la protection du consommateur",
+        "url": "https://www.opc.gouv.qc.ca/consommateur/sujet/contrat/regles/carte",
+        "accessed": "2026-11-29"
+      },
+      {
+        "label": "Date d'expiration : cartes échangeables contre un bien ou un service précis",
+        "publisher": "Office de la protection du consommateur",
+        "url": "https://www.opc.gouv.qc.ca/commercant/secteur/carte-prepayee/carte/date-dexpiration",
+        "accessed": "2026-11-29"
+      },
+      {
+        "label": "Expiry Date: Prepaid Cards That May Be Used as Cash (date du 30 juin 2010, page consultée en anglais)",
+        "publisher": "Office de la protection du consommateur",
+        "url": "https://www.opc.gouv.qc.ca/en/consumer/good-service/prepaid-card/cash/expiration/rules-expiry-date",
+        "accessed": "2026-11-29"
+      },
+      {
+        "label": "Frais d'activation, d'utilisation et de remplacement",
+        "publisher": "Office de la protection du consommateur",
+        "url": "https://www.opc.gouv.qc.ca/consommateur/bien-service/carte-prepayee/argent/frais",
+        "accessed": "2026-11-29"
+      },
+      {
+        "label": "Remboursement du solde : cartes utilisables comme de l'argent",
+        "publisher": "Office de la protection du consommateur",
+        "url": "https://www.opc.gouv.qc.ca/consommateur/bien-service/carte-prepayee/argent/remboursement-solde",
+        "accessed": "2026-11-29"
+      },
+      {
+        "label": "Bien ou service non disponible",
+        "publisher": "Office de la protection du consommateur",
+        "url": "https://www.opc.gouv.qc.ca/consommateur/bien-service/carte-prepayee/bien-service/non-disponible",
+        "accessed": "2026-11-29"
+      },
+      {
+        "label": "Conseils avant d'acheter une carte utilisable comme de l'argent",
+        "publisher": "Office de la protection du consommateur",
+        "url": "https://www.opc.gouv.qc.ca/consommateur/bien-service/carte-prepayee/argent/conseils",
+        "accessed": "2026-11-29"
+      },
+      {
+        "label": "Questions et réponses sur les achats des Fêtes",
+        "publisher": "Office de la protection du consommateur",
+        "url": "https://www.opc.gouv.qc.ca/actualite/conseils/article/questions-et-reponses-sur-les-achats-des-fetes",
+        "accessed": "2026-11-29"
+      },
+      {
+        "label": "Cartes-cadeaux",
+        "publisher": "Agence de la consommation en matière financière du Canada",
+        "url": "https://www.canada.ca/fr/agence-consommation-matiere-financiere/services/paiment/cartes-cadeaux.html",
+        "accessed": "2026-11-29"
+      },
+      {
+        "label": "L'achat ou l'utilisation de cartes-cadeaux",
+        "publisher": "Gouvernement de l'Ontario",
+        "url": "https://www.ontario.ca/fr/page/lachat-ou-lutilisation-de-cartes-cadeaux",
+        "accessed": "2026-11-29"
+      },
+      {
+        "label": "Gift cards (page en anglais seulement)",
+        "publisher": "Consumer Protection BC",
+        "url": "https://www.consumerprotectionbc.ca/consumer-help/consumer-information-gift-cards/",
+        "accessed": "2026-11-29"
+      },
+      {
+        "label": "Information about gift cards (page en anglais seulement)",
+        "publisher": "Gouvernement de l'Alberta",
+        "url": "https://www.alberta.ca/information-about-gift-cards",
+        "accessed": "2026-11-29"
+      },
+      {
+        "label": "Retour",
+        "publisher": "Canadian Tire",
+        "url": "https://www.canadiantire.ca/fr/service-a-la-clientele/retour.html",
+        "accessed": "2026-11-29"
+      },
+      {
+        "label": "Returns (fenêtre de 90 jours de la recherche de reçu, page consultée en anglais)",
+        "publisher": "Canadian Tire",
+        "url": "https://www.canadiantire.ca/en/customer-service/returns.html",
+        "accessed": "2026-11-29"
+      },
+      {
+        "label": "FAQ des cartes-cadeaux",
+        "publisher": "Canadian Tire",
+        "url": "https://fr.giftcards.canadiantire.ca/pages/faq-product-page",
+        "accessed": "2026-11-29"
+      }
+    ],
+    "factCheckLabel": "Faits vérifiés le 29 novembre 2026"
+  },
+  "en": {
+    "metaTitle": "Gift Card Expiry and Fees in Quebec and Canada | ReFound",
+    "metaDescription": "In Quebec, a gift card can't expire or carry use fees. But a Refund Card issued after a return can expire. Rules by province, with a real store example.",
+    "keywords": "gift card expiry Quebec, do gift cards expire Canada, gift card fees, prepaid card OPC, Canadian Tire Refund Card expiry, store credit expiry, gift card balance $5, mall gift card fees",
+    "category": "Guide",
+    "date": "November 29, 2026",
+    "readingTime": "8 min read",
+    "breadcrumb": "Gift card expiry and fees",
+    "eyebrow": "Gift cards",
+    "h1": "Can a Gift Card Expire in Quebec? Rules, Fees and Store Credit",
+    "card": {
+      "title": "Can a gift card expire? Rules in Quebec and Canada (2026)",
+      "subtitle": "No expiry date and no use fees, with exceptions. And why a Refund Card can still expire."
+    },
+    "coverAlt": "Two cards: a green gift card marked with an infinity symbol and a refund card with an hourglass",
+    "intro": [
+      "Short answer: in Quebec, a merchant may not put an expiry date on a gift card that can be used like cash in its store, or set a period after which the card stops working. A card bought for $50 keeps that value as long as it isn't used, according to the Office de la protection du consommateur (OPC). Activation and use fees are also banned, except on cards issued by a financial institution and shopping mall cards.",
+      "One point is often missed: the card you get after a return isn't always a gift card. At Canadian Tire, the gift card never expires, but the Refund Card issued on some returns expires one year after it's issued. This guide covers the rules, the fees allowed, the $5 balance rule and that difference, using official sources checked on November 29, 2026."
+    ],
+    "sections": [
+      {
+        "heading": "Can a gift card expire in Quebec?",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "No, in most cases. For a prepaid card that can be used like cash, the law bars the merchant from **showing an expiry date** and from **setting a period after which the card can no longer be used**, such as two years after purchase. The OPC's example is a $100 card for a hardware store: it can't expire."
+          },
+          {
+            "type": "p",
+            "text": "The same rule applies to a card redeemable for a specific good or service, like a gift card for a massage or a hotel night. The one exception: a card that gives **unlimited use of a service for a set period**, such as a monthly bus or metro pass, or access to an amusement park for a summer."
+          },
+          {
+            "type": "table",
+            "caption": "Can it have an expiry date? Examples from the OPC's pages",
+            "headers": [
+              "Type of card",
+              "Example",
+              "Expiry date allowed?"
+            ],
+            "rows": [
+              [
+                "Card usable like cash at a merchant",
+                "$100 hardware store card",
+                "No"
+              ],
+              [
+                "Card for a specific good or service",
+                "$50 massage gift card, hotel night",
+                "No"
+              ],
+              [
+                "Unlimited use of a service for a period",
+                "One-month bus or metro pass",
+                "Yes"
+              ],
+              [
+                "Cell phone calling card",
+                "Prepaid minutes card",
+                "Yes"
+              ],
+              [
+                "Long-distance calling card",
+                "Long-distance minutes card",
+                "No"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "The OPC says this rule has been in effect since **June 30, 2010**: if a card's expiry date falls on or after June 30, 2010, the date isn't valid and you can still use the card."
+          },
+          {
+            "type": "callout",
+            "tone": "info",
+            "title": "The price can go up; the card's value can't go down",
+            "text": "For a card tied to a specific service, the merchant can ask for a top-up if the price has gone up, but only if the card shows its value at the time of sale and the date from which a top-up may apply. The OPC's example: a massage bought for $50 that costs $60 two years later. The merchant can then ask for the $10 difference."
+          }
+        ]
+      },
+      {
+        "heading": "What fees can a merchant charge on a gift card?",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "For a card usable like cash, activation and use fees are banned in Quebec except in two situations: the card is issued by a financial institution and works wherever its network is accepted, or the card works in every store of a shopping mall or a region."
+          },
+          {
+            "type": "table",
+            "caption": "Fees on a prepaid card in Quebec (OPC)",
+            "headers": [
+              "Situation",
+              "Fees allowed?"
+            ],
+            "rows": [
+              [
+                "Card from one merchant or chain",
+                "No: no activation or use fees"
+              ],
+              [
+                "Shopping mall or regional card",
+                "Yes: $3.50 when issued, or $2.50 a month from the 15th month if the card hasn't been used"
+              ],
+              [
+                "Card issued by a financial institution",
+                "Yes, if the fees were disclosed"
+              ],
+              [
+                "Replacement requested by the merchant",
+                "No: free, and the balance stays intact"
+              ],
+              [
+                "Replacing a lost or stolen card",
+                "Yes, only if the merchant told you before you bought it"
+              ],
+              [
+                "Personalization (name, photo) at your request",
+                "Yes"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "For a mall card, if you ask before the end of the 14th month, the monthly fee can't start until the 18th month. The card, or a document given with it, must also say how to check the balance."
+          }
+        ]
+      },
+      {
+        "heading": "A balance of $5 or less: you can ask for it in cash",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "When $5 or less is left on a card usable like cash, the merchant must refund that balance if you ask. If the merchant's name is on the card, only that merchant has to do it. Cards issued by a financial institution are the exception: the merchant doesn't have to refund the balance, whatever it is."
+          },
+          {
+            "type": "p",
+            "text": "For a card tied to a good or service that's no longer available, the merchant must offer compensation equal to the price you paid: a cash refund, another card of the same value, or a replacement good or service. The OPC also advises not waiting too long to use a card, since the business could close or go bankrupt."
+          }
+        ]
+      },
+      {
+        "heading": "Gift card or Refund Card: two different sets of rules",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "A refund card issued after a return isn't presented as a gift card by stores, and it can have its own rules, including an expiry date. Canadian Tire is a good example: its official pages describe two very different cards."
+          },
+          {
+            "type": "figure",
+            "src": "/images/blog/carte-cadeau-expiration/cartes-canadian-tire-en.png",
+            "width": 1200,
+            "height": 675,
+            "alt": "To-scale comparison at Canadian Tire: the gift card never expires, the Refund Card expires after one year, returns and receipt look-up last 90 days and electronics returns 30 days",
+            "caption": "At Canadian Tire, the card you get after a return doesn't last as long as a gift card. Sources: canadiantire.ca, checked November 29, 2026."
+          },
+          {
+            "type": "table",
+            "caption": "Two cards at Canadian Tire, according to its official pages",
+            "headers": [
+              "Feature",
+              "Gift card",
+              "Refund Card"
+            ],
+            "rows": [
+              [
+                "How you get it",
+                "You buy it or receive it as a gift",
+                "On some returns"
+              ],
+              [
+                "Expiry",
+                "Never expires",
+                "One year after the date of issue (except cards issued in Saskatchewan)"
+              ],
+              [
+                "Balance after expiry",
+                "Not applicable",
+                "Any remaining balance is not returned"
+              ],
+              [
+                "Returnable or refundable?",
+                "No: gift card sales are final",
+                "Not redeemable for cash or gift cards"
+              ],
+              [
+                "Where to use it",
+                "In store",
+                "At Canadian Tire stores, not online or at gas bars"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "In practice, a Refund Card issued on December 27, 2026, the day after Boxing Day, expires on December 27, 2027. An item bought with that card and then returned is credited only to another Refund Card, according to the policy. And if the original receipt is lost, Canadian Tire's receipt look-up only covers credit or debit card purchases within 90 days of the purchase date."
+          },
+          {
+            "type": "h3",
+            "text": "Does Quebec's rule apply to a Refund Card?"
+          },
+          {
+            "type": "p",
+            "text": "The official pages don't say. The OPC defines a prepaid card as an instrument of exchange obtained after paying in advance, but none of the pages we checked mentions credit notes or store credit issued after a return. Canadian Tire's page gives no exception for Quebec, only for Saskatchewan."
+          },
+          {
+            "type": "p",
+            "text": "British Columbia is the only province we checked that settles it: store credit given as goodwill for an item that wasn't refundable can expire, because it isn't considered a gift card. But if you were entitled to a refund and got store credit instead, that credit may be considered a gift card under B.C. law. In Quebec, if you're unsure about an expired card, the next step is to contact the OPC."
+          },
+          {
+            "type": "callout",
+            "tone": "warning",
+            "title": "Note the date of issue",
+            "text": "Nothing on the Refund Card itself reminds you it has a deadline. The return receipt does show the date. That piece of paper is how you know how long you have to use the credit."
+          }
+        ]
+      },
+      {
+        "heading": "What about other provinces?",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The rules look alike across provinces: most gift cards don't expire, notes the Financial Consumer Agency of Canada, and the territories don't have specific gift card regulations. The exceptions and allowed fees vary by province."
+          },
+          {
+            "type": "figure",
+            "src": "/images/blog/carte-cadeau-expiration/provinces-en.png",
+            "width": 1200,
+            "height": 675,
+            "alt": "Table comparing Quebec, Ontario, British Columbia and Alberta: expiry dates, shopping mall card fees and store credit after a return",
+            "caption": "Summary of four provinces' official pages. Other exceptions apply; checked November 29, 2026."
+          },
+          {
+            "type": "table",
+            "caption": "Gift cards: rules in four provinces",
+            "headers": [
+              "Province",
+              "Expiry",
+              "Fees",
+              "Credit after a return"
+            ],
+            "rows": [
+              [
+                "Quebec",
+                "Banned, except unlimited use of a service for a period",
+                "Banned, except financial-institution or mall cards ($3.50, or $2.50 a month from month 15)",
+                "Not addressed"
+              ],
+              [
+                "Ontario",
+                "Banned for most cards, except one specific service or charity",
+                "Activation and dormancy fees banned; mall cards: $1.50 at purchase, then up to $2.50 a month after 15 months",
+                "Not addressed"
+              ],
+              [
+                "British Columbia",
+                "Banned, except specific good or service, discounted or charity cards",
+                "Personalization, replacement, mall cards ($1.50, then $2.50 a month at most)",
+                "May expire if given as goodwill"
+              ],
+              [
+                "Alberta",
+                "Banned, except cards issued by a financial institution",
+                "One-time purchase fee, replacement, customization; no dormancy fees",
+                "Not addressed; promotional cards with no cash value are excluded"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Giving a gift card for the holidays: what to keep",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Keep the receipt for the gift card until the full balance has been used. That's the Financial Consumer Agency of Canada's advice: if the card is lost, wasn't activated or the balance is disputed, the receipt proves the amount paid and the date."
+          },
+          {
+            "type": "steps",
+            "items": [
+              "When you buy it, keep the receipt showing the amount loaded on the card.",
+              "Note where and how to check the balance (Quebec law requires that information to come with the card).",
+              "If you get a Refund Card after a return, keep the return receipt: it shows the date of issue.",
+              "Use cards with a deadline first, such as a Refund Card.",
+              "For a balance of $5 or less on a card usable like cash in Quebec, ask for it in cash."
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Remember too that a gift card isn't something you return. At Canadian Tire, gift card sales are final. And in Quebec, the law doesn't require a merchant to have a return policy; if it has one, it must follow it, the OPC notes. For the gifts themselves, see [how to return a Christmas gift](/en/blog/returning-christmas-gifts)."
+          },
+          {
+            "type": "h3",
+            "text": "What ReFound does, and doesn't do"
+          },
+          {
+            "type": "p",
+            "text": "ReFound doesn't track gift card balances. What it does: scan any receipt, including the one for a gift card purchase or a return, and find it again by store, date or amount. The receipt stays readable even if the thermal paper fades."
+          },
+          {
+            "type": "p",
+            "text": "One clarification: the return deadline ReFound estimates on a receipt follows the merchant's general policy (90 days at Canadian Tire). It doesn't apply to a gift card, which is a final sale at that merchant, or to a Refund Card's expiry date."
+          }
+        ]
+      }
+    ],
+    "faqTitle": "Frequently asked questions",
+    "faq": [
+      {
+        "q": "Can a gift card expire in Quebec?",
+        "a": "No, with exceptions. A merchant can't put an expiry date on a card usable like cash, or on a card for a specific good or service. The main exception is a card giving unlimited use of a service for a period, such as a monthly bus pass."
+      },
+      {
+        "q": "Can a store charge fees on a gift card in Quebec?",
+        "a": "Activation and use fees are banned, except on cards issued by a financial institution and on shopping mall or regional cards ($3.50 when issued, or $2.50 a month from the 15th month if unused)."
+      },
+      {
+        "q": "Can I get the rest of a gift card back in cash?",
+        "a": "In Quebec, if the balance on a card usable like cash is $5 or less, the merchant must refund it when you ask. Cards issued by a financial institution are the exception."
+      },
+      {
+        "q": "Does the Canadian Tire Refund Card expire?",
+        "a": "Yes. According to Canadian Tire, it expires one year after the date of issue, except cards issued in Saskatchewan, and any remaining balance is not returned after expiry. The Canadian Tire gift card never expires."
+      }
+    ],
+    "ctaTitle": "Keep the gift card receipt with your other receipts",
+    "ctaBody": "Scan the receipt for the card, and for any return paid in store credit: in ReFound, you can find it by store, date or amount when you need it.",
+    "relatedTitle": "Keep reading",
+    "related": [
+      {
+        "label": "Returning Christmas gifts",
+        "href": "/en/blog/returning-christmas-gifts",
+        "desc": "Gift receipts and real store deadlines."
+      },
+      {
+        "label": "Returns without a receipt",
+        "href": "/en/blog/return-without-receipt",
+        "desc": "Why you sometimes get store credit instead of cash."
+      },
+      {
+        "label": "Canadian Tire return policy",
+        "href": "/en/blog/canadian-tire-return-policy",
+        "desc": "90, 30 and 14-day windows, plus warranties."
+      },
+      {
+        "label": "How long to keep receipts",
+        "href": "/en/blog/how-long-to-keep-receipts",
+        "desc": "How long by type of purchase."
+      }
+    ],
+    "sourcesTitle": "Sources",
+    "sources": [
+      {
+        "label": "Expiry Date: Prepaid Cards That May Be Used as Cash",
+        "publisher": "Office de la protection du consommateur",
+        "url": "https://www.opc.gouv.qc.ca/en/consumer/good-service/prepaid-card/cash/expiration/rules-expiry-date",
+        "accessed": "2026-11-29"
+      },
+      {
+        "label": "Expiry Date: Prepaid Cards Redeemable for Specific Goods or Services",
+        "publisher": "Office de la protection du consommateur",
+        "url": "https://www.opc.gouv.qc.ca/en/consumer/good-service/prepaid-card/good-service/expiration/rules",
+        "accessed": "2026-11-29"
+      },
+      {
+        "label": "Date d'expiration : cartes échangeables contre un bien ou un service précis (exceptions, in French)",
+        "publisher": "Office de la protection du consommateur",
+        "url": "https://www.opc.gouv.qc.ca/commercant/secteur/carte-prepayee/carte/date-dexpiration",
+        "accessed": "2026-11-29"
+      },
+      {
+        "label": "Frais d'activation, d'utilisation et de remplacement (in French)",
+        "publisher": "Office de la protection du consommateur",
+        "url": "https://www.opc.gouv.qc.ca/consommateur/bien-service/carte-prepayee/argent/frais",
+        "accessed": "2026-11-29"
+      },
+      {
+        "label": "Prepaid Cards That May Be Used as Cash: refund of the balance",
+        "publisher": "Office de la protection du consommateur",
+        "url": "https://www.opc.gouv.qc.ca/en/consumer/good-service/prepaid-card/cash/refund-balance",
+        "accessed": "2026-11-29"
+      },
+      {
+        "label": "Bien ou service non disponible (in French)",
+        "publisher": "Office de la protection du consommateur",
+        "url": "https://www.opc.gouv.qc.ca/consommateur/bien-service/carte-prepayee/bien-service/non-disponible",
+        "accessed": "2026-11-29"
+      },
+      {
+        "label": "Règles encadrant les cartes prépayées (definition, in French)",
+        "publisher": "Office de la protection du consommateur",
+        "url": "https://www.opc.gouv.qc.ca/consommateur/sujet/contrat/regles/carte",
+        "accessed": "2026-11-29"
+      },
+      {
+        "label": "Questions et réponses sur les achats des Fêtes (in French)",
+        "publisher": "Office de la protection du consommateur",
+        "url": "https://www.opc.gouv.qc.ca/actualite/conseils/article/questions-et-reponses-sur-les-achats-des-fetes",
+        "accessed": "2026-11-29"
+      },
+      {
+        "label": "Gift cards",
+        "publisher": "Financial Consumer Agency of Canada",
+        "url": "https://www.canada.ca/en/financial-consumer-agency/services/payment/gift-cards.html",
+        "accessed": "2026-11-29"
+      },
+      {
+        "label": "Buying or using gift cards",
+        "publisher": "Government of Ontario",
+        "url": "https://www.ontario.ca/page/buying-or-using-gift-cards",
+        "accessed": "2026-11-29"
+      },
+      {
+        "label": "Gift cards",
+        "publisher": "Consumer Protection BC",
+        "url": "https://www.consumerprotectionbc.ca/consumer-help/consumer-information-gift-cards/",
+        "accessed": "2026-11-29"
+      },
+      {
+        "label": "Information about gift cards",
+        "publisher": "Government of Alberta",
+        "url": "https://www.alberta.ca/information-about-gift-cards",
+        "accessed": "2026-11-29"
+      },
+      {
+        "label": "Returns",
+        "publisher": "Canadian Tire",
+        "url": "https://www.canadiantire.ca/en/customer-service/returns.html",
+        "accessed": "2026-11-29"
+      },
+      {
+        "label": "Gift card FAQ (in French)",
+        "publisher": "Canadian Tire",
+        "url": "https://fr.giftcards.canadiantire.ca/pages/faq-product-page",
+        "accessed": "2026-11-29"
+      }
+    ],
+    "factCheckLabel": "Facts checked November 29, 2026"
+  }
+}
