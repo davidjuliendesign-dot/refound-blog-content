@@ -1,0 +1,817 @@
+{
+ "schemaVersion": 1,
+ "slug": "photo-recu-preuve-achat",
+ "frPath": "/blog/photo-recu-preuve-achat",
+ "enPath": "/en/blog/receipt-photo-proof-of-purchase",
+ "datePublished": "2026-11-30T09:00:00-05:00",
+ "dateModified": "2026-11-30T09:00:00-05:00",
+ "lastFactCheck": "2026-11-30",
+ "cover": {
+  "src": "/images/blog/photo-recu-preuve-achat/cover.png",
+  "width": 1200,
+  "height": 630
+ },
+ "assets": [
+  "cover.png",
+  "photo-utile-fr.png",
+  "photo-utile-en.png",
+  "ligne-vs-produit-fr.png",
+  "ligne-vs-produit-en.png"
+ ],
+ "fr": {
+  "metaTitle": "Photo de reçu : preuve d'achat valide pour un retour? | ReFound",
+  "metaDescription": "Une photo de reçu suffit-elle pour un retour ou une garantie? Ce que demandent Canadian Tire, Walmart, Home Depot, IKEA, Best Buy, Jean Coutu, et l'OPC.",
+  "keywords": "photo de reçu, photo du reçu valide, preuve d'achat, reçu numérique, reçu par courriel, copie de reçu, reçu original, retour avec photo du reçu, garantie preuve d'achat, numériser reçu",
+  "category": "Guide",
+  "date": "30 novembre 2026",
+  "readingTime": "8 min de lecture",
+  "breadcrumb": "Photo de reçu",
+  "eyebrow": "Preuve d'achat",
+  "h1": "Photo de reçu : est-ce une preuve d'achat valide pour un retour ou une garantie?",
+  "card": {
+   "title": "Photo de reçu : est-ce une preuve d'achat valide?",
+   "subtitle": "Ce que six grands magasins demandent mot pour mot, ce que l'OPC recommande pour les garanties, et les 5 éléments qu'une photo utile doit montrer."
+  },
+  "coverAlt": "Un reçu papier qui pâlit, et sa copie nette dans un téléphone",
+  "intro": [
+   "Réponse courte : aucune des politiques de retour de Canadian Tire, Walmart, Home Depot, IKEA, Best Buy et Jean Coutu ne mentionne la photo d'un reçu. Elles demandent le reçu original (Canadian Tire, Best Buy, IKEA), un reçu de vente valide (Home Depot), une preuve d'achat valide (Walmart) ou le reçu original, papier ou courriel (Jean Coutu). Pour un retour, accepter une photo reste donc à la discrétion du magasin. Pour une garantie, l'Office de la protection du consommateur (OPC) recommande lui-même de numériser ou de photocopier les reçus sur papier thermique, tout en gardant l'original.",
+   "Ce que ce guide ajoute : la formulation exacte de six politiques côte à côte, les cinq éléments qu'une photo doit montrer pour servir à retrouver un achat, et un vrai reçu Canadian Tire qui montre ce qu'une photo ne dit pas.",
+   "Politiques vérifiées sur les sites officiels le 30 novembre 2026. Elles peuvent changer : la page officielle et votre magasin ont le dernier mot."
+  ],
+  "sections": [
+   {
+    "heading": "Une photo de reçu est-elle acceptée pour un retour?",
+    "blocks": [
+     {
+      "type": "p",
+      "text": "Pas forcément : c'est le magasin qui décide. Au Canada, une entreprise n'est pas obligée d'accepter un article retourné, sauf s'il est défectueux, rappelle le Bureau de la consommation du gouvernement fédéral. Le même Bureau précise qu'un reçu de vente est presque toujours nécessaire pour qu'un remboursement ou un échange soit accepté."
+     },
+     {
+      "type": "p",
+      "text": "Aucune des six politiques vérifiées pour ce guide ne parle de photo, de capture d'écran ou de copie. Quand une politique exige le « reçu original », une photo n'est pas l'original : le commis peut l'accepter, la refuser, ou s'en servir pour retrouver la transaction dans le système du magasin."
+     },
+     {
+      "type": "callout",
+      "tone": "info",
+      "title": "Même refusée, une photo nette reste utile",
+      "text": "Elle donne la date, le magasin, le montant exact et les 4 derniers chiffres de la carte. Ce sont les renseignements qui servent à retrouver un achat quand le magasin offre une recherche de reçu. Voir [Retour sans reçu](/blog/retour-sans-recu) pour les règles de chaque magasin."
+     }
+    ]
+   },
+   {
+    "heading": "Ce que demandent six grands magasins, mot pour mot",
+    "blocks": [
+     {
+      "type": "p",
+      "text": "Trois magasins exigent le reçu « original », Jean Coutu accepte nommément le reçu par courriel, et Walmart et Home Depot parlent de preuve d'achat ou de reçu « valide ». Aucun ne mentionne la photo."
+     },
+     {
+      "type": "table",
+      "caption": "Formulations des politiques officielles, vérifiées le 30 novembre 2026. Aucune ne mentionne la photo d'un reçu.",
+      "headers": [
+       "Magasin",
+       "Ce que la politique demande",
+       "Reçu électronique",
+       "Si vous n'avez qu'une photo"
+      ],
+      "rows": [
+       [
+        "Canadian Tire",
+        "Le « reçu original » et l'« Argent » Canadian Tire remis à l'achat ; 90 jours pour la plupart des articles",
+        "Pas mentionné",
+        "Recherche de reçu : vérifie les achats par carte de crédit ou de débit faits dans les 90 jours"
+       ],
+       [
+        "Walmart",
+        "Une « preuve d'achat valide » ; 90 jours pour la plupart des articles",
+        "Pas mentionné",
+        "La politique ne définit pas la preuve d'achat : demandez au comptoir"
+       ],
+       [
+        "Home Depot",
+        "Un « reçu de vente valide » ; 90 jours",
+        "Oui : la politique renvoie à une FAQ sur les reçus électroniques",
+        "Recherche de reçu : achats payés par crédit, débit ou chèque dans les 90 derniers jours"
+       ],
+       [
+        "IKEA",
+        "Le reçu original ou une preuve d'achat (page en anglais)",
+        "Historique d'achats du compte IKEA Family",
+        "Recherche avec la date, le magasin, le montant exact et les 4 derniers chiffres de la carte"
+       ],
+       [
+        "Best Buy",
+        "Le « reçu original (facture) », le mode de paiement d'origine, vos nom, adresse, téléphone et signature ; 30 jours",
+        "Pas mentionné",
+        "La politique ne décrit pas de retour sans le reçu original"
+       ],
+       [
+        "Jean Coutu",
+        "Le reçu original, papier ou courriel (page en anglais) ; 30 jours",
+        "Oui, par courriel",
+        "La politique ne décrit pas de retour sans reçu"
+       ]
+      ]
+     },
+     {
+      "type": "p",
+      "text": "Deux autres détails comptent au comptoir. Le remboursement retourne au mode de paiement d'origine chez Canadian Tire, Home Depot, Best Buy et Jean Coutu (sur la même carte de crédit chez Jean Coutu). Et ces quatre magasins peuvent demander une pièce d'identité avec photo ; Home Depot l'exige pour un retour sans reçu."
+     },
+     {
+      "type": "p",
+      "text": "Les règles par magasin sont détaillées dans nos guides [Canadian Tire](/blog/politique-retour-canadian-tire), [IKEA](/blog/politique-retour-ikea) et [Jean Coutu](/blog/politique-retour-jean-coutu)."
+     }
+    ]
+   },
+   {
+    "heading": "Le reçu par courriel : un document du magasin, pas une photo",
+    "blocks": [
+     {
+      "type": "p",
+      "text": "Un reçu électronique n'est pas une photo : c'est le magasin qui l'envoie. Jean Coutu l'écrit en toutes lettres : le produit doit être rapporté avec le reçu original, papier ou courriel. Chez Metro, le reçu électronique est une copie numérique du reçu d'achat en magasin envoyée par courriel, et la politique de retour en magasin s'y applique."
+     },
+     {
+      "type": "p",
+      "text": "Quand un magasin offre le reçu par courriel, l'accepter règle le problème du papier qui pâlit pour cet achat. Gardez le courriel d'origine plutôt qu'une capture d'écran : c'est le document produit par le magasin, avec toutes ses lignes."
+     }
+    ]
+   },
+   {
+    "heading": "Pour une garantie : faites une copie, mais gardez l'original",
+    "blocks": [
+     {
+      "type": "p",
+      "text": "Pour une garantie, la photo est recommandée par l'OPC, mais elle ne remplace pas le papier. L'Office conseille de conserver les documents relatifs à un achat (facture, contrat, lettre, publicité, mode d'emploi), parce que « vous devrez prouver les faits pertinents pour faire valoir vos droits »."
+     },
+     {
+      "type": "p",
+      "text": "Sur le reçu de caisse, l'OPC est précis : il recommande de numériser ou de photocopier les documents imprimés sur papier thermique, car l'impression originale pourrait devenir illisible avec le temps. Et il ajoute : « Conservez tout de même le document original. »"
+     },
+     {
+      "type": "p",
+      "text": "Une garantie dure souvent bien plus longtemps qu'un délai de retour. Québec.ca recommande de garder les factures et les certificats de garantie d'un appareil électrique, électroménager ou audio, ou d'un bien coûteux, pendant toute la durée de la possession. La photo garde l'information lisible pendant ces années ; l'original reste le document que vous pourrez toujours présenter."
+     },
+     {
+      "type": "callout",
+      "tone": "warning",
+      "title": "Au Québec, la preuve sert aussi après le délai de retour",
+      "text": "La garantie légale, et la garantie de bon fonctionnement pour les appareils achetés ou loués neufs le 5 octobre 2026 ou après, s'appliquent bien après la fin du délai de retour. Ce sont des recours de réparation ou de remplacement, pas une prolongation du retour. La garantie de bon fonctionnement part de la livraison : gardez aussi la preuve de cette date. Voir [la garantie de bon fonctionnement](/blog/garantie-bon-fonctionnement-quebec) et [comment faire une réclamation](/blog/reclamation-garantie)."
+     }
+    ]
+   },
+   {
+    "heading": "Ce qu'une photo doit montrer pour servir",
+    "blocks": [
+     {
+      "type": "p",
+      "text": "Une photo utile est complète et nette sur cinq éléments : le magasin, la date, les lignes d'articles, le total exact et le mode de paiement. Le reste du reçu peut être moins lisible ; ces cinq-là, non."
+     },
+     {
+      "type": "figure",
+      "src": "/images/blog/photo-recu-preuve-achat/photo-utile-fr.png",
+      "width": 1200,
+      "height": 675,
+      "alt": "Reçu schématique avec cinq zones surlignées : magasin, date, lignes d'articles, total exact et mode de paiement",
+      "caption": "Les cinq éléments qu'une photo de reçu doit montrer. Reçu schématique : trois lignes et prix d'un reçu réel Canadian Tire, total recalculé avec les taxes ; les zones grises remplacent le code-barres, le numéro de transaction et l'adresse."
+     },
+     {
+      "type": "p",
+      "text": "Pourquoi ces cinq-là? Ce sont les renseignements que les magasins utilisent pour retrouver un achat. Pour retrouver un reçu en magasin, IKEA demande la date d'achat, le magasin, le montant exact de la transaction et les 4 derniers chiffres de la carte. Canadian Tire et Home Depot peuvent retrouver un achat payé par carte dans les 90 jours. Avec la photo, vous n'avez rien à deviner."
+     },
+     {
+      "type": "bullets",
+      "items": [
+       "**Tout le reçu dans l'image**, du nom du magasin jusqu'en bas. Pour un long reçu, prenez-le en plusieurs parties.",
+       "**Le jour même**, avant que le papier thermique pâlisse ou se froisse au fond d'un sac.",
+       "**À plat et bien éclairé**, sans reflet sur le total ni sur la date.",
+       "**Les 4 derniers chiffres lisibles.** Si vous avez payé avec le téléphone ou la montre, ils peuvent différer de ceux de votre carte physique, prévient IKEA."
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "Ce qu'une photo de reçu ne dit pas : un exemple réel",
+    "blocks": [
+     {
+      "type": "p",
+      "text": "Une photo conserve la ligne imprimée, rien de plus. Sur un reçu réel Canadian Tire du 3 mai 2026 (un de nos reçus de test, 17 lignes), « PILE ALC AA ENR » est un paquet de 24 piles Energizer MAX, « BAT VIC FUS HR » un bâton de hockey de ruelle en bois VIC Fused, et « TL PRT LRD BN 1 » une toile de protection en plastique Bennett."
+     },
+     {
+      "type": "figure",
+      "src": "/images/blog/photo-recu-preuve-achat/ligne-vs-produit-fr.png",
+      "width": 1200,
+      "height": 675,
+      "alt": "Trois lignes d'un reçu réel Canadian Tire reliées au produit identifié et à sa garantie, plus la date limite de retour estimée",
+      "caption": "Un reçu réel Canadian Tire numérisé avec ReFound : la ligne imprimée, le produit identifié, la garantie quand l'information est disponible."
+     },
+     {
+      "type": "p",
+      "text": "Le reçu n'indique pas non plus la garantie. Pour ces trois lignes, les fiches produit du marchand retrouvées par ReFound donnent trois réponses différentes : garantie du fabricant d'un an pour les piles, garantie spéciale à vérifier en magasin pour le bâton, aucune garantie du fabricant pour la toile."
+     },
+     {
+      "type": "p",
+      "text": "Des mois plus tard, devant un bâton fendu, la photo prouve la date et le prix. Elle ne dit pas quel produit exact vous avez acheté ni à qui vous adresser. C'est pour ça qu'une photo seule, rangée dans la galerie, aide moins qu'on le pense."
+     }
+    ]
+   },
+   {
+    "heading": "Faut-il garder le papier? Ça dépend de l'usage",
+    "blocks": [
+     {
+      "type": "p",
+      "text": "Gardez le papier tant qu'on peut vous demander l'original : au minimum jusqu'à la fin du délai de retour, et pendant la garantie si l'article en a une. La photo sert de copie lisible et de clé pour retrouver l'achat."
+     },
+     {
+      "type": "table",
+      "caption": "Papier ou photo selon l'usage. Sources : politiques des magasins, OPC, Québec.ca et Agence du revenu du Canada, vérifiées le 30 novembre 2026.",
+      "headers": [
+       "Usage",
+       "Le reçu papier",
+       "La photo ou le scan"
+      ],
+      "rows": [
+       [
+        "Retour en magasin",
+        "À garder jusqu'à la fin du délai : plusieurs politiques exigent l'original",
+        "Utile pour retrouver l'achat et connaître la date ; acceptation à la discrétion du magasin"
+       ],
+       [
+        "Garantie du magasin, du fabricant ou de la loi",
+        "À garder : l'OPC recommande de conserver l'original",
+        "Recommandée par l'OPC pour les reçus thermiques, qui pâlissent"
+       ],
+       [
+        "Appareil ou bien coûteux",
+        "Pendant toute la possession, selon Québec.ca",
+        "Copie lisible pendant toute cette période"
+       ],
+       [
+        "Dépenses d'une entreprise (impôt)",
+        "En général, l'ARC demande les originaux",
+        "Acceptée comme original seulement si la numérisation suit la norme nationale du Canada"
+       ]
+      ]
+     },
+     {
+      "type": "p",
+      "text": "Pour le dernier cas, l'Agence du revenu du Canada précise que les reproductions de documents papier convertis en images électroniques sont acceptées comme originaux si l'entreprise suit certaines procédures, et qu'une entreprise qui ne peut pas respecter les normes de l'Office des normes générales du Canada doit garder les originaux. En cas de doute avant de détruire un papier, l'ARC conseille d'obtenir un avis juridique. ReFound n'est pas un outil de comptabilité ni de conformité fiscale."
+     },
+     {
+      "type": "p",
+      "text": "Les durées par type d'achat sont dans [Combien de temps garder ses reçus](/blog/combien-de-temps-garder-recus)."
+     }
+    ]
+   },
+   {
+    "heading": "Comment ReFound aide, et ce qu'il ne fait pas",
+    "blocks": [
+     {
+      "type": "p",
+      "text": "ReFound transforme la photo d'un reçu en preuve d'achat plus utile. La numérisation est gratuite et illimitée, y compris les longs reçus en plusieurs parties et l'import depuis la galerie."
+     },
+     {
+      "type": "bullets",
+      "items": [
+       "**Une copie lisible**, prise le jour de l'achat, même si le papier pâlit ensuite.",
+       "**Le produit et la garantie** : ReFound identifie le nom réel des articles, avec leur image et leur garantie quand l'information est disponible.",
+       "**La date limite de retour estimée** sur chaque reçu, calculée selon la politique générale du magasin, pas selon les exceptions par catégorie.",
+       "**Le mode retour** : au comptoir, la photo du reçu, le code-barres quand il a été détecté, le mode de paiement et la liste des articles, avec l'article à retourner mis en évidence.",
+       "**Les noms de cartes** : un nom pour les 4 derniers chiffres de chaque carte, en précisant carte physique ou Apple Pay / Google Pay, pour présenter la bonne carte."
+      ]
+     },
+     {
+      "type": "p",
+      "text": "Ce que ReFound ne fait pas : il ne décide pas si un magasin accepte votre retour, et il ne remplace pas l'original quand une politique l'exige. Gardez le papier de vos achats importants ; ReFound garde la version que vous pouvez lire et retrouver."
+     }
+    ]
+   }
+  ],
+  "faqTitle": "Questions fréquentes",
+  "faq": [
+   {
+    "q": "Un magasin peut-il refuser une photo de reçu?",
+    "a": "Oui. Au Canada, un magasin n'est pas obligé d'accepter un retour, sauf si l'article est défectueux, et il fixe ce qu'il accepte comme preuve. Canadian Tire, Best Buy et IKEA demandent le reçu original."
+   },
+   {
+    "q": "Une capture d'écran d'un reçu par courriel est-elle valide?",
+    "a": "Le reçu par courriel est un document du magasin : Jean Coutu accepte le reçu original, papier ou courriel. Au comptoir, montrez de préférence le courriel d'origine plutôt qu'une capture d'écran."
+   },
+   {
+    "q": "Mon reçu est effacé, mais j'ai une photo. Que faire?",
+    "a": "Apportez la photo et la carte de paiement, et demandez une recherche de reçu si le magasin en offre une (Canadian Tire et Home Depot : achats par carte dans les 90 jours). Voir [Reçu effacé : quoi faire](/blog/recu-efface-quoi-faire)."
+   },
+   {
+    "q": "Une photo suffit-elle pour une réclamation de garantie?",
+    "a": "Les conditions de chaque garantie s'appliquent. L'OPC recommande de numériser ou de photocopier le reçu thermique, mais de conserver l'original. Voir [Réclamation de garantie](/blog/reclamation-garantie)."
+   }
+  ],
+  "ctaTitle": "Prenez la photo pendant que le reçu est lisible",
+  "ctaBody": "Numérisez le reçu en rentrant du magasin : ReFound garde une copie nette avec la date, le magasin, le total et le mode de paiement, identifie vos articles quand l'information est disponible et affiche la date limite de retour estimée.",
+  "relatedTitle": "Pour aller plus loin",
+  "related": [
+   {
+    "label": "Retour sans reçu",
+    "href": "/blog/retour-sans-recu",
+    "desc": "La recherche par carte, magasin par magasin."
+   },
+   {
+    "label": "Reçu effacé : quoi faire",
+    "href": "/blog/recu-efface-quoi-faire",
+    "desc": "Quand le papier thermique a pâli."
+   },
+   {
+    "label": "Combien de temps garder ses reçus",
+    "href": "/blog/combien-de-temps-garder-recus",
+    "desc": "Les durées selon l'achat."
+   },
+   {
+    "label": "Application pour les retours",
+    "href": "/application-retours-magasin",
+    "desc": "Retrouver le bon reçu au comptoir."
+   }
+  ],
+  "sourcesTitle": "Sources",
+  "sources": [
+   {
+    "label": "Remboursement et échange",
+    "publisher": "Bureau de la consommation, Innovation, Sciences et Développement économique Canada",
+    "url": "https://ised-isde.canada.ca/site/bureau-consommation/fr/pratiques-commerciales-preoccupations-consommateurs/remboursement-echange",
+    "accessed": "2026-11-30"
+   },
+   {
+    "label": "Conseils de consommation : avant d'acheter un bien (garanties)",
+    "publisher": "Office de la protection du consommateur",
+    "url": "https://www.opc.gouv.qc.ca/consommateur/sujet/garanties/conseil-bien",
+    "accessed": "2026-11-30"
+   },
+   {
+    "label": "Durée de conservation des documents",
+    "publisher": "Gouvernement du Québec",
+    "url": "https://www.quebec.ca/finances-impots-et-taxes/conseils-de-consommation/achat-de-biens-et-de-services/duree-de-conservation-des-documents",
+    "accessed": "2026-11-30"
+   },
+   {
+    "label": "Supports acceptés, imagerie de document papier et copies de sauvegarde de fichiers électroniques",
+    "publisher": "Agence du revenu du Canada",
+    "url": "https://www.canada.ca/fr/agence-revenu/services/impot/entreprises/sujets/tenue-registres-comptables/supports-acceptes-imagerie-document-papier-copies-sauvegarde-fichiers-electroniques.html",
+    "accessed": "2026-11-30"
+   },
+   {
+    "label": "Nouvelles protections : garantie légale de bon fonctionnement",
+    "publisher": "Office de la protection du consommateur",
+    "url": "https://www.opc.gouv.qc.ca/en/consumer/new-protections",
+    "accessed": "2026-11-30"
+   },
+   {
+    "label": "Politique de retour et d'échange",
+    "publisher": "Canadian Tire",
+    "url": "https://www.canadiantire.ca/fr/customer-service/returns.html",
+    "accessed": "2026-11-30"
+   },
+   {
+    "label": "Returns (recherche de reçu dans les 90 jours ; page consultée en anglais)",
+    "publisher": "Canadian Tire",
+    "url": "https://www.canadiantire.ca/en/customer-service/returns.html",
+    "accessed": "2026-11-30"
+   },
+   {
+    "label": "Politique de retour",
+    "publisher": "Walmart Canada",
+    "url": "https://walmart.ca/fr/help/article/politique-de-retour/ce1646b50ba449ffa27d48777e8fb459",
+    "accessed": "2026-11-30"
+   },
+   {
+    "label": "Politique de retour des marchandises",
+    "publisher": "Home Depot Canada",
+    "url": "https://www.homedepot.ca/fr/accueil/service-a-la-clientele/politique-de-retour-des-marchandises.html",
+    "accessed": "2026-11-30"
+   },
+   {
+    "label": "eReceipts FAQ (page consultée en anglais)",
+    "publisher": "Home Depot Canada",
+    "url": "https://www.homedepot.ca/en/home/customer-support/ereceipts-faq.html",
+    "accessed": "2026-11-30"
+   },
+   {
+    "label": "Do I need a receipt for returns and how are the refunds made? (page consultée en anglais)",
+    "publisher": "IKEA Canada",
+    "url": "https://www.ikea.com/ca/en/customer-service/knowledge/articles/705fe3b4-2g9c-4e65-8994-308d1cb86d28.html",
+    "accessed": "2026-11-30"
+   },
+   {
+    "label": "Best Buy Return and Exchange Policies (page consultée en anglais)",
+    "publisher": "Best Buy Canada",
+    "url": "https://www.bestbuy.ca/en-ca/help/returns-and-exchanges/best-buy-return-and-exchange-policies",
+    "accessed": "2026-11-30"
+   },
+   {
+    "label": "Return Policy (instore purchases) (page consultée en anglais)",
+    "publisher": "Jean Coutu",
+    "url": "https://jeancoutu.com/en/customer-service/return-policy-instore",
+    "accessed": "2026-11-30"
+   },
+   {
+    "label": "E-receipt (page consultée en anglais)",
+    "publisher": "Metro",
+    "url": "https://metro.ca/en/help-center/e-receipt",
+    "accessed": "2026-11-30"
+   }
+  ],
+  "factCheckLabel": "Faits vérifiés le 30 novembre 2026"
+ },
+ "en": {
+  "metaTitle": "Is a Photo of a Receipt Valid Proof of Purchase? | ReFound",
+  "metaDescription": "Will a receipt photo work for a return or warranty? What Canadian Tire, Walmart, Home Depot, IKEA, Best Buy, Jean Coutu and Quebec's OPC actually say.",
+  "keywords": "photo of receipt, picture of receipt valid, proof of purchase, digital receipt, email receipt, receipt copy, original receipt, return with receipt photo, warranty proof of purchase, scan receipts",
+  "category": "Guide",
+  "date": "November 30, 2026",
+  "readingTime": "8 min read",
+  "breadcrumb": "Receipt photo",
+  "eyebrow": "Proof of purchase",
+  "h1": "Is a Photo of a Receipt Valid Proof of Purchase for a Return or Warranty?",
+  "card": {
+   "title": "Is a photo of a receipt valid proof of purchase?",
+   "subtitle": "What six major stores ask for, word for word, what Quebec's OPC recommends for warranties, and the 5 things a useful photo must show."
+  },
+  "coverAlt": "A fading paper receipt and its sharp copy on a phone",
+  "intro": [
+   "Short answer: none of the return policies of Canadian Tire, Walmart, Home Depot, IKEA, Best Buy and Jean Coutu mentions a photo of a receipt. They ask for the original receipt (Canadian Tire, Best Buy, IKEA), a valid sales receipt (Home Depot), valid proof of purchase (Walmart), or the original receipt, paper or email (Jean Coutu). For a return, accepting a photo is up to the store. For a warranty, Quebec's consumer protection office (Office de la protection du consommateur, OPC) itself recommends scanning or photocopying thermal-paper receipts, while keeping the original.",
+   "What this guide adds: the exact wording of six policies side by side, the five things a photo must show to help a store find your purchase, and a real Canadian Tire receipt that shows what a photo doesn't tell you.",
+   "Policies checked on the official websites on November 30, 2026. They can change: the official page and your store have the final word."
+  ],
+  "sections": [
+   {
+    "heading": "Will a store accept a photo of a receipt for a return?",
+    "blocks": [
+     {
+      "type": "p",
+      "text": "Not necessarily: the store decides. In Canada, businesses are not legally obligated to accept returned items unless they are defective, the federal Office of Consumer Affairs points out. The same office notes that stores almost always need a sales receipt before accepting a refund or exchange."
+     },
+     {
+      "type": "p",
+      "text": "None of the six policies checked for this guide mentions a photo, a screenshot or a copy. When a policy asks for the \"original receipt,\" a photo isn't the original: the clerk can accept it, refuse it, or use it to find the transaction in the store's system."
+     },
+     {
+      "type": "callout",
+      "tone": "info",
+      "title": "Even if it's refused, a sharp photo is still useful",
+      "text": "It gives the date, the store, the exact amount and the last 4 digits of the card. Those are the details used to find a purchase when the store offers a receipt look-up. See [Returns without a receipt](/en/blog/return-without-receipt) for each store's rules."
+     }
+    ]
+   },
+   {
+    "heading": "What six major stores ask for, word for word",
+    "blocks": [
+     {
+      "type": "p",
+      "text": "Three stores require the \"original\" receipt, Jean Coutu explicitly accepts an email receipt, and Walmart and Home Depot refer to \"valid\" proof of purchase or a \"valid\" sales receipt. None mentions a photo."
+     },
+     {
+      "type": "table",
+      "caption": "Wording of the official policies, checked November 30, 2026. None mentions a photo of a receipt.",
+      "headers": [
+       "Store",
+       "What the policy asks for",
+       "Electronic receipt",
+       "If all you have is a photo"
+      ],
+      "rows": [
+       [
+        "Canadian Tire",
+        "Your \"original receipt\" and the Canadian Tire 'Money' issued at purchase; 90 days for most items",
+        "Not mentioned",
+        "Receipt look-up: verifies credit or debit card purchases within 90 days"
+       ],
+       [
+        "Walmart",
+        "A \"valid proof of purchase\"; 90 days for most items",
+        "Not mentioned",
+        "The policy doesn't define proof of purchase: ask at the counter"
+       ],
+       [
+        "Home Depot",
+        "A \"valid sales receipt\"; 90 days",
+        "Yes: the policy links to an eReceipts FAQ",
+        "Receipt look-up: credit, debit or cheque purchases within the last 90 days"
+       ],
+       [
+        "IKEA",
+        "\"The original receipt or proof of purchase\"",
+        "Purchase history in your IKEA Family account",
+        "Look-up with the date, store, exact amount and last 4 digits of the card"
+       ],
+       [
+        "Best Buy",
+        "\"The original receipt (invoice)\", the original payment method, your name, address, phone number and signature; 30 days",
+        "Not mentioned",
+        "The policy describes no return without the original receipt"
+       ],
+       [
+        "Jean Coutu",
+        "\"The original receipt (paper or email)\"; 30 days",
+        "Yes, by email",
+        "The policy describes no return without a receipt"
+       ]
+      ]
+     },
+     {
+      "type": "p",
+      "text": "Two more details matter at the counter. Refunds go back to the original payment method at Canadian Tire, Home Depot, Best Buy and Jean Coutu (to the same credit card at Jean Coutu). And all four stores may ask for photo ID; Home Depot requires it for returns without a receipt."
+     },
+     {
+      "type": "p",
+      "text": "Store-by-store rules are in our [Canadian Tire](/en/blog/canadian-tire-return-policy), [IKEA](/en/blog/ikea-return-policy) and [Jean Coutu](/en/blog/jean-coutu-return-policy) guides."
+     }
+    ]
+   },
+   {
+    "heading": "Email receipts: a store document, not a photo",
+    "blocks": [
+     {
+      "type": "p",
+      "text": "An electronic receipt isn't a photo: the store sends it. Jean Coutu says so plainly: the product must be returned with the original receipt, \"paper or email.\" At Metro, an e-receipt is a digital copy of your in-store purchase receipt sent to your email address, and the in-store return policy applies to it."
+     },
+     {
+      "type": "p",
+      "text": "When a store offers an email receipt, accepting it solves the fading-paper problem for that purchase. Keep the original email rather than a screenshot: it's the document the store produced, with every line."
+     }
+    ]
+   },
+   {
+    "heading": "For a warranty: make a copy, but keep the original",
+    "blocks": [
+     {
+      "type": "p",
+      "text": "For a warranty, the OPC recommends a copy, but the copy doesn't replace the paper. The Office advises keeping all documents related to a purchase (bills or invoices, receipts, contracts, letters, ads, manuals), because \"you will have to prove the relevant facts in order to enforce your rights.\""
+     },
+     {
+      "type": "p",
+      "text": "On cash register receipts, the OPC is specific: it recommends scanning or photocopying documents printed on thermal paper, because the original printing could become illegible over time. And it adds: \"Be sure to keep the original copy.\""
+     },
+     {
+      "type": "p",
+      "text": "A warranty often lasts far longer than a return window. Québec.ca recommends keeping the invoices and warranty certificates of an electrical, household or audio appliance, or of an expensive item, for as long as you own it (page available in French only). The photo keeps the information readable over those years; the original remains the document you can always show."
+     },
+     {
+      "type": "callout",
+      "tone": "warning",
+      "title": "In Quebec, proof matters after the return window too",
+      "text": "The legal warranty, and the warranty of good working order for appliances bought or leased new on or after October 5, 2026, apply long after the return window closes. They are remedies such as repair or replacement, not an extension of the return period. The warranty of good working order starts at delivery: keep proof of that date too. See [the warranty of good working order](/en/blog/quebec-warranty-of-good-working-order) and [how to make a warranty claim](/en/blog/how-to-make-a-warranty-claim)."
+     }
+    ]
+   },
+   {
+    "heading": "What a photo must show to be useful",
+    "blocks": [
+     {
+      "type": "p",
+      "text": "A useful photo is complete and sharp on five things: the store, the date, the item lines, the exact total and the payment method. The rest of the receipt can be less readable; those five can't."
+     },
+     {
+      "type": "figure",
+      "src": "/images/blog/photo-recu-preuve-achat/photo-utile-en.png",
+      "width": 1200,
+      "height": 675,
+      "alt": "Schematic receipt with five highlighted areas: store, date, item lines, exact total and payment method",
+      "caption": "The five things a receipt photo must show. Schematic receipt: three lines and prices from a real Canadian Tire receipt, total recalculated with tax; grey areas replace the barcode, transaction number and address."
+     },
+     {
+      "type": "p",
+      "text": "Why these five? They're the details stores use to find a purchase. To look up an in-store receipt, IKEA asks for the date of purchase, the store, the exact amount of the transaction and the last 4 digits of the card. Canadian Tire and Home Depot can find card purchases within 90 days. With the photo, you don't have to guess."
+     },
+     {
+      "type": "bullets",
+      "items": [
+       "**The whole receipt in the frame**, from the store name to the bottom. For a long receipt, take it in several parts.",
+       "**The same day**, before the thermal paper fades or gets crumpled at the bottom of a bag.",
+       "**Flat and well lit**, with no glare on the total or the date.",
+       "**The last 4 digits readable.** If you paid with your phone or watch, they may differ from your physical card's, IKEA warns."
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "What a receipt photo doesn't tell you: a real example",
+    "blocks": [
+     {
+      "type": "p",
+      "text": "A photo keeps the printed line, nothing more. On a real Canadian Tire receipt from May 3, 2026 (one of our test receipts, 17 lines), \"PILE ALC AA ENR\" is a 24-pack of Energizer MAX batteries, \"BAT VIC FUS HR\" is a VIC Fused wood street hockey stick, and \"TL PRT LRD BN 1\" is a Bennett plastic drop cloth."
+     },
+     {
+      "type": "figure",
+      "src": "/images/blog/photo-recu-preuve-achat/ligne-vs-produit-en.png",
+      "width": 1200,
+      "height": 675,
+      "alt": "Three lines of a real Canadian Tire receipt linked to the identified product and its warranty, plus the estimated return deadline",
+      "caption": "A real Canadian Tire receipt scanned with ReFound: the printed line, the identified product, and the warranty when the information is available."
+     },
+     {
+      "type": "p",
+      "text": "The receipt doesn't show the warranty either. For these three lines, the merchant's product pages found by ReFound give three different answers: a one-year manufacturer warranty for the batteries, a special warranty to check in store for the stick, and no manufacturer warranty for the drop cloth."
+     },
+     {
+      "type": "p",
+      "text": "Months later, holding a cracked stick, the photo proves the date and the price. It doesn't tell you the exact product you bought or who to contact. That's why a photo alone, sitting in your camera roll, helps less than you'd think."
+     }
+    ]
+   },
+   {
+    "heading": "Should you keep the paper? It depends on the use",
+    "blocks": [
+     {
+      "type": "p",
+      "text": "Keep the paper as long as someone may ask for the original: at least until the return window ends, and for the warranty period if the item has one. The photo is your readable copy and your key to finding the purchase."
+     },
+     {
+      "type": "table",
+      "caption": "Paper or photo, by use. Sources: store policies, OPC, Québec.ca and Canada Revenue Agency, checked November 30, 2026.",
+      "headers": [
+       "Use",
+       "The paper receipt",
+       "The photo or scan"
+      ],
+      "rows": [
+       [
+        "In-store return",
+        "Keep it until the window ends: several policies require the original",
+        "Useful to find the purchase and know the deadline; accepted at the store's discretion"
+       ],
+       [
+        "Store, manufacturer or legal warranty",
+        "Keep it: the OPC recommends keeping the original",
+        "Recommended by the OPC for thermal receipts, which fade"
+       ],
+       [
+        "Appliance or expensive item",
+        "For as long as you own it, per Québec.ca",
+        "Readable copy for that whole period"
+       ],
+       [
+        "Business expenses (tax)",
+        "Generally, the CRA requires originals",
+        "Accepted as an original only if imaging follows the national standard of Canada"
+       ]
+      ]
+     },
+     {
+      "type": "p",
+      "text": "For that last case, the Canada Revenue Agency says reproductions of imaged documents are as acceptable as the originals if the business follows certain procedures, and that a business that cannot meet the Canadian General Standards Board standards when imaging has to keep the original documents. If in doubt before destroying paper records, the CRA advises getting legal advice first. ReFound is not a bookkeeping or tax compliance tool."
+     },
+     {
+      "type": "p",
+      "text": "Timelines by type of purchase are in [How long to keep receipts](/en/blog/how-long-to-keep-receipts)."
+     }
+    ]
+   },
+   {
+    "heading": "How ReFound helps, and what it doesn't do",
+    "blocks": [
+     {
+      "type": "p",
+      "text": "ReFound turns a photo of a receipt into more useful proof of purchase. Scanning is free and unlimited, including long receipts in several parts and imports from your photo library."
+     },
+     {
+      "type": "bullets",
+      "items": [
+       "**A readable copy**, taken the day of purchase, even if the paper fades later.",
+       "**The product and the warranty**: ReFound identifies each item's real name, with its image and warranty when the information is available.",
+       "**The estimated return deadline** on every receipt, based on the store's general policy, not category exceptions.",
+       "**Return mode**: at the counter, the receipt photo, the barcode when it was detected, the payment method and the item list, with the item to return highlighted.",
+       "**Card names**: a name for the last 4 digits of each card, marked as the physical card or Apple Pay / Google Pay, so you show the right one."
+      ]
+     },
+     {
+      "type": "p",
+      "text": "What ReFound doesn't do: it doesn't decide whether a store accepts your return, and it doesn't replace the original when a policy requires it. Keep the paper for important purchases; ReFound keeps the version you can read and find."
+     }
+    ]
+   }
+  ],
+  "faqTitle": "Frequently asked questions",
+  "faq": [
+   {
+    "q": "Can a store refuse a photo of a receipt?",
+    "a": "Yes. In Canada, a store doesn't have to accept a return unless the item is defective, and it sets what it accepts as proof. Canadian Tire, Best Buy and IKEA ask for the original receipt."
+   },
+   {
+    "q": "Is a screenshot of an email receipt valid?",
+    "a": "An email receipt is a store document: Jean Coutu accepts the original receipt \"paper or email.\" At the counter, show the original email rather than a screenshot when you can."
+   },
+   {
+    "q": "My receipt has faded, but I have a photo. What should I do?",
+    "a": "Bring the photo and the payment card, and ask for a receipt look-up if the store offers one (Canadian Tire and Home Depot: card purchases within 90 days). See [Faded receipt: what to do](/en/blog/faded-receipt-what-to-do)."
+   },
+   {
+    "q": "Is a photo enough for a warranty claim?",
+    "a": "Each warranty's terms apply. The OPC recommends scanning or photocopying thermal receipts, but keeping the original. See [How to make a warranty claim](/en/blog/how-to-make-a-warranty-claim)."
+   }
+  ],
+  "ctaTitle": "Take the photo while the receipt is readable",
+  "ctaBody": "Scan the receipt when you get home from the store: ReFound keeps a sharp copy with the date, store, total and payment method, identifies your items when the information is available and shows the estimated return deadline.",
+  "relatedTitle": "Read next",
+  "related": [
+   {
+    "label": "Returns without a receipt",
+    "href": "/en/blog/return-without-receipt",
+    "desc": "Card look-ups, store by store."
+   },
+   {
+    "label": "Faded receipt: what to do",
+    "href": "/en/blog/faded-receipt-what-to-do",
+    "desc": "When the thermal paper has faded."
+   },
+   {
+    "label": "How long to keep receipts",
+    "href": "/en/blog/how-long-to-keep-receipts",
+    "desc": "Timelines by type of purchase."
+   },
+   {
+    "label": "Returns app",
+    "href": "/en/returns-app",
+    "desc": "Find the right receipt at the counter."
+   }
+  ],
+  "sourcesTitle": "Sources",
+  "sources": [
+   {
+    "label": "Refund and exchange",
+    "publisher": "Office of Consumer Affairs, Innovation, Science and Economic Development Canada",
+    "url": "https://ised-isde.canada.ca/site/office-consumer-affairs/en/business-practices-and-consumer-concerns/refund-and-exchange",
+    "accessed": "2026-11-30"
+   },
+   {
+    "label": "Consumer tips: before purchasing goods (warranties)",
+    "publisher": "Office de la protection du consommateur",
+    "url": "https://www.opc.gouv.qc.ca/en/consumer/topic/warranties/tip-good",
+    "accessed": "2026-11-30"
+   },
+   {
+    "label": "Durée de conservation des documents (in French)",
+    "publisher": "Gouvernement du Québec",
+    "url": "https://www.quebec.ca/finances-impots-et-taxes/conseils-de-consommation/achat-de-biens-et-de-services/duree-de-conservation-des-documents",
+    "accessed": "2026-11-30"
+   },
+   {
+    "label": "Acceptable format, imaging paper documents and backing up electronic files",
+    "publisher": "Canada Revenue Agency",
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/keeping-records/acceptable-format-imaging-paper-documents-backing-electronic-files.html",
+    "accessed": "2026-11-30"
+   },
+   {
+    "label": "New protections: legal warranty of good working order",
+    "publisher": "Office de la protection du consommateur",
+    "url": "https://www.opc.gouv.qc.ca/en/consumer/new-protections",
+    "accessed": "2026-11-30"
+   },
+   {
+    "label": "Returns",
+    "publisher": "Canadian Tire",
+    "url": "https://www.canadiantire.ca/en/customer-service/returns.html",
+    "accessed": "2026-11-30"
+   },
+   {
+    "label": "Return policy",
+    "publisher": "Walmart Canada",
+    "url": "https://walmart.ca/en/help/article/return-policy/6657a60d5a3f4e6cbd1409330b680562",
+    "accessed": "2026-11-30"
+   },
+   {
+    "label": "Return Policy",
+    "publisher": "Home Depot Canada",
+    "url": "https://www.homedepot.ca/en/home/customer-support/return-policy.html",
+    "accessed": "2026-11-30"
+   },
+   {
+    "label": "eReceipts FAQ",
+    "publisher": "Home Depot Canada",
+    "url": "https://www.homedepot.ca/en/home/customer-support/ereceipts-faq.html",
+    "accessed": "2026-11-30"
+   },
+   {
+    "label": "Do I need a receipt for returns and how are the refunds made?",
+    "publisher": "IKEA Canada",
+    "url": "https://www.ikea.com/ca/en/customer-service/knowledge/articles/705fe3b4-2g9c-4e65-8994-308d1cb86d28.html",
+    "accessed": "2026-11-30"
+   },
+   {
+    "label": "Best Buy Return and Exchange Policies",
+    "publisher": "Best Buy Canada",
+    "url": "https://www.bestbuy.ca/en-ca/help/returns-and-exchanges/best-buy-return-and-exchange-policies",
+    "accessed": "2026-11-30"
+   },
+   {
+    "label": "Return Policy (instore purchases)",
+    "publisher": "Jean Coutu",
+    "url": "https://jeancoutu.com/en/customer-service/return-policy-instore",
+    "accessed": "2026-11-30"
+   },
+   {
+    "label": "E-receipt",
+    "publisher": "Metro",
+    "url": "https://metro.ca/en/help-center/e-receipt",
+    "accessed": "2026-11-30"
+   }
+  ],
+  "factCheckLabel": "Facts checked on November 30, 2026"
+ }
+}
