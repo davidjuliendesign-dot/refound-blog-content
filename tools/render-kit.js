@@ -208,6 +208,23 @@ const JOBS = {
         Object.assign(row('princess-auto', 3, '$9.99', 'identified', 'var(--green)'), { name: 'Stretch wrap, 5 in x 1,000 ft' }),
         nf(row('princess-auto', 1, '$4.44', 'line not identified', 'var(--muted)'), 'Not identified: the line is the only description')],
       src: 'Data: real Princess Auto receipt scanned with ReFound; product names translated from the merchant’s French pages · ammunition sales are final per the Princess Auto FAQ, checked November 24, 2026 · price paid matters for Quebec’s legal warranty (OPC)' }) }
+  ,
+  'retourner-article-ouvert': {
+    file: 'recu-reel', slug: 'canadian-tire',
+    fr: () => ({ eyebrow: 'Un reçu réel Canadian Tire · acheté le 3 mai 2026 · 17 lignes', title: 'Boîte ouverte et article défectueux : la garantie prend le relais',
+      head: ['<b>Ligne imprimée</b> → <b>produit identifié par ReFound</b> → <b>garantie trouvée</b>', 'Ce que le reçu ne dit pas'],
+      rows: [row('canadian-tire', 15, '1 an', 'fabricant · 59,99 $', 'var(--green)'),
+        row('canadian-tire', 13, '1 an', 'fabricant · 11,99 $', 'var(--green)'),
+        row('canadian-tire', 7, 'Spéciale', 'à demander en magasin', 'var(--green)'),
+        Object.assign(row('canadian-tire', 0, 'Retour', 'jusqu’au 1er août 2026', 'var(--gold)'), { printed: 'Tout le reçu', name: '90 jours après l’achat, estimation de l’app (article non ouvert)', photo: null })],
+      src: 'Données : reçu réel Canadian Tire numérisé avec ReFound · garantie quand l’information est disponible, les conditions du fabricant et du magasin font foi · délai général de 90 jours, articles non ouverts (canadiantire.ca, vérifié le 1er décembre 2026)' }),
+    en: () => ({ eyebrow: 'A real Canadian Tire receipt · bought May 3, 2026 · 17 lines', title: 'Box opened, item defective: the warranty takes over',
+      head: ['<b>Printed line</b> → <b>product identified by ReFound</b> → <b>warranty found</b>', 'What the receipt doesn’t say'],
+      rows: [Object.assign(row('canadian-tire', 15, '1 year', 'manufacturer · $59.99', 'var(--green)'), { name: 'Road Warrior street hockey goalie pads, glove and blocker, youth, right-handed, 21 in.' }),
+        Object.assign(row('canadian-tire', 13, '1 year', 'manufacturer · $11.99', 'var(--green)'), { name: 'Mastercraft mini wire wheel brushes, 3-pack' }),
+        Object.assign(row('canadian-tire', 7, 'Special', 'ask the store', 'var(--green)'), { name: 'Mag-Torch odorized butane lighter refill, 160 g' }),
+        Object.assign(row('canadian-tire', 0, 'Return', 'until August 1, 2026', 'var(--gold)'), { printed: 'Whole receipt', name: '90 days after purchase, the app’s estimate (unopened items)', photo: null })],
+      src: 'Data: real Canadian Tire receipt scanned with ReFound; product names translated from the merchant’s French pages · warranty when the information is available, manufacturer and store terms apply · general 90-day window for unopened items (canadiantire.ca, checked December 1, 2026)' }) }
 };
 
 (async () => {

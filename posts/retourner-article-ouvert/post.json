@@ -1,0 +1,735 @@
+{
+  "schemaVersion": 1,
+  "slug": "retourner-article-ouvert",
+  "frPath": "/blog/retourner-article-ouvert",
+  "enPath": "/en/blog/returning-opened-items",
+  "datePublished": "2026-12-01T09:00:00-05:00",
+  "dateModified": "2026-12-01T09:00:00-05:00",
+  "lastFactCheck": "2026-12-01",
+  "cover": {
+    "src": "/images/blog/retourner-article-ouvert/cover.png",
+    "width": 1200,
+    "height": 630
+  },
+  "assets": [
+    "cover.png",
+    "comparatif-fr.png",
+    "comparatif-en.png",
+    "recu-reel-fr.png",
+    "recu-reel-en.png"
+  ],
+  "fr": {
+    "metaTitle": "Retourner un article ouvert : ce que disent 5 magasins | ReFound",
+    "metaDescription": "IKEA, Best Buy, Canadian Tire, Home Depot, Walmart : article ouvert, frais de 15 %, et pourquoi un article défectueux relève de la garantie, pas du retour.",
+    "keywords": "retourner un article ouvert, retour article ouvert, retour sans emballage d'origine, boîte ouverte retour, frais de remise en stock, retour article ouvert Canadian Tire, retour boîte ouverte Best Buy, retour produit assemblé IKEA, article défectueux garantie légale Québec",
+    "category": "Guide",
+    "date": "1er décembre 2026",
+    "readingTime": "8 min de lecture",
+    "breadcrumb": "Retourner un article ouvert",
+    "eyebrow": "Retours",
+    "h1": "Retourner un article ouvert : ce que disent 5 grands magasins",
+    "card": {
+      "title": "Retourner un article ouvert : IKEA, Best Buy, Canadian Tire, Home Depot, Walmart",
+      "subtitle": "Boîte ouverte, frais de 15 %, article défectueux : qui reprend quoi, avec un vrai reçu en exemple."
+    },
+    "coverAlt": "Boîte de carton ouverte à côté d'un reçu dont une ligne est surlignée, reliée à deux issues : un retour et une réparation sous garantie",
+    "intro": [
+      "Réponse courte : tout dépend du magasin et de la raison du retour. Si l'article est défectueux, l'emballage ouvert ne change rien, parce que ce sont les garanties qui s'appliquent. S'il fonctionne et que vous avez changé d'avis, aucune loi n'oblige le magasin à le reprendre : c'est sa politique qui décide. Parmi cinq grands magasins vérifiés le 1er décembre 2026, IKEA reprend un article ouvert, même assemblé, pendant 90 jours s'il est inutilisé et revendable ; Best Buy accepte la plupart des boîtes ouvertes si le produit est comme neuf, mais retient 15 % sur certaines catégories ; Canadian Tire prévient qu'un article ouvert peut ne pas être admissible.",
+      "Cet article compare les règles écrites de ces cinq magasins, liste les articles qui ne se retournent que fermés, puis montre, avec un vrai reçu Canadian Tire, ce qui reste quand la boîte est ouverte et que l'article brise."
+    ],
+    "sections": [
+      {
+        "heading": "Un magasin doit-il reprendre un article ouvert?",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Non, pas s'il fonctionne. Au Canada, « les entreprises ne sont pas obligées d'accepter les articles retournés à moins qu'ils ne soient défectueux », rappelle le Bureau de la consommation du gouvernement fédéral. Au Québec, l'Office de la protection du consommateur (OPC) dit la même chose : si le bien n'est pas défectueux, la loi n'oblige pas le commerçant à accepter votre demande."
+          },
+          {
+            "type": "p",
+            "text": "Un magasin n'est même pas obligé d'avoir une politique d'échange et de remboursement. S'il en a une, il est libre d'en fixer les conditions, mais il doit ensuite respecter les règles qu'il a prévues. C'est pour cela que la même boîte ouverte peut être reprise sans question dans un magasin et refusée dans un autre."
+          },
+          {
+            "type": "callout",
+            "tone": "info",
+            "title": "Le conseil de l'OPC à la caisse",
+            "text": "Vérifiez si les conditions d'échange et de remboursement apparaissent sur la facture. Si ce n'est pas le cas, l'OPC suggère de demander au commerçant de les y inscrire. Le Bureau de la consommation ajoute que certains détaillants exigent des frais, souvent un pourcentage du prix, quand l'article ne revient pas dans son emballage d'origine."
+          }
+        ]
+      },
+      {
+        "heading": "Article ouvert : ce que disent 5 grands magasins",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Les cinq politiques ne traitent pas l'article ouvert de la même façon : deux l'acceptent explicitement sous condition, une prévient qu'il peut être refusé, une exige un état comme neuf sans parler de l'emballage, et une n'en parle pas du tout. Voici ce que dit chaque page officielle, vérifiée le 1er décembre 2026."
+          },
+          {
+            "type": "figure",
+            "src": "/images/blog/retourner-article-ouvert/comparatif-fr.png",
+            "width": 1200,
+            "height": 675,
+            "alt": "Tableau comparant IKEA, Best Buy, Canadian Tire, Home Depot et Walmart pour un article non ouvert, un article ouvert sans défaut, et les frais ou limites",
+            "caption": "Article ouvert qui fonctionne : ce que prévoit la politique de chaque magasin. Résumé ; d'autres exceptions s'appliquent."
+          },
+          {
+            "type": "table",
+            "caption": "Article ouvert et sans défaut : les règles écrites (vérifiées le 1er décembre 2026)",
+            "headers": [
+              "Magasin",
+              "Article non ouvert",
+              "Article ouvert, sans défaut",
+              "Frais ou limites"
+            ],
+            "rows": [
+              [
+                "IKEA",
+                "365 jours, neuf et non ouvert, avec preuve d'achat",
+                "90 jours, même assemblé, s'il est inutilisé et revendable (à l'entière discrétion d'IKEA)",
+                "Produit essayé avec des traces d'usage : remboursé sur une carte de remboursement IKEA. Sale, taché, endommagé ou modifié : exclu"
+              ],
+              [
+                "Best Buy",
+                "30 jours (15 jours pour les cellulaires)",
+                "La plupart des produits, si la boîte ou l'emballage a été ouvert, doivent être comme neufs, sans aucune marque d'usage, avec l'emballage d'origine et tous les accessoires",
+                "15 % du prix si l'emballage d'origine est ouvert : caméras d'action, appareils photo, drones, objectifs, projecteurs, vélos et trottinettes électriques"
+              ],
+              [
+                "Canadian Tire",
+                "90 jours, dans l'emballage d'origine non ouvert, avec le reçu (30 jours pour l'électronique)",
+                "Les articles ouverts, endommagés ou qui ne sont pas en état d'être revendus « peuvent ne pas être admissibles » à un remboursement ou à un échange",
+                "Encre, cartes mémoire, livres, DVD, CD, matelas et lits portables : seulement s'ils n'ont pas été ouverts"
+              ],
+              [
+                "Home Depot",
+                "90 jours avec reçu (30 jours pour téléviseurs, ordinateurs, meubles, génératrices et quelques autres)",
+                "Les articles doivent être retournés « inutilisés, dans un état comme neuf » ; la politique ne parle pas de l'emballage",
+                "15 % sur certaines commandes spéciales. Home Depot se réserve le droit de refuser un retour"
+              ],
+              [
+                "Walmart",
+                "90 jours avec une preuve d'achat valide (30 jours pour l'électronique)",
+                "La politique standard ne mentionne ni l'ouverture ni l'emballage",
+                "Aucuns frais mentionnés ; certains articles ne peuvent pas être retournés (cartes-cadeaux, logiciels téléchargés, etc.)"
+              ]
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "warning",
+            "title": "« Non mentionné » ne veut pas dire « garanti »",
+            "text": "Quand une politique ne parle pas de l'emballage, le comptoir garde une marge d'appréciation : IKEA juge l'état « à son entière discrétion » et Home Depot se réserve le droit de refuser un retour « pour quelque raison que ce soit ». Rapportez l'article complet, propre, avec la boîte si vous l'avez encore."
+          },
+          {
+            "type": "p",
+            "text": "Période des Fêtes : chez Best Buy, les achats faits du 2 novembre au 31 décembre 2026 peuvent être retournés jusqu'au 10 janvier 2027, ou pendant le délai normal s'il finit plus tard, sauf les cellulaires et les articles non retournables. Les conditions sur la boîte ouverte et les frais de 15 % restent les mêmes. Détails dans notre article sur la [politique de retour Best Buy](/blog/politique-retour-best-buy)."
+          }
+        ]
+      },
+      {
+        "heading": "Les articles qu'on ne peut retourner que fermés",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Certains produits perdent tout droit de retour, ou presque, dès qu'on les ouvre. Les politiques les nomment : vérifiez la liste avant de couper l'emballage, surtout pour un cadeau."
+          },
+          {
+            "type": "bullets",
+            "items": [
+              "**Canadian Tire :** cartouches d'encre, médias et cartes mémoire, livres, DVD, CD, matelas et lits portables ne se retournent que s'ils n'ont pas été ouverts. Les AirPods, AirTags et produits Beats d'Apple et les outils EGO : remboursement ou remplacement dans les 30 jours seulement s'ils reviennent dans leur emballage d'origine non ouvert. Le Chromebook ASUS doit être scellé.",
+              "**Canadian Tire, chasse et chaufferettes Remington :** si l'emballage est ouvert, la politique renvoie au fabricant pour toute question de garantie.",
+              "**Best Buy :** 15 % du prix d'achat retenus si l'emballage d'origine a été ouvert, pour les caméras d'action et caméscopes, les appareils photo reflex, sans miroir ou automatiques, les drones avec caméra, les objectifs et flashs, les projecteurs, ainsi que les vélos et trottinettes électriques. Sur un projecteur de 800 $, cela représente 120 $.",
+              "**IKEA :** le tissu coupé et les comptoirs sur mesure ne se retournent pas ; les plantes, les aliments et les articles « tels quels » se retournent en 90 jours contre une carte de remboursement.",
+              "**Home Depot :** les produits sur mesure et la peinture teintée ne se retournent pas, et certaines commandes spéciales subissent des frais de 15 %."
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Ces règles visent un article qui fonctionne. Si l'article est défectueux à l'ouverture, on change de question."
+          }
+        ]
+      },
+      {
+        "heading": "Ouvert parce que défectueux : c'est une affaire de garantie",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Un article défectueux n'a pas besoin d'être dans sa boîte d'origine pour être pris en charge, parce qu'il ne relève plus seulement de la politique de retour. Canadian Tire l'écrit : « un article défectueux est sujet à la garantie du fabricant et sera réparé ou remplacé ». Le Bureau de la consommation fait d'ailleurs exception des articles défectueux quand il rappelle que les magasins ne sont pas obligés d'accepter les retours."
+          },
+          {
+            "type": "p",
+            "text": "Au Québec, les garanties prévues par la loi s'appliquent automatiquement et sans frais, même si le commerçant ou le fabricant dit vendre le bien sans garantie. Le bien doit pouvoir servir à l'usage auquel il est destiné et avoir une durée raisonnable, compte tenu du prix payé, du contrat et des conditions d'utilisation. Pour les appareils couverts achetés neufs depuis le 5 octobre 2026, la [garantie de bon fonctionnement](/blog/garantie-bon-fonctionnement-quebec) ajoute une durée précise."
+          },
+          {
+            "type": "bullets",
+            "items": [
+              "**À qui s'adresser :** au commerçant, au fabricant, ou aux deux. Selon l'OPC, un commerçant ne peut pas vous obliger à vous adresser au fabricant.",
+              "**Ce que vous pouvez obtenir :** selon le cas, la réparation sans frais, un échange ou un remboursement. Ce n'est pas un retour « satisfait ou remboursé » : la solution dépend du défaut.",
+              "**Quand :** la garantie légale ne s'arrête pas à la fin du délai de retour. Le magasin peut toutefois avoir ses propres délais : Home Depot demande de signaler tout dommage ou défaut dans les 30 jours, et dans les 48 heures pour un électroménager livré."
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Notre guide [réclamation de garantie](/blog/reclamation-garantie) détaille quoi apporter et quoi faire si le magasin refuse."
+          }
+        ]
+      },
+      {
+        "heading": "Un vrai reçu Canadian Tire : ce qui reste quand la boîte est ouverte",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Sur un reçu réel Canadian Tire de 17 lignes, acheté le 3 mai 2026 et numérisé avec ReFound, aucune ligne n'indique qu'un article ouvert peut être refusé, ni quelle garantie le couvre s'il brise. Voici trois lignes, avec ce que ReFound a trouvé."
+          },
+          {
+            "type": "figure",
+            "src": "/images/blog/retourner-article-ouvert/recu-reel-fr.png",
+            "width": 1200,
+            "height": 675,
+            "alt": "Trois lignes d'un reçu Canadian Tire reliées au produit identifié par ReFound et à sa garantie : jambières de gardien Road Warrior, 1 an ; mini brosses Mastercraft, 1 an ; butane Mag-Torch, garantie spéciale ; puis la date limite de retour estimée au 1er août 2026",
+            "caption": "Un reçu réel Canadian Tire. Garanties quand l'information est disponible ; les conditions du fabricant et du magasin font foi."
+          },
+          {
+            "type": "table",
+            "caption": "Trois lignes du reçu : retour si l'article est ouvert, garantie s'il est défectueux",
+            "headers": [
+              "Ligne imprimée",
+              "Produit identifié par ReFound",
+              "Ouvert et fonctionnel",
+              "Ouvert et défectueux"
+            ],
+            "rows": [
+              [
+                "EQ.H.R RW 4P 21",
+                "Jambières, gant et bloqueur de gardien Road Warrior, 21 po (59,99 $)",
+                "Peut ne pas être admissible, selon la politique",
+                "Garantie du fabricant de 1 an trouvée"
+              ],
+              [
+                "MINI-MEULE EN L",
+                "Mini brosses circulaires métalliques Mastercraft, paq. 3 (11,99 $)",
+                "Peut ne pas être admissible, selon la politique",
+                "Garantie du fabricant de 1 an trouvée"
+              ],
+              [
+                "BONB. BUTANE5,60",
+                "Bouteille de butane Mag-Torch, 160 g (9,99 $)",
+                "Peut ne pas être admissible, selon la politique",
+                "Garantie spéciale : à demander en magasin"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Ce reçu montre trois limites du papier. La ligne « EQ.H.R RW 4P 21 » ne dit pas qu'il s'agit d'un équipement de gardien de but. Le reçu ne parle d'aucune garantie, alors que deux de ces articles ont une garantie du fabricant d'un an selon l'information trouvée par ReFound sur la fiche du produit. Et rien n'y distingue le délai de retour d'un article non ouvert (90 jours) du recours qui reste quand la boîte a été ouverte."
+          },
+          {
+            "type": "p",
+            "text": "ReFound estime la date limite de retour selon la politique générale du magasin, ici le 1er août 2026, soit 90 jours après l'achat. Cette estimation ne tient pas compte de l'état de l'emballage ni des exceptions par catégorie : c'est la politique du magasin qui décide au comptoir. La garantie, elle, reste visible sur la ligne bien après cette date, quand l'information est disponible."
+          }
+        ]
+      },
+      {
+        "heading": "Avant d'ouvrir la boîte : 5 vérifications",
+        "blocks": [
+          {
+            "type": "steps",
+            "items": [
+              "**Lisez la politique du magasin** pour cette catégorie : délai, article ouvert accepté ou non, frais de remise en stock. Le tableau plus haut donne un point de départ pour cinq magasins.",
+              "**Ouvrez proprement** et gardez la boîte, les sacs, les attaches et tous les accessoires. Best Buy demande l'emballage d'origine et tous les articles inclus par le fabricant.",
+              "**Essayez l'article vite.** Un défaut constaté dans les premiers jours se règle souvent au comptoir ; chez Home Depot, il doit être signalé dans les 30 jours.",
+              "**Distinguez « je n'en veux plus » de « il ne fonctionne pas ».** Le premier cas dépend de la politique ; le second relève aussi des garanties, et l'emballage ouvert ne vous empêche pas de les faire valoir.",
+              "**Gardez la preuve d'achat** lisible jusqu'à la fin de la garantie, pas seulement jusqu'à la fin du délai de retour."
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Dans ReFound, numérisez le reçu en rentrant du magasin : la date limite de retour estimée est visible sur le reçu, et la garantie de chaque article s'affiche quand l'information est disponible. Au comptoir, le mode retour affiche le code-barres du reçu quand il a été détecté, le mode de paiement, la photo du reçu et l'article à retourner. Avec ReFound Pro, un rappel arrive 3 jours avant la date limite de retour et 30 jours avant la fin d'une garantie."
+          }
+        ]
+      }
+    ],
+    "faqTitle": "Questions fréquentes",
+    "faq": [
+      {
+        "q": "Peut-on retourner un article ouvert?",
+        "a": "Souvent, mais ce n'est pas un droit s'il fonctionne. IKEA reprend un article ouvert pendant 90 jours s'il est inutilisé et revendable, Best Buy accepte la plupart des boîtes ouvertes si le produit est comme neuf, et Canadian Tire prévient qu'un article ouvert peut ne pas être admissible. Vérifiez la politique du magasin."
+      },
+      {
+        "q": "Un magasin peut-il refuser un article ouvert défectueux?",
+        "a": "Il peut refuser le remboursement prévu par sa politique de retour, mais un article défectueux reste couvert par les garanties. Au Québec, les garanties légales s'appliquent automatiquement, et le commerçant ne peut pas vous obliger à vous adresser au fabricant."
+      },
+      {
+        "q": "Que sont les frais de remise en stock?",
+        "a": "Ce sont des frais retenus sur le remboursement quand l'emballage a été ouvert, souvent un pourcentage du prix. Chez Best Buy, ils sont de 15 % pour certaines catégories (appareils photo, drones, projecteurs, vélos et trottinettes électriques, notamment) ; chez Home Depot, de 15 % sur certaines commandes spéciales."
+      },
+      {
+        "q": "Faut-il garder la boîte d'origine?",
+        "a": "Pendant le délai de retour, oui : Canadian Tire et Best Buy demandent l'emballage d'origine, et le Bureau de la consommation note que des frais peuvent s'appliquer sans lui. Pour une réclamation de garantie, c'est surtout la preuve d'achat qui compte."
+      }
+    ],
+    "ctaTitle": "Gardez le reçu et la garantie ensemble",
+    "ctaBody": "Numérisez le reçu en rentrant : ReFound affiche la date limite de retour estimée et la garantie de vos articles quand l'information est disponible, pour savoir quoi faire si la boîte est déjà ouverte.",
+    "relatedTitle": "Pour aller plus loin",
+    "related": [
+      {
+        "label": "Politique de retour Canadian Tire",
+        "href": "/blog/politique-retour-canadian-tire",
+        "desc": "Délais de 14, 30 et 90 jours, et garanties après le retour."
+      },
+      {
+        "label": "Politique de retour IKEA",
+        "href": "/blog/politique-retour-ikea",
+        "desc": "365 jours non ouvert, 90 jours ouvert."
+      },
+      {
+        "label": "Réclamation de garantie",
+        "href": "/blog/reclamation-garantie",
+        "desc": "À qui s'adresser et quoi apporter."
+      },
+      {
+        "label": "Retourner un cadeau de Noël",
+        "href": "/blog/retourner-cadeau-noel",
+        "desc": "Reçu-cadeau et dates limites des Fêtes 2026."
+      },
+      {
+        "label": "Application pour les retours",
+        "href": "/application-retours-magasin",
+        "desc": "Retrouver le bon reçu au comptoir."
+      }
+    ],
+    "sourcesTitle": "Sources",
+    "sources": [
+      {
+        "label": "Remboursements et échanges",
+        "publisher": "Bureau de la consommation (Innovation, Sciences et Développement économique Canada)",
+        "url": "https://ised-isde.canada.ca/site/bureau-consommation/fr/pratiques-commerciales-preoccupations-consommateurs/remboursement-echange",
+        "accessed": "2026-12-01"
+      },
+      {
+        "label": "Échange et remboursement d'un bien non défectueux",
+        "publisher": "Office de la protection du consommateur",
+        "url": "https://www.opc.gouv.qc.ca/consommateur/sujet/echange/remboursement/bien/bien-non-defectueux",
+        "accessed": "2026-12-01"
+      },
+      {
+        "label": "Avant d'acheter un petit électroménager",
+        "publisher": "Office de la protection du consommateur",
+        "url": "https://www.opc.gouv.qc.ca/consommateur/bien-service/bien-consommation/petit-electromenager/conseil/conseil-achat",
+        "accessed": "2026-12-01"
+      },
+      {
+        "label": "Comment faire appliquer les garanties légales",
+        "publisher": "Office de la protection du consommateur",
+        "url": "https://www.opc.gouv.qc.ca/consommateur/sujet/garanties/application/application-legale",
+        "accessed": "2026-12-01"
+      },
+      {
+        "label": "Garanties prévues par la loi (appareils électroniques)",
+        "publisher": "Office de la protection du consommateur",
+        "url": "https://www.opc.gouv.qc.ca/consommateur/bien-service/bien-consommation/electronique/garantie/garanties-legales",
+        "accessed": "2026-12-01"
+      },
+      {
+        "label": "Politique de retour et d'échange",
+        "publisher": "Canadian Tire",
+        "url": "https://www.canadiantire.ca/fr/customer-service/returns.html",
+        "accessed": "2026-12-01"
+      },
+      {
+        "label": "Politique de retour et d’échange Best Buy",
+        "publisher": "Best Buy Canada",
+        "url": "https://www.bestbuy.ca/fr-ca/aide/politique-de-retours-et-echanges/politique-de-retour-et-echange-best-buy",
+        "accessed": "2026-12-01"
+      },
+      {
+        "label": "Retourner ou échanger un article en magasin (page consultée en anglais)",
+        "publisher": "Best Buy Canada",
+        "url": "https://bestbuy.ca/en-ca/help/returns-and-exchanges/returning-or-exchanging-a-best-buy-product/returning-or-exchanging-an-item-at-a-store",
+        "accessed": "2026-12-01"
+      },
+      {
+        "label": "Politique de retour (page consultée en anglais)",
+        "publisher": "IKEA Canada",
+        "url": "https://www.ikea.com/ca/en/customer-service/returns-claims/return-policy",
+        "accessed": "2026-12-01"
+      },
+      {
+        "label": "Retourner un produit ouvert ou assemblé (page consultée en anglais)",
+        "publisher": "IKEA Canada",
+        "url": "https://www.ikea.com/ca/en/customer-service/knowledge/articles/d9239044-2g99-467e-b96e-ffg92b02d8c6.html",
+        "accessed": "2026-12-01"
+      },
+      {
+        "label": "Politique de retour",
+        "publisher": "Home Depot Canada",
+        "url": "https://www.homedepot.ca/fr/accueil/service-a-la-clientele/politique-de-retour-des-marchandises.html",
+        "accessed": "2026-12-01"
+      },
+      {
+        "label": "Politique de retour standard de Walmart Canada",
+        "publisher": "Walmart Canada",
+        "url": "https://walmart.ca/fr/help/article/politique-de-retour/ce1646b50ba449ffa27d48777e8fb459",
+        "accessed": "2026-12-01"
+      }
+    ],
+    "factCheckLabel": "Faits vérifiés le 1er décembre 2026"
+  },
+  "en": {
+    "metaTitle": "Returning Opened Items: What 5 Canadian Stores Say | ReFound",
+    "metaDescription": "IKEA, Best Buy, Canadian Tire, Home Depot, Walmart: opened items, 15% restocking fees, and why a defective item is a warranty matter, not a return.",
+    "keywords": "return opened item, returning opened items Canada, return without original packaging, open box return, restocking fee Canada, Canadian Tire opened item return, Best Buy open box return, IKEA assembled product return, defective item legal warranty Quebec",
+    "category": "Guide",
+    "date": "December 1, 2026",
+    "readingTime": "8 min read",
+    "breadcrumb": "Returning opened items",
+    "eyebrow": "Returns",
+    "h1": "Returning an opened item: what 5 major stores say",
+    "card": {
+      "title": "Returning opened items: IKEA, Best Buy, Canadian Tire, Home Depot, Walmart",
+      "subtitle": "Opened boxes, 15% fees, defective items: who takes what back, with a real receipt as an example."
+    },
+    "coverAlt": "Open cardboard box next to a receipt with one highlighted line, linked to two outcomes: a return and a warranty repair",
+    "intro": [
+      "Short answer: it depends on the store and on why you're returning it. If the item is defective, an opened box changes nothing, because warranties apply. If it works and you changed your mind, no law requires the store to take it back: its policy decides. Among five major stores checked on December 1, 2026, IKEA takes back an opened item, even assembled, for 90 days if it's unused and re-saleable; Best Buy accepts most opened boxes if the product is like new, but keeps 15% on some categories; Canadian Tire warns that an opened item may not be eligible.",
+      "This article compares the written rules of these five stores, lists the items you can only return sealed, then uses a real Canadian Tire receipt to show what's left once the box is open and the item breaks."
+    ],
+    "sections": [
+      {
+        "heading": "Does a store have to take back an opened item?",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "No, not if it works. \"In Canada, businesses are not obligated to accept the return of purchased items unless they are defective,\" says the federal Office of Consumer Affairs. In Quebec, the Office de la protection du consommateur (OPC) says the same: if the item is not defective, the law does not require the merchant to grant your request."
+          },
+          {
+            "type": "p",
+            "text": "A store doesn't even have to have an exchange and refund policy. If it has one, it's free to set the conditions, but it must then follow its own rules. That's why the same opened box can be taken back without a question at one store and refused at another."
+          },
+          {
+            "type": "callout",
+            "tone": "info",
+            "title": "The OPC's advice at the till",
+            "text": "Make sure the store's exchange and refund policy is printed on the receipt. The Office of Consumer Affairs adds that some merchants charge a restocking fee, often a percentage of the price, when an item comes back outside its original packaging."
+          }
+        ]
+      },
+      {
+        "heading": "Opened items: what 5 major stores say",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The five policies don't treat opened items the same way: two explicitly accept them with conditions, one warns they may be refused, one requires like-new condition without mentioning packaging, and one doesn't address it at all. Here's what each official page said on December 1, 2026."
+          },
+          {
+            "type": "figure",
+            "src": "/images/blog/retourner-article-ouvert/comparatif-en.png",
+            "width": 1200,
+            "height": 675,
+            "alt": "Table comparing IKEA, Best Buy, Canadian Tire, Home Depot and Walmart for unopened items, opened items that work, and fees or limits",
+            "caption": "An opened item that works: what each store's policy says. Summary; other exceptions apply."
+          },
+          {
+            "type": "table",
+            "caption": "Opened, non-defective items: the written rules (checked December 1, 2026)",
+            "headers": [
+              "Store",
+              "Unopened item",
+              "Opened, not defective",
+              "Fees or limits"
+            ],
+            "rows": [
+              [
+                "IKEA",
+                "365 days, new and unopened, with proof of purchase",
+                "90 days, even assembled, if unused and re-saleable (at IKEA's sole discretion)",
+                "Tested items with traces of use: refunded on an IKEA refund card. Dirty, stained, damaged or adapted: excluded"
+              ],
+              [
+                "Best Buy",
+                "30 days (15 days for cell phones)",
+                "Most products; if the box or packaging is opened, it must be like new with no signs of use, with the original packaging and all accessories",
+                "15% of the price if the original packaging is opened: action cameras, cameras, drones, lenses, projectors, e-bikes and e-scooters"
+              ],
+              [
+                "Canadian Tire",
+                "90 days, unopened in original packaging, with the receipt (30 days for electronics)",
+                "Items that are opened, damaged and/or not in resalable condition \"may not be eligible\" for a refund or exchange",
+                "Ink, memory cards, books, DVDs, CDs, mattresses and portable beds: only if unopened"
+              ],
+              [
+                "Home Depot",
+                "90 days with receipt (30 days for TVs, computers, furniture, generators and a few others)",
+                "Merchandise must be returned in \"unused, like-new condition\"; packaging isn't mentioned",
+                "15% on some special orders. Home Depot reserves the right to refuse a return"
+              ],
+              [
+                "Walmart",
+                "90 days with valid proof of purchase (30 days for electronics)",
+                "The standard policy mentions neither opening nor packaging",
+                "No fees mentioned; some items can't be returned (gift cards, digital downloads, etc.)"
+              ]
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "warning",
+            "title": "\"Not mentioned\" doesn't mean \"guaranteed\"",
+            "text": "When a policy says nothing about packaging, staff at the counter still have room to judge: IKEA assesses condition \"at IKEA's sole discretion\" and Home Depot reserves the right to refuse a return \"at any time and for any reason.\" Bring the item back complete, clean, and in its box if you still have it."
+          },
+          {
+            "type": "p",
+            "text": "Holiday season: at Best Buy, purchases made from November 2 to December 31, 2026 can be returned until January 10, 2027, or within the standard period if that ends later, except cell phones and non-returnable items. The opened-box conditions and 15% fees still apply. Details in our [Best Buy return policy](/en/blog/best-buy-canada-return-policy) article."
+          }
+        ]
+      },
+      {
+        "heading": "Items you can only return sealed",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Some products lose most or all of their return rights the moment you open them. The policies name them: check the list before cutting the packaging, especially for a gift."
+          },
+          {
+            "type": "bullets",
+            "items": [
+              "**Canadian Tire:** ink cartridges, media and memory cards, books, DVDs, CDs, mattresses and portable beds may only be returned if unopened. Apple AirPods, AirTags and Beats products and EGO tools: 30-day refund or replacement only if returned in their unopened original packaging. ASUS Chromebooks must be sealed.",
+              "**Canadian Tire, hunting equipment and Remington heaters:** if the package is opened, the policy sends you to the manufacturer for warranty support.",
+              "**Best Buy:** 15% of the purchase price if the original packaging is opened, for action cameras and camcorders, DSLR, mirrorless and point-and-shoot cameras, camera drones, lenses and flashes, projectors, and e-bikes and e-scooters. On an $800 projector, that's $120.",
+              "**IKEA:** cut fabric and custom countertops can't be returned; plants, food and As-is products can be returned within 90 days for a refund card.",
+              "**Home Depot:** custom-made products and custom-tinted paint can't be returned, and some special orders carry a 15% restocking fee."
+            ]
+          },
+          {
+            "type": "p",
+            "text": "These rules are about an item that works. If the item is defective when you open it, it's a different question."
+          }
+        ]
+      },
+      {
+        "heading": "Opened because it's defective: that's a warranty matter",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "A defective item doesn't need to be in its original box to be dealt with, because it's no longer only a return-policy question. Canadian Tire says so: \"A defective item is subject to the manufacturer's warranty and will be repaired or replaced.\" And the Office of Consumer Affairs makes defective items the exception when it says stores don't have to accept returns."
+          },
+          {
+            "type": "p",
+            "text": "In Quebec, the warranties provided by law apply automatically and at no cost, even if the merchant or manufacturer says the item is sold without a warranty. The item must be fit for its intended use and last a reasonable time, given the price paid, the contract and the conditions of use. For covered appliances bought new since October 5, 2026, the [warranty of good working order](/en/blog/quebec-warranty-of-good-working-order) adds a set duration."
+          },
+          {
+            "type": "bullets",
+            "items": [
+              "**Who to contact:** the merchant, the manufacturer, or both. According to the OPC, a merchant can't force you to deal with the manufacturer.",
+              "**What you can get:** depending on the case, a free repair, an exchange or a refund. It's not a no-questions-asked return: the remedy depends on the defect.",
+              "**When:** the legal warranty doesn't end when the return window does. Stores may still have their own deadlines: Home Depot asks that any damage or defect be reported within 30 days, and within 48 hours for a delivered major appliance."
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Our [warranty claim guide](/en/blog/how-to-make-a-warranty-claim) covers what to bring and what to do if the store says no."
+          }
+        ]
+      },
+      {
+        "heading": "A real Canadian Tire receipt: what's left once the box is open",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "On a real 17-line Canadian Tire receipt from May 3, 2026, scanned with ReFound, no line says an opened item may be refused, or which warranty covers it if it breaks. Here are three lines, with what ReFound found."
+          },
+          {
+            "type": "figure",
+            "src": "/images/blog/retourner-article-ouvert/recu-reel-en.png",
+            "width": 1200,
+            "height": 675,
+            "alt": "Three Canadian Tire receipt lines linked to the product identified by ReFound and its warranty: Road Warrior goalie pads, 1 year; Mastercraft mini brushes, 1 year; Mag-Torch butane, special warranty; then the estimated return deadline of August 1, 2026",
+            "caption": "A real Canadian Tire receipt. Warranties when the information is available; manufacturer and store terms apply."
+          },
+          {
+            "type": "table",
+            "caption": "Three receipt lines: return if opened, warranty if defective",
+            "headers": [
+              "Printed line",
+              "Product identified by ReFound",
+              "Opened, works",
+              "Opened, defective"
+            ],
+            "rows": [
+              [
+                "EQ.H.R RW 4P 21",
+                "Road Warrior street hockey goalie pads, glove and blocker, 21 in. ($59.99)",
+                "May not be eligible, per the policy",
+                "1-year manufacturer warranty found"
+              ],
+              [
+                "MINI-MEULE EN L",
+                "Mastercraft mini wire wheel brushes, 3-pack ($11.99)",
+                "May not be eligible, per the policy",
+                "1-year manufacturer warranty found"
+              ],
+              [
+                "BONB. BUTANE5,60",
+                "Mag-Torch butane lighter refill, 160 g ($9.99)",
+                "May not be eligible, per the policy",
+                "Special warranty: ask the store"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "This receipt shows three limits of paper. The line \"EQ.H.R RW 4P 21\" doesn't say it's goalie gear. The receipt mentions no warranty, even though two of these items carry a one-year manufacturer warranty according to the product page information ReFound found. And nothing on it separates the return window for an unopened item (90 days) from what's left once the box has been opened."
+          },
+          {
+            "type": "p",
+            "text": "ReFound estimates the return deadline from the store's general policy, here August 1, 2026, 90 days after purchase. That estimate doesn't account for packaging or category exceptions: the store's policy decides at the counter. The warranty, on the other hand, stays visible on the line long after that date, when the information is available."
+          }
+        ]
+      },
+      {
+        "heading": "Before you open the box: 5 checks",
+        "blocks": [
+          {
+            "type": "steps",
+            "items": [
+              "**Read the store's policy** for that category: window, whether opened items are accepted, restocking fees. The table above is a starting point for five stores.",
+              "**Open it carefully** and keep the box, bags, ties and every accessory. Best Buy asks for the original packaging and everything the manufacturer included.",
+              "**Try the item quickly.** A defect found in the first days is often settled at the counter; at Home Depot it must be reported within 30 days.",
+              "**Separate \"I don't want it\" from \"it doesn't work.\"** The first depends on the policy; the second also falls under warranties, and an opened box doesn't stop you from using them.",
+              "**Keep your proof of purchase** readable until the warranty ends, not just until the return window closes."
+            ]
+          },
+          {
+            "type": "p",
+            "text": "In ReFound, scan the receipt when you get home: the estimated return deadline is visible on the receipt, and each item's warranty shows up when the information is available. At the counter, return mode shows the receipt barcode when it was detected, the payment method, the receipt photo and the item to return. With ReFound Pro, you get a reminder 3 days before the return deadline and 30 days before a warranty ends."
+          }
+        ]
+      }
+    ],
+    "faqTitle": "Frequently asked questions",
+    "faq": [
+      {
+        "q": "Can you return an opened item?",
+        "a": "Often, but it's not a right if the item works. IKEA takes back opened items for 90 days if unused and re-saleable, Best Buy accepts most opened boxes if the product is like new, and Canadian Tire warns that opened items may not be eligible. Check the store's policy."
+      },
+      {
+        "q": "Can a store refuse an opened item that's defective?",
+        "a": "It can refuse the refund its return policy offers, but a defective item is still covered by warranties. In Quebec, legal warranties apply automatically, and a merchant can't force you to go to the manufacturer."
+      },
+      {
+        "q": "What is a restocking fee?",
+        "a": "It's an amount kept from your refund when the packaging was opened, often a percentage of the price. At Best Buy it's 15% for some categories (including cameras, drones, projectors, e-bikes and e-scooters); at Home Depot, 15% on some special orders."
+      },
+      {
+        "q": "Should I keep the original box?",
+        "a": "During the return window, yes: Canadian Tire and Best Buy ask for the original packaging, and the Office of Consumer Affairs notes fees may apply without it. For a warranty claim, proof of purchase is what matters most."
+      }
+    ],
+    "ctaTitle": "Keep the receipt and the warranty together",
+    "ctaBody": "Scan the receipt when you get home: ReFound shows the estimated return deadline and your items' warranties when the information is available, so you know what to do if the box is already open.",
+    "relatedTitle": "Keep reading",
+    "related": [
+      {
+        "label": "Canadian Tire return policy",
+        "href": "/en/blog/canadian-tire-return-policy",
+        "desc": "14, 30 and 90-day windows, and warranties after the return."
+      },
+      {
+        "label": "IKEA return policy",
+        "href": "/en/blog/ikea-return-policy",
+        "desc": "365 days unopened, 90 days opened."
+      },
+      {
+        "label": "How to make a warranty claim",
+        "href": "/en/blog/how-to-make-a-warranty-claim",
+        "desc": "Who to contact and what to bring."
+      },
+      {
+        "label": "Returning Christmas gifts",
+        "href": "/en/blog/returning-christmas-gifts",
+        "desc": "Gift receipts and 2026 holiday deadlines."
+      },
+      {
+        "label": "Returns app",
+        "href": "/en/returns-app",
+        "desc": "Find the right receipt at the counter."
+      }
+    ],
+    "sourcesTitle": "Sources",
+    "sources": [
+      {
+        "label": "Refund and exchange",
+        "publisher": "Office of Consumer Affairs (Innovation, Science and Economic Development Canada)",
+        "url": "https://ised-isde.canada.ca/site/office-consumer-affairs/en/business-practices-and-consumer-concerns/refund-and-exchange",
+        "accessed": "2026-12-01"
+      },
+      {
+        "label": "Exchange and refund of a non-defective good",
+        "publisher": "Office de la protection du consommateur",
+        "url": "https://www.opc.gouv.qc.ca/en/consumer/topic/exchanging-layaways/refunding/goods/non-defective-good",
+        "accessed": "2026-12-01"
+      },
+      {
+        "label": "Before buying a small appliance: exchange and refund policies",
+        "publisher": "Office de la protection du consommateur",
+        "url": "https://www.opc.gouv.qc.ca/en/consumer/good-service/goods/small-appliance/advice/before-buying/exchange-refund-policies",
+        "accessed": "2026-12-01"
+      },
+      {
+        "label": "How to enforce legal warranties (page consulted in French)",
+        "publisher": "Office de la protection du consommateur",
+        "url": "https://www.opc.gouv.qc.ca/consommateur/sujet/garanties/application/application-legale",
+        "accessed": "2026-12-01"
+      },
+      {
+        "label": "Legal warranties for electronic devices (page consulted in French)",
+        "publisher": "Office de la protection du consommateur",
+        "url": "https://www.opc.gouv.qc.ca/consommateur/bien-service/bien-consommation/electronique/garantie/garanties-legales",
+        "accessed": "2026-12-01"
+      },
+      {
+        "label": "Returns and exchanges",
+        "publisher": "Canadian Tire",
+        "url": "https://www.canadiantire.ca/en/customer-service/returns.html",
+        "accessed": "2026-12-01"
+      },
+      {
+        "label": "Best Buy Return and Exchange Policies",
+        "publisher": "Best Buy Canada",
+        "url": "https://www.bestbuy.ca/en-ca/help/returns-and-exchanges/best-buy-return-and-exchange-policies",
+        "accessed": "2026-12-01"
+      },
+      {
+        "label": "Returning or exchanging an item at a store",
+        "publisher": "Best Buy Canada",
+        "url": "https://bestbuy.ca/en-ca/help/returns-and-exchanges/returning-or-exchanging-a-best-buy-product/returning-or-exchanging-an-item-at-a-store",
+        "accessed": "2026-12-01"
+      },
+      {
+        "label": "Return policy",
+        "publisher": "IKEA Canada",
+        "url": "https://www.ikea.com/ca/en/customer-service/returns-claims/return-policy",
+        "accessed": "2026-12-01"
+      },
+      {
+        "label": "Can I return a product that I have already opened or assembled?",
+        "publisher": "IKEA Canada",
+        "url": "https://www.ikea.com/ca/en/customer-service/knowledge/articles/d9239044-2g99-467e-b96e-ffg92b02d8c6.html",
+        "accessed": "2026-12-01"
+      },
+      {
+        "label": "Return Policy",
+        "publisher": "Home Depot Canada",
+        "url": "https://homedepot.ca/returns",
+        "accessed": "2026-12-01"
+      },
+      {
+        "label": "Walmart Canada standard return policy",
+        "publisher": "Walmart Canada",
+        "url": "https://www.walmart.ca/en/help/article/walmart-canada-standard-return-policy/6657a60d5a3f4e6cbd1409330b680562",
+        "accessed": "2026-12-01"
+      }
+    ],
+    "factCheckLabel": "Facts checked December 1, 2026"
+  }
+}
