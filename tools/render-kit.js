@@ -224,7 +224,24 @@ const JOBS = {
         Object.assign(row('canadian-tire', 13, '1 year', 'manufacturer · $11.99', 'var(--green)'), { name: 'Mastercraft mini wire wheel brushes, 3-pack' }),
         Object.assign(row('canadian-tire', 7, 'Special', 'ask the store', 'var(--green)'), { name: 'Mag-Torch odorized butane lighter refill, 160 g' }),
         Object.assign(row('canadian-tire', 0, 'Return', 'until August 1, 2026', 'var(--gold)'), { printed: 'Whole receipt', name: '90 days after purchase, the app’s estimate (unopened items)', photo: null })],
-      src: 'Data: real Canadian Tire receipt scanned with ReFound; product names translated from the merchant’s French pages · warranty when the information is available, manufacturer and store terms apply · general 90-day window for unopened items (canadiantire.ca, checked December 1, 2026)' }) }
+      src: 'Data: real Canadian Tire receipt scanned with ReFound; product names translated from the merchant’s French pages · warranty when the information is available, manufacturer and store terms apply · general 90-day window for unopened items (canadiantire.ca, checked December 1, 2026)' }) },
+  // Deux reçus réels (RONA+ et Canadian Tire) dans un même visuel : « à vie », « à vie limitée », « 1 an » d'une marque d'outils.
+  'garantie-a-vie': {
+    file: 'recu-reel', slug: 'rona-plus',
+    fr: () => ({ eyebrow: 'Deux reçus réels · RONA+ (19 avril 2026) et Canadian Tire (3 mai 2026)', title: '« À vie » sur la fiche du produit, rien sur le reçu',
+      head: ['<b>Ligne imprimée</b> → <b>produit identifié par ReFound</b> → <b>garantie affichée</b>', 'Retour RONA+ estimé : <span class="g"><b>18 juillet 2026</b></span>'],
+      rows: [row('rona-plus', 6, 'À vie', 'fabricant · 8,83 $', 'var(--green)'),
+        Object.assign(row('rona-plus', 19, 'À vie limitée', 'fabricant · 58,68 $', '#5FD3AE'), { name: 'Panneau pour base de pavé Brock, polypropylène noir, 24 x 36 po (3)' }),
+        row('canadian-tire', 13, '1 an', 'fabricant · 11,99 $', '#7FA8FF'),
+        Object.assign(row('rona-plus', 0, 'Retour', 'jusqu’au 18 juillet 2026', 'var(--gold)'), { printed: 'Reçu RONA+', name: '90 jours après l’achat, estimation de l’app ; ensuite, seules les garanties restent', photo: null })],
+      src: 'Données : reçus réels RONA+ et Canadian Tire numérisés avec ReFound · garantie quand l’information est disponible ; les conditions du fabricant font foi · délai général de 90 jours de RONA' }),
+    en: () => ({ eyebrow: 'Two real receipts · RONA+ (April 19, 2026) and Canadian Tire (May 3, 2026)', title: '“Lifetime” on the product page, nothing on the receipt',
+      head: ['<b>Printed line</b> → <b>product identified by ReFound</b> → <b>warranty listed</b>', 'Estimated RONA+ return deadline: <span class="g"><b>July 18, 2026</b></span>'],
+      rows: [Object.assign(row('rona-plus', 6, 'Lifetime', 'manufacturer · $8.83', 'var(--green)'), { name: 'DAP Silicone Plus white kitchen and bath sealant, 319 mL' }),
+        Object.assign(row('rona-plus', 19, 'Limited lifetime', 'manufacturer · $58.68', '#5FD3AE'), { name: 'Brock black polypropylene paver base panel, 24 x 36 in. (3)' }),
+        Object.assign(row('canadian-tire', 13, '1 year', 'manufacturer · $11.99', '#7FA8FF'), { name: 'Mastercraft mini wire wheel brushes, 3-pack' }),
+        Object.assign(row('rona-plus', 0, 'Return', 'until July 18, 2026', 'var(--gold)'), { printed: 'RONA+ receipt', name: '90 days after purchase, the app’s estimate; after that, only warranties remain', photo: null })],
+      src: 'Data: real RONA+ and Canadian Tire receipts scanned with ReFound; product names translated from the merchants’ French pages · warranty when the information is available; manufacturer terms apply · RONA’s general 90-day window' }) }
 };
 
 (async () => {

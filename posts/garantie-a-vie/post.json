@@ -1,0 +1,755 @@
+{
+  "schemaVersion": 1,
+  "slug": "garantie-a-vie",
+  "frPath": "/blog/garantie-a-vie",
+  "enPath": "/en/blog/lifetime-warranty",
+  "datePublished": "2026-12-02T09:00:00-05:00",
+  "dateModified": "2026-12-02T09:00:00-05:00",
+  "lastFactCheck": "2026-12-02",
+  "cover": {
+    "src": "/images/blog/garantie-a-vie/cover.png",
+    "width": 1200,
+    "height": 630
+  },
+  "assets": [
+    "cover.png",
+    "comparatif-fr.png",
+    "comparatif-en.png",
+    "recu-reel-fr.png",
+    "recu-reel-en.png"
+  ],
+  "fr": {
+    "metaTitle": "Garantie à vie : ce qu'elle couvre, faut-il garder le reçu? | ReFound",
+    "metaDescription": "« À vie » de l'outil, de la maison ou de l'acheteur? Husky, Milwaukee, DAP : conditions, exclusions, reçu exigé ou non, et la garantie légale au Québec.",
+    "keywords": "garantie à vie, garantie à vie outils, garantie à vie reçu, garantie à vie limitée, garantie Husky, garantie Milwaukee outils à main, garantie DAP silicone, garantie à vie Québec, garantie légale durée raisonnable",
+    "category": "Guide",
+    "date": "2 décembre 2026",
+    "readingTime": "8 min de lecture",
+    "breadcrumb": "Garantie à vie",
+    "eyebrow": "Garanties",
+    "h1": "Garantie à vie : ce qu'elle couvre vraiment, et faut-il garder le reçu?",
+    "card": {
+      "title": "Garantie à vie : ce qu'elle couvre vraiment, et faut-il garder le reçu?",
+      "subtitle": "À vie de l'outil, de la maison ou de l'acheteur d'origine : quatre garanties réelles comparées, avec de vrais reçus."
+    },
+    "coverAlt": "Reçu de caisse avec une ligne surlignée, une clé et un symbole de l'infini relié à une ligne du temps qui se prolonge",
+    "intro": [
+      "Réponse courte : une garantie à vie n'est pas une garantie illimitée. C'est une garantie offerte par le fabricant ou le magasin, et « à vie » veut dire ce que la marque a écrit : la vie de l'outil chez Milwaukee, la vie de votre maison chez DAP, ou un remplacement « à vie » sans plus de précisions sur la page de Husky. Elle couvre en général les défauts, pas l'usure normale, et certaines marques exigent le reçu.",
+      "Gardez donc la preuve d'achat aussi longtemps que le produit. Ce guide compare quatre garanties à vie réelles, montre ce qu'un vrai reçu en dit (rien) et explique ce qui reste au Québec quand la garantie à vie ne s'applique pas.",
+      "Conditions vérifiées sur les pages officielles des marques et du gouvernement le 2 décembre 2026. Elles peuvent changer : le texte de la garantie de votre produit a le dernier mot."
+    ],
+    "sections": [
+      {
+        "heading": "Que veut dire « garantie à vie »?",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Une garantie à vie est une garantie conventionnelle : une promesse que le fabricant ou le commerçant choisit d'offrir, avec ses propres conditions. L'Office de la protection du consommateur (OPC) la définit ainsi : quand vous achetez un bien, le commerçant ou le fabricant « peut vous offrir gratuitement une garantie »."
+          },
+          {
+            "type": "p",
+            "text": "Le gouvernement du Canada décrit la garantie du fabricant comme une garantie écrite, qui assure le remplacement ou la réparation du produit pendant une période déterminée. Dans une garantie à vie, c'est cette période qui s'appelle « à vie ». Et chaque marque la définit à sa façon :"
+          },
+          {
+            "type": "bullets",
+            "items": [
+              "**La vie de l'outil** : Milwaukee répare ou remplace un outil à main défectueux « pour la durée de vie de l'outil » (garantie à vie limitée).",
+              "**La vie de votre maison** : pour ses scellants, DAP garantit le produit « pendant la durée de vie de votre maison », s'il a été appliqué correctement dans l'année suivant l'achat.",
+              "**« À vie », sans définition sur la page** : Home Depot promet de remplacer gratuitement, « à vie », un outil manuel Husky défaillant. Un astérisque renvoie à des conditions qui ne sont pas détaillées sur la page de la marque."
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Aucune de ces garanties ne dure « toute votre vie » au sens où on l'entend souvent. Elles durent aussi longtemps que l'objet qu'elles visent, et seulement pour ce qu'elles couvrent."
+          }
+        ]
+      },
+      {
+        "heading": "À vie de quoi? Quatre garanties réelles comparées",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Les garanties à vie se ressemblent sur l'étiquette, mais pas dans les conditions. Voici ce que disent, mot pour mot, les pages officielles de trois marques vendues dans les grandes quincailleries, comparées à la garantie légale du Québec."
+          },
+          {
+            "type": "figure",
+            "src": "/images/blog/garantie-a-vie/comparatif-fr.png",
+            "width": 1200,
+            "height": 675,
+            "alt": "Tableau comparatif : garantie Husky, garantie à vie limitée Milwaukee, garantie à vie Milwaukee Shockwave, garantie à vie DAP et garantie légale du Québec, selon la durée, la preuve exigée et les limites",
+            "caption": "Quatre garanties « à vie » et la garantie légale : même mot, conditions différentes. Pages officielles consultées le 2 décembre 2026."
+          },
+          {
+            "type": "table",
+            "caption": "Ce que « à vie » veut dire selon la marque (pages officielles, 2 décembre 2026)",
+            "headers": [
+              "Garantie",
+              "À vie de quoi?",
+              "Reçu",
+              "Ce que vous obtenez"
+            ],
+            "rows": [
+              [
+                "Husky (Home Depot), outils à main",
+                "« En cas de défaillance de votre outil manuel Husky », remplacement « à vie »",
+                "Non mentionné sur la page de la marque",
+                "Remplacement gratuit"
+              ],
+              [
+                "Milwaukee, garantie à vie limitée (outils à main)",
+                "La durée de vie de l'outil, pour l'acheteur d'origine",
+                "Une copie de facture « aidera » la vérification ; enregistrement non requis",
+                "Réparation ou remplacement, après examen par Milwaukee"
+              ],
+              [
+                "Milwaukee, garantie à vie (douilles et rallonges Shockwave Impact Duty)",
+                "Toute la vie du produit",
+                "Non précisé ; responsabilité limitée au prix payé par l'acheteur d'origine",
+                "Remplacement en cas de bris"
+              ],
+              [
+                "DAP, scellants",
+                "La durée de vie de votre maison, si le produit a été appliqué dans l'année suivant l'achat",
+                "Reçu de vente exigé",
+                "Produit de remplacement ou remboursement du prix de vente, au choix de DAP"
+              ],
+              [
+                "Garantie légale (Québec), tous les biens",
+                "Une durée raisonnable selon le prix payé, le contrat et les conditions d'utilisation",
+                "Aucune garantie à acheter ; elle s'applique automatiquement",
+                "Démarche auprès du commerçant, du fabricant ou des deux"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Le constat : « à vie » ne dit ni qui est couvert, ni quoi apporter, ni ce que vous recevrez. Chez Milwaukee, la garantie vise l'acheteur d'origine. Chez DAP, le reçu est obligatoire et la réparation n'en fait pas partie : vous recevez un produit de remplacement ou le prix payé."
+          }
+        ]
+      },
+      {
+        "heading": "Faut-il garder le reçu pour une garantie à vie?",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Oui. Même quand la marque ne l'exige pas noir sur blanc, le reçu prouve trois choses qu'on vous demandera : que vous avez acheté le produit, où, et à quel prix. Et pour certaines garanties à vie, il est obligatoire."
+          },
+          {
+            "type": "bullets",
+            "items": [
+              "**DAP** : le reçu de vente est exigé pour toutes ses garanties à vie. La réclamation se fait par téléphone (1-888-DAP-TIPS) ou par la poste, avec le reçu.",
+              "**Milwaukee** : l'enregistrement n'est pas requis, mais une copie de la facture « aidera » à vérifier la garantie. La garantie vise l'acheteur d'origine, qui a acheté chez un distributeur autorisé.",
+              "**Husky** : la page de la marque chez Home Depot ne parle pas de reçu. Ne tenez pas pour acquis qu'il ne sera jamais demandé : l'astérisque renvoie à des conditions publiées ailleurs.",
+              "**Gouvernement du Canada** : son conseil général est de conserver les reçus de vente et l'information sur le produit, et il précise qu'une réclamation demande les reçus de vente originaux."
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Il y a une autre raison, moins connue : le prix. La responsabilité de DAP est limitée au prix d'achat d'origine, et celle de Milwaukee pour sa garantie à vie, au prix payé par l'acheteur d'origine. Au Québec, la durée raisonnable de la garantie légale dépend aussi du prix payé. Le reçu est souvent la seule trace de ce montant."
+          },
+          {
+            "type": "callout",
+            "tone": "warning",
+            "title": "Le problème : un reçu thermique ne dure pas « à vie »",
+            "text": "Une garantie à vie peut servir dans 10 ou 20 ans. Le reçu papier, lui, pâlit bien avant. Prenez-le en photo ou numérisez-le pendant qu'il est lisible : voyez [quoi faire avec un reçu effacé](/blog/recu-efface-quoi-faire) et [combien de temps garder ses reçus](/blog/combien-de-temps-garder-recus)."
+          }
+        ]
+      },
+      {
+        "heading": "Ce qu'un vrai reçu dit de la garantie à vie : rien",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Un reçu de caisse n'indique jamais qu'un produit a une garantie à vie. Voici trois lignes de deux reçus réels numérisés avec ReFound, un de RONA+ et un de Canadian Tire, avec le produit identifié par l'app et la garantie affichée sur la fiche du produit."
+          },
+          {
+            "type": "figure",
+            "src": "/images/blog/garantie-a-vie/recu-reel-fr.png",
+            "width": 1200,
+            "height": 675,
+            "alt": "Trois lignes de reçus réels reliées au produit identifié par ReFound et à sa garantie : calfeutrant Silicone Plus DAP, garantie à vie ; panneau de base de pavé Brock, à vie limitée ; mini brosses Mastercraft, 1 an ; puis la date limite de retour estimée du reçu RONA+",
+            "caption": "Trois lignes, trois garanties différentes, et aucune n'est imprimée sur le reçu. Exemples réels, pas une promesse pour chaque article."
+          },
+          {
+            "type": "table",
+            "caption": "Ce que dit le reçu, et ce que ReFound a trouvé",
+            "headers": [
+              "Ligne du reçu",
+              "Produit identifié par ReFound",
+              "Garantie affichée",
+              "Prix payé"
+            ],
+            "rows": [
+              [
+                "SCELLANT SILIC+ C/SDB BC 300ML (RONA+)",
+                "Calfeutrant blanc pour cuisine et salle de bains Silicone Plus DAP, 319 ml",
+                "Garantie à vie (fabricant)",
+                "8,83 $"
+              ],
+              [
+                "PANNEAU PR BASE PAVE NR 24X36 (RONA+)",
+                "Panneau pour base de pavé Brock polypropylène noir 24 x 36 po (3 unités)",
+                "À vie limitée (fabricant)",
+                "58,68 $"
+              ],
+              [
+                "MINI-MEULE EN L (Canadian Tire)",
+                "Mini brosses circulaires métalliques Mastercraft, paq. 3",
+                "1 an (fabricant)",
+                "11,99 $"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Trois enseignements. D'abord, « SCELLANT SILIC+ C/SDB » ne donne ni la marque ni la garantie : sans le nom du produit, impossible de savoir que DAP le garantit à vie, ni que cette garantie exige le reçu et une application dans l'année. Ensuite, « à vie » et « à vie limitée » ne sont pas la même promesse : seul le texte du fabricant dit ce que « limitée » exclut. Enfin, une marque d'outils n'est pas une garantie : ces brosses Mastercraft affichaient une garantie de 1 an, pas une garantie à vie. Chaque produit a la sienne."
+          },
+          {
+            "type": "p",
+            "text": "Le délai de retour, lui, est court. Sur le reçu RONA+, acheté le 19 avril 2026, la date limite de retour estimée par l'app était le 18 juillet 2026 (90 jours, la politique générale de RONA). Après cette date, il ne reste que les garanties. Voyez la [politique de retour RONA](/blog/politique-retour-rona) et d'autres exemples sur notre page [Reçus RONA](/marchands/recus-rona)."
+          },
+          {
+            "type": "callout",
+            "tone": "info",
+            "title": "Comment ReFound aide",
+            "text": "ReFound garde une copie lisible du reçu et associe, quand l'information est disponible, la ligne imprimée au produit nommé, à sa photo, à sa fiche chez le marchand et à sa garantie. Les conditions du fabricant ou du magasin font foi : l'app vous aide à savoir qu'une garantie existe et à retrouver la preuve, elle ne décide pas si la réclamation sera acceptée."
+          }
+        ]
+      },
+      {
+        "heading": "Ce que la garantie à vie ne couvre pas",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Une garantie à vie couvre en général les défauts de matériau ou de fabrication, pas l'usure ni les accidents. Les exclusions sont écrites dans la garantie, et l'OPC exige qu'elles soient clairement indiquées par le commerçant ou le fabricant."
+          },
+          {
+            "type": "bullets",
+            "items": [
+              "**Milwaukee** exclut les dommages causés par le mauvais usage, les modifications, l'abus, l'usure normale, le manque d'entretien et les accidents, tels que déterminés par Milwaukee.",
+              "**DAP** exige un usage normal et précise qu'un nettoyage régulier du scellant est nécessaire ; l'accumulation de savon et d'autres résidus peut causer une moisissure secondaire.",
+              "**Pour toute garantie conventionnelle**, l'OPC indique qu'il faut démontrer que le problème empêche un usage normal et que vous avez utilisé ou entretenu le bien normalement, selon les recommandations du fabricant ou les conditions de la garantie."
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Le recours est aussi limité. DAP rembourse au plus le prix d'achat d'origine et exclut les dommages indirects. Si le scellant d'une douche échoue, la garantie vous rend un tube ou son prix, pas les travaux. C'est la même logique chez Milwaukee, qui répare ou remplace l'outil."
+          }
+        ]
+      },
+      {
+        "heading": "Au Québec, la garantie légale existe même sans garantie à vie",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Au Québec, tout bien acheté d'un commerçant a une garantie légale, gratuite et automatique, qu'il ait une garantie à vie ou non. L'OPC en nomme trois : la garantie d'aptitude du bien à son usage, la garantie de durée raisonnable et la garantie contre les vices cachés."
+          },
+          {
+            "type": "p",
+            "text": "La durée raisonnable n'est pas fixe. Selon l'OPC, « il faut considérer le prix payé, les clauses du contrat et les conditions d'utilisation du bien ». Son exemple : on ne peut pas s'attendre à ce qu'une machine à espresso de 250 $ dure aussi longtemps qu'une machine semblable de 1500 $. Vous pouvez faire vos démarches auprès du commerçant, du fabricant ou des deux, et un commerçant ne peut pas vous obliger à vous adresser au fabricant."
+          },
+          {
+            "type": "p",
+            "text": "La garantie de bon fonctionnement, en vigueur depuis le 5 octobre 2026, vise des électroménagers et des appareils électroniques (de 3 à 6 ans selon le bien), pas les outils à main ni les scellants. Pour ces produits, c'est la garantie du fabricant, puis la garantie légale. Détails : [garantie de bon fonctionnement au Québec](/blog/garantie-bon-fonctionnement-quebec)."
+          },
+          {
+            "type": "callout",
+            "tone": "info",
+            "title": "À retenir",
+            "text": "Si la garantie à vie est refusée (usure, acheteur différent, reçu perdu), la garantie légale peut encore s'appliquer au Québec, selon le prix et l'usage. Dans les deux cas, prouver la date et le prix d'achat aide."
+          }
+        ]
+      },
+      {
+        "heading": "Un outil offert en cadeau : quoi garder",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Si vous offrez un outil à garantie à vie, la personne qui le reçoit n'a pas de reçu. Or certaines garanties visent l'acheteur d'origine (c'est le cas de la garantie à vie limitée de Milwaukee), et d'autres exigent le reçu (DAP). Les pages consultées ne précisent pas le cas d'un cadeau : en cas de doute, posez la question à la marque."
+          },
+          {
+            "type": "steps",
+            "items": [
+              "Avant d'acheter, lisez la garantie sur la fiche du produit ou le site de la marque, et faites une capture d'écran : les mots « à vie », « limitée » et « acheteur d'origine » comptent.",
+              "Gardez le reçu complet (avec le prix), pas seulement le reçu-cadeau.",
+              "Numérisez-le en rentrant et partagez-le avec la personne qui reçoit l'outil, ou gardez-le pour elle.",
+              "Le jour d'un bris, vérifiez les exclusions (usure, mauvais usage), puis adressez-vous au magasin ou à la marque avec la preuve d'achat. Voyez [comment faire une réclamation de garantie](/blog/reclamation-garantie)."
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Pour les retours des Fêtes et les reçus-cadeaux, voyez [retourner un cadeau de Noël](/blog/retourner-cadeau-noel)."
+          }
+        ]
+      }
+    ],
+    "faqTitle": "Questions fréquentes",
+    "faq": [
+      {
+        "q": "Une garantie à vie est-elle transférable?",
+        "a": "Ça dépend de la marque. La garantie à vie limitée des outils à main Milwaukee vise l'acheteur d'origine. D'autres pages, comme celle de Husky chez Home Depot, ne le précisent pas. Lisez le texte de la garantie de votre produit."
+      },
+      {
+        "q": "Faut-il enregistrer un outil pour avoir la garantie à vie?",
+        "a": "Pas chez Milwaukee : l'enregistrement n'est pas requis, mais une copie de la facture aide à vérifier la garantie. Vérifiez les conditions de chaque marque."
+      },
+      {
+        "q": "Une garantie à vie rembourse-t-elle l'article?",
+        "a": "Rarement en argent. Husky promet un remplacement, Milwaukee une réparation ou un remplacement, et DAP un produit de remplacement ou le remboursement du prix de vente, à son choix."
+      },
+      {
+        "q": "Une garantie à vie remplace-t-elle la garantie légale au Québec?",
+        "a": "Non. La garantie légale s'applique automatiquement et gratuitement à tout bien acheté d'un commerçant, avec une durée raisonnable selon le prix payé, le contrat et l'usage."
+      }
+    ],
+    "ctaTitle": "Gardez la preuve aussi longtemps que la garantie",
+    "ctaBody": "Numérisez le reçu pendant qu'il est lisible : ReFound garde une copie claire, identifie le produit derrière la ligne imprimée et affiche sa garantie quand l'information est disponible.",
+    "relatedTitle": "Pour aller plus loin",
+    "related": [
+      {
+        "label": "Réclamation de garantie",
+        "href": "/blog/reclamation-garantie",
+        "desc": "À qui s'adresser et quoi apporter."
+      },
+      {
+        "label": "Garantie de bon fonctionnement au Québec",
+        "href": "/blog/garantie-bon-fonctionnement-quebec",
+        "desc": "Durées de 3 à 6 ans pour 14 types de biens."
+      },
+      {
+        "label": "Garantie prolongée",
+        "href": "/blog/garantie-prolongee",
+        "desc": "Vaut-elle la peine en 2026?"
+      },
+      {
+        "label": "Combien de temps garder ses reçus",
+        "href": "/blog/combien-de-temps-garder-recus",
+        "desc": "Durées par type d'achat."
+      },
+      {
+        "label": "Application pour les garanties",
+        "href": "/application-garanties",
+        "desc": "Garder la preuve d’achat et la garantie ensemble."
+      }
+    ],
+    "sourcesTitle": "Sources",
+    "sources": [
+      {
+        "label": "Outils et garantie Husky",
+        "publisher": "Home Depot Canada",
+        "url": "https://www.homedepot.ca/fr/accueil/pages-de-marque/outils-et-accessoires-husky.html",
+        "accessed": "2026-12-02"
+      },
+      {
+        "label": "Warranty (Hand Tools : Limited Lifetime Warranty, Lifetime Guarantee), page consultée en anglais",
+        "publisher": "Milwaukee Tool",
+        "url": "https://www.milwaukeetool.com/support/warranty",
+        "accessed": "2026-12-02"
+      },
+      {
+        "label": "Warranty (garanties à vie des scellants), page consultée en anglais",
+        "publisher": "DAP",
+        "url": "https://new.dap.com/resources/warranty",
+        "accessed": "2026-12-02"
+      },
+      {
+        "label": "Fiche technique DAP Silicone Plus Kitchen & Bath (« Backed by a Lifetime Guarantee »), en anglais",
+        "publisher": "DAP Canada",
+        "url": "https://www.dap.ca/media/8938/dap-silicone-plus-k-b-sealant_tdb_new-format-en-05182021.pdf",
+        "accessed": "2026-12-02"
+      },
+      {
+        "label": "Application de la garantie du commerçant ou du fabricant",
+        "publisher": "Office de la protection du consommateur",
+        "url": "https://www.opc.gouv.qc.ca/consommateur/sujet/garanties/application/application-fabricant",
+        "accessed": "2026-12-02"
+      },
+      {
+        "label": "Application des garanties légales",
+        "publisher": "Office de la protection du consommateur",
+        "url": "https://www.opc.gouv.qc.ca/consommateur/sujet/garanties/loi/application-legale",
+        "accessed": "2026-12-02"
+      },
+      {
+        "label": "Garanties",
+        "publisher": "Bureau de la consommation (Innovation, Sciences et Développement économique Canada)",
+        "url": "https://ised-isde.canada.ca/site/bureau-consommation/fr/marche-daujourdhui/garanties",
+        "accessed": "2026-12-02"
+      },
+      {
+        "label": "Quebec Right to Repair & Warranty (durées de la garantie de bon fonctionnement), page consultée en anglais",
+        "publisher": "Canadian Tire",
+        "url": "https://canadiantire.ca/en/customer-service/quebec-right-to-repair.html",
+        "accessed": "2026-12-02"
+      }
+    ],
+    "factCheckLabel": "Faits vérifiés le 2 décembre 2026"
+  },
+  "en": {
+    "metaTitle": "Lifetime Warranty: What It Covers, Do You Need the Receipt? | ReFound",
+    "metaDescription": "Lifetime of the tool, the home or the original buyer? Husky, Milwaukee, DAP: terms, exclusions, receipt rules, and Quebec's legal warranty.",
+    "keywords": "lifetime warranty, lifetime warranty tools, lifetime warranty receipt, limited lifetime warranty, Husky warranty, Milwaukee hand tool warranty, DAP silicone lifetime warranty, lifetime warranty Quebec, legal warranty reasonable time",
+    "category": "Guide",
+    "date": "December 2, 2026",
+    "readingTime": "8 min read",
+    "breadcrumb": "Lifetime warranty",
+    "eyebrow": "Warranties",
+    "h1": "Lifetime warranty: what it really covers, and do you need the receipt?",
+    "card": {
+      "title": "Lifetime warranty: what it really covers, and do you need the receipt?",
+      "subtitle": "Lifetime of the tool, the home or the original buyer: four real warranties compared, with real receipts."
+    },
+    "coverAlt": "Receipt with one highlighted line, a wrench and an infinity symbol linked to a timeline that keeps going",
+    "intro": [
+      "Short answer: a lifetime warranty is not an unlimited warranty. It's a warranty offered by the manufacturer or the store, and \"lifetime\" means whatever the brand wrote: the life of the tool at Milwaukee, the life of your home at DAP, or a replacement \"for life\" with no further detail on Husky's page. It usually covers defects, not normal wear, and some brands require the receipt.",
+      "So keep the proof of purchase for as long as the product. This guide compares four real lifetime warranties, shows what a real receipt says about them (nothing), and explains what's left in Quebec when a lifetime warranty doesn't apply.",
+      "Terms checked on the brands' and governments' official pages on December 2, 2026. They can change: the warranty text for your product has the final word."
+    ],
+    "sections": [
+      {
+        "heading": "What does \"lifetime warranty\" mean?",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "A lifetime warranty is a conventional warranty: a promise the manufacturer or the merchant chooses to offer, with its own terms. Quebec's Office de la protection du consommateur (OPC) puts it this way: whenever you purchase goods, \"the merchant or manufacturer can offer you a warranty free of charge.\""
+          },
+          {
+            "type": "p",
+            "text": "The Government of Canada describes a manufacturer's warranty as a written guarantee that the product will be replaced or repaired for a set period. In a lifetime warranty, that period is called \"lifetime\". And each brand defines it its own way:"
+          },
+          {
+            "type": "bullets",
+            "items": [
+              "**The life of the tool**: Milwaukee repairs or replaces a defective hand tool \"for the lifetime of the tool\" (limited lifetime warranty).",
+              "**The life of your home**: for its sealants, DAP warrants the product \"during the lifetime of your home\", if it was properly applied within one year of purchase.",
+              "**\"For life\", undefined on the page**: Home Depot promises to replace a failed Husky hand tool \"for free, for life.\" An asterisk points to terms that aren't detailed on the brand page."
+            ]
+          },
+          {
+            "type": "p",
+            "text": "None of these lasts \"your whole life\" in the way people often assume. They last as long as the thing they cover, and only for what they cover."
+          }
+        ]
+      },
+      {
+        "heading": "Lifetime of what? Four real warranties compared",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Lifetime warranties look alike on the label, not in the fine print. Here's what the official pages of three brands sold at big hardware stores say, word for word, next to Quebec's legal warranty."
+          },
+          {
+            "type": "figure",
+            "src": "/images/blog/garantie-a-vie/comparatif-en.png",
+            "width": 1200,
+            "height": 675,
+            "alt": "Comparison table: Husky warranty, Milwaukee limited lifetime warranty, Milwaukee Shockwave lifetime guarantee, DAP lifetime warranty and Quebec legal warranty, by duration, proof required and limits",
+            "caption": "Four \"lifetime\" warranties and the legal warranty: same word, different terms. Official pages checked December 2, 2026."
+          },
+          {
+            "type": "table",
+            "caption": "What \"lifetime\" means, by brand (official pages, December 2, 2026)",
+            "headers": [
+              "Warranty",
+              "Lifetime of what?",
+              "Receipt",
+              "What you get"
+            ],
+            "rows": [
+              [
+                "Husky (Home Depot), hand tools",
+                "\"If your Husky hand tool ever fails\", replaced \"for life\"",
+                "Not mentioned on the brand page",
+                "Free replacement"
+              ],
+              [
+                "Milwaukee, limited lifetime warranty (hand tools)",
+                "The lifetime of the tool, for the original purchaser",
+                "A copy of the invoice \"will assist\" verification; registration not required",
+                "Repair or replacement, after examination by Milwaukee"
+              ],
+              [
+                "Milwaukee, lifetime guarantee (Shockwave Impact Duty sockets and extensions)",
+                "The entire life of the product",
+                "Not stated; liability limited to the price paid by the original retail purchaser",
+                "Replacement upon failure"
+              ],
+              [
+                "DAP, sealants",
+                "The lifetime of your home, if the product was applied within one year of purchase",
+                "Sales receipt required",
+                "Replacement product or refund of the sales price, at DAP's discretion"
+              ],
+              [
+                "Legal warranty (Quebec), all goods",
+                "A reasonable time, based on the price paid, the contract and the conditions of use",
+                "Nothing to buy; it applies automatically",
+                "Claim from the merchant, the manufacturer or both"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "The takeaway: \"lifetime\" doesn't tell you who is covered, what to bring or what you'll get. Milwaukee's warranty is for the original purchaser. DAP requires the receipt and doesn't repair anything: you get a replacement product or the price you paid."
+          }
+        ]
+      },
+      {
+        "heading": "Do you need the receipt for a lifetime warranty?",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Yes. Even when a brand doesn't spell it out, the receipt proves three things you'll be asked about: that you bought the product, where, and for how much. And for some lifetime warranties it's mandatory."
+          },
+          {
+            "type": "bullets",
+            "items": [
+              "**DAP**: a sales receipt is required for all its lifetime warranties. Claims go by phone (1-888-DAP-TIPS) or by mail, with the receipt.",
+              "**Milwaukee**: registration isn't required, but a copy of the invoice \"will assist\" warranty verification. The warranty is for the original purchaser, who bought from an authorized distributor.",
+              "**Husky**: the brand page at Home Depot doesn't mention a receipt. Don't assume one will never be asked for: the asterisk points to terms published elsewhere.",
+              "**Government of Canada**: its general advice is to keep sales receipts and product information, and it notes that a claim requires the original sales receipts."
+            ]
+          },
+          {
+            "type": "p",
+            "text": "There's a less obvious reason too: the price. DAP's liability is limited to the original purchase price, and Milwaukee's for its lifetime guarantee, to the price paid by the original retail purchaser. In Quebec, the reasonable duration of the legal warranty also depends on the price paid. The receipt is often the only record of that amount."
+          },
+          {
+            "type": "callout",
+            "tone": "warning",
+            "title": "The catch: a thermal receipt doesn't last a lifetime",
+            "text": "A lifetime warranty might matter in 10 or 20 years. The paper receipt fades long before that. Take a photo or scan it while it's readable: see [what to do with a faded receipt](/en/blog/faded-receipt-what-to-do) and [how long to keep receipts](/en/blog/how-long-to-keep-receipts)."
+          }
+        ]
+      },
+      {
+        "heading": "What a real receipt says about a lifetime warranty: nothing",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "A store receipt never tells you a product has a lifetime warranty. Here are three lines from two real receipts scanned with ReFound, one from RONA+ and one from Canadian Tire, with the product identified by the app and the warranty listed on the product page."
+          },
+          {
+            "type": "figure",
+            "src": "/images/blog/garantie-a-vie/recu-reel-en.png",
+            "width": 1200,
+            "height": 675,
+            "alt": "Three lines from real receipts linked to the product identified by ReFound and its warranty: DAP Silicone Plus sealant, lifetime warranty; Brock paver base panel, limited lifetime; Mastercraft mini brushes, 1 year; then the estimated return deadline of the RONA+ receipt",
+            "caption": "Three lines, three different warranties, and none of them is printed on the receipt. Real examples, not a promise for every item."
+          },
+          {
+            "type": "table",
+            "caption": "What the receipt says, and what ReFound found",
+            "headers": [
+              "Receipt line",
+              "Product identified by ReFound",
+              "Warranty listed",
+              "Price paid"
+            ],
+            "rows": [
+              [
+                "SCELLANT SILIC+ C/SDB BC 300ML (RONA+)",
+                "DAP Silicone Plus white kitchen and bath sealant, 319 mL",
+                "Lifetime (manufacturer)",
+                "$8.83"
+              ],
+              [
+                "PANNEAU PR BASE PAVE NR 24X36 (RONA+)",
+                "Brock black polypropylene paver base panel, 24 x 36 in. (3 units)",
+                "Limited lifetime (manufacturer)",
+                "$58.68"
+              ],
+              [
+                "MINI-MEULE EN L (Canadian Tire)",
+                "Mastercraft mini wire wheel brushes, 3-pack",
+                "1 year (manufacturer)",
+                "$11.99"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Three lessons. First, \"SCELLANT SILIC+ C/SDB\" gives neither the brand nor the warranty: without the product name, there's no way to know DAP covers it for life, or that this warranty requires the receipt and application within a year. Second, \"lifetime\" and \"limited lifetime\" are not the same promise: only the manufacturer's text says what \"limited\" leaves out. Third, a tool brand isn't a warranty: these Mastercraft brushes listed a 1-year warranty, not a lifetime one. Every product has its own."
+          },
+          {
+            "type": "p",
+            "text": "The return window, on the other hand, is short. On the RONA+ receipt, bought April 19, 2026, the app's estimated return deadline was July 18, 2026 (90 days, RONA's general policy). After that, only the warranties are left. See the [RONA return policy](/en/blog/rona-return-policy) and more examples on our [RONA receipts](/en/merchants/rona-receipts) page."
+          },
+          {
+            "type": "callout",
+            "tone": "info",
+            "title": "How ReFound helps",
+            "text": "ReFound keeps a readable copy of the receipt and, when the information is available, links the printed line to the named product, its photo, its page at the merchant and its warranty. The manufacturer's or store's terms apply: the app helps you know a warranty exists and find the proof, it doesn't decide whether a claim will be accepted."
+          }
+        ]
+      },
+      {
+        "heading": "What a lifetime warranty doesn't cover",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "A lifetime warranty usually covers defects in material or workmanship, not wear and tear or accidents. The exclusions are written in the warranty, and the OPC requires the merchant or manufacturer to indicate them clearly."
+          },
+          {
+            "type": "bullets",
+            "items": [
+              "**Milwaukee** excludes damage from misuse, alterations, abuse, normal wear and tear, lack of maintenance or accidents, as determined by Milwaukee.",
+              "**DAP** requires normal use and states that regular cleaning of the sealant is required; buildup of soap and other residue may cause secondary mold growth.",
+              "**For any conventional warranty**, the OPC says you must show that the problem prevents normal use and that you used or maintained the item normally, per the manufacturer's recommendations or the warranty's terms."
+            ]
+          },
+          {
+            "type": "p",
+            "text": "The remedy is limited too. DAP refunds at most the original purchase price and disclaims incidental and consequential damages. If the sealant around a shower fails, the warranty gives you a tube or its price, not the work. Milwaukee follows the same logic: it repairs or replaces the tool."
+          }
+        ]
+      },
+      {
+        "heading": "In Quebec, the legal warranty applies even without a lifetime warranty",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "In Quebec, every good bought from a merchant comes with a free, automatic legal warranty, lifetime warranty or not. The OPC lists three: fitness for purpose, reasonable durability, and protection against hidden defects."
+          },
+          {
+            "type": "p",
+            "text": "Reasonable durability has no fixed length. According to the OPC, goods must have reasonable durability \"based on the price paid, the terms of the contract and the conditions of use.\" Its example: you can't expect a $250 espresso machine to last as long as a similar $1,500 one. You can claim from the merchant, the manufacturer or both, and a merchant can't force you to go to the manufacturer."
+          },
+          {
+            "type": "p",
+            "text": "The warranty of good working order, in force since October 5, 2026, covers appliances and electronics (3 to 6 years depending on the item), not hand tools or sealants. For those products, it's the manufacturer's warranty, then the legal warranty. Details: [Quebec warranty of good working order](/en/blog/quebec-warranty-of-good-working-order)."
+          },
+          {
+            "type": "callout",
+            "tone": "info",
+            "title": "Key point",
+            "text": "If a lifetime warranty claim is refused (wear, different owner, lost receipt), Quebec's legal warranty may still apply, depending on the price and the use. Either way, proving the purchase date and price helps."
+          }
+        ]
+      },
+      {
+        "heading": "Giving a tool as a gift: what to keep",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "If you give a tool with a lifetime warranty, the person who gets it has no receipt. Yet some warranties are for the original purchaser (Milwaukee's limited lifetime warranty is), and others require the receipt (DAP). The pages we checked don't address gifts: when in doubt, ask the brand."
+          },
+          {
+            "type": "steps",
+            "items": [
+              "Before buying, read the warranty on the product page or the brand's site and take a screenshot: the words \"lifetime\", \"limited\" and \"original purchaser\" matter.",
+              "Keep the full receipt (with the price), not just the gift receipt.",
+              "Scan it when you get home and share it with the person who receives the tool, or keep it for them.",
+              "When something breaks, check the exclusions (wear, misuse), then contact the store or the brand with the proof of purchase. See [how to make a warranty claim](/en/blog/how-to-make-a-warranty-claim)."
+            ]
+          },
+          {
+            "type": "p",
+            "text": "For holiday returns and gift receipts, see [returning Christmas gifts](/en/blog/returning-christmas-gifts)."
+          }
+        ]
+      }
+    ],
+    "faqTitle": "Frequently asked questions",
+    "faq": [
+      {
+        "q": "Is a lifetime warranty transferable?",
+        "a": "It depends on the brand. Milwaukee's limited lifetime warranty on hand tools is for the original purchaser. Other pages, like Husky's at Home Depot, don't say. Read the warranty text for your product."
+      },
+      {
+        "q": "Do you have to register a tool to get the lifetime warranty?",
+        "a": "Not at Milwaukee: registration isn't required, but a copy of the invoice helps verify the warranty. Check each brand's terms."
+      },
+      {
+        "q": "Does a lifetime warranty refund the item?",
+        "a": "Rarely in cash. Husky promises a replacement, Milwaukee a repair or replacement, and DAP a replacement product or a refund of the sales price, at its discretion."
+      },
+      {
+        "q": "Does a lifetime warranty replace Quebec's legal warranty?",
+        "a": "No. The legal warranty applies automatically and free of charge to any good bought from a merchant, for a reasonable time based on the price paid, the contract and the use."
+      }
+    ],
+    "ctaTitle": "Keep the proof as long as the warranty",
+    "ctaBody": "Scan the receipt while it's readable: ReFound keeps a clear copy, identifies the product behind the printed line and shows its warranty when the information is available.",
+    "relatedTitle": "Keep reading",
+    "related": [
+      {
+        "label": "How to make a warranty claim",
+        "href": "/en/blog/how-to-make-a-warranty-claim",
+        "desc": "Who to contact and what to bring."
+      },
+      {
+        "label": "Quebec warranty of good working order",
+        "href": "/en/blog/quebec-warranty-of-good-working-order",
+        "desc": "3 to 6 years for 14 types of goods."
+      },
+      {
+        "label": "Extended warranty",
+        "href": "/en/blog/extended-warranty-worth-it",
+        "desc": "Is it worth it in 2026?"
+      },
+      {
+        "label": "How long to keep receipts",
+        "href": "/en/blog/how-long-to-keep-receipts",
+        "desc": "By type of purchase."
+      },
+      {
+        "label": "Warranty tracker app",
+        "href": "/en/warranty-tracker-app",
+        "desc": "Keep proof of purchase and warranty together."
+      }
+    ],
+    "sourcesTitle": "Sources",
+    "sources": [
+      {
+        "label": "Husky tools and warranty",
+        "publisher": "Home Depot Canada",
+        "url": "https://homedepot.ca/en/home/brands/husky.html",
+        "accessed": "2026-12-02"
+      },
+      {
+        "label": "Warranty (Hand Tools: Limited Lifetime Warranty, Lifetime Guarantee)",
+        "publisher": "Milwaukee Tool",
+        "url": "https://www.milwaukeetool.com/support/warranty",
+        "accessed": "2026-12-02"
+      },
+      {
+        "label": "Warranty (sealant lifetime warranties)",
+        "publisher": "DAP",
+        "url": "https://new.dap.com/resources/warranty",
+        "accessed": "2026-12-02"
+      },
+      {
+        "label": "DAP Silicone Plus Kitchen & Bath technical data (\"Backed by a Lifetime Guarantee\")",
+        "publisher": "DAP Canada",
+        "url": "https://www.dap.ca/media/8938/dap-silicone-plus-k-b-sealant_tdb_new-format-en-05182021.pdf",
+        "accessed": "2026-12-02"
+      },
+      {
+        "label": "Application of the merchant or manufacturer warranty",
+        "publisher": "Office de la protection du consommateur",
+        "url": "https://www.opc.gouv.qc.ca/en/consumer/topic/warranties/applying-warranty/application-warranty-merchant-manufacturer",
+        "accessed": "2026-12-02"
+      },
+      {
+        "label": "Application of legal warranties",
+        "publisher": "Office de la protection du consommateur",
+        "url": "https://www.opc.gouv.qc.ca/en/consumer/topic/warranties/applying-warranty/application-legal-warranties/",
+        "accessed": "2026-12-02"
+      },
+      {
+        "label": "Warranties",
+        "publisher": "Office of Consumer Affairs (Innovation, Science and Economic Development Canada)",
+        "url": "https://ised-isde.canada.ca/site/office-consumer-affairs/en/modern-marketplace/warranties",
+        "accessed": "2026-12-02"
+      },
+      {
+        "label": "Quebec Right to Repair & Warranty",
+        "publisher": "Canadian Tire",
+        "url": "https://canadiantire.ca/en/customer-service/quebec-right-to-repair.html",
+        "accessed": "2026-12-02"
+      }
+    ],
+    "factCheckLabel": "Facts checked December 2, 2026"
+  }
+}
