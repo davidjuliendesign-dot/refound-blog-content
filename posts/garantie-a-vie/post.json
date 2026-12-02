@@ -4,7 +4,7 @@
   "frPath": "/blog/garantie-a-vie",
   "enPath": "/en/blog/lifetime-warranty",
   "datePublished": "2026-12-02T09:00:00-05:00",
-  "dateModified": "2026-12-02T09:00:00-05:00",
+  "dateModified": "2026-12-02T15:00:00-05:00",
   "lastFactCheck": "2026-12-02",
   "cover": {
     "src": "/images/blog/garantie-a-vie/cover.png",
@@ -124,6 +124,18 @@
           {
             "type": "p",
             "text": "Le constat : « à vie » ne dit ni qui est couvert, ni quoi apporter, ni ce que vous recevrez. Chez Milwaukee, la garantie vise l'acheteur d'origine. Chez DAP, le reçu est obligatoire et la réparation n'en fait pas partie : vous recevez un produit de remplacement ou le prix payé."
+          },
+          {
+            "type": "h3",
+            "text": "Et les marques de Canadian Tire, Maximum et Mastercraft?"
+          },
+          {
+            "type": "p",
+            "text": "Maximum a une page de garantie officielle. Les douilles et clés, les outils de fixation manuels, les outils de coupe et de mesure manuels et les outils en métal « sont couverts par une garantie à durée illimitée contre les défauts de matériaux et de fabrication », mais « ne sont pas garantis contre l'usure ou les bris causés par une utilisation inadéquate ou abusive ». Le reste de la gamme a des garanties limitées : 1 an pour les échelles et les clés dynamométriques, jusqu'à 3 ans pour les rubans à mesurer, jusqu'à 5 ans pour les outils électriques. La page ne dit pas si un reçu est exigé pour la garantie à durée illimitée ; elle demande une preuve d'achat pour la garantie de satisfaction de 90 jours."
+          },
+          {
+            "type": "p",
+            "text": "Pour Mastercraft, nous n'avons pas trouvé de page de garantie officielle équivalente. La garantie est indiquée sur la fiche de chaque produit, et elle varie : sur un reçu réel présenté plus bas, des brosses Mastercraft affichaient 1 an, pas une garantie à vie. Avant d'acheter, vérifiez la fiche du produit ; en cas de doute, le magasin a le dernier mot."
           }
         ]
       },
@@ -359,6 +371,12 @@
         "accessed": "2026-12-02"
       },
       {
+        "label": "Garantie MAXIMUM",
+        "publisher": "Canadian Tire",
+        "url": "https://www.canadiantire.ca/fr/magasinez-toutes-les-marques/maximum/garantie.html",
+        "accessed": "2026-12-02"
+      },
+      {
         "label": "Application de la garantie du commerçant ou du fabricant",
         "publisher": "Office de la protection du consommateur",
         "url": "https://www.opc.gouv.qc.ca/consommateur/sujet/garanties/application/application-fabricant",
@@ -491,6 +509,18 @@
           {
             "type": "p",
             "text": "The takeaway: \"lifetime\" doesn't tell you who is covered, what to bring or what you'll get. Milwaukee's warranty is for the original purchaser. DAP requires the receipt and doesn't repair anything: you get a replacement product or the price you paid."
+          },
+          {
+            "type": "h3",
+            "text": "What about Canadian Tire's own brands, Maximum and Mastercraft?"
+          },
+          {
+            "type": "p",
+            "text": "Maximum has an official warranty page. Sockets and wrenches, manual fastening tools, manual cutting and measuring tools and metal working tools \"carry a no time limit warranty against defects in workmanship and materials,\" but \"are not guaranteed against wear or breakage due to misuse and/or abuse.\" The rest of the line has limited warranties: 1 year for ladders and torque wrenches, up to 3 years for tape measures, up to 5 years for power tools. The page doesn't say whether a receipt is required for the no-time-limit warranty; it asks for proof of purchase for the 90-day satisfaction guarantee."
+          },
+          {
+            "type": "p",
+            "text": "For Mastercraft, we found no equivalent official warranty page. The warranty is listed on each product page, and it varies: on a real receipt shown below, Mastercraft brushes listed 1 year, not a lifetime warranty. Check the product page before you buy; when in doubt, the store has the final word."
           }
         ]
       },
@@ -723,6 +753,12 @@
         "label": "DAP Silicone Plus Kitchen & Bath technical data (\"Backed by a Lifetime Guarantee\")",
         "publisher": "DAP Canada",
         "url": "https://www.dap.ca/media/8938/dap-silicone-plus-k-b-sealant_tdb_new-format-en-05182021.pdf",
+        "accessed": "2026-12-02"
+      },
+      {
+        "label": "MAXIMUM warranty",
+        "publisher": "Canadian Tire",
+        "url": "https://canadiantire.ca/en/all-brands/maximum/warranty.html",
         "accessed": "2026-12-02"
       },
       {
