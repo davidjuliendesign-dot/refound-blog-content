@@ -1,0 +1,917 @@
+{
+  "schemaVersion": 1,
+  "slug": "remboursement-retour-carte",
+  "frPath": "/blog/remboursement-retour-carte",
+  "enPath": "/en/blog/store-return-refund-card",
+  "datePublished": "2026-12-03T09:00:00-05:00",
+  "dateModified": "2026-12-03T09:00:00-05:00",
+  "lastFactCheck": "2026-12-03",
+  "cover": {
+    "src": "/images/blog/remboursement-retour-carte/cover.png",
+    "width": 1200,
+    "height": 630
+  },
+  "assets": [
+    "cover.png",
+    "comparatif-fr.png",
+    "comparatif-en.png",
+    "delais-remboursement-fr.png",
+    "delais-remboursement-en.png"
+  ],
+  "fr": {
+    "metaTitle": "Remboursement d'un retour : quelle carte, quel délai | ReFound",
+    "metaDescription": "Le remboursement revient sur la carte d'origine. Apple Pay, Google Pay, carte absente, délais Walmart : ce que disent Walmart, Canadian Tire, IKEA et Best Buy.",
+    "keywords": "remboursement retour magasin, remboursement sur quelle carte, retour Apple Pay, retour Google Pay, délai remboursement carte de crédit, délai remboursement Walmart, retour sans la carte, carte de remboursement, recherche de reçu",
+    "category": "Guide",
+    "date": "3 décembre 2026",
+    "readingTime": "8 min de lecture",
+    "breadcrumb": "Remboursement d'un retour",
+    "eyebrow": "Retours",
+    "h1": "Remboursement d'un retour : sur quelle carte, et en combien de temps",
+    "card": {
+      "title": "Remboursement d'un retour : sur quelle carte, et en combien de temps",
+      "subtitle": "Carte d'origine, Apple Pay, Google Pay, carte absente : ce que disent Walmart, Canadian Tire, IKEA et Best Buy, et quand l'argent arrive."
+    },
+    "coverAlt": "Reçu de caisse relié à une carte de paiement et à un téléphone, avec une flèche de remboursement",
+    "intro": [
+      "Réponse courte : lors d'un retour en magasin, le remboursement revient presque toujours sur le mode de paiement d'origine, soit la même carte de crédit ou de débit, ou le même téléphone si vous avez payé avec Apple Pay ou Google Pay. Chez Walmart, il peut prendre jusqu'à 10 jours ouvrables à paraître sur une carte. Sans la carte d'origine, vous risquez de repartir avec une carte-cadeau ou une carte de remboursement plutôt qu'avec de l'argent.",
+      "Ce guide compare les règles de Walmart, Canadian Tire, IKEA et Best Buy, explique pourquoi les 4 chiffres imprimés sur un reçu payé avec un téléphone ne correspondent pas toujours à votre carte, et calcule quand l'argent d'un retour fait après Noël devrait arriver."
+    ],
+    "sections": [
+      {
+        "heading": "Sur quelle carte arrive le remboursement d'un retour?",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Le remboursement arrive sur la carte qui a payé l'achat. Canadian Tire écrit que les articles retournés avec le reçu « feront l'objet d'un remboursement ou d'un échange appliqué au mode de paiement d'origine ». IKEA indique que les remboursements se font toujours sur le mode de paiement d'origine ou sur une carte de remboursement, et Walmart rembourse un achat par carte de crédit ou de débit sur la même carte."
+          },
+          {
+            "type": "p",
+            "text": "Cette règle vient de la politique de chaque magasin, pas de la loi. Au Canada, les entreprises ne sont pas obligées d'accepter un article retourné, sauf s'il est défectueux, rappelle le Bureau de la consommation du gouvernement fédéral. Le même organisme note qu'un reçu de vente est presque toujours nécessaire pour obtenir un remboursement ou un échange."
+          },
+          {
+            "type": "p",
+            "text": "Au comptoir, trois choses vont ensemble :"
+          },
+          {
+            "type": "bullets",
+            "items": [
+              "le reçu, qui prouve l'achat et sa date;",
+              "la carte ou l'appareil qui a payé (Best Buy demande expressément le reçu, une pièce d'identité et le mode de paiement d'origine);",
+              "une pièce d'identité avec photo, que Canadian Tire peut exiger pour confirmer les renseignements du retour."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Walmart, Canadian Tire, IKEA, Best Buy : ce que dit chaque politique",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Les quatre magasins remboursent sur le mode de paiement d'origine, mais ils ne disent pas la même chose quand la carte manque ou que le reçu est perdu. Nous avons comparé leurs pages officielles le 3 décembre 2026 ; une case « non précisé » veut dire que la page consultée n'en parle pas, pas que c'est interdit."
+          },
+          {
+            "type": "figure",
+            "src": "/images/blog/remboursement-retour-carte/comparatif-fr.png",
+            "width": 1200,
+            "height": 675,
+            "alt": "Tableau comparatif : où va le remboursement, quoi faire si la carte d'origine manque et sans reçu, chez Walmart, Canadian Tire, IKEA et Best Buy",
+            "caption": "Remboursement d'un retour en magasin selon quatre politiques officielles. Sources : walmart.ca, canadiantire.ca, ikea.com/ca, bestbuy.ca, vérifiées le 3 décembre 2026."
+          },
+          {
+            "type": "table",
+            "caption": "Remboursement d'un retour en magasin : quatre politiques comparées (pages vérifiées le 3 décembre 2026)",
+            "headers": [
+              "Magasin",
+              "Où va l'argent",
+              "Si la carte d'origine manque",
+              "Sans reçu"
+            ],
+            "rows": [
+              [
+                "Walmart",
+                "Même carte de crédit ou de débit, jusqu'à 10 jours ouvrables ; carte-cadeau Walmart : jusqu'à 3 heures",
+                "Retour en magasin sans la carte de débit d'origine : remboursement sur une carte-cadeau Walmart",
+                "Non précisé sur les pages consultées"
+              ],
+              [
+                "Canadian Tire",
+                "Mode de paiement d'origine ; un achat payé avec une carte de remboursement est recrédité sur une autre carte de remboursement",
+                "Non précisé par la politique",
+                "Recherche de reçu pour un achat payé par carte de crédit ou de débit, dans les 90 jours"
+              ],
+              [
+                "IKEA",
+                "Mode de paiement d'origine, ou carte de remboursement si vous préférez",
+                "Carte remplacée : autre carte possible si elle est du même type (Visa pour Visa) et au même nom",
+                "Recherche avec la date, le magasin, le montant exact et les 4 derniers chiffres de la carte"
+              ],
+              [
+                "Best Buy",
+                "Apportez le mode de paiement d'origine avec le reçu et une pièce d'identité",
+                "Non précisé sur la page consultée",
+                "Non précisé sur la page consultée"
+              ]
+            ]
+          },
+          {
+            "type": "h3",
+            "text": "IKEA, le seul à imprimer la clé de la recherche"
+          },
+          {
+            "type": "p",
+            "text": "IKEA précise que son reçu indique le mode de paiement, y compris les 4 derniers chiffres de la carte utilisée. Si vous perdez le reçu d'un achat en magasin qui n'est pas enregistré dans un compte IKEA Family, IKEA peut le retrouver avec la date d'achat, le magasin, le montant exact de la transaction et ces 4 chiffres. Sans ces détails, IKEA rembourse le plus bas prix de vente du produit au cours de la dernière année, sur une carte de remboursement."
+          },
+          {
+            "type": "p",
+            "text": "Même avec le reçu, certains retours IKEA sont remboursés seulement sur une carte de remboursement : les plantes vivantes, les produits alimentaires, les produits achetés à l'étranger et les produits modérément utilisés. Le détail des délais est dans notre guide de la [politique de retour IKEA](/blog/politique-retour-ikea)."
+          },
+          {
+            "type": "h3",
+            "text": "Canadian Tire : la carte de remboursement a une date d'expiration"
+          },
+          {
+            "type": "p",
+            "text": "Quand un retour Canadian Tire est crédité sur une carte de remboursement, cette carte expire un an après sa date d'émission (sauf en Saskatchewan). Elle s'utilise dans les magasins Canadian Tire, mais pas en ligne ni aux postes d'essence. Voyez la [politique de retour Canadian Tire](/blog/politique-retour-canadian-tire) et, pour un achat sans reçu, notre guide du [retour sans reçu](/blog/retour-sans-recu)."
+          }
+        ]
+      },
+      {
+        "heading": "Payé avec Apple Pay ou Google Pay : les 4 chiffres qui ne correspondent pas",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Un achat payé avec un téléphone ou une montre utilise un numéro de carte différent de celui de votre carte physique. Apple l'appelle le numéro de carte Apple Pay ; Google parle de carte virtuelle. Pour traiter le remboursement, certains magasins demandent les 4 derniers chiffres de ce numéro, et non ceux de la carte en plastique."
+          },
+          {
+            "type": "p",
+            "text": "Les deux numéros circulent dans la transaction : la documentation du processeur de paiement Stripe explique qu'Apple et Google transmettent à la fois les 4 derniers chiffres du vrai numéro de carte et le numéro propre à l'appareil, qui est celui réellement débité. Selon le système du magasin, le reçu peut donc afficher l'un ou l'autre. Si les 4 chiffres du reçu ne correspondent à aucune carte de votre portefeuille, ils viennent peut-être de votre téléphone."
+          },
+          {
+            "type": "h3",
+            "text": "Où trouver les 4 chiffres du téléphone"
+          },
+          {
+            "type": "table",
+            "caption": "Trouver les 4 derniers chiffres de la carte utilisée par l'appareil",
+            "headers": [
+              "Appareil",
+              "Où regarder"
+            ],
+            "rows": [
+              [
+                "iPhone (Apple Pay)",
+                "App Cartes : touchez la carte, puis Plus, puis Numéro de carte"
+              ],
+              [
+                "Apple Watch",
+                "App Cartes : touchez la carte, faites défiler, puis Données de la carte"
+              ],
+              [
+                "Android (Google Wallet)",
+                "App Google Wallet : touchez la carte, puis Plus en haut ; les 4 derniers chiffres de la carte virtuelle s'affichent (aide Google consultée en anglais)"
+              ]
+            ]
+          },
+          {
+            "type": "h3",
+            "text": "Au comptoir"
+          },
+          {
+            "type": "steps",
+            "items": [
+              "Apportez le reçu et l'article, comme pour n'importe quel retour.",
+              "Apportez l'appareil qui a servi à payer : Apple demande d'ouvrir l'app Cartes sur l'appareil utilisé pour l'achat. Si vous avez payé avec votre montre, apportez la montre.",
+              "Si le commis demande la carte, choisissez la même carte dans l'app et approchez l'appareil du terminal, comme pour un paiement sans contact.",
+              "Si on vous demande les 4 derniers chiffres, donnez ceux de la carte du téléphone (voir le tableau ci-dessus)."
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Apple indique que le remboursement est crédité automatiquement à la carte dès que le commerçant le traite, mais qu'il peut prendre plusieurs jours à paraître sur votre relevé. Google renvoie au détaillant pour le délai."
+          },
+          {
+            "type": "callout",
+            "tone": "info",
+            "title": "Apportez aussi la carte physique",
+            "text": "La Banque Nationale indique que ses clients peuvent aussi apporter la carte utilisée pour l'achat et être remboursés directement sur celle-ci. Cela dépend de l'émetteur et du terminal du magasin : avec le téléphone et la carte en poche, vous avez les deux options."
+          }
+        ]
+      },
+      {
+        "heading": "Combien de temps pour recevoir l'argent? Le calcul pour un retour après Noël",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Chez Walmart, un remboursement sur une carte de crédit ou de débit peut prendre jusqu'à 10 jours ouvrables, à partir du jour où l'article est rapporté au magasin. Pour un retour le lundi 28 décembre 2026, l'argent peut donc n'arriver que le mardi 12 janvier 2027. C'est Walmart qui publie les délais les plus détaillés des quatre magasins comparés."
+          },
+          {
+            "type": "figure",
+            "src": "/images/blog/remboursement-retour-carte/delais-remboursement-fr.png",
+            "width": 1200,
+            "height": 675,
+            "alt": "Graphique à l'échelle : pour un retour chez Walmart le 28 décembre 2026, carte-cadeau Walmart dans les 3 heures, carte de crédit, de débit ou prépayée jusqu'au 12 janvier 2027, PayPal jusqu'au 9 février 2027",
+            "caption": "Délais de remboursement Walmart appliqués à un retour en magasin le 28 décembre 2026 (exemple calculé). Source : walmart.ca, vérifié le 3 décembre 2026."
+          },
+          {
+            "type": "table",
+            "caption": "Délais de remboursement Walmart et exemple calculé pour un retour en magasin le lundi 28 décembre 2026",
+            "headers": [
+              "Mode de paiement",
+              "Délai selon Walmart",
+              "Au plus tard (exemple calculé)"
+            ],
+            "rows": [
+              [
+                "Carte de crédit ou de débit",
+                "Jusqu'à 10 jours ouvrables",
+                "Mardi 12 janvier 2027"
+              ],
+              [
+                "Carte de crédit ou de débit prépayée",
+                "Jusqu'à 10 jours ouvrables",
+                "Mardi 12 janvier 2027"
+              ],
+              [
+                "Carte-cadeau Walmart",
+                "Jusqu'à 3 heures",
+                "Lundi 28 décembre 2026"
+              ],
+              [
+                "PayPal",
+                "Jusqu'à 30 jours ouvrables, selon l'institution financière",
+                "Mardi 9 février 2027"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Pour ce calcul, nous avons compté les jours ouvrables du lundi au vendredi, sans le 1er janvier. Votre institution financière peut compter autrement. Pour un retour en ligne, le délai part du jour où Walmart reçoit l'article, pas du jour où vous l'expédiez."
+          },
+          {
+            "type": "p",
+            "text": "Les autres pages consultées ne donnent pas de délai chiffré : Apple parle de « plusieurs jours », et les pages de Canadian Tire, d'IKEA et de Best Buy n'en précisent pas. Les délais de retour des Fêtes de chaque magasin sont dans notre guide pour [retourner un cadeau de Noël](/blog/retourner-cadeau-noel)."
+          }
+        ]
+      },
+      {
+        "heading": "Le remboursement n'apparaît pas : quoi faire",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Attendez la fin du délai annoncé, puis communiquez avec le magasin et, ensuite, avec l'émetteur de la carte. Walmart dirige d'ailleurs vers l'institution financière les remboursements qui tardent au-delà de ses délais."
+          },
+          {
+            "type": "steps",
+            "items": [
+              "Gardez le reçu du retour : il prouve la date, le montant et le mode de remboursement.",
+              "Vérifiez le relevé de la carte qui a payé. Apple indique que le remboursement d'un achat Apple Pay apparaît sur le relevé de votre carte.",
+              "Comparez le montant avec le reçu du retour.",
+              "Passé le délai annoncé, retournez au service à la clientèle du magasin avec les deux reçus.",
+              "Si le magasin confirme le remboursement, communiquez avec votre banque ou l'émetteur de la carte."
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "info",
+            "title": "La rétrofacturation vise surtout les achats en ligne",
+            "text": "Au Québec, la Loi sur la protection du consommateur oblige l'émetteur d'une carte de crédit à rembourser le titulaire (rétrofacturation) quand un achat à distance dûment annulé n'a pas été remboursé par le commerçant dans les délais. Elle vise un achat en ligne annulé, pas un retour en magasin refusé. Voyez [annuler un achat en ligne au Québec](/blog/annuler-achat-en-ligne-quebec)."
+          }
+        ]
+      },
+      {
+        "heading": "Retourner un cadeau sans la carte de l'acheteur",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Sans la carte qui a payé, attendez-vous à un crédit en magasin plutôt qu'à de l'argent. Chez Walmart, un retour en magasin sans la carte de débit d'origine est remboursé sur une carte-cadeau Walmart. Chez IKEA, la carte de remboursement est une option offerte avec le reçu, et Canadian Tire crédite certains retours sur une carte de remboursement qui expire après un an."
+          },
+          {
+            "type": "p",
+            "text": "Le Bureau de la consommation note aussi qu'on peut parfois obtenir un crédit en magasin pour un cadeau rapporté sans reçu, selon la politique du magasin. Avant de vous déplacer, demandez à la personne qui a offert le cadeau si elle préfère le retourner elle-même sur sa carte. Si vous repartez avec une carte, vérifiez ses conditions : voyez notre guide sur l'[expiration des cartes-cadeaux](/blog/carte-cadeau-expiration)."
+          }
+        ]
+      },
+      {
+        "heading": "Ce que le reçu ne règle pas seul, et comment ReFound aide",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Un reçu montre au mieux un type de carte et 4 chiffres. Il ne dit pas si ces chiffres sont ceux de la carte de votre conjoint, de votre carte personnelle ou de votre téléphone. Dans un ménage qui a plusieurs cartes et plusieurs téléphones, c'est souvent là que le retour bloque. Et un reçu sur papier thermique peut pâlir avant la fin du délai de retour."
+          },
+          {
+            "type": "bullets",
+            "items": [
+              "**Noms de cartes** : dans ReFound, vous associez un nom aux 4 derniers chiffres de chaque carte, en indiquant s'il s'agit de la carte physique ou d'Apple Pay / Google Pay. Au comptoir, vous savez quelle carte ou quel téléphone sortir.",
+              "**Mode retour** : ouvert depuis l'onglet Retours, il affiche le code-barres du reçu quand il a été détecté, le mode de paiement, la photo du reçu et la liste des articles, avec l'article à retourner mis en évidence.",
+              "**Recherche** : vous retrouvez un reçu par magasin, date ou montant, soit les renseignements qu'IKEA demande pour une recherche de reçu.",
+              "**Date limite de retour estimée** : visible sur chaque reçu, calculée selon la politique générale du magasin (90 jours chez Walmart et Canadian Tire). Elle ne tient pas compte des exceptions par catégorie. Avec ReFound Pro, un rappel arrive 3 jours avant."
+            ]
+          },
+          {
+            "type": "p",
+            "text": "ReFound ne suit pas l'arrivée du remboursement sur votre relevé, et l'acceptation d'un retour reste toujours à la discrétion du magasin. Pour présenter le reçu sur votre téléphone, voyez [comment faire un retour en magasin avec son téléphone](/blog/comment-faire-retour-magasin-avec-telephone)."
+          }
+        ]
+      },
+      {
+        "heading": "Avant d'aller au comptoir : la liste",
+        "blocks": [
+          {
+            "type": "steps",
+            "items": [
+              "Retrouvez le reçu et vérifiez la date limite de retour du magasin et de la catégorie de l'article.",
+              "Repérez sur le reçu le mode de paiement et ses 4 chiffres.",
+              "Identifiez la carte ou l'appareil qui a payé : carte physique, iPhone, montre ou téléphone Android.",
+              "Apportez cette carte ou cet appareil, et la carte physique si vous l'avez.",
+              "Prenez une pièce d'identité avec photo.",
+              "Gardez le reçu du retour jusqu'à ce que le remboursement apparaisse sur votre relevé."
+            ]
+          }
+        ]
+      }
+    ],
+    "faqTitle": "Questions fréquentes",
+    "faq": [
+      {
+        "q": "Peut-on se faire rembourser sur une autre carte que celle de l'achat?",
+        "a": "Les politiques consultées remboursent sur le mode de paiement d'origine. IKEA Canada accepte une autre carte si elle est du même type (Visa pour Visa, Mastercard pour Mastercard) et au même nom que la carte d'origine, par exemple après un remplacement de carte."
+      },
+      {
+        "q": "Faut-il apporter son téléphone pour retourner un achat payé avec Apple Pay?",
+        "a": "Oui, apportez l'appareil qui a servi à payer. Apple demande d'ouvrir l'app Cartes sur cet appareil et de l'approcher du terminal si le commerçant a besoin de la carte. Certains magasins demandent aussi les 4 derniers chiffres du numéro de carte Apple Pay."
+      },
+      {
+        "q": "Combien de temps prend un remboursement chez Walmart?",
+        "a": "Jusqu'à 10 jours ouvrables pour une carte de crédit, de débit ou prépayée, jusqu'à 3 heures pour une carte-cadeau Walmart et jusqu'à 30 jours ouvrables pour PayPal. Le délai part du jour du retour en magasin, ou du jour où Walmart reçoit un article retourné par la poste."
+      },
+      {
+        "q": "Pourquoi les 4 chiffres de mon reçu ne correspondent-ils pas à ma carte?",
+        "a": "Si vous avez payé avec un téléphone ou une montre, le paiement utilise un numéro de carte propre à l'appareil, différent de celui de la carte physique. Selon le système du magasin, le reçu peut afficher les chiffres de l'un ou de l'autre. Vérifiez le numéro dans l'app Cartes ou Google Wallet."
+      }
+    ],
+    "ctaTitle": "La bonne carte et le bon reçu, au même endroit",
+    "ctaBody": "Numérisez vos reçus des Fêtes dès l'achat : ReFound garde le reçu, le mode de paiement et une date limite de retour estimée, et vous pouvez nommer chaque carte pour savoir laquelle apporter.",
+    "relatedTitle": "Pour aller plus loin",
+    "related": [
+      {
+        "label": "Retour sans reçu",
+        "href": "/blog/retour-sans-recu",
+        "desc": "Recherche de reçu et crédit en magasin."
+      },
+      {
+        "label": "Retourner un cadeau de Noël",
+        "href": "/blog/retourner-cadeau-noel",
+        "desc": "Les vraies dates limites des Fêtes."
+      },
+      {
+        "label": "Politique de retour Walmart",
+        "href": "/blog/politique-retour-walmart",
+        "desc": "90 jours et les exceptions."
+      },
+      {
+        "label": "Retour en magasin avec son téléphone",
+        "href": "/blog/comment-faire-retour-magasin-avec-telephone",
+        "desc": "Présenter le reçu au comptoir."
+      },
+      {
+        "label": "Application pour les retours",
+        "href": "/application-retours-magasin",
+        "desc": "Le reçu et le mode de paiement prêts au comptoir."
+      }
+    ],
+    "sourcesTitle": "Sources",
+    "sources": [
+      {
+        "label": "Politique de retour et d'échange",
+        "publisher": "Canadian Tire",
+        "url": "https://www.canadiantire.ca/fr/customer-service/returns.html",
+        "accessed": "2026-12-03"
+      },
+      {
+        "label": "Returns and exchanges (recherche de reçu ; page consultée en anglais)",
+        "publisher": "Canadian Tire",
+        "url": "https://www.canadiantire.ca/en/customer-service/returns.html",
+        "accessed": "2026-12-03"
+      },
+      {
+        "label": "Politique de retour standard",
+        "publisher": "Walmart Canada",
+        "url": "https://walmart.ca/fr/help/article/politique-de-retour/ce1646b50ba449ffa27d48777e8fb459",
+        "accessed": "2026-12-03"
+      },
+      {
+        "label": "Refund timelines (page consultée en anglais)",
+        "publisher": "Walmart Canada",
+        "url": "https://www.walmart.ca/en/help/article/refund-timelines/b52035f3456047b0a9bbd27108bdeac8",
+        "accessed": "2026-12-03"
+      },
+      {
+        "label": "Do I need a receipt for returns and how are the refunds made? (page consultée en anglais)",
+        "publisher": "IKEA Canada",
+        "url": "https://www.ikea.com/ca/en/customer-service/knowledge/articles/705fe3b4-2g9c-4e65-8994-308d1cb86d28.html",
+        "accessed": "2026-12-03"
+      },
+      {
+        "label": "If I return a product how is it refunded? (page consultée en anglais)",
+        "publisher": "IKEA Canada",
+        "url": "https://www.ikea.com/ca/en/customer-service/knowledge/articles/8c2032f7-4721-424g-g8ff-gg69611f343b.html",
+        "accessed": "2026-12-03"
+      },
+      {
+        "label": "Replaced credit card and refunds (page consultée en anglais)",
+        "publisher": "IKEA Canada",
+        "url": "https://www.ikea.com/ca/en/customer-service/knowledge/articles/8593cd32-1488-43e8-965e-b78gc489dc62.html",
+        "accessed": "2026-12-03"
+      },
+      {
+        "label": "Returning or exchanging an item at a store (page consultée en anglais)",
+        "publisher": "Best Buy Canada",
+        "url": "https://bestbuy.ca/en-ca/help/returns-and-exchanges/returning-or-exchanging-a-best-buy-product/returning-or-exchanging-an-item-at-a-store",
+        "accessed": "2026-12-03"
+      },
+      {
+        "label": "Obtenir un remboursement pour des achats effectués avec des cartes de crédit ou de débit via Apple Pay",
+        "publisher": "Apple",
+        "url": "https://support.apple.com/fr-afri/118270",
+        "accessed": "2026-12-03"
+      },
+      {
+        "label": "Tap to pay with your phone (retour en magasin ; aide consultée en anglais)",
+        "publisher": "Google Wallet",
+        "url": "https://support.google.com/wallet/answer/12060043?hl=de//",
+        "accessed": "2026-12-03"
+      },
+      {
+        "label": "Retourner un item acheté avec Apple Pay ou Google Pay",
+        "publisher": "Banque Nationale",
+        "url": "https://www.bnc.ca/particuliers/centre-aide/compte-bancaire/paiement-mobile/retourner-item-achete-avec-apple-pay-ou-google-pay.html",
+        "accessed": "2026-12-03"
+      },
+      {
+        "label": "Comment les numéros de carte fonctionnent-ils avec Apple Pay et Google Pay?",
+        "publisher": "Stripe",
+        "url": "https://support.stripe.com/questions/how-do-card-numbers-work-with-apple-pay-and-google-pay-and-what-is-dynamic-last4?locale=fr-CA",
+        "accessed": "2026-12-03"
+      },
+      {
+        "label": "Remboursement et échange",
+        "publisher": "Bureau de la consommation (Gouvernement du Canada)",
+        "url": "https://ised-isde.canada.ca/site/bureau-consommation/fr/pratiques-commerciales-preoccupations-consommateurs/remboursement-echange",
+        "accessed": "2026-12-03"
+      },
+      {
+        "label": "Achat en ligne : connaissez-vous les règles sur le contrat conclu à distance?",
+        "publisher": "Gouvernement du Québec (Office de la protection du consommateur)",
+        "url": "https://www.quebec.ca/nouvelles/actualites/details/achat-en-ligne-connaissez-vous-les-regles-sur-le-contrat-conclu-a-distance-55770",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "factCheckLabel": "Faits vérifiés le 3 décembre 2026"
+  },
+  "en": {
+    "metaTitle": "Store return refunds: which card, how long, Apple Pay | ReFound",
+    "metaDescription": "Refunds go back to the original card. Apple Pay, Google Pay, missing cards and Walmart timelines: what Walmart, Canadian Tire, IKEA and Best Buy say.",
+    "keywords": "store return refund, refund to which card, Apple Pay return, Google Pay return, credit card refund time, Walmart refund timeline, return without the card, refund card, receipt look-up",
+    "category": "Guide",
+    "date": "December 3, 2026",
+    "readingTime": "8 min read",
+    "breadcrumb": "Store return refunds",
+    "eyebrow": "Returns",
+    "h1": "Store return refunds: which card, and how long it takes",
+    "card": {
+      "title": "Store return refunds: which card, and how long it takes",
+      "subtitle": "Original card, Apple Pay, Google Pay, missing card: what Walmart, Canadian Tire, IKEA and Best Buy say, and when the money shows up."
+    },
+    "coverAlt": "Paper receipt linked to a payment card and a phone, with a refund arrow",
+    "intro": [
+      "Short answer: when you return something in store, the refund almost always goes back to the original method of payment, meaning the same credit or debit card, or the same phone if you paid with Apple Pay or Google Pay. At Walmart, it can take up to 10 business days to show up on a card. Without the original card, you may leave with a gift card or a refund card instead of money.",
+      "This guide compares the rules at Walmart, Canadian Tire, IKEA and Best Buy, explains why the 4 digits printed on a receipt paid with a phone don't always match your card, and works out when the money from an after-Christmas return should arrive."
+    ],
+    "sections": [
+      {
+        "heading": "Which card does a return refund go to?",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The refund goes to the card that paid for the purchase. Canadian Tire says items returned with a receipt can \"receive a refund to the original method of payment\". IKEA says refunds are always made back to the original method of purchase or to a refund card, and Walmart refunds a credit or debit card purchase to the same card."
+          },
+          {
+            "type": "p",
+            "text": "That rule comes from each store's policy, not from the law. In Canada, businesses don't have to accept returned items unless they are defective, the federal Office of Consumer Affairs points out. The same office notes that a sales receipt is almost always needed to get a refund or exchange."
+          },
+          {
+            "type": "p",
+            "text": "At the counter, three things go together:"
+          },
+          {
+            "type": "bullets",
+            "items": [
+              "the receipt, which proves the purchase and its date;",
+              "the card or device that paid (Best Buy specifically asks for your receipt, ID and original payment method);",
+              "photo ID, which Canadian Tire may require to confirm the return information."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Walmart, Canadian Tire, IKEA, Best Buy: what each policy says",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "All four stores refund to the original method of payment, but they say different things when the card is missing or the receipt is lost. We compared their official pages on December 3, 2026; \"not stated\" means the page we read doesn't cover it, not that it's forbidden."
+          },
+          {
+            "type": "figure",
+            "src": "/images/blog/remboursement-retour-carte/comparatif-en.png",
+            "width": 1200,
+            "height": 675,
+            "alt": "Comparison table: where the refund goes, what happens if the original card is missing, and without a receipt, at Walmart, Canadian Tire, IKEA and Best Buy",
+            "caption": "In-store return refunds under four official policies. Sources: walmart.ca, canadiantire.ca, ikea.com/ca, bestbuy.ca, checked December 3, 2026."
+          },
+          {
+            "type": "table",
+            "caption": "In-store return refunds: four policies compared (pages checked December 3, 2026)",
+            "headers": [
+              "Store",
+              "Where the money goes",
+              "If the original card is missing",
+              "Without a receipt"
+            ],
+            "rows": [
+              [
+                "Walmart",
+                "Same credit or debit card, up to 10 business days; Walmart gift card: up to 3 hours",
+                "In-store return without the original debit card: refund on a Walmart gift card",
+                "Not stated on the pages we read"
+              ],
+              [
+                "Canadian Tire",
+                "Original method of payment; a purchase paid with a Refund Card is credited to another Refund Card",
+                "Not stated in the policy",
+                "Receipt look-up for credit or debit card purchases within 90 days"
+              ],
+              [
+                "IKEA",
+                "Original method of payment, or a refund card if you prefer",
+                "Replaced card: another card is possible if it's the same type (Visa to Visa) and in the same name",
+                "Look-up with the date, store, exact amount and last 4 digits of the card"
+              ],
+              [
+                "Best Buy",
+                "Bring the original payment method with your receipt and ID",
+                "Not stated on the page we read",
+                "Not stated on the page we read"
+              ]
+            ]
+          },
+          {
+            "type": "h3",
+            "text": "IKEA prints the key to its own receipt look-up"
+          },
+          {
+            "type": "p",
+            "text": "IKEA says its receipt clearly states the purchase method, including the last 4 digits of the card used. If you lose the receipt for an in-store purchase that wasn't logged in an IKEA Family account, IKEA can look it up with the purchase date, the store, the exact transaction amount and those 4 digits. Without those details, IKEA refunds the product's lowest selling price in the last year, on a refund card."
+          },
+          {
+            "type": "p",
+            "text": "Even with a receipt, some IKEA returns are refunded only on a refund card: live plants, food products, products bought abroad and moderately used products. Time limits are in our [IKEA return policy](/en/blog/ikea-return-policy) guide."
+          },
+          {
+            "type": "h3",
+            "text": "Canadian Tire: the Refund Card expires"
+          },
+          {
+            "type": "p",
+            "text": "When a Canadian Tire return is credited to a Refund Card, the card expires one year after it is issued (except in Saskatchewan). It can be used in Canadian Tire stores, but not online or at gas bars. See the [Canadian Tire return policy](/en/blog/canadian-tire-return-policy) and, for purchases without a receipt, our guide to [returns without a receipt](/en/blog/return-without-receipt)."
+          }
+        ]
+      },
+      {
+        "heading": "Paid with Apple Pay or Google Pay: the 4 digits that don't match",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "A purchase paid with a phone or watch uses a card number that's different from your physical card's number. Apple calls it the Apple Pay card number; Google calls it a virtual card. To process the refund, some stores ask for the last 4 digits of that number, not the ones on the plastic card."
+          },
+          {
+            "type": "p",
+            "text": "Both numbers travel with the transaction: documentation from the payment processor Stripe explains that Apple and Google send both the last 4 digits of the real card number and the device-specific number, which is the one actually charged. Depending on the store's system, the receipt can show either one. If the 4 digits on the receipt don't match any card in your wallet, they may come from your phone."
+          },
+          {
+            "type": "h3",
+            "text": "Where to find your phone's 4 digits"
+          },
+          {
+            "type": "table",
+            "caption": "Finding the last 4 digits of the card your device uses",
+            "headers": [
+              "Device",
+              "Where to look"
+            ],
+            "rows": [
+              [
+                "iPhone (Apple Pay)",
+                "Wallet app: tap the card, then More, then Card Number"
+              ],
+              [
+                "Apple Watch",
+                "Wallet app: tap the card, scroll down, then Card Details"
+              ],
+              [
+                "Android (Google Wallet)",
+                "Google Wallet app: tap the card, then More at the top; the virtual card's last 4 digits are shown"
+              ]
+            ]
+          },
+          {
+            "type": "h3",
+            "text": "At the counter"
+          },
+          {
+            "type": "steps",
+            "items": [
+              "Bring the receipt and the item, as for any return.",
+              "Bring the device you paid with: Apple says to open Wallet on the device used for the purchase. If you paid with your watch, bring the watch.",
+              "If the cashier asks for the card, select the same card in the app and hold the device near the reader, like a contactless payment.",
+              "If you're asked for the last 4 digits, give the ones for the phone's card (see the table above)."
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Apple says the refund is credited to the card automatically once the merchant processes it, but it may take several days to appear on your statement. Google says the retailer will tell you when to expect it."
+          },
+          {
+            "type": "callout",
+            "tone": "info",
+            "title": "Bring the physical card too",
+            "text": "National Bank says its clients can also bring the card used for the purchase and be refunded on it directly. It depends on the card issuer and the store's terminal: with both the phone and the card on you, you have both options."
+          }
+        ]
+      },
+      {
+        "heading": "How long until the money arrives? Worked example for an after-Christmas return",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "At Walmart, a refund to a credit or debit card can take up to 10 business days, starting the day the item is returned to the store. For a return on Monday, December 28, 2026, the money may not arrive until Tuesday, January 12, 2027. Walmart publishes the most detailed timelines of the four stores compared."
+          },
+          {
+            "type": "figure",
+            "src": "/images/blog/remboursement-retour-carte/delais-remboursement-en.png",
+            "width": 1200,
+            "height": 675,
+            "alt": "Chart to scale: for a Walmart return on December 28, 2026, Walmart gift card within 3 hours, credit, debit or prepaid card by January 12, 2027, PayPal by February 9, 2027",
+            "caption": "Walmart refund timelines applied to an in-store return on December 28, 2026 (worked example). Source: walmart.ca, checked December 3, 2026."
+          },
+          {
+            "type": "table",
+            "caption": "Walmart refund timelines and a worked example for an in-store return on Monday, December 28, 2026",
+            "headers": [
+              "Payment method",
+              "Walmart timeline",
+              "Latest date (worked example)"
+            ],
+            "rows": [
+              [
+                "Credit or debit card",
+                "Up to 10 business days",
+                "Tuesday, January 12, 2027"
+              ],
+              [
+                "Prepaid credit or debit card",
+                "Up to 10 business days",
+                "Tuesday, January 12, 2027"
+              ],
+              [
+                "Walmart gift card",
+                "Up to 3 hours",
+                "Monday, December 28, 2026"
+              ],
+              [
+                "PayPal",
+                "Up to 30 business days, depending on your financial institution",
+                "Tuesday, February 9, 2027"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "For this calculation, we counted business days as Monday to Friday, excluding January 1. Your financial institution may count differently. For an online return, the timeline starts when Walmart receives the item, not when you ship it."
+          },
+          {
+            "type": "p",
+            "text": "The other pages we read give no number: Apple says \"several days\", and the Canadian Tire, IKEA and Best Buy pages don't specify. Each store's holiday return deadlines are in our guide to [returning Christmas gifts](/en/blog/returning-christmas-gifts)."
+          }
+        ]
+      },
+      {
+        "heading": "The refund hasn't shown up: what to do",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Wait until the stated timeline has passed, then contact the store and, after that, the card issuer. Walmart itself refers refunds that are still outstanding past its timelines to your financial institution."
+          },
+          {
+            "type": "steps",
+            "items": [
+              "Keep the return receipt: it proves the date, the amount and how you were refunded.",
+              "Check the statement for the card that paid. Apple says a refund for an Apple Pay purchase appears on your card statement.",
+              "Compare the amount with the return receipt.",
+              "Once the stated timeline has passed, go back to the store's customer service with both receipts.",
+              "If the store confirms the refund was issued, contact your bank or card issuer."
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "info",
+            "title": "Chargebacks mainly cover online purchases",
+            "text": "In Quebec, the Consumer Protection Act requires a credit card issuer to refund the cardholder (chargeback) when a distance purchase that was properly cancelled hasn't been refunded by the merchant in time. It covers a cancelled online purchase, not a refused in-store return. See [cancelling an online purchase in Quebec](/en/blog/cancel-online-purchase-quebec)."
+          }
+        ]
+      },
+      {
+        "heading": "Returning a gift without the buyer's card",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Without the card that paid, expect store credit rather than money. At Walmart, an in-store return without the original debit card is refunded on a Walmart gift card. At IKEA, a refund card is an option with the receipt, and Canadian Tire credits some returns to a Refund Card that expires after a year."
+          },
+          {
+            "type": "p",
+            "text": "The Office of Consumer Affairs also notes that you may be able to get store credit for a gift returned without a receipt, depending on the store's policy. Before you go, ask the person who gave you the gift whether they'd rather return it themselves to their card. If you leave with a card, check its terms: see our guide to [gift card expiry](/en/blog/gift-card-expiry-canada)."
+          }
+        ]
+      },
+      {
+        "heading": "What the receipt doesn't solve on its own, and how ReFound helps",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "At best, a receipt shows a card type and 4 digits. It doesn't tell you whether those digits belong to your partner's card, your own card or your phone. In a household with several cards and several phones, that's often where a return gets stuck. And a thermal paper receipt can fade before the return window ends."
+          },
+          {
+            "type": "bullets",
+            "items": [
+              "**Card names**: in ReFound, you give a name to the last 4 digits of each card and note whether it's the physical card or Apple Pay / Google Pay. At the counter, you know which card or phone to take out.",
+              "**Return mode**: opened from the Returns tab, it shows the receipt barcode when it was detected, the payment method, the receipt photo and the item list, with the item to return highlighted.",
+              "**Search**: you can find a receipt by store, date or amount, which is the information IKEA asks for in a receipt look-up.",
+              "**Estimated return deadline**: shown on every receipt and based on the store's general policy (90 days at Walmart and Canadian Tire). It doesn't account for category exceptions. With ReFound Pro, a reminder arrives 3 days before."
+            ]
+          },
+          {
+            "type": "p",
+            "text": "ReFound doesn't track when the refund reaches your statement, and accepting a return is always up to the store. To show the receipt on your phone, see [how to return items in store with your phone](/en/blog/how-to-return-items-in-store-with-your-phone)."
+          }
+        ]
+      },
+      {
+        "heading": "Before you go to the counter: checklist",
+        "blocks": [
+          {
+            "type": "steps",
+            "items": [
+              "Find the receipt and check the return deadline for the store and the item's category.",
+              "Find the payment method and its 4 digits on the receipt.",
+              "Identify the card or device that paid: physical card, iPhone, watch or Android phone.",
+              "Bring that card or device, plus the physical card if you have it.",
+              "Bring photo ID.",
+              "Keep the return receipt until the refund appears on your statement."
+            ]
+          }
+        ]
+      }
+    ],
+    "faqTitle": "Frequently asked questions",
+    "faq": [
+      {
+        "q": "Can I get a refund to a different card than the one I paid with?",
+        "a": "The policies we read refund to the original method of payment. IKEA Canada accepts another card if it's the same type (Visa to Visa, Mastercard to Mastercard) and the cardholder's name is the same, for example after a card was replaced."
+      },
+      {
+        "q": "Do I need my phone to return something I paid for with Apple Pay?",
+        "a": "Yes, bring the device you paid with. Apple says to open Wallet on that device and hold it near the reader if the merchant needs the card. Some stores also ask for the last 4 digits of the Apple Pay card number."
+      },
+      {
+        "q": "How long does a Walmart refund take?",
+        "a": "Up to 10 business days for a credit, debit or prepaid card, up to 3 hours for a Walmart gift card and up to 30 business days for PayPal. The timeline starts the day of the in-store return, or the day Walmart receives an item returned by mail."
+      },
+      {
+        "q": "Why don't the 4 digits on my receipt match my card?",
+        "a": "If you paid with a phone or watch, the payment uses a device-specific card number that's different from your physical card's number. Depending on the store's system, the receipt can show either set of digits. Check the number in Wallet or Google Wallet."
+      }
+    ],
+    "ctaTitle": "The right card and the right receipt, in one place",
+    "ctaBody": "Scan your holiday receipts as soon as you buy: ReFound keeps the receipt, the payment method and an estimated return deadline, and you can name each card so you know which one to bring.",
+    "relatedTitle": "Keep reading",
+    "related": [
+      {
+        "label": "Returns without a receipt",
+        "href": "/en/blog/return-without-receipt",
+        "desc": "Receipt look-ups and store credit."
+      },
+      {
+        "label": "Returning Christmas gifts",
+        "href": "/en/blog/returning-christmas-gifts",
+        "desc": "The real holiday deadlines."
+      },
+      {
+        "label": "Walmart return policy",
+        "href": "/en/blog/walmart-return-policy",
+        "desc": "90 days and the exceptions."
+      },
+      {
+        "label": "Returns with your phone",
+        "href": "/en/blog/how-to-return-items-in-store-with-your-phone",
+        "desc": "Showing the receipt at the counter."
+      },
+      {
+        "label": "Returns app",
+        "href": "/en/returns-app",
+        "desc": "Receipt and payment method ready at the counter."
+      }
+    ],
+    "sourcesTitle": "Sources",
+    "sources": [
+      {
+        "label": "Returns and exchanges",
+        "publisher": "Canadian Tire",
+        "url": "https://www.canadiantire.ca/en/customer-service/returns.html",
+        "accessed": "2026-12-03"
+      },
+      {
+        "label": "Standard return policy (French)",
+        "publisher": "Walmart Canada",
+        "url": "https://walmart.ca/fr/help/article/politique-de-retour/ce1646b50ba449ffa27d48777e8fb459",
+        "accessed": "2026-12-03"
+      },
+      {
+        "label": "Refund timelines",
+        "publisher": "Walmart Canada",
+        "url": "https://www.walmart.ca/en/help/article/refund-timelines/b52035f3456047b0a9bbd27108bdeac8",
+        "accessed": "2026-12-03"
+      },
+      {
+        "label": "Do I need a receipt for returns and how are the refunds made?",
+        "publisher": "IKEA Canada",
+        "url": "https://www.ikea.com/ca/en/customer-service/knowledge/articles/705fe3b4-2g9c-4e65-8994-308d1cb86d28.html",
+        "accessed": "2026-12-03"
+      },
+      {
+        "label": "If I return a product how is it refunded?",
+        "publisher": "IKEA Canada",
+        "url": "https://www.ikea.com/ca/en/customer-service/knowledge/articles/8c2032f7-4721-424g-g8ff-gg69611f343b.html",
+        "accessed": "2026-12-03"
+      },
+      {
+        "label": "I have replaced my credit card after I made my purchase from IKEA",
+        "publisher": "IKEA Canada",
+        "url": "https://www.ikea.com/ca/en/customer-service/knowledge/articles/8593cd32-1488-43e8-965e-b78gc489dc62.html",
+        "accessed": "2026-12-03"
+      },
+      {
+        "label": "Returning or exchanging an item at a store",
+        "publisher": "Best Buy Canada",
+        "url": "https://bestbuy.ca/en-ca/help/returns-and-exchanges/returning-or-exchanging-a-best-buy-product/returning-or-exchanging-an-item-at-a-store",
+        "accessed": "2026-12-03"
+      },
+      {
+        "label": "Get a refund for purchases made with credit or debit cards using Apple Pay",
+        "publisher": "Apple",
+        "url": "https://support.apple.com/HT212779",
+        "accessed": "2026-12-03"
+      },
+      {
+        "label": "Tap to pay with your phone",
+        "publisher": "Google Wallet",
+        "url": "https://support.google.com/wallet/answer/12060043?hl=de//",
+        "accessed": "2026-12-03"
+      },
+      {
+        "label": "Returning an item bought with Apple Pay or Google Pay (French)",
+        "publisher": "National Bank",
+        "url": "https://www.bnc.ca/particuliers/centre-aide/compte-bancaire/paiement-mobile/retourner-item-achete-avec-apple-pay-ou-google-pay.html",
+        "accessed": "2026-12-03"
+      },
+      {
+        "label": "How do card numbers work with Apple Pay and Google Pay? (French Canadian version)",
+        "publisher": "Stripe",
+        "url": "https://support.stripe.com/questions/how-do-card-numbers-work-with-apple-pay-and-google-pay-and-what-is-dynamic-last4?locale=fr-CA",
+        "accessed": "2026-12-03"
+      },
+      {
+        "label": "Refund and exchange",
+        "publisher": "Office of Consumer Affairs (Government of Canada)",
+        "url": "https://ised-isde.canada.ca/site/office-consumer-affairs/en/business-practices-and-consumer-concerns/refund-and-exchange",
+        "accessed": "2026-12-03"
+      },
+      {
+        "label": "Online purchases and distance contracts (French)",
+        "publisher": "Government of Quebec (Office de la protection du consommateur)",
+        "url": "https://www.quebec.ca/nouvelles/actualites/details/achat-en-ligne-connaissez-vous-les-regles-sur-le-contrat-conclu-a-distance-55770",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "factCheckLabel": "Facts checked December 3, 2026"
+  }
+}
