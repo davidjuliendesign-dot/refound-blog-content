@@ -242,6 +242,26 @@ const JOBS = {
         Object.assign(row('canadian-tire', 13, '1 year', 'manufacturer · $11.99', '#7FA8FF'), { name: 'Mastercraft mini wire wheel brushes, 3-pack' }),
         Object.assign(row('rona-plus', 0, 'Return', 'until July 18, 2026', 'var(--gold)'), { printed: 'RONA+ receipt', name: '90 days after purchase, the app’s estimate; after that, only warranties remain', photo: null })],
       src: 'Data: real RONA+ and Canadian Tire receipts scanned with ReFound; product names translated from the merchants’ French pages · warranty when the information is available; manufacturer terms apply · RONA’s general 90-day window' }) }
+  ,
+  // Assurance habitation : ce qu'un expert en sinistre peut vérifier (produit, prix, date) à partir de 3 reçus réels.
+  'recus-reclamation-assurance-habitation': {
+    file: 'recu-reel', slug: 'walmart',
+    fr: () => ({ eyebrow: 'Trois reçus réels · Canadian Tire, Sports Experts et Walmart · mai 2026', title: 'Ce qu’un expert en sinistre lit sur vos reçus',
+      head: ['<b>Ligne imprimée</b> → <b>produit identifié par ReFound</b> → <b>prix payé et date</b>', 'Le reçu seul : des abréviations'],
+      rows: [row('canadian-tire', 15, '59,99 $', 'Canadian Tire · 3 mai 2026', 'var(--green)'),
+        Object.assign(row('sports-experts', 0, '62,50 $', 'Sports Experts · 16 mai 2026', 'var(--green)'), { name: 'Nike Mercurial Vapor 16 Academy, chaussures de soccer pour terrain synthétique, adulte' }),
+        row('walmart', 2, '34,97 $', 'Walmart · 26 mai 2026', 'var(--green)'),
+        row('walmart', 1, '12,97 $', 'Walmart · 26 mai 2026', 'var(--green)'),
+        Object.assign(row('walmart', 0, '357,91 $', 'reçu Walmart, taxes incluses', 'var(--gold)'), { printed: 'Tout le reçu', name: '40 lignes abrégées sur un seul reçu de caisse', photo: null })],
+      src: 'Données : reçus réels numérisés avec ReFound (produit identifié quand l’information est disponible) · les preuves exigées dépendent de votre police et de votre assureur' }),
+    en: () => ({ eyebrow: 'Three real receipts · Canadian Tire, Sports Experts and Walmart · May 2026', title: 'What a claims adjuster can read on your receipts',
+      head: ['<b>Printed line</b> → <b>product identified by ReFound</b> → <b>price paid and date</b>', 'The receipt alone: abbreviations'],
+      rows: [Object.assign(row('canadian-tire', 15, '$59.99', 'Canadian Tire · May 3, 2026', 'var(--green)'), { name: 'Road Warrior street hockey goalie pads, glove and blocker, youth, right-handed, 21 in.' }),
+        Object.assign(row('sports-experts', 0, '$62.50', 'Sports Experts · May 16, 2026', 'var(--green)'), { name: 'Nike Mercurial Vapor 16 Academy adult turf soccer shoes' }),
+        Object.assign(row('walmart', 2, '$34.97', 'Walmart · May 26, 2026', 'var(--green)'), { name: 'T-fal Ceramic Essential 5-quart jumbo cooker' }),
+        Object.assign(row('walmart', 1, '$12.97', 'Walmart · May 26, 2026', 'var(--green)'), { name: 'Mainstays 12 in. ceramic-coated aluminum non-stick frying pan' }),
+        Object.assign(row('walmart', 0, '$357.91', 'Walmart receipt, taxes included', 'var(--gold)'), { printed: 'Whole receipt', name: '40 abbreviated lines on a single till receipt', photo: null })],
+      src: 'Data: real receipts scanned with ReFound (product identified when the information is available); product names translated from the merchants’ French pages · the proof required depends on your policy and insurer' }) }
 };
 
 (async () => {
