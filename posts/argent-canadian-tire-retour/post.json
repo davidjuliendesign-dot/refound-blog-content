@@ -1,0 +1,733 @@
+{
+  "schemaVersion": 1,
+  "slug": "argent-canadian-tire-retour",
+  "frPath": "/blog/argent-canadian-tire-retour",
+  "enPath": "/en/blog/canadian-tire-money-returns",
+  "datePublished": "2026-12-05T09:00:00-05:00",
+  "dateModified": "2026-12-05T09:00:00-05:00",
+  "lastFactCheck": "2026-12-05",
+  "cover": {
+    "src": "/images/blog/argent-canadian-tire-retour/cover.png",
+    "width": 1200,
+    "height": 630
+  },
+  "assets": [
+    "cover.png",
+    "recu-reel-fr.png",
+    "recu-reel-en.png",
+    "au-comptoir-fr.png",
+    "au-comptoir-en.png",
+    "dates-decembre-fr.png",
+    "dates-decembre-en.png"
+  ],
+  "fr": {
+    "metaTitle": "Retour chez Canadian Tire : que devient votre Argent CT? | ReFound",
+    "metaDescription": "Argent CT gagné retiré, achat payé en Argent CT recrédité, billets à rapporter, carte promo déduite : ce qui se passe au retour, avec un vrai reçu.",
+    "keywords": "argent canadian tire retour, retour canadian tire argent CT, Récompenses Triangle retour, retourner article payé avec argent canadian tire, carte promo canadian tire retour, argent canadian tire billets retour, retour canadian tire décembre 2026",
+    "category": "Guide",
+    "date": "5 décembre 2026",
+    "readingTime": "8 min de lecture",
+    "breadcrumb": "Argent CT et retours",
+    "eyebrow": "Retours · Canadian Tire",
+    "h1": "Retour chez Canadian Tire : que devient votre Argent CT?",
+    "card": {
+      "title": "Retour chez Canadian Tire : que devient votre Argent CT?",
+      "subtitle": "Argent CT gagné, achat payé en Argent CT, billets et cartes promo des Fêtes : ce que la politique prévoit au retour, calculé sur un vrai reçu."
+    },
+    "coverAlt": "Reçu dessiné avec une ligne surlignée, une flèche de retour et deux pièces, l'une marquée moins, l'autre plus",
+    "intro": [
+      "Quand vous retournez un article chez Canadian Tire, l'Argent CT électronique que cet article vous a rapporté est retiré de votre compte Récompenses Triangle. Si vous l'aviez payé en tout ou en partie avec de l'Argent CT, ce montant vous revient en Argent CT, pas en argent. Et si l'achat vous a donné des billets « Argent » Canadian Tire ou une carte promo, il faut les rapporter avec le reçu, sinon la valeur de la carte promo est retenue sur le remboursement.",
+      "Ce guide reprend les règles officielles de Canadian Tire et du programme Récompenses Triangle, vérifiées le 5 décembre 2026, avec un calcul fait sur un reçu réel et les dates limites pour un achat de décembre."
+    ],
+    "sections": [
+      {
+        "heading": "L'Argent CT gagné est retiré quand vous retournez l'article",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Les règles du programme sont claires : si vous retournez un article pour lequel vous avez reçu de l'Argent CT électronique, « le montant d'Argent électronique Canadian Tire sera déduit de votre compte Récompenses Triangle ». Le retour annule ce que l'achat vous avait rapporté."
+          },
+          {
+            "type": "p",
+            "text": "Le montant retiré dépend de ce que vous aviez gagné. L'Argent CT électronique « est calculé à partir du montant avant taxes de l'achat (ou sa portion admissible) et est arrondi au cent près ». Le taux de base est de 0,4 %, selon les conditions du programme. Avec la Mastercard Triangle, Canadian Tire annonce 4 % en Argent CT sur presque tous les achats dans ses magasins (page consultée en anglais)."
+          },
+          {
+            "type": "callout",
+            "tone": "info",
+            "title": "Et les primes?",
+            "text": "Les règles ne prévoient pas de clause à part pour l'Argent CT en prime sur un article retourné. Elles indiquent seulement que la prime « peut être annulée dans certaines circonstances » (Triangle Select). Si un article vous a donné une grosse prime, demandez au comptoir combien sera retiré avant de faire le retour."
+          }
+        ]
+      },
+      {
+        "heading": "Calcul sur un reçu réel : combien d'Argent CT repart",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Sur un reçu réel Canadian Tire de 17 lignes, acheté le 3 mai 2026 et numérisé avec ReFound, voici l'Argent CT qui serait retiré pour chaque article retourné, au taux de base et au taux de la Mastercard Triangle. Le calcul suit la règle du programme : prix avant taxes, arrondi au cent, sans prime ni offre."
+          },
+          {
+            "type": "figure",
+            "src": "/images/blog/argent-canadian-tire-retour/recu-reel-fr.png",
+            "width": 1200,
+            "height": 675,
+            "alt": "Quatre lignes d'un reçu réel Canadian Tire avec le produit identifié et l'Argent CT retiré au retour : 0,24 $ ou 2,40 $ pour des jambières de gardien à 59,99 $",
+            "caption": "Reçu réel numérisé avec ReFound. Calcul : prix avant taxes × taux, arrondi au cent."
+          },
+          {
+            "type": "table",
+            "caption": "Argent CT retiré au retour, par article (reçu réel du 3 mai 2026)",
+            "headers": [
+              "Ligne imprimée",
+              "Produit identifié par ReFound",
+              "Prix avant taxes",
+              "Taux de base 0,4 %",
+              "Mastercard Triangle 4 %"
+            ],
+            "rows": [
+              [
+                "EQ.H.R RW 4P 21",
+                "Jambières, gant et bloqueur de gardien de hockey de ruelle Road Warrior, jeune, 21 po",
+                "59,99 $",
+                "0,24 $",
+                "2,40 $"
+              ],
+              [
+                "BAT VIC FUS HR",
+                "Bâton de hockey de ruelle en bois VIC Fused, jeune, 40 po",
+                "14,99 $",
+                "0,06 $",
+                "0,60 $"
+              ],
+              [
+                "MINI-MEULE EN L",
+                "Mini brosses circulaires métalliques Mastercraft, paq. 3",
+                "11,99 $",
+                "0,05 $",
+                "0,48 $"
+              ],
+              [
+                "DETRT NTTY LIQ",
+                "Détartrant liquide Urnex pour cafetière, 414 mL",
+                "9,79 $",
+                "0,04 $",
+                "0,39 $"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Les montants sont petits au taux de base, mais l'écart avec la carte de crédit est de 10 fois. Sur une souffleuse ou un barbecue, la même règle s'applique au prix complet. Le reçu, lui, n'imprime ni le taux ni l'Argent CT gagné par ligne : c'est le compte Triangle qui le garde."
+          }
+        ]
+      },
+      {
+        "heading": "Article payé avec de l'Argent CT : remboursé en Argent CT",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Un article payé en tout ou en partie avec de l'Argent CT électronique ne peut pas être remboursé en argent comptant. Selon les règles, c'est plutôt le compte Récompenses Triangle « qui sera crédité du même montant » d'Argent CT utilisé pour l'achat."
+          },
+          {
+            "type": "p",
+            "text": "Deux détails changent le calcul. D'abord, l'Argent CT se gagne sur le solde de la transaction après l'échange (page consultée en anglais) : si vous payez 20 $ d'un article de 59,99 $ en Argent CT, vous gagnez de l'Argent CT sur 39,99 $ seulement. Ensuite, si vous retournez une partie seulement d'un achat payé en partie en Argent CT, les règles ne disent pas comment le montant recrédité est réparti entre les articles. Demandez-le au comptoir."
+          },
+          {
+            "type": "figure",
+            "src": "/images/blog/argent-canadian-tire-retour/au-comptoir-fr.png",
+            "width": 1200,
+            "height": 675,
+            "alt": "Tableau : partie payée par carte remboursée au mode de paiement d'origine, partie payée en Argent CT recréditée en Argent CT, Argent CT gagné retiré, billets à rapporter, carte promo à remettre ou déduite",
+            "caption": "Ce qui se passe au retour, selon la politique de Canadian Tire et les règles Récompenses Triangle (5 décembre 2026)."
+          }
+        ]
+      },
+      {
+        "heading": "Billets « Argent » Canadian Tire : à rapporter avec le reçu",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Si l'achat vous a donné de l'Argent Canadian Tire en billets, gardez-les avec le reçu. L'engagement de Canadian Tire est de rembourser ou d'échanger un article « sur présentation du reçu original et de l'« Argent » Canadian Tire remis au moment de l'achat »."
+          },
+          {
+            "type": "p",
+            "text": "Les règles Triangle précisent aussi qu'on ne peut pas obtenir des billets et de l'Argent CT électronique sur la même transaction. Un achat donne donc l'un ou l'autre. La politique ne dit pas ce qui arrive si les billets ont déjà été dépensés : le magasin décide."
+          }
+        ]
+      },
+      {
+        "heading": "Cartes promo des Fêtes : à remettre, sinon déduites du remboursement",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Plusieurs offres de décembre donnent une carte promo à l'achat d'un montant minimum. La condition de retour est écrite dans l'offre : « En cas de retour de l'achat admissible, la carte promo doit être remise, sinon la valeur de la carte promo sera déduite du montant du remboursement. »"
+          },
+          {
+            "type": "p",
+            "text": "Exemple : vous avez reçu une carte promo de 25 $, vous l'avez utilisée, puis vous retournez tout l'achat admissible. Le remboursement est réduit de 25 $. Si vous retournez seulement un article et que le reste de l'achat dépasse encore le minimum, l'offre ne dit pas si la carte doit être remise. Posez la question avant le retour, et gardez la carte non utilisée tant que vous hésitez à garder l'achat."
+          }
+        ]
+      },
+      {
+        "heading": "Décorations de Noël : la règle est imprimée sur votre reçu",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Canadian Tire n'annonce aucune prolongation des Fêtes. Sa seule exception des Fêtes vise les décorations : « Les décorations de Noël et d'Halloween peuvent être soumises à des restrictions de retour. » La politique renvoie au magasin ou à « la politique de retour imprimée sur la moitié inférieure du reçu d'achat »."
+          },
+          {
+            "type": "p",
+            "text": "Autrement dit, pour une décoration, la règle qui compte est sur votre reçu papier, dans la partie qu'on plie, déchire ou laisse pâlir en premier. Une photo du reçu entier, prise le jour de l'achat, garde ce texte lisible."
+          }
+        ]
+      },
+      {
+        "heading": "Dates limites pour un achat fait en décembre 2026",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "La plupart des articles se retournent dans les 90 jours après l'achat, avec le reçu, pour un remboursement au mode de paiement d'origine. L'électronique (audio, vidéo, appareils photo, communications) et les trottinettes électriques : 30 jours. L'électronique pour l'auto : 14 jours. Les vélos ne se retournent pas, et les tentes ne peuvent être retournées que dans les 7 jours suivant l'achat."
+          },
+          {
+            "type": "figure",
+            "src": "/images/blog/argent-canadian-tire-retour/dates-decembre-fr.png",
+            "width": 1200,
+            "height": 675,
+            "alt": "Ligne du temps à l'échelle : achat le 5 décembre, retour jusqu'au 4 janvier pour l'électronique et au 5 mars pour la plupart des articles ; achat le 17 décembre, 16 janvier et 17 mars ; achat le 24 décembre, 7 janvier pour l'électronique pour l'auto et 24 mars",
+            "caption": "Calcul ReFound : date d'achat + délai de la politique de Canadian Tire, vérifiée le 5 décembre 2026."
+          },
+          {
+            "type": "table",
+            "caption": "Dates limites calculées pour des achats de décembre 2026",
+            "headers": [
+              "Date d'achat",
+              "Électronique pour l'auto (14 jours)",
+              "Électronique (30 jours)",
+              "La plupart des articles (90 jours)"
+            ],
+            "rows": [
+              [
+                "5 décembre 2026",
+                "19 décembre 2026",
+                "4 janvier 2027",
+                "5 mars 2027"
+              ],
+              [
+                "17 décembre 2026",
+                "31 décembre 2026",
+                "16 janvier 2027",
+                "17 mars 2027"
+              ],
+              [
+                "24 décembre 2026",
+                "7 janvier 2027",
+                "23 janvier 2027",
+                "24 mars 2027"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Sans reçu, Canadian Tire propose une recherche de reçu, qui permet de retrouver les achats payés par carte de crédit ou de débit dans les 90 jours. Une pièce d'identité avec photo peut être demandée. Les retours sans reçu peuvent être refusés : voir notre guide du [retour sans reçu](/blog/retour-sans-recu)."
+          }
+        ]
+      },
+      {
+        "heading": "Après le délai de retour : la garantie prend le relais, pas l'Argent CT",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Une fois le délai passé, on ne parle plus de remboursement, mais de réparation ou de remplacement. Sur les fiches produit de plusieurs articles du reçu réel ci-dessus, Canadian Tire indique : « Si cet article est défectueux, il est couvert par la garantie du fabricant. Dans le cas où aucune garantie n'est indiquée, cet article est couvert par une garantie de un an honorée dans tout magasin » Canadian Tire. Une garantie ne vous rend ni l'argent ni l'Argent CT : elle répare ou remplace."
+          },
+          {
+            "type": "p",
+            "text": "Pour un cadeau électronique acheté au Québec depuis le 5 octobre 2026, la [garantie de bon fonctionnement](/blog/garantie-bon-fonctionnement-quebec) dure bien plus que les 30 jours de retour : 4 ans pour une télévision, 3 ans pour un ordinateur, un téléphone cellulaire, une tablette ou une console de jeu vidéo. Vous pouvez vous adresser au commerçant ou au fabricant, à votre choix. Le reçu sert alors à prouver la date."
+          },
+          {
+            "type": "table",
+            "caption": "Un même achat électronique de décembre, deux échéances très différentes",
+            "headers": [
+              "Recours",
+              "Jusqu'à quand",
+              "Ce que vous obtenez"
+            ],
+            "rows": [
+              [
+                "Retour chez Canadian Tire",
+                "30 jours après l'achat",
+                "Remboursement ou échange, et l'Argent CT gagné est retiré"
+              ],
+              [
+                "Garantie de bon fonctionnement (Québec)",
+                "3 à 6 ans selon le bien",
+                "Réparation par le commerçant ou le fabricant (garantie gratuite prévue par la loi)"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Ce que le reçu ne règle pas tout seul",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Le reçu prouve la date et le prix, mais il ne garde pas tout ce qui compte au retour : il n'imprime pas l'Argent CT gagné par ligne, les billets et la carte promo vivent à part, la règle des décorations est en bas du papier thermique, et les lignes abrégées comme « MINI-MEULE EN L » ne disent pas quel produit vous rapportez."
+          },
+          {
+            "type": "p",
+            "text": "ReFound ne suit pas votre solde d'Argent CT ni vos cartes promo. Il garde le reçu lisible : la photo complète, y compris le bas, avec le nom réel du produit quand l'information est disponible. L'app affiche une date limite de retour estimée selon la politique générale de Canadian Tire, soit 90 jours ; elle ne connaît pas les délais par catégorie, comme les 30 jours de l'électronique, donc vérifiez-les dans le tableau ci-dessus. Au comptoir, le mode retour montre le code-barres du reçu quand il a été détecté, le mode de paiement et la liste des articles, et le nom que vous avez donné à chaque carte aide à présenter la bonne."
+          }
+        ]
+      }
+    ],
+    "faqTitle": "Questions fréquentes",
+    "faq": [
+      {
+        "q": "Est-ce que je perds mon Argent CT si je retourne un article chez Canadian Tire?",
+        "a": "Vous perdez l'Argent CT électronique que cet article vous avait rapporté : les règles Récompenses Triangle prévoient qu'il est déduit de votre compte."
+      },
+      {
+        "q": "Peut-on se faire rembourser en argent un article payé avec de l'Argent CT?",
+        "a": "Non. Un article payé en tout ou en partie avec de l'Argent CT électronique ne peut pas être remboursé en argent comptant : le même montant est recrédité en Argent CT dans votre compte Récompenses Triangle."
+      },
+      {
+        "q": "Faut-il rapporter les billets d'Argent Canadian Tire lors d'un retour?",
+        "a": "Oui. La politique de Canadian Tire prévoit le remboursement ou l'échange sur présentation du reçu original et de l'« Argent » Canadian Tire remis au moment de l'achat."
+      },
+      {
+        "q": "Puis-je réclamer de l'Argent CT oublié sur un achat que j'ai ensuite retourné?",
+        "a": "Non. Pour une réclamation d'Argent CT sur un achat antérieur, l'achat ne doit pas avoir été annulé ni remboursé, même en partie (page consultée en anglais)."
+      },
+      {
+        "q": "Mon Argent CT électronique peut-il expirer?",
+        "a": "Canadian Tire peut annuler l'Argent CT d'un compte après 18 mois d'inactivité, c'est-à-dire sans gagner ni échanger d'Argent CT. Elle ne peut pas fixer de date d'expiration générale pour les membres du Québec et de l'Ontario."
+      }
+    ],
+    "ctaTitle": "Le reçu entier, même le bas",
+    "ctaBody": "Numérisez votre reçu Canadian Tire en rentrant : ReFound garde la photo complète, avec la politique imprimée au bas, le nom réel des produits quand l'information est disponible et une date limite de retour estimée.",
+    "relatedTitle": "Pour aller plus loin",
+    "related": [
+      {
+        "label": "Politique de retour Canadian Tire",
+        "href": "/blog/politique-retour-canadian-tire",
+        "desc": "Délais, exceptions, retours sans reçu et garanties."
+      },
+      {
+        "label": "Retourner un cadeau de Noël",
+        "href": "/blog/retourner-cadeau-noel",
+        "desc": "Les dates limites des Fêtes, magasin par magasin."
+      },
+      {
+        "label": "Carte-cadeau : expiration et frais",
+        "href": "/blog/carte-cadeau-expiration",
+        "desc": "Carte-cadeau et carte de remboursement Canadian Tire."
+      },
+      {
+        "label": "Reçus Canadian Tire",
+        "href": "/marchands/recus-canadian-tire",
+        "desc": "Comprendre les codes produits sur vos reçus."
+      }
+    ],
+    "sourcesTitle": "Sources",
+    "factCheckLabel": "Faits vérifiés le 5 décembre 2026",
+    "sources": [
+      {
+        "label": "Retour (politique de retour, exceptions des Fêtes, cartes de remboursement, cartes promo)",
+        "publisher": "Canadian Tire",
+        "url": "https://www.canadiantire.ca/fr/customer-service/returns.html",
+        "accessed": "2026-12-05"
+      },
+      {
+        "label": "Programme Récompenses Triangle : modalités",
+        "publisher": "Canadian Tire",
+        "url": "https://triangle.canadiantire.ca/fr/soutien/modalites-juridiques-et-confidentialite/programme-recompenses-triangle.html",
+        "accessed": "2026-12-05"
+      },
+      {
+        "label": "Additional program information and restrictions (page consultée en anglais)",
+        "publisher": "Récompenses Triangle",
+        "url": "https://triangle.canadiantire.ca/en/additional-program-information-and-restrictions.html",
+        "accessed": "2026-12-05"
+      },
+      {
+        "label": "Collecting & Redeeming CT Money (page consultée en anglais)",
+        "publisher": "Récompenses Triangle",
+        "url": "https://triangle.canadiantire.ca/en/support/collecting-and-redeeming.html",
+        "accessed": "2026-12-05"
+      },
+      {
+        "label": "Triangle Mastercard (page consultée en anglais)",
+        "publisher": "Récompenses Triangle",
+        "url": "https://triangle.canadiantire.ca/en/credit-cards/triangle-mastercard.html",
+        "accessed": "2026-12-05"
+      },
+      {
+        "label": "La garantie de bon fonctionnement des électroménagers et appareils électroniques",
+        "publisher": "Éducaloi",
+        "url": "https://educaloi.qc.ca/capsules/la-garantie-de-bon-fonctionnement-des-electromenagers-et-appareils-electroniques/",
+        "accessed": "2026-12-05"
+      },
+      {
+        "label": "Des appareils qui marchent : découvrez une nouvelle garantie gratuite (13 octobre 2026)",
+        "publisher": "Gouvernement du Québec",
+        "url": "https://www.quebec.ca/nouvelles/actualites/details/des-appareils-qui-marchent-decouvrez-une-nouvelle-garantie-gratuite-72648",
+        "accessed": "2026-12-05"
+      }
+    ]
+  },
+  "en": {
+    "metaTitle": "Canadian Tire Returns: What Happens to Your CT Money? | ReFound",
+    "metaDescription": "Earned CT Money deducted, CT Money purchases credited back, paper Money to bring back, Promo Cards deducted: what happens on return, with a real receipt.",
+    "keywords": "canadian tire money return, canadian tire return CT money, Triangle Rewards return item, return item paid with CT money, canadian tire promo card return, paper canadian tire money return, canadian tire return december 2026",
+    "category": "Guide",
+    "date": "December 5, 2026",
+    "readingTime": "8 min read",
+    "breadcrumb": "CT Money and returns",
+    "eyebrow": "Returns · Canadian Tire",
+    "h1": "Canadian Tire returns: what happens to your CT Money?",
+    "card": {
+      "title": "Canadian Tire returns: what happens to your CT Money?",
+      "subtitle": "Earned CT Money, purchases paid with CT Money, paper Money and holiday Promo Cards: what the rules say on return, worked out on a real receipt."
+    },
+    "coverAlt": "Drawn receipt with one highlighted line, a return arrow and two coins, one marked minus and one marked plus",
+    "intro": [
+      "When you return an item to Canadian Tire, the electronic CT Money that item earned you is deducted from your Triangle Rewards account. If you paid for it in whole or in part with CT Money, that amount comes back as CT Money, not cash. And if the purchase gave you paper Canadian Tire “Money” or a Promo Card, bring them back with the receipt, or the Promo Card’s value comes off your refund.",
+      "This guide goes through Canadian Tire’s and the Triangle Rewards program’s official rules, checked December 5, 2026, with a calculation on a real receipt and the deadlines for a December purchase."
+    ],
+    "sections": [
+      {
+        "heading": "Earned CT Money is deducted when you return the item",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The program rules are clear: if you return an item you received electronic CT Money for, “such amount of eCTM will be deducted from your Triangle Rewards Account.” The return cancels what the purchase earned you."
+          },
+          {
+            "type": "p",
+            "text": "How much is deducted depends on what you earned. Electronic CT Money “is calculated on the pre-tax, purchase amount (or eligible portion thereof) and is rounded to the nearest cent.” The base rate is 0.4%, according to the program terms. With the Triangle Mastercard, Canadian Tire advertises 4% back in CT Money on almost everything in its stores."
+          },
+          {
+            "type": "callout",
+            "tone": "info",
+            "title": "What about bonuses?",
+            "text": "The rules have no separate clause for bonus CT Money on a returned item. They only say that bonus CT Money “can be cancelled in some circumstances” (Triangle Select). If an item earned you a large bonus, ask at the counter how much will be taken back before you return it."
+          }
+        ]
+      },
+      {
+        "heading": "Worked out on a real receipt: how much CT Money goes back",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "On a real 17-line Canadian Tire receipt, bought May 3, 2026 and scanned with ReFound, here is the CT Money that would be deducted for each returned item, at the base rate and at the Triangle Mastercard rate. The calculation follows the program rule: pre-tax price, rounded to the cent, no bonus or offer."
+          },
+          {
+            "type": "figure",
+            "src": "/images/blog/argent-canadian-tire-retour/recu-reel-en.png",
+            "width": 1200,
+            "height": 675,
+            "alt": "Four lines of a real Canadian Tire receipt with the identified product and the CT Money deducted on return: $0.24 or $2.40 for $59.99 goalie pads",
+            "caption": "Real receipt scanned with ReFound; product names translated from the merchant’s French pages. Calculation: pre-tax price × rate, rounded to the cent."
+          },
+          {
+            "type": "table",
+            "caption": "CT Money deducted on return, per item (real receipt, May 3, 2026)",
+            "headers": [
+              "Printed line",
+              "Product identified by ReFound",
+              "Pre-tax price",
+              "Base rate 0.4%",
+              "Triangle Mastercard 4%"
+            ],
+            "rows": [
+              [
+                "EQ.H.R RW 4P 21",
+                "Road Warrior street hockey goalie pads, glove and blocker, youth, 21 in.",
+                "$59.99",
+                "$0.24",
+                "$2.40"
+              ],
+              [
+                "BAT VIC FUS HR",
+                "VIC Fused wood street hockey stick, youth, 40 in.",
+                "$14.99",
+                "$0.06",
+                "$0.60"
+              ],
+              [
+                "MINI-MEULE EN L",
+                "Mastercraft mini wire wheel brushes, 3-pack",
+                "$11.99",
+                "$0.05",
+                "$0.48"
+              ],
+              [
+                "DETRT NTTY LIQ",
+                "Urnex liquid coffee maker descaler, 414 mL",
+                "$9.79",
+                "$0.04",
+                "$0.39"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "The amounts are small at the base rate, but the credit card earns 10 times more. On a snowblower or a barbecue, the same rule applies to the full price. The receipt itself prints neither the rate nor the CT Money earned per line: your Triangle account keeps that."
+          }
+        ]
+      },
+      {
+        "heading": "Item paid with CT Money: refunded as CT Money",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Merchandise bought in whole or in part with electronic CT Money may not be returned for cash. Under the rules, your Triangle Rewards account is instead credited with the same amount of CT Money used for the original purchase."
+          },
+          {
+            "type": "p",
+            "text": "Two details change the math. First, CT Money is earned on the balance of the transaction after redemption: if you pay $20 of a $59.99 item with CT Money, you earn CT Money on $39.99 only. Second, if you return only part of a purchase paid partly with CT Money, the rules don’t say how the credited amount is split between items. Ask at the counter."
+          },
+          {
+            "type": "figure",
+            "src": "/images/blog/argent-canadian-tire-retour/au-comptoir-en.png",
+            "width": 1200,
+            "height": 675,
+            "alt": "Chart: part paid by card refunded to the original payment method, part paid with CT Money credited back as CT Money, earned CT Money deducted, paper Money to bring back, Promo Card surrendered or deducted",
+            "caption": "What happens on return, under Canadian Tire’s return policy and the Triangle Rewards rules (December 5, 2026)."
+          }
+        ]
+      },
+      {
+        "heading": "Paper Canadian Tire “Money”: bring it back with the receipt",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "If the purchase gave you paper Canadian Tire Money, keep it with the receipt. Canadian Tire’s commitment is to refund or exchange an item “when you bring in your original receipt and issued Canadian Tire “Money”®.”"
+          },
+          {
+            "type": "p",
+            "text": "The Triangle rules also state: “You cannot collect paper Canadian Tire Money® and eCTM on the same transaction.” A purchase gives you one or the other. The policy doesn’t say what happens if the paper Money has already been spent: that is up to the store."
+          }
+        ]
+      },
+      {
+        "heading": "Holiday Promo Cards: surrender them, or they come off the refund",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Several December offers give a Promo Card when you spend a minimum amount. The return condition is written in the offer: upon return of the qualifying purchase, the Promo Card must be surrendered, “or the Promo Card amount will be deducted from the refund amount.”"
+          },
+          {
+            "type": "p",
+            "text": "Example: you got a $25 Promo Card, used it, then return the whole qualifying purchase. Your refund is $25 lower. If you return only one item and the rest of the purchase still meets the minimum, the offer doesn’t say whether the card must be surrendered. Ask before you return, and keep the card unused while you’re still deciding whether to keep the purchase."
+          }
+        ]
+      },
+      {
+        "heading": "Christmas decor: the rule is printed on your receipt",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Canadian Tire announces no holiday return extension. Its only holiday exception is for decor: “Christmas and Halloween décor may be subject to return restrictions.” The policy refers you to your local store or to “the returns policy printed on the bottom half of your store receipt.”"
+          },
+          {
+            "type": "p",
+            "text": "In other words, for decor, the rule that counts is on your paper receipt, in the part that gets folded, torn off or faded first. A photo of the whole receipt, taken the day you buy, keeps that text readable."
+          }
+        ]
+      },
+      {
+        "heading": "Return deadlines for a December 2026 purchase",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Most unopened items can be returned within 90 days of purchase with a receipt, for a refund to the original method of payment. E-scooters and electronics (home audio and video, personal audio and video, cameras and accessories, communications): 30 days. Automotive electronics: 14 days. Bikes cannot be returned, and opened tents only get a 7-day replacement for defective or missing parts."
+          },
+          {
+            "type": "figure",
+            "src": "/images/blog/argent-canadian-tire-retour/dates-decembre-en.png",
+            "width": 1200,
+            "height": 675,
+            "alt": "To-scale timeline: bought December 5, return until January 4 for electronics and March 5 for most items; bought December 17, January 16 and March 17; bought December 24, January 7 for automotive electronics and March 24",
+            "caption": "ReFound calculation: purchase date + Canadian Tire policy window, checked December 5, 2026."
+          },
+          {
+            "type": "table",
+            "caption": "Calculated deadlines for December 2026 purchases",
+            "headers": [
+              "Purchase date",
+              "Automotive electronics (14 days)",
+              "Electronics (30 days)",
+              "Most items (90 days)"
+            ],
+            "rows": [
+              [
+                "December 5, 2026",
+                "December 19, 2026",
+                "January 4, 2027",
+                "March 5, 2027"
+              ],
+              [
+                "December 17, 2026",
+                "December 31, 2026",
+                "January 16, 2027",
+                "March 17, 2027"
+              ],
+              [
+                "December 24, 2026",
+                "January 7, 2027",
+                "January 23, 2027",
+                "March 24, 2027"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Without a receipt, Canadian Tire offers a receipt look-up, which verifies credit or debit card purchases within 90 days of purchase. Valid photo ID may be required. Returns without a receipt may not be accepted: see our guide to [returns without a receipt](/en/blog/return-without-receipt)."
+          }
+        ]
+      },
+      {
+        "heading": "After the return window: the warranty takes over, not CT Money",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Once the window has passed, you’re no longer talking about a refund but a repair or replacement. On the product pages of several items on the real receipt above, Canadian Tire states (in French) that a defective item is covered by the manufacturer’s warranty and that, where no warranty is listed, it is covered by a one-year warranty. A warranty gives you back neither money nor CT Money: it repairs or replaces."
+          },
+          {
+            "type": "p",
+            "text": "For an electronics gift bought in Quebec since October 5, 2026, the [warranty of good working order](/en/blog/quebec-warranty-of-good-working-order) lasts far longer than the 30-day return window: 4 years for a television, 3 years for a computer, cell phone, tablet or video game console. You can contact the merchant or the manufacturer, your choice. The receipt then proves the date."
+          },
+          {
+            "type": "table",
+            "caption": "One December electronics purchase, two very different deadlines",
+            "headers": [
+              "Remedy",
+              "Until when",
+              "What you get"
+            ],
+            "rows": [
+              [
+                "Return to Canadian Tire",
+                "30 days after purchase",
+                "Refund or exchange, and the earned CT Money is deducted"
+              ],
+              [
+                "Warranty of good working order (Quebec)",
+                "3 to 6 years depending on the item",
+                "Repair by the merchant or the manufacturer (free warranty under the law)"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "What the receipt doesn’t handle on its own",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The receipt proves the date and the price, but it doesn’t hold everything that matters on return: it doesn’t print the CT Money earned per line, paper Money and Promo Cards live separately, the decor rule sits at the bottom of the thermal paper, and abbreviated lines like “MINI-MEULE EN L” don’t tell you which product you’re bringing back."
+          },
+          {
+            "type": "p",
+            "text": "ReFound doesn’t track your CT Money balance or Promo Cards. It keeps the receipt readable: the full photo, bottom included, with the real product name when the information is available. The app shows a return deadline estimated from Canadian Tire’s general policy, 90 days; it doesn’t know category windows such as the 30 days for electronics, so check those in the table above. At the counter, return mode shows the receipt barcode when it was detected, the payment method and the list of items, and the name you gave each card helps you present the right one."
+          }
+        ]
+      }
+    ],
+    "faqTitle": "Frequently asked questions",
+    "faq": [
+      {
+        "q": "Do I lose my CT Money if I return an item to Canadian Tire?",
+        "a": "You lose the electronic CT Money that item earned you: the Triangle Rewards rules say it is deducted from your account."
+      },
+      {
+        "q": "Can I get cash back for an item paid with CT Money?",
+        "a": "No. Merchandise bought in whole or in part with electronic CT Money may not be returned for cash: the same amount is credited back as CT Money to your Triangle Rewards account."
+      },
+      {
+        "q": "Do I need to bring paper Canadian Tire Money back when I return an item?",
+        "a": "Yes. Canadian Tire’s policy provides for a refund or exchange when you bring in your original receipt and the Canadian Tire “Money” issued at the time of purchase."
+      },
+      {
+        "q": "Can I claim missed CT Money on a purchase I later returned?",
+        "a": "No. For a retroactive CT Money claim, the purchase cannot have been cancelled or refunded, including a refund of any item that was part of it."
+      },
+      {
+        "q": "Can my electronic CT Money expire?",
+        "a": "Canadian Tire may expire the CT Money in an account after 18 months or more of inactivity, meaning no CT Money collected or redeemed. It cannot set a general expiry date for members residing in Quebec or Ontario."
+      }
+    ],
+    "ctaTitle": "The whole receipt, bottom included",
+    "ctaBody": "Scan your Canadian Tire receipt when you get home: ReFound keeps the full photo, including the policy printed at the bottom, the real product names when the information is available and an estimated return deadline.",
+    "relatedTitle": "Further reading",
+    "related": [
+      {
+        "label": "Canadian Tire return policy",
+        "href": "/en/blog/canadian-tire-return-policy",
+        "desc": "Time limits, exceptions, no-receipt returns and warranties."
+      },
+      {
+        "label": "Returning Christmas gifts",
+        "href": "/en/blog/returning-christmas-gifts",
+        "desc": "Holiday return deadlines, store by store."
+      },
+      {
+        "label": "Gift card expiry and fees",
+        "href": "/en/blog/gift-card-expiry-canada",
+        "desc": "Canadian Tire gift cards and Refund Cards."
+      },
+      {
+        "label": "Canadian Tire receipts",
+        "href": "/en/merchants/canadian-tire-receipts",
+        "desc": "What the product codes on your receipts mean."
+      }
+    ],
+    "sourcesTitle": "Sources",
+    "factCheckLabel": "Facts checked December 5, 2026",
+    "sources": [
+      {
+        "label": "Returns (return policy, holiday exceptions, Refund Cards, Promo Cards)",
+        "publisher": "Canadian Tire",
+        "url": "https://www.canadiantire.ca/en/customer-service/returns.html",
+        "accessed": "2026-12-05"
+      },
+      {
+        "label": "Triangle Rewards Program rules",
+        "publisher": "Canadian Tire",
+        "url": "https://triangle.canadiantire.ca/en/program-rules.html",
+        "accessed": "2026-12-05"
+      },
+      {
+        "label": "Additional program information and restrictions",
+        "publisher": "Triangle Rewards",
+        "url": "https://triangle.canadiantire.ca/en/additional-program-information-and-restrictions.html",
+        "accessed": "2026-12-05"
+      },
+      {
+        "label": "Collecting & Redeeming CT Money",
+        "publisher": "Triangle Rewards",
+        "url": "https://triangle.canadiantire.ca/en/support/collecting-and-redeeming.html",
+        "accessed": "2026-12-05"
+      },
+      {
+        "label": "Triangle Mastercard",
+        "publisher": "Triangle Rewards",
+        "url": "https://triangle.canadiantire.ca/en/credit-cards/triangle-mastercard.html",
+        "accessed": "2026-12-05"
+      },
+      {
+        "label": "The warranty of good working order for appliances and electronic devices",
+        "publisher": "Éducaloi",
+        "url": "https://educaloi.qc.ca/en/capsules/the-warranty-of-good-working-order-for-appliances-and-electronic-devices/",
+        "accessed": "2026-12-05"
+      },
+      {
+        "label": "Des appareils qui marchent : découvrez une nouvelle garantie gratuite, October 13, 2026 (in French)",
+        "publisher": "Government of Quebec",
+        "url": "https://www.quebec.ca/nouvelles/actualites/details/des-appareils-qui-marchent-decouvrez-une-nouvelle-garantie-gratuite-72648",
+        "accessed": "2026-12-05"
+      }
+    ]
+  }
+}

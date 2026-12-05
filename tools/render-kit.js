@@ -65,6 +65,25 @@ const row = (slug, i, badge, sub, color) => { const it = item(slug, i); return {
 
 const nf = (r, name) => Object.assign(r, { name }); // ligne non enrichie : on l'affiche comme telle
 const JOBS = {
+  // Argent CT retiré au retour : badge = Argent CT gagné sur la ligne (calculé avant taxes), au taux de base 0,4 % et à 4 % (Mastercard Triangle).
+  'argent-canadian-tire-retour': {
+    file: 'recu-reel', slug: 'canadian-tire',
+    fr: () => ({ eyebrow: 'Un reçu réel Canadian Tire · acheté le 3 mai 2026 · 17 lignes', title: 'L’Argent CT retiré si vous retournez chaque article',
+      head: ['<b>Ligne imprimée</b> → <b>produit identifié par ReFound</b> → <b>Argent CT retiré au retour</b>', 'Taux de base 0,4 % · Mastercard Triangle 4 %'],
+      rows: [row('canadian-tire', 15, '0,24 $ · 2,40 $', '59,99 $ avant taxes', 'var(--gold)'),
+        row('canadian-tire', 14, '0,04 $ · 0,39 $', '9,79 $ avant taxes', 'var(--gold)'),
+        row('canadian-tire', 0, '0,06 $ · 0,60 $', '14,99 $ avant taxes', 'var(--gold)'),
+        row('canadian-tire', 13, '0,05 $ · 0,48 $', '11,99 $ avant taxes', 'var(--gold)'),
+        Object.assign(row('canadian-tire', 0, 'Retour', 'jusqu’au 1er août 2026', 'var(--green)'), { printed: 'Tout le reçu', name: '90 jours après l’achat, estimation de l’app', photo: null })],
+      src: 'Calcul ReFound : prix avant taxes × taux, arrondi au cent, sans prime · reçu réel numérisé avec ReFound · règles Triangle consultées le 5 déc. 2026' }),
+    en: () => ({ eyebrow: 'A real Canadian Tire receipt · bought May 3, 2026 · 17 lines', title: 'The CT Money taken back if you return each item',
+      head: ['<b>Printed line</b> → <b>product identified by ReFound</b> → <b>CT Money removed on return</b>', 'Base rate 0.4% · Triangle Mastercard 4%'],
+      rows: [Object.assign(row('canadian-tire', 15, '$0.24 · $2.40', '$59.99 before tax', 'var(--gold)'), { name: 'Road Warrior street hockey goalie pads, glove and blocker, youth, right-handed, 21 in.' }),
+        Object.assign(row('canadian-tire', 14, '$0.04 · $0.39', '$9.79 before tax', 'var(--gold)'), { name: 'Urnex liquid coffee maker descaler, 414 mL' }),
+        Object.assign(row('canadian-tire', 0, '$0.06 · $0.60', '$14.99 before tax', 'var(--gold)'), { name: 'VIC Fused wood street hockey stick, youth, 40 in.' }),
+        Object.assign(row('canadian-tire', 13, '$0.05 · $0.48', '$11.99 before tax', 'var(--gold)'), { name: 'Mastercraft mini wire wheel brushes, 3-pack' }),
+        Object.assign(row('canadian-tire', 0, 'Return', 'until August 1, 2026', 'var(--green)'), { printed: 'Whole receipt', name: '90 days after purchase, the app’s estimate', photo: null })],
+      src: 'ReFound calculation: pre-tax price × rate, rounded to the cent, no bonus · real receipt scanned with ReFound (names translated) · Triangle terms checked Dec. 5, 2026' }) },
   'politique-retour-joe-fresh': {
     file: 'recu-reel', slug: 'maxi',
     fr: () => ({ eyebrow: 'Un reçu réel Maxi & Cie · acheté le 2 octobre 2026 · 44 lignes', title: 'Deux vêtements perdus dans une facture d’épicerie',
