@@ -281,6 +281,26 @@ const JOBS = {
         Object.assign(row('walmart', 1, '$12.97', 'Walmart · May 26, 2026', 'var(--green)'), { name: 'Mainstays 12 in. ceramic-coated aluminum non-stick frying pan' }),
         Object.assign(row('walmart', 0, '$357.91', 'Walmart receipt, taxes included', 'var(--gold)'), { printed: 'Whole receipt', name: '40 abbreviated lines on a single till receipt', photo: null })],
       src: 'Data: real receipts scanned with ReFound (product identified when the information is available); product names translated from the merchants’ French pages · the proof required depends on your policy and insurer' }) }
+  ,
+  // Jouet brisé : quatre reçus réels (Canadian Tire, Bureau en Gros, Dollarama, Decathlon), ligne de jouet → produit → garantie affichée.
+  'jouet-brise-retour-garantie': {
+    file: 'recus-jouets', slug: 'canadian-tire',
+    fr: () => ({ eyebrow: 'Quatre reçus réels · Canadian Tire, Bureau en Gros, Dollarama, Decathlon', title: 'Ce que le reçu dit d’un jouet, et ce que l’app a trouvé',
+      head: ['<b>Ligne imprimée</b> → <b>produit identifié par ReFound</b> → <b>garantie affichée</b>', 'Badge : garantie et prix payé'],
+      rows: [row('canadian-tire', 15, '1 an', 'fabricant · 59,99 $', 'var(--green)'),
+        row('canadian-tire', 0, 'Spéciale', 'détails en magasin · 14,99 $', '#5FD3AE'),
+        row('bureau-en-gros', 16, '2 ans', 'fabricant, estimée · 16,99 $', '#7FA8FF'),
+        row('dollarama', 12, 'Aucune', 'indiquée · 3,00 $', 'var(--muted)'),
+        Object.assign(row('decathlon', 6, 'Aucune', 'indiquée · 30,00 $', 'var(--muted)'), { printed: 'ILS LEARN100 JR CAKTUS' })],
+      src: 'Données : reçus réels numérisés avec ReFound · garantie quand l’information est disponible ; les conditions du fabricant ou du magasin font foi' }),
+    en: () => ({ eyebrow: 'Four real receipts · Canadian Tire, Staples, Dollarama, Decathlon', title: 'What the receipt says about a toy, and what the app found',
+      head: ['<b>Printed line</b> → <b>product identified by ReFound</b> → <b>warranty shown</b>', 'Badge: warranty and price paid'],
+      rows: [Object.assign(row('canadian-tire', 15, '1 year', 'manufacturer · $59.99', 'var(--green)'), { name: 'Road Warrior street hockey goalie pads, glove and blocker, youth, right-handed, 21 in.' }),
+        Object.assign(row('canadian-tire', 0, 'Special', 'details in store · $14.99', '#5FD3AE'), { name: 'VIC Fused wood street hockey stick, youth, 40 in.' }),
+        row('bureau-en-gros', 16, '2 years', 'manufacturer, estimated · $16.99', '#7FA8FF'),
+        row('dollarama', 12, 'None', 'listed · $3.00', 'var(--muted)'),
+        Object.assign(row('decathlon', 6, 'None', 'listed · $30.00', 'var(--muted)'), { printed: 'ILS LEARN100 JR CAKTUS', name: 'Learn 100 kids’ inline skates' })],
+      src: 'Data: real receipts scanned with ReFound; some product names translated from the merchants’ French pages · warranty when the information is available; the manufacturer’s or store’s terms apply' }) }
 };
 
 (async () => {

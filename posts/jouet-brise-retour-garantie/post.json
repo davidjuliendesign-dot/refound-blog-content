@@ -1,0 +1,929 @@
+{
+  "schemaVersion": 1,
+  "slug": "jouet-brise-retour-garantie",
+  "frPath": "/blog/jouet-brise-retour-garantie",
+  "enPath": "/en/blog/broken-toy-return-warranty",
+  "datePublished": "2026-12-06T09:00:00-05:00",
+  "dateModified": "2026-12-06T09:00:00-05:00",
+  "lastFactCheck": "2026-12-06",
+  "cover": {
+    "src": "/images/blog/jouet-brise-retour-garantie/cover.png",
+    "width": 1200,
+    "height": 630
+  },
+  "assets": [
+    "cover.png",
+    "recus-jouets-fr.png",
+    "recus-jouets-en.png",
+    "dates-cadeau-fr.png",
+    "dates-cadeau-en.png"
+  ],
+  "fr": {
+    "metaTitle": "Jouet brisé après Noël : retour, échange ou garantie? | ReFound",
+    "metaDescription": "Boîte ouverte, jouet brisé : ce que disent Canadian Tire, Walmart, Decathlon et Dollarama, la garantie légale au Québec et les vraies dates de décembre 2026.",
+    "keywords": "jouet brisé, jouet défectueux retour, retourner un jouet brisé, garantie jouet, cadeau brisé Noël, console de jeu brisée garantie, garantie légale jouet Québec, pièce LEGO manquante",
+    "category": "Guide",
+    "date": "6 décembre 2026",
+    "readingTime": "9 min de lecture",
+    "breadcrumb": "Jouet brisé : retour ou garantie",
+    "eyebrow": "Garanties",
+    "h1": "Jouet brisé après Noël : retour, échange ou garantie?",
+    "card": {
+      "title": "Jouet brisé après Noël : retour, échange ou garantie?",
+      "subtitle": "Boîte ouverte, jouet brisé : ce que disent quatre magasins, la garantie légale au Québec, et les vraies dates pour un cadeau acheté en décembre."
+    },
+    "coverAlt": "Bloc-jouet fissuré à côté d'un reçu dont une ligne est surlignée, relié à un délai de retour de 90 jours et à un bouclier de garantie",
+    "intro": [
+      "Réponse courte : un jouet qui brise n'est plus un simple « retour ». Chez Canadian Tire, le délai de 90 jours vise les articles **non ouverts**, et la prolongation des Fêtes de Walmart (jusqu'au 24 janvier 2027) aussi. Une fois la boîte ouverte et le jouet brisé, ce sont les **garanties** qui jouent : celle du fabricant ou du magasin, et au Québec la garantie légale, qui s'applique même si aucune garantie n'est indiquée. Une console de jeu vidéo neuve achetée au Québec depuis le 5 octobre 2026 a en plus une garantie de bon fonctionnement de **3 ans**.",
+      "Ce guide ajoute ce que les pages officielles ne montrent pas : cinq lignes de jouets tirées de vrais reçus, avec la garantie que l'app ReFound a trouvée pour chacune, et les dates calculées pour un cadeau acheté en décembre 2026. Si le jouet semble dangereux, arrêtez de l'utiliser avant toute démarche."
+    ],
+    "sections": [
+      {
+        "heading": "Un magasin doit-il reprendre un jouet brisé?",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Un magasin n'est pas obligé de reprendre un jouet qui fonctionne et qui ne plaît pas, mais un jouet défectueux, c'est autre chose. Au Canada, les entreprises ne sont pas obligées d'accepter les articles retournés, « à moins qu'ils ne soient défectueux », rappelle le Bureau de la consommation du gouvernement fédéral."
+          },
+          {
+            "type": "p",
+            "text": "Il faut donc séparer deux situations, parce qu'elles n'ont ni les mêmes délais ni le même interlocuteur :"
+          },
+          {
+            "type": "bullets",
+            "items": [
+              "**Le jouet ne convient pas** (en double, mauvais âge, déjà possédé) : c'est la politique de retour du magasin qui s'applique, avec son délai et ses conditions. Elle exige presque toujours un reçu.",
+              "**Le jouet est défectueux** (il ne fonctionne pas, il brise à l'usage normal, une pièce manque) : la garantie du fabricant, celle du magasin et, au Québec, la garantie légale peuvent s'appliquer, même après le délai de retour."
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "warning",
+            "title": "La sécurité d'abord",
+            "text": "Santé Canada recommande d'arrêter d'utiliser les jouets fissurés, cassés, qui surchauffent ou qui tombent en morceaux. Soyez particulièrement prudent avec les jouets à piles boutons, très dangereuses si elles sont avalées, et ne donnez pas de jouets avec de petites pièces aux enfants de moins de 3 ans."
+          }
+        ]
+      },
+      {
+        "heading": "Boîte ouverte, jouet brisé : ce que disent quatre magasins",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Les quatre politiques que nous avons vérifiées traitent le jouet défectueux à part du retour : garantie du fabricant chez Canadian Tire, politique de garantie chez Decathlon, signalement du défaut chez Dollarama. La page de la politique de Walmart, elle, n'en parle pas."
+          },
+          {
+            "type": "table",
+            "caption": "Jouet ouvert et brisé : ce que prévoit la politique de chaque magasin (vérifié le 6 décembre 2026)",
+            "headers": [
+              "Magasin",
+              "Retour normal",
+              "Jouet défectueux",
+              "À savoir"
+            ],
+            "rows": [
+              [
+                "Canadian Tire",
+                "90 jours, article non ouvert dans l'emballage d'origine, avec reçu ; 30 jours pour l'électronique grand public",
+                "Couvert par la garantie du fabricant, réparé ou remplacé",
+                "Non remboursables : sacs à surprise de mini-bâtons et balles de hockey, cartes à collectionner (dont Pokémon)"
+              ],
+              [
+                "Walmart",
+                "90 jours avec une preuve d'achat ; 30 jours pour l'électronique, dont les jeux vidéo et les consoles",
+                "La page de la politique n'en parle pas",
+                "Fêtes : articles non ouverts achetés du 1er novembre au 25 décembre, avec un délai de 30 jours, repris jusqu'au 24 janvier 2027"
+              ],
+              [
+                "Decathlon",
+                "Membres : 365 jours ; non-membres : 30 jours, avec le reçu original",
+                "Usure : réclamation possible selon la politique de garantie de Decathlon",
+                "L'article doit être « comme neuf » pour un retour"
+              ],
+              [
+                "Dollarama",
+                "Aucun échange ni retour",
+                "Seule exception : produit défectueux ou endommagé, à signaler dans les 30 jours",
+                "Photo du produit et de son emballage d'origine ; produit inutilisé, dans son emballage"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Deux détails comptent pour un cadeau. Chez Canadian Tire, le délai de 90 jours vise les articles **non ouverts** : un jouet déballé le matin de Noël et brisé le lendemain relève plutôt de la garantie. Chez Walmart, la prolongation des Fêtes vise aussi les articles non ouverts, et elle ne concerne que les articles dont le délai normal est de 30 jours, comme les consoles."
+          },
+          {
+            "type": "callout",
+            "tone": "info",
+            "title": "« Inutilisé » chez Dollarama",
+            "text": "Les conditions de Dollarama demandent un produit inutilisé, dans son emballage d'origine, même pour un défaut. Un jouet qui brise à la première utilisation entre mal dans cette règle : signalez-le quand même par le formulaire de Dollarama dans les 30 jours, avec les photos, et voyez la garantie légale plus bas si vous êtes au Québec."
+          },
+          {
+            "type": "p",
+            "text": "Les détails de chaque politique : [Canadian Tire](/blog/politique-retour-canadian-tire), [Walmart](/blog/politique-retour-walmart), [Decathlon](/blog/politique-retour-decathlon) et [Dollarama](/blog/politique-retour-dollarama). Pour la règle générale sur les boîtes ouvertes, voyez [ce que disent 5 magasins sur un article ouvert](/blog/retourner-article-ouvert)."
+          }
+        ]
+      },
+      {
+        "heading": "Cinq jouets sur de vrais reçus : la ligne, le produit, la garantie",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Le reçu de caisse ne dit presque jamais quelle garantie couvre un jouet, et souvent il ne dit même pas clairement quel jouet c'est. Voici cinq lignes tirées de quatre de nos reçus de test, avec ce que l'app ReFound en a tiré."
+          },
+          {
+            "type": "figure",
+            "src": "/images/blog/jouet-brise-retour-garantie/recus-jouets-fr.png",
+            "width": 1200,
+            "height": 675,
+            "alt": "Cinq lignes de vrais reçus : EQ.H.R RW 4P 21 identifié comme l'équipement de gardien de but Road Warrior avec une garantie d'un an ; BAT VIC FUS HR, bâton VIC Fused avec une garantie spéciale ; LEGO Creator Araigné, ensemble 31114 avec une garantie du fabricant de 2 ans estimée ; JEU A PECHE et les patins Learn 100 sans garantie indiquée",
+            "caption": "Reçus réels numérisés avec ReFound. Garantie quand l'information est disponible ; les conditions du fabricant ou du magasin font foi."
+          },
+          {
+            "type": "table",
+            "caption": "Ce que dit le reçu, ce que ReFound a trouvé (reçus réels, garanties quand l'information est disponible)",
+            "headers": [
+              "Ligne imprimée",
+              "Produit identifié",
+              "Prix",
+              "Garantie affichée dans ReFound"
+            ],
+            "rows": [
+              [
+                "EQ.H.R RW 4P 21 (Canadian Tire, Gatineau)",
+                "Jambières, gant et bloqueur de gardien de but de hockey de ruelle Road Warrior, jeune, droitier, 21 po",
+                "59,99 $",
+                "1 an, fabricant. La fiche du produit précise qu'un article sans garantie indiquée est couvert par une garantie d'un an honorée en magasin Canadian Tire"
+              ],
+              [
+                "BAT VIC FUS HR (Canadian Tire, Gatineau)",
+                "Bâton de hockey de ruelle en bois VIC Fused, jeune, 40 po",
+                "14,99 $",
+                "Garantie spéciale : la fiche renvoie au magasin pour les détails"
+              ],
+              [
+                "LEGO Creator Araigné (Bureau en Gros, Gatineau)",
+                "LEGO Creator 3-in-1 Spider (31114)",
+                "16,99 $",
+                "2 ans, fabricant, estimée par l'app : à confirmer auprès de LEGO"
+              ],
+              [
+                "JEU A PECHE (Dollarama, Gatineau)",
+                "Dollarama Diving Fishing Game With Net",
+                "3,00 $",
+                "Aucune garantie indiquée"
+              ],
+              [
+                "ILS LEARN100 JR CAKTUS… (Decathlon, Ottawa)",
+                "Patins à roues alignées enfant Learn 100",
+                "30,00 $",
+                "Aucune garantie indiquée"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Ce que ces lignes montrent : « EQ.H.R RW 4P 21 » ne dit ni la marque, ni qu'il s'agit d'un équipement de gardien de but, ni qu'une garantie d'un an existe. Et « aucune garantie indiquée » ne veut pas dire « aucun recours » : au Québec, la garantie légale couvre aussi le jeu de pêche à 3 $, selon une durée raisonnable pour ce prix. Les patins, achetés à Ottawa, relèvent des règles de l'Ontario et de la politique de Decathlon, pas de la loi québécoise."
+          }
+        ]
+      },
+      {
+        "heading": "Cadeau acheté en décembre 2026 : jusqu'à quand?",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Pour un cadeau, le délai de retour part de la date d'achat imprimée sur le reçu, pas de Noël. Voici les dates calculées pour quatre achats de décembre 2026, en comptant 30 ou 90 jours de calendrier à partir de l'achat :"
+          },
+          {
+            "type": "figure",
+            "src": "/images/blog/jouet-brise-retour-garantie/dates-cadeau-fr.png",
+            "width": 1200,
+            "height": 675,
+            "alt": "Graphique à l'échelle : une console achetée chez Walmart le 1er décembre se retourne jusqu'au 31 décembre, ou jusqu'au 24 janvier si elle n'est pas ouverte ; un jouet Canadian Tire acheté le 10 décembre, non ouvert, jusqu'au 10 mars ; Decathlon non-membre et défaut Dollarama, 14 janvier ; garantie de bon fonctionnement d'une console au Québec jusqu'au 1er décembre 2029",
+            "caption": "Calcul ReFound à partir des politiques de walmart.ca, canadiantire.ca, decathlon.ca et dollarama.com et de la réglementation québécoise, vérifiées le 6 décembre 2026."
+          },
+          {
+            "type": "table",
+            "caption": "Dates limites calculées (date d'achat + délai de la politique)",
+            "headers": [
+              "Achat",
+              "Délai",
+              "Dernier jour",
+              "Après cette date"
+            ],
+            "rows": [
+              [
+                "Console de jeu vidéo, Walmart, 1er décembre 2026",
+                "30 jours (électronique)",
+                "31 décembre 2026 ; 24 janvier 2027 si elle n'est pas ouverte",
+                "Garantie du fabricant ; au Québec, garantie de bon fonctionnement jusqu'au 1er décembre 2029"
+              ],
+              [
+                "Jouet, Canadian Tire, 10 décembre 2026",
+                "90 jours, non ouvert",
+                "10 mars 2027",
+                "Garantie du fabricant ou garantie affichée sur la fiche du produit"
+              ],
+              [
+                "Jouet, Decathlon, 15 décembre 2026",
+                "30 jours (non-membre)",
+                "14 janvier 2027 ; 15 décembre 2027 pour un membre",
+                "Politique de garantie de Decathlon"
+              ],
+              [
+                "Jouet, Dollarama, 15 décembre 2026",
+                "30 jours pour signaler un défaut",
+                "14 janvier 2027",
+                "Au Québec, garantie légale"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Les politiques ne disent pas si le jour de l'achat compte. Ne visez pas la dernière journée, surtout pendant les Fêtes, quand les heures d'ouverture changent. La garantie de bon fonctionnement part de la **livraison** du bien : pour un achat en magasin rapporté le jour même, c'est la date du reçu. Les dates des autres grands magasins sont dans notre guide [Retourner un cadeau de Noël](/blog/retourner-cadeau-noel)."
+          }
+        ]
+      },
+      {
+        "heading": "Au Québec : la garantie légale couvre aussi les jouets",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Au Québec, tout jouet neuf acheté d'un commerçant est couvert par la garantie légale, même si le reçu et la boîte ne parlent d'aucune garantie. Selon Éducaloi, le bien doit servir à l'usage normal auquel il est destiné, fonctionner pendant une durée raisonnable selon le prix payé, et ne pas mettre ses utilisateurs en danger."
+          },
+          {
+            "type": "bullets",
+            "items": [
+              "**À qui s'adresser :** les commerçants et les fabricants sont tous deux obligés de respecter la garantie légale.",
+              "**Ce que vous pouvez obtenir :** une réparation, un remplacement ou un remboursement total ou partiel, selon le cas.",
+              "**Première étape :** avertir le commerçant ou le fabricant par écrit, dès que possible, pour lui donner l'occasion de régler le problème.",
+              "**Limite :** la garantie ne s'applique pas si le bien a été utilisé de façon imprudente."
+            ]
+          },
+          {
+            "type": "h3",
+            "text": "Console, tablette : la garantie de bon fonctionnement de 3 ans"
+          },
+          {
+            "type": "p",
+            "text": "Depuis le 5 octobre 2026, une **console de jeu vidéo**, une **tablette électronique**, un ordinateur ou un téléphone cellulaire neufs, achetés ou loués auprès d'un commerçant au Québec, ont une garantie de bon fonctionnement de **3 ans**. Elle s'applique automatiquement à partir de la livraison. Vous pouvez vous adresser au commerçant ou au fabricant, à votre choix, et l'Office de la protection du consommateur précise qu'un commerçant ne peut pas vous obliger à vous tourner vers le fabricant. Les détails sont dans notre guide sur la [garantie de bon fonctionnement](/blog/garantie-bon-fonctionnement-quebec)."
+          },
+          {
+            "type": "callout",
+            "tone": "info",
+            "title": "En Ontario",
+            "text": "Le gouvernement de l'Ontario indique que la loi n'oblige pas les magasins à accepter les retours et que la Loi sur la protection du consommateur ne donne pas de droit général de retour ou d'échange. Pour un jouet acheté à Ottawa, ce sont donc la politique du magasin et la garantie du fabricant qui comptent."
+          }
+        ]
+      },
+      {
+        "heading": "Pièce manquante ou jouet dangereux : le fabricant et Santé Canada",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Une pièce qui manque dans une boîte neuve se règle souvent plus vite avec le fabricant qu'au comptoir du magasin. LEGO, par exemple, offre un service de pièces de remplacement pour les ensembles neufs : il demande le numéro de l'ensemble et le numéro de l'élément, imprimé dans la liste à la fin des instructions de montage (une demande par ensemble)."
+          },
+          {
+            "type": "p",
+            "text": "Un jouet qui a blessé un enfant, ou qui aurait pu, se signale à Santé Canada. Le formulaire en ligne demande notamment la marque et le nom du produit, le lieu d'achat (ou l'adresse du site pour un achat en ligne) et des photos du produit, de ses étiquettes et des dommages. Un rappel déjà publié n'a pas besoin d'être signalé ; vérifiez d'abord la base de données des rappels et voyez [ce que prévoit un rappel pour le remboursement](/blog/rappel-produit-recu)."
+          }
+        ]
+      },
+      {
+        "heading": "Ce que le reçu ne règle pas tout seul",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Le reçu reste la preuve qui ouvre tous ces recours, parce qu'il montre la date d'achat, le magasin et le prix. Pour un jouet, il pose pourtant quatre problèmes : la ligne est abrégée (« EQ.H.R RW 4P 21 »), aucune garantie n'y est imprimée, le papier thermique pâlit, et c'est souvent la personne qui a offert le cadeau, pas les parents, qui l'a dans son portefeuille."
+          },
+          {
+            "type": "p",
+            "text": "L'app ReFound aide sur ces points, sans remplacer le reçu original quand le magasin l'exige :"
+          },
+          {
+            "type": "bullets",
+            "items": [
+              "**Une copie lisible :** vous numérisez le reçu en rentrant, gratuitement et sans limite, quel que soit le magasin.",
+              "**Le vrai nom du jouet :** l'app affiche le nom réel du produit, son image et un lien vers sa fiche, ainsi que sa garantie et sa date de fin, quand l'information est disponible.",
+              "**Une date limite de retour estimée** sur chaque reçu, calculée selon la politique générale du marchand (90 jours chez Canadian Tire, par exemple). Elle ne tient pas compte des exceptions par catégorie, comme les 30 jours d'une console chez Walmart : vérifiez la politique pour ces articles.",
+              "**Le partage :** la personne qui a acheté le cadeau peut vous envoyer le reçu, un reçu à la fois.",
+              "**Les rappels (ReFound Pro) :** un rappel 3 jours avant la date limite de retour et 30 jours avant la fin d'une garantie."
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Vous pouvez numériser les reçus de n'importe quel magasin. L'information produit plus riche dépend du marchand et des données disponibles ; Canadian Tire, Walmart, Bureau en Gros, Dollarama et Decathlon font partie des marchands optimisés de ReFound. Voyez aussi notre [application de garanties](/application-garanties)."
+          }
+        ]
+      },
+      {
+        "heading": "Jouet brisé : quoi faire, dans l'ordre",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Devant un jouet brisé, cinq gestes suffisent, dans cet ordre."
+          },
+          {
+            "type": "steps",
+            "items": [
+              "Arrêtez de l'utiliser s'il est fissuré, coupant, s'il surchauffe ou si une pile bouton est accessible.",
+              "Retrouvez le reçu, ou demandez-le à la personne qui a offert le cadeau, et notez la date d'achat et le magasin.",
+              "Comparez avec la politique du magasin : article encore non ouvert et dans le délai? C'est un retour. Ouvert et défectueux? C'est une garantie.",
+              "Gardez la boîte, les instructions et prenez des photos du défaut ; une pièce manquante se demande d'abord au fabricant.",
+              "Au Québec, si le magasin ou le fabricant refuse, avertissez-le par écrit en invoquant la garantie légale, ou la garantie de bon fonctionnement pour une console ou une tablette."
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Pour la suite d'une réclamation refusée, voyez notre guide [Réclamation de garantie : à qui s'adresser et quoi apporter](/blog/reclamation-garantie)."
+          }
+        ]
+      }
+    ],
+    "faqTitle": "Questions fréquentes",
+    "faq": [
+      {
+        "q": "Peut-on retourner un jouet ouvert chez Canadian Tire?",
+        "a": "Le délai de 90 jours de Canadian Tire vise les articles non ouverts, dans leur emballage d'origine, avec le reçu. Un jouet ouvert et défectueux relève de la garantie du fabricant, que Canadian Tire dit appliquer par la réparation ou le remplacement."
+      },
+      {
+        "q": "La prolongation des Fêtes de Walmart couvre-t-elle un jouet brisé?",
+        "a": "Non. Elle vise les articles non ouverts achetés du 1er novembre au 25 décembre et qui ont normalement un délai de 30 jours, repris jusqu'au 24 janvier 2027 avec une preuve d'achat."
+      },
+      {
+        "q": "Un jouet sans garantie est-il couvert au Québec?",
+        "a": "Oui, par la garantie légale : un bien neuf acheté d'un commerçant doit servir à un usage normal pendant une durée raisonnable, selon son prix. Elle s'ajoute aux garanties du fabricant et du magasin, même si le reçu n'en parle pas."
+      },
+      {
+        "q": "Quelle garantie pour une console de jeu vidéo offerte à Noël?",
+        "a": "Au Québec, une console neuve achetée depuis le 5 octobre 2026 a une garantie de bon fonctionnement de 3 ans à partir de la livraison, en plus de la garantie du fabricant. Gardez le reçu ou la preuve de livraison."
+      }
+    ],
+    "ctaTitle": "Gardez le reçu du cadeau, même s'il n'est pas à vous",
+    "ctaBody": "Numérisez le reçu en rentrant ou demandez-le à la personne qui a offert le cadeau : ReFound garde une copie lisible, le vrai nom du produit et sa garantie quand l'information est disponible.",
+    "relatedTitle": "Pour aller plus loin",
+    "related": [
+      {
+        "label": "Retourner un cadeau de Noël",
+        "href": "/blog/retourner-cadeau-noel",
+        "desc": "Reçu-cadeau et dates limites par magasin."
+      },
+      {
+        "label": "Garantie de bon fonctionnement",
+        "href": "/blog/garantie-bon-fonctionnement-quebec",
+        "desc": "Les 14 appareils couverts et leurs durées."
+      },
+      {
+        "label": "Réclamation de garantie",
+        "href": "/blog/reclamation-garantie",
+        "desc": "À qui s'adresser, quoi apporter."
+      },
+      {
+        "label": "Application de reçus pour les familles",
+        "href": "/application-recus-famille",
+        "desc": "Garder les reçus de toute la maison."
+      }
+    ],
+    "sourcesTitle": "Sources",
+    "sources": [
+      {
+        "label": "Remboursement et échange",
+        "publisher": "Bureau de la consommation, Gouvernement du Canada",
+        "url": "https://ised-isde.canada.ca/site/bureau-consommation/fr/pratiques-commerciales-preoccupations-consommateurs/remboursement-echange",
+        "accessed": "2026-12-06"
+      },
+      {
+        "label": "Politique de retour",
+        "publisher": "Canadian Tire",
+        "url": "https://www.canadiantire.ca/fr/customer-service/returns.html",
+        "accessed": "2026-12-06"
+      },
+      {
+        "label": "Politique de retour",
+        "publisher": "Walmart Canada",
+        "url": "https://walmart.ca/fr/help/article/politique-de-retour/ce1646b50ba449ffa27d48777e8fb459",
+        "accessed": "2026-12-06"
+      },
+      {
+        "label": "Holiday Return Policy (page consultée en anglais)",
+        "publisher": "Walmart Canada",
+        "url": "https://www.walmart.ca/en/help/article/holiday-return-policy/ec288f81bac241389fd290e4c76fb6e3",
+        "accessed": "2026-12-06"
+      },
+      {
+        "label": "Return and exchange policy (page consultée en anglais)",
+        "publisher": "Decathlon Canada",
+        "url": "https://www.decathlon.ca/en/help/returns-exchanges",
+        "accessed": "2026-12-06"
+      },
+      {
+        "label": "Termes et conditions",
+        "publisher": "Dollarama",
+        "url": "https://www.dollarama.com/media/rggklgfc/dollarama-termes-et-conditions-2025-10-31-fr-clean.pdf",
+        "accessed": "2026-12-06"
+      },
+      {
+        "label": "La garantie légale",
+        "publisher": "Éducaloi",
+        "url": "https://educaloi.qc.ca/capsules/la-garantie-legale/",
+        "accessed": "2026-12-06"
+      },
+      {
+        "label": "La garantie de bon fonctionnement des électroménagers et appareils électroniques",
+        "publisher": "Éducaloi",
+        "url": "https://educaloi.qc.ca/capsules/la-garantie-de-bon-fonctionnement-des-electromenagers-et-appareils-electroniques/",
+        "accessed": "2026-12-06"
+      },
+      {
+        "label": "Des appareils qui marchent : découvrez une nouvelle garantie gratuite",
+        "publisher": "Gouvernement du Québec",
+        "url": "https://www.quebec.ca/nouvelles/actualites/details/des-appareils-qui-marchent-decouvrez-une-nouvelle-garantie-gratuite-72648",
+        "accessed": "2026-12-06"
+      },
+      {
+        "label": "New protections (section en français sur la page anglaise)",
+        "publisher": "Office de la protection du consommateur",
+        "url": "https://www.opc.gouv.qc.ca/en/consumer/new-protections",
+        "accessed": "2026-12-06"
+      },
+      {
+        "label": "Returns, exchanges and warranties in Ontario (page consultée en anglais)",
+        "publisher": "Gouvernement de l'Ontario",
+        "url": "https://www.ontario.ca/consumers/returns-exchanges-and-warranties",
+        "accessed": "2026-12-06"
+      },
+      {
+        "label": "Conseils de sécurité pour les jouets",
+        "publisher": "Santé Canada",
+        "url": "https://www.canada.ca/fr/sante-canada/services/securite-jouets/conseils-securite-pour-jouets.html",
+        "accessed": "2026-12-06"
+      },
+      {
+        "label": "Signaler un incident concernant un produit de consommation ou un cosmétique : Consommateurs",
+        "publisher": "Santé Canada",
+        "url": "https://www.canada.ca/fr/sante-canada/services/securite-produits-consommation/signaler-incident/consommateurs.html",
+        "accessed": "2026-12-06"
+      },
+      {
+        "label": "New sets with missing parts (page consultée en anglais)",
+        "publisher": "LEGO",
+        "url": "https://www.lego.com/en-at/service/help-topics/article/new-sets-with-missing-parts",
+        "accessed": "2026-12-06"
+      }
+    ],
+    "factCheckLabel": "Faits vérifiés le 6 décembre 2026"
+  },
+  "en": {
+    "metaTitle": "Broken Toy After Christmas: Return, Exchange or Warranty? | ReFound",
+    "metaDescription": "Opened box, broken toy: what Canadian Tire, Walmart, Decathlon and Dollarama say, Quebec's legal warranty and the real December 2026 deadlines.",
+    "keywords": "broken toy return, defective toy return, return a broken toy, toy warranty, broken Christmas gift, broken game console warranty, Quebec legal warranty toy, missing LEGO piece",
+    "category": "Guide",
+    "date": "December 6, 2026",
+    "readingTime": "9 min read",
+    "breadcrumb": "Broken toy: return or warranty",
+    "eyebrow": "Warranties",
+    "h1": "Broken Toy After Christmas: Return, Exchange or Warranty?",
+    "card": {
+      "title": "Broken Toy After Christmas: Return, Exchange or Warranty?",
+      "subtitle": "Opened box, broken toy: what four stores say, Quebec's legal warranty, and the real deadlines for a gift bought in December."
+    },
+    "coverAlt": "Cracked toy brick next to a receipt with one highlighted line, linked to a 90-day return window and a warranty shield",
+    "intro": [
+      "Short answer: a toy that breaks is no longer a simple \"return\". At Canadian Tire, the 90-day window covers **unopened** items, and so does Walmart's holiday extension (to January 24, 2027). Once the box is open and the toy is broken, **warranties** take over: the manufacturer's or the store's, and in Quebec the legal warranty, which applies even when no warranty is listed. A new video game console bought in Quebec since October 5, 2026 also has a **3-year** warranty of good working order.",
+      "This guide adds what official pages don't show: five toy lines from real receipts, with the warranty the ReFound app found for each, and calculated dates for a gift bought in December 2026. If the toy looks dangerous, stop using it before anything else."
+    ],
+    "sections": [
+      {
+        "heading": "Does a store have to take back a broken toy?",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "A store doesn't have to take back a toy that works and simply isn't wanted, but a defective toy is different. In Canada, businesses are not obligated to accept the return of purchased items \"unless they are defective\", the federal Office of Consumer Affairs points out."
+          },
+          {
+            "type": "p",
+            "text": "So keep two situations apart, because they have different deadlines and different people to contact:"
+          },
+          {
+            "type": "bullets",
+            "items": [
+              "**The toy isn't right** (a duplicate, wrong age, already owned): the store's return policy applies, with its deadline and conditions. It almost always requires a receipt.",
+              "**The toy is defective** (doesn't work, breaks in normal use, a piece is missing): the manufacturer's warranty, the store's warranty and, in Quebec, the legal warranty may apply, even after the return window."
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "warning",
+            "title": "Safety first",
+            "text": "Health Canada says to stop using toys that are cracked, broken, overheating or falling apart. Be especially careful with toys that use button batteries, which are very dangerous if swallowed, and don't give toys with small parts to children under 3."
+          }
+        ]
+      },
+      {
+        "heading": "Opened box, broken toy: what four stores say",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The four policies we checked handle a defective toy separately from a return: manufacturer's warranty at Canadian Tire, warranty policy at Decathlon, reporting the defect at Dollarama. Walmart's policy page doesn't cover it."
+          },
+          {
+            "type": "table",
+            "caption": "Opened and broken toy: what each store's policy says (checked December 6, 2026)",
+            "headers": [
+              "Store",
+              "Regular return",
+              "Defective toy",
+              "Good to know"
+            ],
+            "rows": [
+              [
+                "Canadian Tire",
+                "90 days, unopened in original packaging, with receipt; 30 days for consumer electronics",
+                "The manufacturer's warranty applies",
+                "Non-refundable: blind bag mini hockey sticks and balls, trading and collector cards"
+              ],
+              [
+                "Walmart",
+                "90 days with valid proof of purchase; 30 days for electronics, including video games and consoles",
+                "Not covered on the policy page",
+                "Holidays: unopened items bought November 1 to December 25 with a 30-day window, returnable until January 24, 2027"
+              ],
+              [
+                "Decathlon",
+                "Members: 365 days; non-members: 30 days, with the original receipt",
+                "Wear and tear: possible claim under Decathlon's Warranty Policy",
+                "Item must be in like-new condition to return"
+              ],
+              [
+                "Dollarama",
+                "No exchanges or returns",
+                "Only exception: defective or damaged product, reported within 30 days",
+                "Photo of the product and its original packaging; unused, in original packaging"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Two details matter for a gift. At Canadian Tire, the 90-day window covers **unopened** items: a toy unwrapped on Christmas morning that breaks the next day is a warranty matter. At Walmart, the holiday extension also covers unopened items only, and only items whose normal window is 30 days, such as consoles."
+          },
+          {
+            "type": "callout",
+            "tone": "info",
+            "title": "\"Unused\" at Dollarama",
+            "text": "Dollarama's terms ask for an unused product in its original packaging, even for a defect. A toy that breaks the first time it's used doesn't fit that rule well: report it anyway through Dollarama's contact form within 30 days, with the photos, and see the legal warranty below if you're in Quebec."
+          },
+          {
+            "type": "p",
+            "text": "Each policy in detail: [Canadian Tire](/en/blog/canadian-tire-return-policy), [Walmart](/en/blog/walmart-return-policy), [Decathlon](/en/blog/decathlon-canada-return-policy) and [Dollarama](/en/blog/dollarama-return-policy). For opened boxes in general, see [what 5 stores say about opened items](/en/blog/returning-opened-items)."
+          }
+        ]
+      },
+      {
+        "heading": "Five toys on real receipts: the line, the product, the warranty",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "A till receipt almost never says which warranty covers a toy, and often it doesn't even say clearly which toy it is. Here are five lines from four of our test receipts, with what the ReFound app got from them."
+          },
+          {
+            "type": "figure",
+            "src": "/images/blog/jouet-brise-retour-garantie/recus-jouets-en.png",
+            "width": 1200,
+            "height": 675,
+            "alt": "Five lines from real receipts: EQ.H.R RW 4P 21 identified as Road Warrior goalie gear with a 1-year warranty; BAT VIC FUS HR, a VIC Fused stick with a special warranty; LEGO Creator Araigné, set 31114 with an estimated 2-year manufacturer warranty; JEU A PECHE and Learn 100 skates with no warranty listed",
+            "caption": "Real receipts scanned with ReFound. Warranty when the information is available; the manufacturer's or store's terms apply."
+          },
+          {
+            "type": "table",
+            "caption": "What the receipt says, what ReFound found (real receipts, warranties when the information is available)",
+            "headers": [
+              "Printed line",
+              "Product identified",
+              "Price",
+              "Warranty shown in ReFound"
+            ],
+            "rows": [
+              [
+                "EQ.H.R RW 4P 21 (Canadian Tire, Gatineau)",
+                "Road Warrior street hockey goalie pads, glove and blocker, youth, right-handed, 21 in.",
+                "$59.99",
+                "1 year, manufacturer. The product page says an item with no warranty listed has a 1-year warranty honoured at Canadian Tire stores"
+              ],
+              [
+                "BAT VIC FUS HR (Canadian Tire, Gatineau)",
+                "VIC Fused wood street hockey stick, youth, 40 in.",
+                "$14.99",
+                "Special warranty: the product page refers you to the store for details"
+              ],
+              [
+                "LEGO Creator Araigné (Staples / Bureau en Gros, Gatineau)",
+                "LEGO Creator 3-in-1 Spider (31114)",
+                "$16.99",
+                "2 years, manufacturer, estimated by the app: confirm with LEGO"
+              ],
+              [
+                "JEU A PECHE (Dollarama, Gatineau)",
+                "Dollarama Diving Fishing Game With Net",
+                "$3.00",
+                "No warranty listed"
+              ],
+              [
+                "ILS LEARN100 JR CAKTUS… (Decathlon, Ottawa)",
+                "Learn 100 kids' inline skates",
+                "$30.00",
+                "No warranty listed"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "What these lines show: \"EQ.H.R RW 4P 21\" gives neither the brand, nor that it's goalie gear, nor that a 1-year warranty exists. And \"no warranty listed\" doesn't mean \"no remedy\": in Quebec, the legal warranty also covers the $3 fishing game, for a reasonable time given its price. The skates, bought in Ottawa, fall under Ontario's rules and Decathlon's policy, not Quebec law."
+          }
+        ]
+      },
+      {
+        "heading": "Gift bought in December 2026: until when?",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "For a gift, the return window starts on the purchase date printed on the receipt, not on Christmas. Here are the calculated dates for four December 2026 purchases, counting 30 or 90 calendar days from purchase:"
+          },
+          {
+            "type": "figure",
+            "src": "/images/blog/jouet-brise-retour-garantie/dates-cadeau-en.png",
+            "width": 1200,
+            "height": 675,
+            "alt": "Chart to scale: a console bought at Walmart on December 1 can be returned until December 31, or January 24 if unopened; an unopened Canadian Tire toy bought December 10, until March 10; Decathlon non-member and Dollarama defect, January 14; a console's warranty of good working order in Quebec until December 1, 2029",
+            "caption": "ReFound calculation from the policies on walmart.ca, canadiantire.ca, decathlon.ca and dollarama.com and Quebec's regulation, checked December 6, 2026."
+          },
+          {
+            "type": "table",
+            "caption": "Calculated deadlines (purchase date + the policy's window)",
+            "headers": [
+              "Purchase",
+              "Window",
+              "Last day",
+              "After that date"
+            ],
+            "rows": [
+              [
+                "Video game console, Walmart, December 1, 2026",
+                "30 days (electronics)",
+                "December 31, 2026; January 24, 2027 if unopened",
+                "Manufacturer's warranty; in Quebec, warranty of good working order until December 1, 2029"
+              ],
+              [
+                "Toy, Canadian Tire, December 10, 2026",
+                "90 days, unopened",
+                "March 10, 2027",
+                "Manufacturer's warranty or the warranty shown on the product page"
+              ],
+              [
+                "Toy, Decathlon, December 15, 2026",
+                "30 days (non-member)",
+                "January 14, 2027; December 15, 2027 for a member",
+                "Decathlon's Warranty Policy"
+              ],
+              [
+                "Toy, Dollarama, December 15, 2026",
+                "30 days to report a defect",
+                "January 14, 2027",
+                "In Quebec, the legal warranty"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "The policies don't say whether the purchase day counts. Don't aim for the last day, especially over the holidays when store hours change. The warranty of good working order starts on **delivery** of the item: for an in-store purchase you carry home the same day, that's the receipt date. Other big stores' dates are in our guide [Returning Christmas gifts](/en/blog/returning-christmas-gifts)."
+          }
+        ]
+      },
+      {
+        "heading": "In Quebec: the legal warranty covers toys too",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "In Quebec, every new toy bought from a merchant is covered by the legal warranty, even if the receipt and the box mention no warranty at all. According to Éducaloi, the item must be fit for its normal use, work for a reasonable time given the price paid, and not put its users in danger."
+          },
+          {
+            "type": "bullets",
+            "items": [
+              "**Who to contact:** merchants and manufacturers are both required to honour the legal warranty.",
+              "**What you can get:** repair, replacement, or a full or partial refund, depending on the case.",
+              "**First step:** notify the merchant or manufacturer in writing, as soon as possible, to give them a chance to fix the problem.",
+              "**Limit:** the warranty doesn't apply if the item was used recklessly."
+            ]
+          },
+          {
+            "type": "h3",
+            "text": "Consoles and tablets: the 3-year warranty of good working order"
+          },
+          {
+            "type": "p",
+            "text": "Since October 5, 2026, a new **video game console**, **tablet**, computer or cell phone bought or leased from a merchant in Quebec has a **3-year** warranty of good working order. It applies automatically from delivery. You can contact the merchant or the manufacturer, your choice, and Quebec's consumer protection office (OPC) states that a merchant can't force you to go to the manufacturer. Details are in our guide to the [warranty of good working order](/en/blog/quebec-warranty-of-good-working-order)."
+          },
+          {
+            "type": "callout",
+            "tone": "info",
+            "title": "In Ontario",
+            "text": "The Government of Ontario says the law doesn't require stores to accept returns and that the Consumer Protection Act doesn't give a general right to return or exchange goods. For a toy bought in Ottawa, the store's policy and the manufacturer's warranty are what count."
+          }
+        ]
+      },
+      {
+        "heading": "Missing piece or dangerous toy: the manufacturer and Health Canada",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "A piece missing from a brand-new box is often solved faster with the manufacturer than at the store counter. LEGO, for example, has a replacement pieces service for brand-new sets: it asks for the set number and the element ID, printed in the list at the back of the building instructions (one request per set)."
+          },
+          {
+            "type": "p",
+            "text": "A toy that injured a child, or nearly did, can be reported to Health Canada. The online form asks for the product's brand and name, where it was bought (or the website for an online purchase) and photos of the product, its labels and the damage. Recalls already published don't need to be reported; check the recalls database first and see [what a recall means for a refund](/en/blog/product-recall-receipt)."
+          }
+        ]
+      },
+      {
+        "heading": "What the receipt doesn't solve on its own",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The receipt is still the proof behind every one of these remedies, because it shows the purchase date, the store and the price. For a toy, though, it has four problems: the line is abbreviated (\"EQ.H.R RW 4P 21\"), no warranty is printed on it, thermal paper fades, and it's often the person who gave the gift, not the parents, who has it in their wallet."
+          },
+          {
+            "type": "p",
+            "text": "The ReFound app helps with these, without replacing the original receipt when the store requires it:"
+          },
+          {
+            "type": "bullets",
+            "items": [
+              "**A readable copy:** scan the receipt when you get home, free and unlimited, from any store.",
+              "**The toy's real name:** the app shows the product's real name, its image and a link to its product page, plus its warranty and end date, when the information is available.",
+              "**An estimated return deadline** on each receipt, based on the merchant's general policy (90 days at Canadian Tire, for example). It doesn't account for category exceptions such as a console's 30 days at Walmart: check the policy for those items.",
+              "**Sharing:** the person who bought the gift can send you the receipt, one receipt at a time.",
+              "**Reminders (ReFound Pro):** a reminder 3 days before the return deadline and 30 days before a warranty ends."
+            ]
+          },
+          {
+            "type": "p",
+            "text": "You can scan receipts from any store. Richer product information depends on the merchant and the data available; Canadian Tire, Walmart, Staples, Dollarama and Decathlon are among ReFound's optimized merchants. See also our [warranty tracker app](/en/warranty-tracker-app)."
+          }
+        ]
+      },
+      {
+        "heading": "Broken toy: what to do, in order",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Faced with a broken toy, five steps are enough, in this order."
+          },
+          {
+            "type": "steps",
+            "items": [
+              "Stop using it if it's cracked, sharp, overheating, or a button battery is exposed.",
+              "Find the receipt, or ask the person who gave the gift, and note the purchase date and the store.",
+              "Check the store's policy: still unopened and within the window? That's a return. Opened and defective? That's a warranty.",
+              "Keep the box and instructions and take photos of the defect; ask the manufacturer first for a missing piece.",
+              "In Quebec, if the store or manufacturer refuses, notify them in writing citing the legal warranty, or the warranty of good working order for a console or tablet."
+            ]
+          },
+          {
+            "type": "p",
+            "text": "If a claim is refused, see our guide [How to make a warranty claim](/en/blog/how-to-make-a-warranty-claim)."
+          }
+        ]
+      }
+    ],
+    "faqTitle": "Frequently asked questions",
+    "faq": [
+      {
+        "q": "Can I return an opened toy at Canadian Tire?",
+        "a": "Canadian Tire's 90-day window covers unopened items in original packaging, with the receipt. An opened, defective toy falls under the manufacturer's warranty, which Canadian Tire says applies to defective products."
+      },
+      {
+        "q": "Does Walmart's holiday return policy cover a broken toy?",
+        "a": "No. It covers unopened items bought November 1 to December 25 that normally have a 30-day window, returnable until January 24, 2027 with proof of purchase."
+      },
+      {
+        "q": "Is a toy with no warranty covered in Quebec?",
+        "a": "Yes, by the legal warranty: a new item bought from a merchant must be fit for normal use for a reasonable time, given its price. It adds to the manufacturer's and store's warranties, even if the receipt doesn't mention any."
+      },
+      {
+        "q": "What warranty covers a video game console given at Christmas?",
+        "a": "In Quebec, a new console bought since October 5, 2026 has a 3-year warranty of good working order from delivery, on top of the manufacturer's warranty. Keep the receipt or proof of delivery."
+      }
+    ],
+    "ctaTitle": "Keep the gift receipt, even if it isn't yours",
+    "ctaBody": "Scan the receipt when you get home or ask the person who gave the gift for it: ReFound keeps a readable copy, the product's real name and its warranty when the information is available.",
+    "relatedTitle": "Keep reading",
+    "related": [
+      {
+        "label": "Returning Christmas gifts",
+        "href": "/en/blog/returning-christmas-gifts",
+        "desc": "Gift receipts and deadlines by store."
+      },
+      {
+        "label": "Warranty of good working order",
+        "href": "/en/blog/quebec-warranty-of-good-working-order",
+        "desc": "The 14 devices covered and their durations."
+      },
+      {
+        "label": "How to make a warranty claim",
+        "href": "/en/blog/how-to-make-a-warranty-claim",
+        "desc": "Who to contact, what to bring."
+      },
+      {
+        "label": "Family receipt app",
+        "href": "/en/family-receipt-app",
+        "desc": "Keep the whole household's receipts."
+      }
+    ],
+    "sourcesTitle": "Sources",
+    "sources": [
+      {
+        "label": "Refund and exchange",
+        "publisher": "Office of Consumer Affairs, Government of Canada",
+        "url": "https://ised-isde.canada.ca/site/office-consumer-affairs/en/business-practices-and-consumer-concerns/refund-and-exchange",
+        "accessed": "2026-12-06"
+      },
+      {
+        "label": "Return policy",
+        "publisher": "Canadian Tire",
+        "url": "https://www.canadiantire.ca/en/customer-service/returns.html",
+        "accessed": "2026-12-06"
+      },
+      {
+        "label": "Walmart Canada Standard Return Policy",
+        "publisher": "Walmart Canada",
+        "url": "https://www.walmart.ca/en/help/article/walmart-canada-standard-return-policy/6657a60d5a3f4e6cbd1409330b680562",
+        "accessed": "2026-12-06"
+      },
+      {
+        "label": "Holiday Return Policy",
+        "publisher": "Walmart Canada",
+        "url": "https://www.walmart.ca/en/help/article/holiday-return-policy/ec288f81bac241389fd290e4c76fb6e3",
+        "accessed": "2026-12-06"
+      },
+      {
+        "label": "Return and exchange policy",
+        "publisher": "Decathlon Canada",
+        "url": "https://www.decathlon.ca/en/help/returns-exchanges",
+        "accessed": "2026-12-06"
+      },
+      {
+        "label": "Terms and conditions (page read in French)",
+        "publisher": "Dollarama",
+        "url": "https://www.dollarama.com/media/rggklgfc/dollarama-termes-et-conditions-2025-10-31-fr-clean.pdf",
+        "accessed": "2026-12-06"
+      },
+      {
+        "label": "The legal warranty (page read in French)",
+        "publisher": "Éducaloi",
+        "url": "https://educaloi.qc.ca/capsules/la-garantie-legale/",
+        "accessed": "2026-12-06"
+      },
+      {
+        "label": "The warranty of good working order for appliances and electronic devices",
+        "publisher": "Éducaloi",
+        "url": "https://educaloi.qc.ca/en/capsules/the-warranty-of-good-working-order-for-appliances-and-electronic-devices/",
+        "accessed": "2026-12-06"
+      },
+      {
+        "label": "Regulation setting the warranty durations (O.C. 1459-2025)",
+        "publisher": "Gazette officielle du Québec",
+        "url": "https://www.publicationsduquebec.gouv.qc.ca/fileadmin/gazette/pdf_encrypte/lois_reglements/2025A/107820.pdf",
+        "accessed": "2026-12-06"
+      },
+      {
+        "label": "New protections",
+        "publisher": "Office de la protection du consommateur",
+        "url": "https://www.opc.gouv.qc.ca/en/consumer/new-protections",
+        "accessed": "2026-12-06"
+      },
+      {
+        "label": "Returns, exchanges and warranties in Ontario",
+        "publisher": "Government of Ontario",
+        "url": "https://www.ontario.ca/consumers/returns-exchanges-and-warranties",
+        "accessed": "2026-12-06"
+      },
+      {
+        "label": "Toy safety tips",
+        "publisher": "Health Canada",
+        "url": "https://www.canada.ca/en/health-canada/services/toy-safety/toy-safety-tips.html",
+        "accessed": "2026-12-06"
+      },
+      {
+        "label": "Report an incident involving a consumer product or cosmetic: Consumers",
+        "publisher": "Health Canada",
+        "url": "https://www.canada.ca/en/health-canada/services/consumer-product-safety/report-incident/consumers.html",
+        "accessed": "2026-12-06"
+      },
+      {
+        "label": "New sets with missing parts",
+        "publisher": "LEGO",
+        "url": "https://www.lego.com/en-at/service/help-topics/article/new-sets-with-missing-parts",
+        "accessed": "2026-12-06"
+      }
+    ],
+    "factCheckLabel": "Facts checked December 6, 2026"
+  }
+}
