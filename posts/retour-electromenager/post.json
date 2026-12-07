@@ -1,0 +1,899 @@
+{
+  "schemaVersion": 1,
+  "slug": "retour-electromenager",
+  "frPath": "/blog/retour-electromenager",
+  "enPath": "/en/blog/returning-major-appliances",
+  "datePublished": "2026-12-07T09:00:00-05:00",
+  "dateModified": "2026-12-07T09:00:00-05:00",
+  "lastFactCheck": "2026-12-07",
+  "cover": {
+    "src": "/images/blog/retour-electromenager/cover.png",
+    "width": 1200,
+    "height": 630
+  },
+  "assets": [
+    "cover.png",
+    "delais-refrigerateur-fr.png",
+    "delais-refrigerateur-en.png"
+  ],
+  "fr": {
+    "metaTitle": "Retour d'électroménager : Home Depot, RONA, Best Buy, Costco | ReFound",
+    "metaDescription": "Home Depot : aucun retour. RONA : 30 jours après la livraison. Best Buy : emballage non ouvert. Costco : 90 jours. Puis la garantie de 5 ou 6 ans au Québec.",
+    "keywords": "retour électroménager, retourner un électroménager, retour réfrigérateur, retour laveuse, électroménager livré endommagé, retour électroménager Home Depot, retour électroménager RONA, retour électroménager Best Buy, retour électroménager Costco, garantie de bon fonctionnement électroménager",
+    "category": "Guide",
+    "date": "7 décembre 2026",
+    "readingTime": "9 min de lecture",
+    "breadcrumb": "Retourner un électroménager",
+    "eyebrow": "Retours",
+    "h1": "Retourner un électroménager : Home Depot, RONA, Best Buy et Costco comparés",
+    "card": {
+      "title": "Retourner un électroménager : Home Depot, RONA, Best Buy et Costco comparés",
+      "subtitle": "Aucun retour, 30 jours ou 90 jours selon le magasin, 48 heures pour un dommage, et une garantie qui part de la livraison : les dates réelles pour un réfrigérateur acheté au Vendredi fou."
+    },
+    "coverAlt": "Réfrigérateur, reçu de vente et bon de livraison signé, avec un bouclier de garantie marqué 6",
+    "intro": [
+      "Réponse courte : un gros électroménager ne se retourne pas comme un grille-pain. **Home Depot** ne reprend pas les électroménagers. **RONA** accepte une demande de retour dans les 30 jours suivant la livraison, avec des conditions et des frais possibles. **Best Buy** les reprend dans les 30 jours seulement si l'emballage n'a pas été ouvert. **Costco** accepte les retours de gros électroménagers dans les 90 jours suivant l'achat.",
+      "Partout, le moment qui compte le plus est la livraison : Home Depot et RONA demandent de signaler un dommage ou un défaut dans les 48 heures. Ensuite, au Québec, la garantie de bon fonctionnement (6 ans pour un réfrigérateur, 5 ans pour une laveuse) se calcule à partir de la date de livraison, une date qui n'est pas sur votre reçu de caisse. Faits vérifiés le 7 décembre 2026 sur les pages officielles."
+    ],
+    "sections": [
+      {
+        "heading": "Délais de retour d'un électroménager selon le magasin",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Le délai de retour d'un électroménager va de zéro à 90 jours selon le magasin, et il ne part pas toujours du même jour : de l'achat chez Costco, de la livraison chez RONA et pour une commande en ligne chez Best Buy. Voici les règles publiées par chaque magasin pour ses électroménagers."
+          },
+          {
+            "type": "table",
+            "caption": "Retour d'un gros électroménager : règles officielles au 7 décembre 2026",
+            "headers": [
+              "Magasin",
+              "Retour possible?",
+              "Délai",
+              "Point de départ",
+              "Conditions principales"
+            ],
+            "rows": [
+              [
+                "Home Depot",
+                "Non",
+                "Aucun",
+                "—",
+                "Refuser l'article avant de signer le reçu de livraison ; dommage à signaler dans les 48 heures"
+              ],
+              [
+                "RONA",
+                "Oui, si vous n'êtes pas satisfait",
+                "30 jours",
+                "Livraison (ou achat, si vous l'emportez)",
+                "État d'origine sans égratignure, documentation, reçu de vente original, magasin d'achat ; frais de livraison déduits ; 25 % de frais sur une commande spéciale"
+              ],
+              [
+                "Best Buy",
+                "Oui, emballage non ouvert",
+                "30 jours",
+                "Achat en magasin, ou livraison pour une commande en ligne",
+                "Boîte ouverte, modèles de plancher et gros électroménagers Miele : non retournables"
+              ],
+              [
+                "Costco",
+                "Oui",
+                "90 jours",
+                "Achat",
+                "Exception à la garantie de satisfaction de Costco, qui n'a pas de délai pour la plupart des articles"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Ces règles visent les électroménagers. La date de retour générale du magasin (90 jours chez Home Depot, par exemple) ne s'applique pas à un réfrigérateur ou à une laveuse. Pour tout le reste, voyez nos guides de la [politique de retour Home Depot](/blog/politique-retour-home-depot), de [RONA](/blog/politique-retour-rona), de [Best Buy](/blog/politique-retour-best-buy) et de [Costco](/blog/politique-retour-costco)."
+          }
+        ]
+      },
+      {
+        "heading": "Le jour de la livraison : 48 heures pour signaler un dommage",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "L'inspection à la livraison est votre meilleure protection : chez Home Depot et RONA, un dommage ou un défaut doit être signalé dans les 48 heures. Home Depot écrit qu'il faut inspecter les électroménagers au moment de la livraison et, si vous n'êtes pas satisfait, « refusez l'article avant de signer le reçu de livraison ». Après 48 heures, il faut passer au magasin ou appeler le service à la clientèle."
+          },
+          {
+            "type": "p",
+            "text": "RONA demande de signaler un dommage à l'appareil ou à la maison pendant que les livreurs sont encore là, et de le faire noter et signer sur le manifeste de livraison. Un défaut doit être signalé à RONA dans les 48 heures suivant la livraison (ou l'achat, pour un appareil emporté). La page de Best Buy sur les gros articles ne précise pas de délai pour un dommage à la livraison : demandez-le au moment de la commande."
+          },
+          {
+            "type": "steps",
+            "items": [
+              "Avant de signer, ouvrez les portes, regardez les côtés et le dessus : bosses, égratignures, vitre fissurée.",
+              "Notez tout dommage sur le bon de livraison, en présence des livreurs, et photographiez-le.",
+              "Branchez l'appareil dès que possible et vérifiez qu'il fonctionne (froid, essorage, chauffage).",
+              "Signalez un problème au magasin dans les 48 heures, par écrit si possible.",
+              "Gardez le bon de livraison signé avec le reçu de vente : c'est lui qui prouve la date de livraison."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Home Depot : aucun retour d'électroménager",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Chez Home Depot, un électroménager ne se retourne pas : la politique dit « Les électroménagers ne peuvent être retournés ». Le seul moment pour refuser un appareil est la livraison, avant de signer le reçu de livraison, et un dommage doit être signalé dans les 48 heures. Le délai général de 90 jours avec reçu ne s'applique donc pas aux électroménagers."
+          },
+          {
+            "type": "p",
+            "text": "Un appareil qui brise après la livraison relève alors des garanties : celle du fabricant et, au Québec, la garantie légale et la garantie de bon fonctionnement (plus bas)."
+          }
+        ]
+      },
+      {
+        "heading": "RONA : 30 jours après la livraison, avec des frais possibles",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "RONA accepte une demande de retour d'électroménager dans les 30 jours suivant la livraison si vous n'êtes pas entièrement satisfait, mais le remboursement exclut les frais de livraison. Pour un appareil emporté par le client, les 30 jours partent de l'achat. Les conditions publiées par RONA :"
+          },
+          {
+            "type": "bullets",
+            "items": [
+              "**Annulation avant la livraison** : au moins 48 heures avant, auprès du magasin vendeur.",
+              "**Commande spéciale** : frais de restockage de 25 % du prix d'achat.",
+              "**Remboursement** : sur le mode de paiement d'origine, moins les frais de livraison. Un échange contre un appareil de valeur égale ou supérieure est possible, avec les frais de livraison et de ramassage.",
+              "**État** : appareil dans son état d'origine, sans défaut ni égratignure, avec sa documentation (guides, livrets d'instructions), dans un état sanitaire acceptable.",
+              "**Preuve** : le reçu de vente original, et le retour se fait au magasin où l'appareil a été acheté."
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "info",
+            "title": "Un défaut n'est pas un retour",
+            "text": "Chez RONA, un appareil endommagé ou défectueux est exclu de ce retour « par satisfaction ». Il suit la procédure des 48 heures, puis la garantie légale ou celle du fabricant, selon le cas."
+          }
+        ]
+      },
+      {
+        "heading": "Best Buy : 30 jours, seulement si l'emballage n'est pas ouvert",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Best Buy reprend un gros électroménager dans son délai de 30 jours seulement si l'emballage d'origine n'a pas été ouvert. Les 30 jours partent de l'achat en magasin, ou de la livraison pour une commande en ligne. Les électroménagers boîte ouverte, les modèles de plancher et les gros électroménagers Miele ne sont pas retournables."
+          },
+          {
+            "type": "bullets",
+            "items": [
+              "**Fêtes 2026** : un article acheté entre le 2 novembre et le 31 décembre 2026 peut être retourné jusqu'au 10 janvier 2027, ou jusqu'à la fin de son délai normal si elle est plus tardive.",
+              "**Ramassage** : un réfrigérateur, une laveuse, une sécheuse, une cuisinière ou un lave-vaisselle est un « gros article ». Best Buy planifie un ramassage ; il ne faut pas l'apporter au magasin.",
+              "**Au comptoir** : le reçu, une pièce d'identité et le mode de paiement d'origine. Les retours de gros articles ne se font pas dans les magasins Best Buy Mobile ou Best Buy Express."
+            ]
+          },
+          {
+            "type": "p",
+            "text": "En pratique, un appareil déballé et installé ne remplit plus la condition « emballage non ouvert ». Si vous hésitez, posez la question avant l'installation."
+          }
+        ]
+      },
+      {
+        "heading": "Costco : 90 jours après l'achat",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Costco accepte le retour d'un gros électroménager dans les 90 jours suivant la date d'achat. C'est une exception : la garantie de satisfaction de Costco n'a pas de délai pour la plupart des articles, mais les téléviseurs, les gros électroménagers et plusieurs appareils électroniques ont 90 jours. Ce délai part de l'achat, pas de la livraison : une livraison tardive le raccourcit d'autant."
+          },
+          {
+            "type": "p",
+            "text": "Les conditions d'adhésion de Costco ont été consultées en anglais ; nous n'avons pas trouvé la version française de cette phrase. Les détails sont dans notre guide de la [politique de retour Costco](/blog/politique-retour-costco)."
+          }
+        ]
+      },
+      {
+        "heading": "Calcul : le même réfrigérateur acheté au Vendredi fou",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Pour le même réfrigérateur, la dernière date de retour varie de « jamais » au 25 février 2027 selon le magasin. Nous avons appliqué les règles officielles à un cas fréquent en décembre : un réfrigérateur acheté le vendredi 27 novembre 2026 et livré le mardi 15 décembre 2026."
+          },
+          {
+            "type": "figure",
+            "src": "/images/blog/retour-electromenager/delais-refrigerateur-fr.png",
+            "width": 1200,
+            "height": 675,
+            "alt": "Barres sur un axe de dates : Home Depot, dommage à signaler avant le 17 décembre; RONA, retour jusqu'au 14 janvier; Best Buy, commande en ligne, jusqu'au 14 janvier si l'emballage n'est pas ouvert; Costco, jusqu'au 25 février; garantie de bon fonctionnement jusqu'au 15 décembre 2032",
+            "caption": "Réfrigérateur acheté le 27 novembre et livré le 15 décembre 2026. Calcul ReFound : date de départ + nombre de jours. Confirmez la date avec le magasin."
+          },
+          {
+            "type": "table",
+            "caption": "Dates calculées pour ce réfrigérateur (calcul ReFound)",
+            "headers": [
+              "Magasin ou recours",
+              "Règle",
+              "Date limite calculée"
+            ],
+            "rows": [
+              [
+                "Home Depot",
+                "Dommage signalé dans les 48 h suivant la livraison ; aucun retour",
+                "Jeudi 17 décembre 2026 (dommage seulement)"
+              ],
+              [
+                "RONA, appareil livré",
+                "Défaut dans les 48 h ; retour dans les 30 jours suivant la livraison",
+                "17 décembre 2026 (défaut) ; jeudi 14 janvier 2027 (retour)"
+              ],
+              [
+                "Best Buy, commande en ligne",
+                "30 jours après la livraison, emballage non ouvert ; Fêtes : 10 janvier 2027 si plus tard",
+                "Jeudi 14 janvier 2027"
+              ],
+              [
+                "Costco",
+                "90 jours après l'achat",
+                "Jeudi 25 février 2027"
+              ],
+              [
+                "Garantie de bon fonctionnement (Québec)",
+                "6 ans à partir de la livraison",
+                "15 décembre 2032"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Deux constats. D'abord, les 48 heures de la livraison tombent souvent un jour de semaine où personne n'est là pour tester l'appareil : prévoyez-le. Ensuite, la date de retour la plus longue (Costco) part de l'achat, alors que la garantie la plus longue part de la livraison. Les deux dates sont utiles, mais une seule est imprimée sur le reçu de caisse."
+          }
+        ]
+      },
+      {
+        "heading": "Après le délai de retour : les garanties prennent le relais",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Quand le retour n'est plus possible, un électroménager défectueux se fait réparer, pas rembourser : par la garantie du fabricant et, au Québec, par la garantie de bon fonctionnement et la garantie légale. La garantie ne prolonge pas le délai de retour ; c'est un autre recours."
+          },
+          {
+            "type": "h3",
+            "text": "La garantie de bon fonctionnement, au Québec"
+          },
+          {
+            "type": "p",
+            "text": "Un électroménager acheté ou loué neuf auprès d'un commerçant à compter du **5 octobre 2026** a une garantie de bon fonctionnement. Le commerçant ou le fabricant doit le réparer gratuitement s'il cesse de bien fonctionner pendant la durée prévue. La garantie comprend les pièces, la main-d'œuvre et les frais raisonnables de transport ou d'expédition. Elle exclut les dommages causés par un usage abusif et l'entretien normal."
+          },
+          {
+            "type": "table",
+            "caption": "Durées de la garantie de bon fonctionnement, à partir de la livraison",
+            "headers": [
+              "Appareil",
+              "Durée"
+            ],
+            "rows": [
+              [
+                "Cuisinière, réfrigérateur, congélateur, climatiseur, thermopompe",
+                "6 ans"
+              ],
+              [
+                "Laveuse, sécheuse, lave-vaisselle",
+                "5 ans"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "La durée se calcule à partir de la livraison du bien. Vous pouvez vous adresser au commerçant, au fabricant ou aux deux, et le commerçant ne peut pas vous obliger à passer par le fabricant. Un réfrigérateur acheté au Vendredi fou 2026 est donc couvert. Les détails sont dans notre guide de la [garantie de bon fonctionnement](/blog/garantie-bon-fonctionnement-quebec)."
+          },
+          {
+            "type": "h3",
+            "text": "La garantie légale et la garantie du fabricant"
+          },
+          {
+            "type": "p",
+            "text": "La garantie légale du Québec s'applique à tout électroménager acheté d'un commerçant, neuf ou d'occasion : il doit pouvoir servir à un usage normal pendant une durée raisonnable, compte tenu du prix payé, du contrat et des conditions d'utilisation. Au moment de l'achat, le commerçant doit aussi vous informer verbalement de la garantie gratuite du fabricant et de sa durée."
+          },
+          {
+            "type": "h3",
+            "text": "La garantie prolongée achetée au Vendredi fou"
+          },
+          {
+            "type": "p",
+            "text": "Au Québec, une garantie supplémentaire peut être annulée sans frais ni pénalité dans les 10 jours suivant son achat, selon l'Office de la protection du consommateur (le délai peut être plus long dans certains cas). Pour un plan acheté le 27 novembre, notre calcul donne le 7 décembre. Avant de payer un plan, comparez-le aux garanties gratuites ci-dessus : voyez [si la garantie prolongée vaut la peine](/blog/garantie-prolongee)."
+          },
+          {
+            "type": "callout",
+            "tone": "info",
+            "title": "Hors Québec",
+            "text": "Ailleurs au Canada, un magasin n'est pas obligé de reprendre un article, « à moins qu'il ne soit défectueux », rappelle le Bureau de la consommation fédéral. La politique du magasin et la garantie du fabricant sont alors vos principaux recours."
+          }
+        ]
+      },
+      {
+        "heading": "Les documents à garder : le reçu de caisse ne suffit pas",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Pour un électroménager, gardez trois documents : le reçu de vente, le bon de livraison signé et le document de garantie. L'Office de la protection du consommateur conseille de conserver la facture et les documents de garantie, et de photocopier la facture, parce que l'encre de l'original peut s'effacer avec le temps. Il recommande aussi de faire écrire la date précise de livraison sur la facture, plutôt que des mentions comme « urgent » ou « prioritaire »."
+          },
+          {
+            "type": "p",
+            "text": "Le reçu seul laisse trois trous :"
+          },
+          {
+            "type": "bullets",
+            "items": [
+              "**La date de livraison n'y est pas.** Or c'est elle qui fait partir le retour chez RONA, celui d'une commande en ligne chez Best Buy et la garantie de bon fonctionnement.",
+              "**La garantie n'y est pas.** La ligne imprimée donne un code et une description abrégée, rarement la durée de la garantie du fabricant.",
+              "**Le papier ne tient pas 6 ans.** Un reçu thermique peut pâlir bien avant la fin d'une garantie de 5 ou 6 ans. Voyez [que faire avec un reçu effacé](/blog/recu-efface-quoi-faire)."
+            ]
+          },
+          {
+            "type": "h3",
+            "text": "Ce que ReFound fait, et ne fait pas"
+          },
+          {
+            "type": "p",
+            "text": "Numérisez le reçu de vente dès l'achat avec ReFound (gratuit, sur iPhone et Android) : vous gardez une copie lisible, même si le papier pâlit. ReFound identifie les articles et affiche leur garantie quand l'information est disponible. Sur un reçu réel de Canadian Tire, par exemple, la ligne « DETRT NTTY LIQ » a été identifiée comme un détartrant liquide Urnex pour cafetière, 414 mL, avec une garantie du fabricant d'un an : rien de tout cela n'était lisible sur le papier."
+          },
+          {
+            "type": "p",
+            "text": "Deux limites à connaître. La date limite de retour que ReFound affiche est estimée selon la politique **générale** du magasin (90 jours chez Home Depot et RONA), pas selon les règles propres aux électroménagers : pour un réfrigérateur, ce sont les règles de cet article qui comptent. Et la garantie de bon fonctionnement part de la livraison : gardez le bon de livraison signé avec vos documents. Avec ReFound Pro, un rappel arrive 30 jours avant la fin d'une garantie enregistrée."
+          }
+        ]
+      }
+    ],
+    "faqTitle": "Questions fréquentes",
+    "faq": [
+      {
+        "q": "Peut-on retourner un électroménager chez Home Depot?",
+        "a": "Non. La politique de Home Depot indique que les électroménagers ne peuvent être retournés. Vous pouvez refuser l'appareil à la livraison, avant de signer le reçu de livraison, et un dommage doit être signalé dans les 48 heures."
+      },
+      {
+        "q": "Combien de temps pour retourner un électroménager chez RONA?",
+        "a": "RONA accepte une demande de retour dans les 30 jours suivant la livraison (ou l'achat, si vous l'emportez), avec le reçu de vente original, au magasin d'achat, l'appareil en état d'origine. Les frais de livraison sont déduits et une commande spéciale entraîne 25 % de frais de restockage."
+      },
+      {
+        "q": "Que faire si mon électroménager est livré endommagé?",
+        "a": "Notez le dommage sur le bon de livraison en présence des livreurs, photographiez-le, puis signalez-le au magasin dans les 48 heures. Chez Home Depot, vous pouvez refuser l'appareil avant de signer le reçu de livraison."
+      },
+      {
+        "q": "La garantie de bon fonctionnement part-elle de l'achat ou de la livraison?",
+        "a": "De la livraison. Selon l'Office de la protection du consommateur, la durée (6 ans pour un réfrigérateur ou une cuisinière, 5 ans pour une laveuse, une sécheuse ou un lave-vaisselle) se calcule à partir de la livraison du bien, pour un appareil acheté neuf à compter du 5 octobre 2026."
+      }
+    ],
+    "ctaTitle": "Gardez le reçu de votre électroménager lisible jusqu'à la fin de la garantie",
+    "ctaBody": "Numérisez le reçu de vente le jour de l'achat : ReFound garde une copie lisible et affiche la garantie de l'appareil quand l'information est disponible. Gardez le bon de livraison signé avec vos documents.",
+    "relatedTitle": "Pour aller plus loin",
+    "related": [
+      {
+        "label": "Garantie de bon fonctionnement au Québec",
+        "href": "/blog/garantie-bon-fonctionnement-quebec",
+        "desc": "Durées, dates de fin et preuves à garder."
+      },
+      {
+        "label": "Politique de retour Home Depot",
+        "href": "/blog/politique-retour-home-depot",
+        "desc": "Délais, reçu et garanties pour tout le reste."
+      },
+      {
+        "label": "Politique de retour RONA",
+        "href": "/blog/politique-retour-rona",
+        "desc": "90 jours pour la plupart des articles."
+      },
+      {
+        "label": "Garantie prolongée : vaut-elle la peine?",
+        "href": "/blog/garantie-prolongee",
+        "desc": "Comparer un plan payant aux garanties gratuites."
+      },
+      {
+        "label": "Réclamation de garantie",
+        "href": "/blog/reclamation-garantie",
+        "desc": "À qui s'adresser et quoi apporter."
+      },
+      {
+        "label": "Application de garanties",
+        "href": "/application-garanties",
+        "desc": "Garder la preuve d'achat de vos appareils."
+      }
+    ],
+    "sourcesTitle": "Sources",
+    "sources": [
+      {
+        "label": "Politique de retour des marchandises",
+        "publisher": "Home Depot Canada",
+        "url": "https://www.homedepot.ca/fr/accueil/service-a-la-clientele/politique-de-retour-des-marchandises.html",
+        "accessed": "2026-12-07"
+      },
+      {
+        "label": "Returns and refunds of appliances (page consultée en anglais)",
+        "publisher": "RONA",
+        "url": "https://www.rona.ca/en/returns-and-refunds-appliances",
+        "accessed": "2026-12-07"
+      },
+      {
+        "label": "Politique de retour et d'échange Best Buy",
+        "publisher": "Best Buy Canada",
+        "url": "https://www.bestbuy.ca/fr-ca/aide/politique-de-retours-et-echanges/politique-de-retour-et-echange-best-buy",
+        "accessed": "2026-12-07"
+      },
+      {
+        "label": "Returning a large item (page consultée en anglais)",
+        "publisher": "Best Buy Canada",
+        "url": "https://www.bestbuy.ca/en-ca/help/returns-and-exchanges/returning-or-exchanging-a-best-buy-product/returning-a-large-item",
+        "accessed": "2026-12-07"
+      },
+      {
+        "label": "Membership Conditions and Regulations (page consultée en anglais)",
+        "publisher": "Costco Canada",
+        "url": "https://www.costco.ca/membership-conditions-regulations.html?langId=-24",
+        "accessed": "2026-12-07"
+      },
+      {
+        "label": "Garantie de bon fonctionnement sur certains électroménagers et appareils électroniques",
+        "publisher": "Office de la protection du consommateur",
+        "url": "https://www.opc.gouv.qc.ca/consommateur/sujet/garanties/bon-fonctionnement/electromenager-electronique",
+        "accessed": "2026-12-07"
+      },
+      {
+        "label": "Électroménagers : garanties prévues par la loi",
+        "publisher": "Office de la protection du consommateur",
+        "url": "https://www.opc.gouv.qc.ca/consommateur/bien-service/bien-consommation/electromenager/garantie/garanties-legales",
+        "accessed": "2026-12-07"
+      },
+      {
+        "label": "Électroménagers : connaître les garanties légales",
+        "publisher": "Office de la protection du consommateur",
+        "url": "https://www.opc.gouv.qc.ca/consommateur/bien-service/bien-consommation/electromenager/conseil/achat/connaitre-garanties-legales/",
+        "accessed": "2026-12-07"
+      },
+      {
+        "label": "Before buying appliances: agreeing on a delivery date (page consultée en anglais)",
+        "publisher": "Office de la protection du consommateur",
+        "url": "https://www.opc.gouv.qc.ca/en/consumer/good-service/goods/appliance/advice/buyin/agreeing-delivery-date/",
+        "accessed": "2026-12-07"
+      },
+      {
+        "label": "Remboursements et échanges",
+        "publisher": "Bureau de la consommation (Gouvernement du Canada)",
+        "url": "https://ised-isde.canada.ca/site/bureau-consommation/fr/pratiques-commerciales-preoccupations-consommateurs/remboursement-echange",
+        "accessed": "2026-12-07"
+      }
+    ],
+    "factCheckLabel": "Faits vérifiés le 7 décembre 2026"
+  },
+  "en": {
+    "metaTitle": "Returning an Appliance: Home Depot, RONA, Best Buy, Costco | ReFound",
+    "metaDescription": "Home Depot: no returns. RONA: 30 days after delivery. Best Buy: unopened packaging. Costco: 90 days. Then Quebec's 5- or 6-year warranty from delivery.",
+    "keywords": "return appliance, returning a major appliance, return refrigerator, return washer, appliance delivered damaged, Home Depot appliance return, RONA appliance return, Best Buy appliance return, Costco appliance return, Quebec warranty of good working order appliance",
+    "category": "Guide",
+    "date": "December 7, 2026",
+    "readingTime": "9 min read",
+    "breadcrumb": "Returning an appliance",
+    "eyebrow": "Returns",
+    "h1": "Returning a Major Appliance: Home Depot, RONA, Best Buy and Costco Compared",
+    "card": {
+      "title": "Returning a Major Appliance: Home Depot, RONA, Best Buy and Costco Compared",
+      "subtitle": "No returns, 30 days or 90 days depending on the store, 48 hours to report damage, and a warranty that starts at delivery: the real dates for a fridge bought on Black Friday."
+    },
+    "coverAlt": "Refrigerator, sales receipt and signed delivery slip, with a warranty shield marked 6",
+    "intro": [
+      "Short answer: a major appliance doesn't go back like a toaster. **Home Depot** doesn't take appliances back. **RONA** accepts a return request within 30 days of delivery, with conditions and possible fees. **Best Buy** takes them back within 30 days only if the packaging hasn't been opened. **Costco** accepts major appliance returns within 90 days of purchase.",
+      "Everywhere, the moment that matters most is delivery: Home Depot and RONA ask you to report damage or a defect within 48 hours. After that, in Quebec, the warranty of good working order (6 years for a fridge, 5 years for a washer) is counted from the delivery date, a date that isn't on your till receipt. Facts checked December 7, 2026 on the official pages."
+    ],
+    "sections": [
+      {
+        "heading": "Appliance return windows by store",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The return window for an appliance ranges from zero to 90 days depending on the store, and it doesn't always start on the same day: at purchase at Costco, at delivery at RONA and for online orders at Best Buy. Here are the rules each store publishes for its appliances."
+          },
+          {
+            "type": "table",
+            "caption": "Returning a major appliance: official rules as of December 7, 2026",
+            "headers": [
+              "Store",
+              "Returnable?",
+              "Window",
+              "Starts at",
+              "Main conditions"
+            ],
+            "rows": [
+              [
+                "Home Depot",
+                "No",
+                "None",
+                "—",
+                "Refuse the item before signing the delivery receipt; report damage within 48 hours"
+              ],
+              [
+                "RONA",
+                "Yes, if you're not satisfied",
+                "30 days",
+                "Delivery (or purchase, if you take it home yourself)",
+                "Original condition with no scratches, documentation, original sales receipt, store of purchase; delivery fees deducted; 25% fee on special orders"
+              ],
+              [
+                "Best Buy",
+                "Yes, unopened packaging",
+                "30 days",
+                "In-store purchase, or delivery for an online order",
+                "Open box, floor models and Miele major appliances: non-returnable"
+              ],
+              [
+                "Costco",
+                "Yes",
+                "90 days",
+                "Purchase",
+                "An exception to Costco's satisfaction guarantee, which has no time limit for most items"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "These rules apply to appliances. The store's general return window (90 days at Home Depot, for example) doesn't apply to a fridge or a washer. For everything else, see our guides to the [Home Depot return policy](/en/blog/home-depot-return-policy), [RONA](/en/blog/rona-return-policy), [Best Buy](/en/blog/best-buy-canada-return-policy) and [Costco](/en/blog/costco-return-policy)."
+          }
+        ]
+      },
+      {
+        "heading": "Delivery day: 48 hours to report damage",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Inspecting at delivery is your best protection: at Home Depot and RONA, damage or a defect must be reported within 48 hours. Home Depot says items should be inspected thoroughly at the time of delivery and, if you're not satisfied, you can refuse the item \"before signing the delivery receipt.\" After 48 hours, you need to visit a store or call customer service."
+          },
+          {
+            "type": "p",
+            "text": "RONA asks you to report damage to the appliance or your home while the delivery staff are still there, and to have it noted and signed on the delivery manifest. A defect must be reported to RONA within 48 hours of delivery (or of purchase, for an appliance you take home). Best Buy's large-item page doesn't give a deadline for delivery damage: ask when you order."
+          },
+          {
+            "type": "steps",
+            "items": [
+              "Before signing, open the doors and check the sides and top: dents, scratches, cracked glass.",
+              "Write any damage on the delivery slip while the crew is there, and take photos.",
+              "Plug the appliance in as soon as you can and check that it works (cooling, spin, heat).",
+              "Report a problem to the store within 48 hours, in writing if possible.",
+              "Keep the signed delivery slip with the sales receipt: it's what proves the delivery date."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Home Depot: no appliance returns",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "At Home Depot, appliances can't be returned: the policy says \"Major appliances are non-returnable.\" The only time to refuse one is at delivery, before signing the delivery receipt, and damage must be reported within 48 hours. The general 90-day window with a receipt doesn't apply to appliances."
+          },
+          {
+            "type": "p",
+            "text": "An appliance that breaks after delivery is then a warranty matter: the manufacturer's warranty and, in Quebec, the legal warranty and the warranty of good working order (below)."
+          }
+        ]
+      },
+      {
+        "heading": "RONA: 30 days after delivery, with possible fees",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "RONA accepts an appliance return request within 30 days of delivery if you're not 100% satisfied, but the refund excludes delivery fees. For an appliance you take home yourself, the 30 days start at purchase. RONA's published conditions:"
+          },
+          {
+            "type": "bullets",
+            "items": [
+              "**Cancelling before delivery**: at least 48 hours before, through the selling store.",
+              "**Special orders**: a restocking fee of 25% of the purchase price.",
+              "**Refund**: to the original payment method, less delivery fees. You can exchange for an appliance of equal or greater value, with delivery and pick-up charges.",
+              "**Condition**: original condition, with no defect or scratches, with its documentation (guides, instruction booklets), in acceptable sanitary condition.",
+              "**Proof**: the original sales receipt, and the return is made at the store where the appliance was bought."
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "info",
+            "title": "A defect isn't a return",
+            "text": "At RONA, damaged or defective appliances are excluded from this satisfaction return. They follow the 48-hour procedure, then the legal warranty or the manufacturer's warranty, as applicable."
+          }
+        ]
+      },
+      {
+        "heading": "Best Buy: 30 days, only if the packaging is unopened",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Best Buy takes back a major appliance within its 30-day window only if the original packaging hasn't been opened. The 30 days start at the in-store purchase, or at delivery for an online order. Open-box appliances, floor models and Miele major appliances are non-returnable."
+          },
+          {
+            "type": "bullets",
+            "items": [
+              "**2026 holidays**: an item bought between November 2 and December 31, 2026 can be returned until January 10, 2027, or until the end of its standard window if that's later.",
+              "**Pickup**: fridges, freezers, washers, dryers, ranges and dishwashers are \"large items.\" Best Buy schedules a pickup; don't bring them to the store.",
+              "**At the counter**: your receipt, ID and original payment method. Large-item returns aren't handled at Best Buy Mobile or Best Buy Express stores."
+            ]
+          },
+          {
+            "type": "p",
+            "text": "In practice, an appliance that has been unpacked and installed no longer meets the \"unopened packaging\" condition. If you're unsure, ask before installation."
+          }
+        ]
+      },
+      {
+        "heading": "Costco: 90 days after purchase",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Costco accepts returns of major appliances within 90 days of the purchase date. It's an exception: Costco's satisfaction guarantee has no time limit for most items, but televisions, major appliances and several electronics have 90 days. The window starts at purchase, not delivery, so a late delivery shortens it."
+          },
+          {
+            "type": "p",
+            "text": "Details are in our guide to the [Costco return policy](/en/blog/costco-return-policy)."
+          }
+        ]
+      },
+      {
+        "heading": "Worked example: the same fridge bought on Black Friday",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "For the same fridge, the last return date ranges from \"never\" to February 25, 2027, depending on the store. We applied the official rules to a common December case: a refrigerator bought on Friday, November 27, 2026 and delivered on Tuesday, December 15, 2026."
+          },
+          {
+            "type": "figure",
+            "src": "/images/blog/retour-electromenager/delais-refrigerateur-en.png",
+            "width": 1200,
+            "height": 675,
+            "alt": "Bars on a date axis: Home Depot, report damage by December 17; RONA, return until January 14; Best Buy online order, until January 14 if packaging is unopened; Costco, until February 25; warranty of good working order until December 15, 2032",
+            "caption": "Fridge bought November 27 and delivered December 15, 2026. ReFound calculation: start date + number of days. Confirm the date with the store."
+          },
+          {
+            "type": "table",
+            "caption": "Calculated dates for this fridge (ReFound calculation)",
+            "headers": [
+              "Store or remedy",
+              "Rule",
+              "Calculated deadline"
+            ],
+            "rows": [
+              [
+                "Home Depot",
+                "Report damage within 48 h of delivery; no returns",
+                "Thursday, December 17, 2026 (damage only)"
+              ],
+              [
+                "RONA, delivered",
+                "Defects within 48 h; return within 30 days of delivery",
+                "December 17, 2026 (defect); Thursday, January 14, 2027 (return)"
+              ],
+              [
+                "Best Buy, online order",
+                "30 days after delivery, unopened packaging; holidays: January 10, 2027 if later",
+                "Thursday, January 14, 2027"
+              ],
+              [
+                "Costco",
+                "90 days after purchase",
+                "Thursday, February 25, 2027"
+              ],
+              [
+                "Warranty of good working order (Quebec)",
+                "6 years from delivery",
+                "December 15, 2032"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Two takeaways. First, the 48 hours after delivery often fall on a weekday when nobody is home to test the appliance: plan for it. Second, the longest return window (Costco) starts at purchase, while the longest warranty starts at delivery. Both dates matter, but only one is printed on the till receipt."
+          }
+        ]
+      },
+      {
+        "heading": "After the return window: warranties take over",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Once a return is no longer possible, a defective appliance gets repaired, not refunded: through the manufacturer's warranty and, in Quebec, the warranty of good working order and the legal warranty. A warranty doesn't extend the return window; it's a different remedy."
+          },
+          {
+            "type": "h3",
+            "text": "Quebec's warranty of good working order"
+          },
+          {
+            "type": "p",
+            "text": "An appliance bought or leased new from a merchant as of **October 5, 2026** has a warranty of good working order. The merchant or manufacturer must repair it at no cost if it stops working properly during the set period. The warranty includes parts, labour and reasonable transportation or shipping charges. It excludes damage from misuse and normal maintenance."
+          },
+          {
+            "type": "table",
+            "caption": "Warranty of good working order periods, from delivery",
+            "headers": [
+              "Appliance",
+              "Period"
+            ],
+            "rows": [
+              [
+                "Stove, refrigerator, freezer, air conditioner, heat pump",
+                "6 years"
+              ],
+              [
+                "Washing machine, dryer, dishwasher",
+                "5 years"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "The period is calculated from the item's delivery date. You can go to the merchant, the manufacturer or both, and a merchant can't require you to contact the manufacturer. A fridge bought on Black Friday 2026 is therefore covered. Details are in our guide to the [warranty of good working order](/en/blog/quebec-warranty-of-good-working-order)."
+          },
+          {
+            "type": "h3",
+            "text": "The legal warranty and the manufacturer's warranty"
+          },
+          {
+            "type": "p",
+            "text": "Quebec's legal warranty applies to any appliance bought from a merchant, new or used: it must be fit for normal use for a reasonable length of time, given the price paid, the contract and the conditions of use. At purchase, the merchant must also verbally inform you of the existence and duration of the manufacturer's free warranty."
+          },
+          {
+            "type": "h3",
+            "text": "The extended warranty you bought on Black Friday"
+          },
+          {
+            "type": "p",
+            "text": "In Quebec, an additional warranty can be cancelled without fees or penalties within 10 days of purchase, according to the Office de la protection du consommateur (the period can be longer in some cases). For a plan bought on November 27, our count gives December 7. Before paying for a plan, compare it with the free warranties above: see [whether an extended warranty is worth it](/en/blog/extended-warranty-worth-it)."
+          },
+          {
+            "type": "callout",
+            "tone": "info",
+            "title": "Outside Quebec",
+            "text": "Elsewhere in Canada, businesses don't have to accept returns unless the item is defective, as the federal Office of Consumer Affairs points out. The store's policy and the manufacturer's warranty are then your main remedies."
+          }
+        ]
+      },
+      {
+        "heading": "Documents to keep: the till receipt isn't enough",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "For an appliance, keep three documents: the sales receipt, the signed delivery slip and the warranty document. The Office de la protection du consommateur advises keeping a copy of the receipt and the warranty documents, and photocopying the invoice because the original writing can fade. It also recommends having the precise delivery date written on the invoice, rather than \"rush\" or \"in 4 to 6 weeks.\""
+          },
+          {
+            "type": "p",
+            "text": "The receipt alone leaves three gaps:"
+          },
+          {
+            "type": "bullets",
+            "items": [
+              "**The delivery date isn't on it.** Yet it starts the RONA return window, the Best Buy window for online orders and the warranty of good working order.",
+              "**The warranty isn't on it.** The printed line gives a code and a shortened description, rarely the length of the manufacturer's warranty.",
+              "**Paper doesn't last 6 years.** A thermal receipt can fade long before a 5- or 6-year warranty ends. See [what to do with a faded receipt](/en/blog/faded-receipt-what-to-do)."
+            ]
+          },
+          {
+            "type": "h3",
+            "text": "What ReFound does, and doesn't do"
+          },
+          {
+            "type": "p",
+            "text": "Scan the sales receipt on the day of purchase with ReFound (free, on iPhone and Android): you keep a readable copy even if the paper fades. ReFound identifies the items and shows their warranty when the information is available. On a real Canadian Tire receipt, for example, the line \"DETRT NTTY LIQ\" was identified as Urnex liquid coffee maker descaler, 414 mL, with a one-year manufacturer's warranty: none of that was readable on the paper."
+          },
+          {
+            "type": "p",
+            "text": "Two limits to know. The return deadline ReFound shows is estimated from the store's **general** policy (90 days at Home Depot and RONA), not from appliance-specific rules: for a fridge, that item's rules are the ones that count. And the warranty of good working order starts at delivery: keep the signed delivery slip with your documents. With ReFound Pro, a reminder arrives 30 days before a saved warranty ends."
+          }
+        ]
+      }
+    ],
+    "faqTitle": "Frequently asked questions",
+    "faq": [
+      {
+        "q": "Can you return an appliance to Home Depot?",
+        "a": "No. Home Depot's policy says major appliances are non-returnable. You can refuse the appliance at delivery, before signing the delivery receipt, and damage must be reported within 48 hours."
+      },
+      {
+        "q": "How long do you have to return an appliance to RONA?",
+        "a": "RONA accepts a return request within 30 days of delivery (or of purchase, if you take it home yourself), with the original sales receipt, at the store of purchase, with the appliance in original condition. Delivery fees are deducted and special orders carry a 25% restocking fee."
+      },
+      {
+        "q": "What should I do if my appliance is delivered damaged?",
+        "a": "Write the damage on the delivery slip while the crew is there, take photos, then report it to the store within 48 hours. At Home Depot, you can refuse the appliance before signing the delivery receipt."
+      },
+      {
+        "q": "Does Quebec's warranty of good working order start at purchase or delivery?",
+        "a": "At delivery. According to the Office de la protection du consommateur, the period (6 years for a fridge or stove, 5 years for a washer, dryer or dishwasher) is calculated from the delivery date, for an appliance bought new as of October 5, 2026."
+      }
+    ],
+    "ctaTitle": "Keep your appliance receipt readable until the warranty ends",
+    "ctaBody": "Scan the sales receipt on the day you buy: ReFound keeps a readable copy and shows the appliance's warranty when the information is available. Keep the signed delivery slip with your documents.",
+    "relatedTitle": "Keep reading",
+    "related": [
+      {
+        "label": "Quebec warranty of good working order",
+        "href": "/en/blog/quebec-warranty-of-good-working-order",
+        "desc": "Periods, end dates and proof to keep."
+      },
+      {
+        "label": "Home Depot return policy",
+        "href": "/en/blog/home-depot-return-policy",
+        "desc": "Windows, receipts and warranties for everything else."
+      },
+      {
+        "label": "RONA return policy",
+        "href": "/en/blog/rona-return-policy",
+        "desc": "90 days for most items."
+      },
+      {
+        "label": "Is an extended warranty worth it?",
+        "href": "/en/blog/extended-warranty-worth-it",
+        "desc": "Comparing a paid plan with free warranties."
+      },
+      {
+        "label": "How to make a warranty claim",
+        "href": "/en/blog/how-to-make-a-warranty-claim",
+        "desc": "Who to contact and what to bring."
+      },
+      {
+        "label": "Warranty tracker app",
+        "href": "/en/warranty-tracker-app",
+        "desc": "Keep proof of purchase for your appliances."
+      }
+    ],
+    "sourcesTitle": "Sources",
+    "sources": [
+      {
+        "label": "Return Policy",
+        "publisher": "Home Depot Canada",
+        "url": "https://homedepot.ca/returns",
+        "accessed": "2026-12-07"
+      },
+      {
+        "label": "Returns and refunds of appliances",
+        "publisher": "RONA",
+        "url": "https://www.rona.ca/en/returns-and-refunds-appliances",
+        "accessed": "2026-12-07"
+      },
+      {
+        "label": "Best Buy Return and Exchange Policies",
+        "publisher": "Best Buy Canada",
+        "url": "https://www.bestbuy.ca/en-ca/help/returns-and-exchanges/best-buy-return-and-exchange-policies",
+        "accessed": "2026-12-07"
+      },
+      {
+        "label": "Returning a large item",
+        "publisher": "Best Buy Canada",
+        "url": "https://www.bestbuy.ca/en-ca/help/returns-and-exchanges/returning-or-exchanging-a-best-buy-product/returning-a-large-item",
+        "accessed": "2026-12-07"
+      },
+      {
+        "label": "Membership Conditions and Regulations",
+        "publisher": "Costco Canada",
+        "url": "https://www.costco.ca/membership-conditions-regulations.html?langId=-24",
+        "accessed": "2026-12-07"
+      },
+      {
+        "label": "Performance warranty on certain appliances and electronic devices",
+        "publisher": "Office de la protection du consommateur",
+        "url": "https://www.opc.gouv.qc.ca/en/consumer/topic/warranties/performance/appliance-electronic",
+        "accessed": "2026-12-07"
+      },
+      {
+        "label": "Appliances: warranties provided by law (in French)",
+        "publisher": "Office de la protection du consommateur",
+        "url": "https://www.opc.gouv.qc.ca/consommateur/bien-service/bien-consommation/electromenager/garantie/garanties-legales",
+        "accessed": "2026-12-07"
+      },
+      {
+        "label": "Consumer Tips - Appliances: before buying",
+        "publisher": "Office de la protection du consommateur",
+        "url": "https://www.opc.gouv.qc.ca/en/consumer/good-service/goods/appliance/advice/buyin",
+        "accessed": "2026-12-07"
+      },
+      {
+        "label": "Before buying appliances: agreeing on a delivery date",
+        "publisher": "Office de la protection du consommateur",
+        "url": "https://www.opc.gouv.qc.ca/en/consumer/good-service/goods/appliance/advice/buyin/agreeing-delivery-date/",
+        "accessed": "2026-12-07"
+      },
+      {
+        "label": "Refunds and exchanges (in French)",
+        "publisher": "Bureau de la consommation (Gouvernement du Canada)",
+        "url": "https://ised-isde.canada.ca/site/bureau-consommation/fr/pratiques-commerciales-preoccupations-consommateurs/remboursement-echange",
+        "accessed": "2026-12-07"
+      }
+    ],
+    "factCheckLabel": "Facts checked December 7, 2026"
+  }
+}
