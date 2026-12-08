@@ -1,0 +1,845 @@
+{
+  "schemaVersion": 1,
+  "slug": "enregistrer-produit-garantie",
+  "frPath": "/blog/enregistrer-produit-garantie",
+  "enPath": "/en/blog/product-registration-warranty",
+  "datePublished": "2026-12-08T09:00:00-05:00",
+  "dateModified": "2026-12-08T09:00:00-05:00",
+  "lastFactCheck": "2026-12-08",
+  "cover": {
+    "src": "/images/blog/enregistrer-produit-garantie/cover.png",
+    "width": 1200,
+    "height": 630
+  },
+  "assets": [
+    "cover.png",
+    "recu-reel-fr.png",
+    "recu-reel-en.png",
+    "cadeau-garantie-fr.png",
+    "cadeau-garantie-en.png"
+  ],
+  "fr": {
+    "metaTitle": "Enregistrer un produit pour la garantie : obligatoire? | ReFound",
+    "metaDescription": "En général, non : la garantie du fabricant dépend de la preuve d'achat, pas de l'enregistrement. Les exceptions, les cadeaux des Fêtes et de vrais reçus.",
+    "keywords": "enregistrer un produit garantie, carte de garantie obligatoire, enregistrement produit garantie, garantie fabricant preuve d'achat, garantie cadeau de Noël, garantie sans enregistrement, carte de garantie non retournée Québec",
+    "category": "Guide",
+    "date": "8 décembre 2026",
+    "readingTime": "8 min de lecture",
+    "breadcrumb": "Enregistrer un produit pour la garantie",
+    "eyebrow": "Garanties",
+    "h1": "Faut-il enregistrer un produit pour avoir la garantie?",
+    "card": {
+      "title": "Faut-il enregistrer un produit pour avoir la garantie?",
+      "subtitle": "Ce que demandent Panasonic, Breville, LG et KitchenAid, ce que dit l'OPC, et pourquoi la garantie d'un cadeau a commencé avant Noël."
+    },
+    "coverAlt": "Une carte d'enregistrement de garantie mise de côté et un reçu de caisse coché, à côté d'une boîte de produit",
+    "intro": [
+      "Réponse courte : dans la plupart des cas, non. La garantie du fabricant s'applique même si vous n'avez jamais enregistré le produit. Panasonic Canada écrit qu'il « n'est pas nécessaire d'enregistrer votre produit afin que la garantie soit valide », et Breville, que l'enregistrement « n'est pas requis pour activer la garantie ». Ce que les fabricants demandent, c'est une preuve d'achat.",
+      "Il y a des exceptions : certaines garanties plus longues exigent l'enregistrement, et enregistrer un appareil reste utile pour recevoir les avis de sécurité. Ce guide compare ce que demandent quatre fabricants, montre ce qu'une vraie ligne de reçu prouve (et ce qu'elle ne dit pas), et calcule la garantie d'un cadeau acheté le Vendredi fou.",
+      "Conditions vérifiées sur les sites officiels le 8 décembre 2026. Elles varient selon la marque et le produit : le document de garantie de votre appareil a le dernier mot."
+    ],
+    "sections": [
+      {
+        "heading": "Faut-il enregistrer un produit pour que la garantie soit valide?",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Non, pas pour la garantie de base de la plupart des appareils. Chez les fabricants que nous avons vérifiés, la garantie standard dépend de la preuve d'achat, pas d'un formulaire en ligne ou d'une carte postée. L'enregistrement sert à autre chose : vous joindre, vous offrir des services, ou activer une garantie plus longue quand le fabricant le précise."
+          },
+          {
+            "type": "table",
+            "caption": "Enregistrement et preuve d'achat chez quatre fabricants (pages consultées le 8 décembre 2026)",
+            "headers": [
+              "Fabricant",
+              "Enregistrement obligatoire pour la garantie?",
+              "Preuve demandée"
+            ],
+            "rows": [
+              [
+                "Panasonic Canada",
+                "Non : « Il n'est pas nécessaire d'enregistrer votre produit »",
+                "Reçu d'achat ou autre pièce justificative de la date d'achat original, indiquant le montant payé et le lieu de l'achat"
+              ],
+              [
+                "Breville",
+                "Non : « pas requis pour activer la garantie »",
+                "Reçu original du détaillant ou copie, indiquant le numéro de modèle, le paiement et la date de l'achat"
+              ],
+              [
+                "LG (garantie standard)",
+                "Non demandé pour la garantie standard d'un an",
+                "Facture de vente : le réparateur peut refuser la réparation sans elle"
+              ],
+              [
+                "KitchenAid (table de cuisson)",
+                "Non mentionné dans le document de garantie",
+                "« Une preuve d'achat est obligatoire », avec le nom et l'adresse du marchand"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Breville va plus loin : sa page précise que l'enregistrement ne remplace pas la preuve d'achat. Autrement dit, un produit enregistré sans reçu peut poser plus de problèmes qu'un produit jamais enregistré dont vous avez gardé le reçu."
+          },
+          {
+            "type": "p",
+            "text": "Le gouvernement du Canada conseille quand même d'enregistrer : « Assurez-vous d'enregistrer en ligne les garanties et les produits nouvellement achetés », et de conserver les reçus de vente, parce qu'une réclamation demande de la documentation « comme les renseignements sur votre garantie et les reçus de vente originaux ». Les deux conseils vont ensemble : enregistrer aide, garder le reçu est essentiel."
+          }
+        ]
+      },
+      {
+        "heading": "Au Québec : une carte de garantie non retournée ne peut pas bloquer la garantie",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Au Québec, un commerçant ou un fabricant ne peut pas refuser une garantie de base parce que vous n'avez pas renvoyé la carte. Dans ses consignes aux commerçants sur les garanties accordées gratuitement par le commerçant ou le fabricant, l'Office de la protection du consommateur (OPC) écrit : « Vous ne pouvez pas refuser d'exécuter la garantie sous prétexte que le consommateur ne vous a pas retourné ce document ou que vous ne l'avez pas validé. »"
+          },
+          {
+            "type": "p",
+            "text": "Les garanties de la loi, elles, ne dépendent d'aucun formulaire. Selon l'OPC, elles « s'appliquent automatiquement et sans frais, même si le commerçant ou le fabricant dit vendre l'appareil sans garantie ». La garantie légale prévoit qu'un bien doit pouvoir servir à un usage normal pendant une durée raisonnable, et vous pouvez vous adresser au commerçant, au fabricant ou aux deux. Pour plusieurs appareils électroniques achetés neufs depuis le 5 octobre 2026, s'ajoute la [garantie de bon fonctionnement](/blog/garantie-bon-fonctionnement-quebec)."
+          },
+          {
+            "type": "p",
+            "text": "Ailleurs au Canada, les règles varient selon la province. La page fédérale sur les garanties rappelle que « des garanties implicites s'appliquent à la vente de tous les biens de consommation »."
+          }
+        ]
+      },
+      {
+        "heading": "Quand l'enregistrement compte vraiment",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "L'enregistrement devient important quand le document de garantie en fait une condition, souvent pour une couverture plus longue que la garantie de base. LG en donne un exemple clair : sa garantie standard d'un an exclut les climatiseurs, qui ont une garantie limitée « enregistrée » de 10 ans sur les pièces et le compresseur (pièces seulement, main-d'œuvre non incluse). Pour en profiter, LG demande d'enregistrer le produit."
+          },
+          {
+            "type": "p",
+            "text": "Trois bonnes raisons d'enregistrer un appareil, même quand la garantie de base n'en dépend pas :"
+          },
+          {
+            "type": "bullets",
+            "items": [
+              "**Une garantie prolongée ou « enregistrée »** : si le document de garantie dit qu'elle exige l'enregistrement, c'est une condition. Respectez-la et notez la date.",
+              "**Les avis de sécurité** : Santé Canada recommande d'enregistrer votre produit auprès du fabricant « pour recevoir des mises à jour de sécurité », par exemple un changement aux instructions ou des pièces de rechange. Voyez aussi [que faire en cas de rappel de produit](/blog/rappel-produit-recu).",
+              "**Un dossier chez le fabricant** : le modèle, le numéro de série et la date sont déjà notés le jour où vous appelez le service."
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "warning",
+            "title": "Lisez le document de garantie, pas seulement la boîte",
+            "text": "Chaque fabricant fixe ses propres conditions, et elles peuvent changer d'un produit à l'autre chez la même marque. Si le document exige l'enregistrement dans un délai précis pour obtenir une couverture, faites-le dans ce délai. Au Québec, le document doit indiquer la procédure à suivre pour faire exécuter la garantie."
+          }
+        ]
+      },
+      {
+        "heading": "Ce que la ligne du reçu prouve, et ce qu'elle ne dit pas",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Un reçu de caisse prouve la date, le magasin et le montant payé, ce que demandent la plupart des fabricants. Mais la ligne imprimée ne donne pas toujours la marque ni le modèle, alors que Breville, par exemple, demande un reçu qui indique le numéro de modèle. Voici quatre lignes tirées de vrais reçus numérisés avec ReFound :"
+          },
+          {
+            "type": "figure",
+            "src": "/images/blog/enregistrer-produit-garantie/recu-reel-fr.png",
+            "width": 1200,
+            "height": 675,
+            "alt": "Quatre lignes de vrais reçus Walmart, RONA+ et Bureau en Gros : la ligne imprimée, le produit identifié par ReFound et la garantie du fabricant affichée",
+            "caption": "Ligne imprimée, produit identifié et garantie affichée sur de vrais reçus. Garantie quand l'information est disponible ; les conditions du fabricant font foi."
+          },
+          {
+            "type": "table",
+            "caption": "Quatre lignes de vrais reçus, et ce que ReFound a trouvé",
+            "headers": [
+              "Ligne imprimée",
+              "Produit identifié par ReFound",
+              "Garantie affichée",
+              "Prix payé"
+            ],
+            "rows": [
+              [
+                "CER ES 5QT",
+                "T-fal Céramique Essential, faitout jumbo de 5 pintes (Walmart, 26 mai 2026)",
+                "1 an, fabricant",
+                "34,97 $"
+              ],
+              [
+                "BOUTEILLE",
+                "Bouteille inox Minecraft 13,5 oz de Zak Designs (Walmart, 26 mai 2026)",
+                "1 an, fabricant",
+                "17,97 $"
+              ],
+              [
+                "VERNIS FINI SAT.BASE EAU 472ML",
+                "Vernis à l'eau pour bois d'intérieur Saman, clair, fini satiné, 472 ml (RONA+, 19 avril 2026)",
+                "15 ans, limitée, fabricant",
+                "18,53 $"
+              ],
+              [
+                "LEGO Creator Araigné",
+                "LEGO Creator 3-en-1, l'araignée (31114) (Bureau en Gros, 19 juin 2025)",
+                "2 ans, fabricant (estimée)",
+                "16,99 $"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "« BOUTEILLE » ne dit ni la marque ni le modèle. Le jour où le fabricant demande une preuve d'achat, ce reçu prouve bien un achat chez Walmart le 26 mai 2026 pour 17,97 $, mais rien n'y relie la ligne à une bouteille Zak Designs. Même chose pour « CER ES 5QT » : il faut savoir que c'est un faitout T-fal pour savoir à qui s'adresser. Ces garanties ne figurent sur aucun des reçus."
+          },
+          {
+            "type": "table",
+            "caption": "Ce que les fabricants demandent, et ce qu'un reçu de caisse contient",
+            "headers": [
+              "Élément demandé",
+              "Sur le reçu de caisse?",
+              "Qui le demande (exemples)"
+            ],
+            "rows": [
+              [
+                "Date d'achat",
+                "Oui",
+                "Panasonic, Breville, LG (la garantie part de cette date)"
+              ],
+              [
+                "Nom du magasin, lieu de l'achat",
+                "Oui, en haut du reçu",
+                "Panasonic ; KitchenAid demande aussi l'adresse du marchand"
+              ],
+              [
+                "Montant payé",
+                "Oui",
+                "Panasonic ; Breville (le paiement)"
+              ],
+              [
+                "Numéro de modèle",
+                "Pas toujours : la ligne peut être une abréviation comme « CER ES 5QT »",
+                "Breville"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Le numéro de modèle et le numéro de série sont imprimés sur l'appareil ou sa boîte. Une photo de cette étiquette, gardée avec le reçu, comble ce que la ligne de caisse ne dit pas."
+          }
+        ]
+      },
+      {
+        "heading": "Un cadeau des Fêtes : la garantie a commencé avant Noël",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "La garantie d'un fabricant part généralement de la date d'achat, pas du jour où le cadeau est déballé. Breville l'écrit : « La garantie commence à la date d'achat du produit en Amérique du Nord par le consommateur ». Chez LG, la garantie standard d'un an court à partir de la date d'achat figurant sur la facture de vente."
+          },
+          {
+            "type": "figure",
+            "src": "/images/blog/enregistrer-produit-garantie/cadeau-garantie-fr.png",
+            "width": 1200,
+            "height": 675,
+            "alt": "Ligne du temps à l'échelle : achat le 27 novembre 2026, cadeau ouvert le 25 décembre 2026, fin d'une garantie d'un an le 27 novembre 2027, avant le Noël suivant",
+            "caption": "Une garantie d'un an qui part de la date d'achat : environ 11 mois de couverture pour la personne qui reçoit le cadeau."
+          },
+          {
+            "type": "table",
+            "caption": "Calcul pour un cadeau acheté le Vendredi fou 2026, avec une garantie d'un an qui part de l'achat",
+            "headers": [
+              "Étape",
+              "Date"
+            ],
+            "rows": [
+              [
+                "Achat (Vendredi fou)",
+                "27 novembre 2026"
+              ],
+              [
+                "Cadeau déballé",
+                "25 décembre 2026"
+              ],
+              [
+                "Fin de la garantie d'un an du fabricant",
+                "27 novembre 2027"
+              ],
+              [
+                "Couverture réelle après le déballage",
+                "337 jours, environ 11 mois"
+              ],
+              [
+                "Noël suivant",
+                "25 décembre 2027 : la garantie d'un an est terminée"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "La date d'achat, c'est la personne qui a offert le cadeau qui l'a, sur son reçu. Si le reçu-cadeau que vous avez reçu n'affiche pas le prix, il ne contient pas tout ce que Panasonic demande (le montant payé et le lieu de l'achat). Le plus simple : demander une copie du reçu à la personne qui a fait l'achat, maintenant, pendant qu'il est encore lisible."
+          },
+          {
+            "type": "p",
+            "text": "LG précise aussi que vous devez être le « propriétaire original » de l'appareil. Sa page ne dit pas comment ce critère s'applique à un cadeau : en cas de doute, posez la question au service de LG avant d'avoir besoin d'une réparation. Au Québec, les garanties de la loi s'ajoutent à celle du fabricant ; pour retourner plutôt que réparer, voyez [comment retourner un cadeau de Noël](/blog/retourner-cadeau-noel)."
+          }
+        ]
+      },
+      {
+        "heading": "Ce que ReFound fait, et ne fait pas, pour vos garanties",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "ReFound n'enregistre pas vos produits auprès des fabricants. Il garde la preuve d'achat que la garantie exige, et rend la ligne du reçu compréhensible."
+          },
+          {
+            "type": "bullets",
+            "items": [
+              "**Une copie lisible du reçu** : l'OPC recommande de numériser ou de photocopier les reçus imprimés sur papier thermique ; gardez aussi l'original. La numérisation est gratuite et illimitée dans ReFound.",
+              "**Le produit derrière la ligne** : ReFound identifie le nom réel du produit, avec son image et un lien vers la fiche du marchand, quand l'information est disponible.",
+              "**La garantie et sa date de fin** : la garantie du magasin ou du fabricant s'affiche avec sa date de fin calculée, quand l'information est disponible. Certaines garanties sont estimées ; les conditions du fabricant font foi.",
+              "**Un rappel avant la fin** : avec ReFound Pro, un rappel arrive 30 jours avant l'expiration d'une garantie.",
+              "**Le reçu d'un cadeau** : la personne qui a fait l'achat peut [partager le reçu](/blog/partager-recu-conjoint-famille) avec celle qui reçoit le cadeau, un reçu à la fois."
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "info",
+            "title": "La preuve d'achat, pas la carte postée",
+            "text": "Pour la garantie de base, c'est le reçu qui compte. Numérisez-le le jour de l'achat : la date, le magasin et le prix restent lisibles, et la garantie trouvée s'affiche à côté quand elle est disponible."
+          }
+        ]
+      },
+      {
+        "heading": "Avant de jeter la boîte : la liste",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Cinq gestes, le jour du déballage, suffisent pour qu'une réclamation de garantie soit simple dans un an :"
+          },
+          {
+            "type": "steps",
+            "items": [
+              "Gardez le reçu original et numérisez-le : la date, le magasin et le prix sont ce que les fabricants demandent.",
+              "Photographiez l'étiquette du modèle et du numéro de série, sur l'appareil ou la boîte.",
+              "Lisez le document de garantie : si une couverture plus longue exige l'enregistrement, faites-le et notez la date.",
+              "Enregistrez l'appareil si vous voulez recevoir les avis de sécurité du fabricant.",
+              "Pour un cadeau, demandez dès maintenant une copie du reçu à la personne qui l'a acheté."
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Le jour où l'appareil brise, voyez [à qui s'adresser pour une réclamation de garantie](/blog/reclamation-garantie) et [combien de temps garder vos reçus](/blog/combien-de-temps-garder-recus)."
+          }
+        ]
+      }
+    ],
+    "faqTitle": "Questions fréquentes",
+    "faq": [
+      {
+        "q": "Ma garantie est-elle annulée si je n'ai pas envoyé la carte de garantie?",
+        "a": "En général, non. Panasonic et Breville écrivent que l'enregistrement n'est pas nécessaire pour la garantie. Au Québec, l'OPC indique qu'un commerçant ne peut pas refuser une garantie de base parce que le document n'a pas été retourné ou validé. Gardez surtout le reçu."
+      },
+      {
+        "q": "Dans quels cas faut-il enregistrer un produit?",
+        "a": "Quand le document de garantie en fait une condition, souvent pour une couverture plus longue. Par exemple, LG demande d'enregistrer ses climatiseurs pour la garantie limitée de 10 ans sur les pièces et le compresseur."
+      },
+      {
+        "q": "La garantie d'un cadeau commence-t-elle quand on le déballe?",
+        "a": "Non, elle part généralement de la date d'achat. Breville et LG le précisent. Un cadeau acheté le 27 novembre 2026 avec une garantie d'un an est couvert jusqu'au 27 novembre 2027."
+      },
+      {
+        "q": "Une copie du reçu suffit-elle pour la garantie?",
+        "a": "Ça dépend du fabricant. Breville accepte l'original ou une copie du reçu du détaillant. LG demande la facture de vente. Gardez l'original et une copie numérisée."
+      }
+    ],
+    "ctaTitle": "Gardez la preuve d'achat que la garantie demande",
+    "ctaBody": "Numérisez le reçu dès l'achat : ReFound garde une copie lisible, identifie le produit derrière la ligne et affiche la garantie avec sa date de fin quand l'information est disponible.",
+    "relatedTitle": "Pour aller plus loin",
+    "related": [
+      {
+        "label": "Réclamation de garantie",
+        "href": "/blog/reclamation-garantie",
+        "desc": "À qui s'adresser et quoi apporter."
+      },
+      {
+        "label": "Garantie de bon fonctionnement au Québec",
+        "href": "/blog/garantie-bon-fonctionnement-quebec",
+        "desc": "Les durées et les preuves à garder."
+      },
+      {
+        "label": "Garantie du magasin ou du fabricant",
+        "href": "/blog/garantie-magasin-vs-garantie-manufacturier",
+        "desc": "Ce qui change entre les deux."
+      },
+      {
+        "label": "Application de garanties",
+        "href": "/application-garanties",
+        "desc": "Garder ses preuves d'achat avec leurs garanties."
+      }
+    ],
+    "sourcesTitle": "Sources",
+    "sources": [
+      {
+        "label": "Garantie sur les produits Panasonic au Canada",
+        "publisher": "Panasonic",
+        "url": "https://help.na.panasonic.com/answers/garantie-sur-les-produits-panasonic-au-canada/",
+        "accessed": "2026-12-08"
+      },
+      {
+        "label": "Garantie",
+        "publisher": "Breville Canada",
+        "url": "https://www.breville.com/ca/fr/support/warranty.html",
+        "accessed": "2026-12-08"
+      },
+      {
+        "label": "Information de garantie",
+        "publisher": "LG Électronique Canada",
+        "url": "https://www.lg.com/ca_fr/soutien/information-de-garantie/",
+        "accessed": "2026-12-08"
+      },
+      {
+        "label": "Garantie limitée de la table de cuisson KitchenAid (document bilingue)",
+        "publisher": "KitchenAid Canada",
+        "url": "https://www.kitchenaid.ca/content/dam/global/documents/202308/warranty-w11684688-revA.pdf",
+        "accessed": "2026-12-08"
+      },
+      {
+        "label": "Garanties",
+        "publisher": "Bureau de la consommation, Gouvernement du Canada",
+        "url": "https://ised-isde.canada.ca/site/bureau-consommation/fr/marche-daujourdhui/garanties",
+        "accessed": "2026-12-08"
+      },
+      {
+        "label": "Garanties de base accordées gratuitement par le commerçant ou le fabricant",
+        "publisher": "Office de la protection du consommateur",
+        "url": "https://www.opc.gouv.qc.ca/commercant/pratique-commerce/garanties/base",
+        "accessed": "2026-12-08"
+      },
+      {
+        "label": "Garanties prévues par la loi (appareils électroniques)",
+        "publisher": "Office de la protection du consommateur",
+        "url": "https://www.opc.gouv.qc.ca/consommateur/bien-service/bien-consommation/electronique/garantie/garanties-legales",
+        "accessed": "2026-12-08"
+      },
+      {
+        "label": "Obtenir de l'information sur la garantie du commerçant ou du fabricant",
+        "publisher": "Office de la protection du consommateur",
+        "url": "https://www.opc.gouv.qc.ca/consommateur/sujet/garanties/conseil-bien/commercant-fabricant/",
+        "accessed": "2026-12-08"
+      },
+      {
+        "label": "Magasinage en ligne : sécurité des produits",
+        "publisher": "Santé Canada",
+        "url": "https://www.canada.ca/fr/sante-canada/services/acheter-produits-consommation-ligne.html",
+        "accessed": "2026-12-08"
+      }
+    ],
+    "factCheckLabel": "Faits vérifiés le 8 décembre 2026"
+  },
+  "en": {
+    "metaTitle": "Do You Need to Register a Product for the Warranty? | ReFound",
+    "metaDescription": "Usually not: manufacturer warranties depend on proof of purchase, not registration. The exceptions, holiday gifts, and real receipt examples.",
+    "keywords": "register product for warranty, warranty card required, product registration warranty Canada, manufacturer warranty proof of purchase, gift warranty start date, warranty without registration, warranty card not returned Quebec",
+    "category": "Guide",
+    "date": "December 8, 2026",
+    "readingTime": "8 min read",
+    "breadcrumb": "Registering a product for the warranty",
+    "eyebrow": "Warranties",
+    "h1": "Do You Need to Register a Product to Get the Warranty?",
+    "card": {
+      "title": "Do you need to register a product to get the warranty?",
+      "subtitle": "What Panasonic, Breville, LG and KitchenAid ask for, what Quebec's OPC says, and why a gift's warranty started before Christmas."
+    },
+    "coverAlt": "A warranty registration card set aside and a checked till receipt next to a product box",
+    "intro": [
+      "Short answer: in most cases, no. The manufacturer's warranty applies even if you never registered the product. Panasonic Canada says \"It is not necessary to register your Panasonic product for warranty purposes,\" and Breville says registration \"is not required to activate any warranty.\" What manufacturers ask for is proof of purchase.",
+      "There are exceptions: some longer warranties require registration, and registering an appliance is still useful for safety notices. This guide compares what four manufacturers ask for, shows what a real receipt line proves (and what it leaves out), and works out the warranty on a gift bought on Black Friday.",
+      "Terms checked on the official websites on December 8, 2026. They vary by brand and product: your product's warranty document has the final word."
+    ],
+    "sections": [
+      {
+        "heading": "Do you have to register a product for the warranty to be valid?",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "No, not for the basic warranty on most products. At the manufacturers we checked, the standard warranty depends on proof of purchase, not on an online form or a mailed card. Registration does other things: it lets the brand reach you, offer services, or activate a longer warranty when the terms say so."
+          },
+          {
+            "type": "table",
+            "caption": "Registration and proof of purchase at four manufacturers (pages checked December 8, 2026)",
+            "headers": [
+              "Manufacturer",
+              "Registration required for the warranty?",
+              "Proof requested"
+            ],
+            "rows": [
+              [
+                "Panasonic Canada",
+                "No: \"It is not necessary to register\"",
+                "Purchase receipt or other proof of the date of original purchase, showing the amount paid and place of purchase"
+              ],
+              [
+                "Breville",
+                "No: \"not required to activate any warranty\"",
+                "Original or copy of the retailer sales receipt, showing the model number, payment and date of purchase"
+              ],
+              [
+                "LG (standard warranty)",
+                "Not requested for the 1-year standard warranty",
+                "Bill of sale: the servicer can refuse a repair without it"
+              ],
+              [
+                "KitchenAid (cooktop)",
+                "Not mentioned in the warranty document",
+                "\"Proof of purchase is required to obtain warranty service,\" including the dealer or retailer name and address"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Breville adds that registration \"is not a substitute for a proof of purchase.\" In other words, a registered product with no receipt can be more trouble than an unregistered one whose receipt you kept."
+          },
+          {
+            "type": "p",
+            "text": "The Government of Canada still recommends registering: \"Make sure to register newly bought products and warranties online,\" and keep sales receipts, because a claim requires \"documentation, such as your warranty information and original sales receipts.\" The two pieces of advice go together: registering helps, keeping the receipt is essential."
+          }
+        ]
+      },
+      {
+        "heading": "In Quebec: an unreturned warranty card can't block the warranty",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "In Quebec, a merchant or manufacturer cannot refuse a basic warranty because you did not send back the card. In its guidance to merchants on warranties provided free of charge by the merchant or manufacturer, the Office de la protection du consommateur (OPC) writes (our translation): \"You cannot refuse to perform the warranty on the grounds that the consumer did not return this document to you or that you did not validate it.\" This page is only available in French."
+          },
+          {
+            "type": "p",
+            "text": "The warranties provided by law don't depend on any form. According to the OPC, they \"apply automatically and without charge, even if the merchant or the manufacturer claims\" to sell the device without a warranty. The legal warranty says goods \"must serve for normal use for a reasonable period of time,\" and \"a merchant may not require that you deal with the manufacturer.\" For several electronic devices bought new since October 5, 2026, the [warranty of good working order](/en/blog/quebec-warranty-of-good-working-order) also applies."
+          },
+          {
+            "type": "p",
+            "text": "Elsewhere in Canada, the rules vary by province. The federal page on warranties notes that implied warranties apply to the sale of all consumer goods."
+          }
+        ]
+      },
+      {
+        "heading": "When registration really matters",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Registration matters when the warranty document makes it a condition, often for coverage longer than the basic warranty. LG is a clear example: its 1-year standard warranty excludes air conditioners, which have a \"limited registered warranty\" of 10 years on parts and 10 years on the compressor (parts only, labour not included). \"To enjoy the benefit of 10 year parts and compressor warranty, please register your product.\""
+          },
+          {
+            "type": "p",
+            "text": "Three good reasons to register a product, even when the basic warranty doesn't depend on it:"
+          },
+          {
+            "type": "bullets",
+            "items": [
+              "**An extended or \"registered\" warranty**: if the warranty document says it requires registration, that's a condition. Meet it and note the date.",
+              "**Safety notices**: Health Canada recommends \"registering your product with the manufacturer to receive safety updates,\" such as changes to instructions or replacement parts. See also [what to do about a product recall](/en/blog/product-recall-receipt).",
+              "**A record with the manufacturer**: the model, serial number and date are already on file the day you call for service."
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "warning",
+            "title": "Read the warranty document, not just the box",
+            "text": "Each manufacturer sets its own terms, and they can differ between products from the same brand. If the document requires registration within a set time to get coverage, do it within that time. In Quebec, the document must state the procedure to follow to have the warranty performed."
+          }
+        ]
+      },
+      {
+        "heading": "What a receipt line proves, and what it doesn't say",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "A till receipt proves the date, the store and the amount paid, which is what most manufacturers ask for. But the printed line doesn't always show the brand or the model, while Breville, for example, asks for a receipt that shows the model number. Here are four lines from real receipts scanned with ReFound:"
+          },
+          {
+            "type": "figure",
+            "src": "/images/blog/enregistrer-produit-garantie/recu-reel-en.png",
+            "width": 1200,
+            "height": 675,
+            "alt": "Four lines from real Walmart, RONA+ and Staples receipts: the printed line, the product identified by ReFound and the manufacturer warranty shown",
+            "caption": "Printed line, identified product and warranty shown on real receipts. Warranty when the information is available; the manufacturer's terms apply."
+          },
+          {
+            "type": "table",
+            "caption": "Four lines from real receipts, and what ReFound found",
+            "headers": [
+              "Printed line",
+              "Product identified by ReFound",
+              "Warranty shown",
+              "Price paid"
+            ],
+            "rows": [
+              [
+                "CER ES 5QT",
+                "T-fal Ceramic Essential 5-quart jumbo cooker (Walmart, May 26, 2026)",
+                "1 year, manufacturer",
+                "$34.97"
+              ],
+              [
+                "BOUTEILLE",
+                "Zak Designs Minecraft stainless steel bottle, 13.5 oz (Walmart, May 26, 2026)",
+                "1 year, manufacturer",
+                "$17.97"
+              ],
+              [
+                "VERNIS FINI SAT.BASE EAU 472ML",
+                "Saman water-based interior wood varnish, clear, satin, 472 mL (RONA+, April 19, 2026)",
+                "15 years, limited, manufacturer",
+                "$18.53"
+              ],
+              [
+                "LEGO Creator Araigné",
+                "LEGO Creator 3-in-1 Spider (31114) (Staples, June 19, 2025)",
+                "2 years, manufacturer (estimated)",
+                "$16.99"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "\"BOUTEILLE\" (French for \"bottle\") gives neither the brand nor the model. When the manufacturer asks for proof of purchase, this receipt does prove a purchase at Walmart on May 26, 2026 for $17.97, but nothing on it ties the line to a Zak Designs bottle. Same for \"CER ES 5QT\": you need to know it's a T-fal cooker to know who to contact. None of these warranties appears on the receipts."
+          },
+          {
+            "type": "table",
+            "caption": "What manufacturers ask for, and what a till receipt contains",
+            "headers": [
+              "Item requested",
+              "On the till receipt?",
+              "Who asks for it (examples)"
+            ],
+            "rows": [
+              [
+                "Purchase date",
+                "Yes",
+                "Panasonic, Breville, LG (the warranty starts on this date)"
+              ],
+              [
+                "Store name, place of purchase",
+                "Yes, at the top of the receipt",
+                "Panasonic; KitchenAid also asks for the retailer's address"
+              ],
+              [
+                "Amount paid",
+                "Yes",
+                "Panasonic; Breville (the payment)"
+              ],
+              [
+                "Model number",
+                "Not always: the line can be an abbreviation like \"CER ES 5QT\"",
+                "Breville"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "The model number and serial number are printed on the product or its box. A photo of that label, kept with the receipt, fills in what the till line leaves out."
+          }
+        ]
+      },
+      {
+        "heading": "A holiday gift: the warranty started before Christmas",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "A manufacturer's warranty generally starts on the purchase date, not on the day the gift is unwrapped. Breville says its warranty starts on the date the consumer bought the product in North America. At LG, the 1-year standard warranty runs from the purchase date listed on the bill of sale."
+          },
+          {
+            "type": "figure",
+            "src": "/images/blog/enregistrer-produit-garantie/cadeau-garantie-en.png",
+            "width": 1200,
+            "height": 675,
+            "alt": "Timeline to scale: purchase on November 27, 2026, gift opened on December 25, 2026, end of a 1-year warranty on November 27, 2027, before the next Christmas",
+            "caption": "A 1-year warranty that starts at purchase: about 11 months of coverage for the person who receives the gift."
+          },
+          {
+            "type": "table",
+            "caption": "Worked example for a gift bought on Black Friday 2026, with a 1-year warranty that starts at purchase",
+            "headers": [
+              "Step",
+              "Date"
+            ],
+            "rows": [
+              [
+                "Purchase (Black Friday)",
+                "November 27, 2026"
+              ],
+              [
+                "Gift unwrapped",
+                "December 25, 2026"
+              ],
+              [
+                "End of the manufacturer's 1-year warranty",
+                "November 27, 2027"
+              ],
+              [
+                "Actual coverage after unwrapping",
+                "337 days, about 11 months"
+              ],
+              [
+                "Next Christmas",
+                "December 25, 2027: the 1-year warranty has ended"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "The person who gave the gift has the purchase date, on their receipt. If the gift receipt you got doesn't show the price, it doesn't contain everything Panasonic asks for (the amount paid and place of purchase). The simplest fix: ask the buyer for a copy of the receipt now, while it's still readable."
+          },
+          {
+            "type": "p",
+            "text": "LG also says \"You (the customer) must be the original owner of the unit being serviced.\" Its page doesn't say how this applies to a gift: if in doubt, ask LG's service team before you need a repair. In Quebec, the warranties provided by law add to the manufacturer's; to return a gift rather than repair it, see [how to return a Christmas gift](/en/blog/returning-christmas-gifts)."
+          }
+        ]
+      },
+      {
+        "heading": "What ReFound does, and doesn't do, for your warranties",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "ReFound doesn't register your products with manufacturers. It keeps the proof of purchase the warranty requires, and makes the receipt line understandable."
+          },
+          {
+            "type": "bullets",
+            "items": [
+              "**A readable copy of the receipt**: Quebec's OPC recommends that you \"scan or photocopy documents printed on thermal paper, such as cash register receipts,\" and keep the original. Scanning is free and unlimited in ReFound.",
+              "**The product behind the line**: ReFound identifies the product's real name, with its image and a link to the merchant's product page, when the information is available.",
+              "**The warranty and its end date**: the store or manufacturer warranty is shown with a calculated end date, when the information is available. Some warranties are estimated; the manufacturer's terms apply.",
+              "**A reminder before it ends**: with ReFound Pro, a reminder arrives 30 days before a warranty expires.",
+              "**A gift's receipt**: the buyer can [share the receipt](/en/blog/share-receipt-with-partner-family) with the person who got the gift, one receipt at a time."
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "info",
+            "title": "Proof of purchase, not the mailed card",
+            "text": "For the basic warranty, the receipt is what counts. Scan it on the day of purchase: the date, store and price stay readable, and the warranty found is shown next to it when available."
+          }
+        ]
+      },
+      {
+        "heading": "Before you throw out the box: the checklist",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Five steps on unboxing day are enough to make a warranty claim simple a year from now:"
+          },
+          {
+            "type": "steps",
+            "items": [
+              "Keep the original receipt and scan it: the date, store and price are what manufacturers ask for.",
+              "Take a photo of the model and serial number label, on the product or the box.",
+              "Read the warranty document: if longer coverage requires registration, do it and note the date.",
+              "Register the product if you want the manufacturer's safety notices.",
+              "For a gift, ask the buyer for a copy of the receipt now."
+            ]
+          },
+          {
+            "type": "p",
+            "text": "The day the product breaks, see [who to contact for a warranty claim](/en/blog/how-to-make-a-warranty-claim) and [how long to keep your receipts](/en/blog/how-long-to-keep-receipts)."
+          }
+        ]
+      }
+    ],
+    "faqTitle": "Frequently asked questions",
+    "faq": [
+      {
+        "q": "Is my warranty void if I didn't send in the warranty card?",
+        "a": "Usually not. Panasonic and Breville say registration isn't needed for the warranty. In Quebec, the OPC says a merchant cannot refuse a basic warranty because the document wasn't returned or validated. Above all, keep the receipt."
+      },
+      {
+        "q": "When do you need to register a product?",
+        "a": "When the warranty document makes it a condition, often for longer coverage. For example, LG asks you to register its air conditioners for the 10-year limited warranty on parts and compressor."
+      },
+      {
+        "q": "Does a gift's warranty start when it's unwrapped?",
+        "a": "No, it generally starts on the purchase date. Breville and LG say so. A gift bought on November 27, 2026 with a 1-year warranty is covered until November 27, 2027."
+      },
+      {
+        "q": "Is a copy of the receipt enough for a warranty?",
+        "a": "It depends on the manufacturer. Breville accepts the original or a copy of the retailer's sales receipt. LG asks for the bill of sale. Keep the original and a scanned copy."
+      }
+    ],
+    "ctaTitle": "Keep the proof of purchase the warranty asks for",
+    "ctaBody": "Scan the receipt when you buy: ReFound keeps a readable copy, identifies the product behind the line and shows the warranty with its end date when the information is available.",
+    "relatedTitle": "Further reading",
+    "related": [
+      {
+        "label": "How to make a warranty claim",
+        "href": "/en/blog/how-to-make-a-warranty-claim",
+        "desc": "Who to contact and what to bring."
+      },
+      {
+        "label": "Quebec warranty of good working order",
+        "href": "/en/blog/quebec-warranty-of-good-working-order",
+        "desc": "Durations and the proof to keep."
+      },
+      {
+        "label": "Store vs manufacturer warranty",
+        "href": "/en/blog/store-warranty-vs-manufacturer-warranty",
+        "desc": "What changes between the two."
+      },
+      {
+        "label": "Warranty tracker app",
+        "href": "/en/warranty-tracker-app",
+        "desc": "Keep proof of purchase with its warranties."
+      }
+    ],
+    "sourcesTitle": "Sources",
+    "sources": [
+      {
+        "label": "Register a product Purchased in Canada",
+        "publisher": "Panasonic",
+        "url": "https://help.na.panasonic.com/answers/register-your-product-panasonic-consumer-products",
+        "accessed": "2026-12-08"
+      },
+      {
+        "label": "Warranty",
+        "publisher": "Breville Canada",
+        "url": "https://www.breville.com/ca/en/support/warranty.html/",
+        "accessed": "2026-12-08"
+      },
+      {
+        "label": "Warranty Information",
+        "publisher": "LG Electronics Canada",
+        "url": "https://www.lg.com/ca_en/support/warranty-terms/",
+        "accessed": "2026-12-08"
+      },
+      {
+        "label": "KitchenAid cooktop limited warranty (bilingual document)",
+        "publisher": "KitchenAid Canada",
+        "url": "https://www.kitchenaid.ca/content/dam/global/documents/202308/warranty-w11684688-revA.pdf",
+        "accessed": "2026-12-08"
+      },
+      {
+        "label": "Warranties",
+        "publisher": "Office of Consumer Affairs, Government of Canada",
+        "url": "https://ised-isde.canada.ca/site/office-consumer-affairs/en/modern-marketplace/warranties",
+        "accessed": "2026-12-08"
+      },
+      {
+        "label": "Garanties de base accordées gratuitement par le commerçant ou le fabricant (page in French)",
+        "publisher": "Office de la protection du consommateur",
+        "url": "https://www.opc.gouv.qc.ca/commercant/pratique-commerce/garanties/base",
+        "accessed": "2026-12-08"
+      },
+      {
+        "label": "Legal warranties (electronic devices)",
+        "publisher": "Office de la protection du consommateur",
+        "url": "https://www.opc.gouv.qc.ca/en/consumer/good-service/goods/electronic/warranty/legal-warranties",
+        "accessed": "2026-12-08"
+      },
+      {
+        "label": "Consumer Tips: Before Purchasing Goods",
+        "publisher": "Office de la protection du consommateur",
+        "url": "https://www.opc.gouv.qc.ca/en/consumer/topic/warranties/tip-good",
+        "accessed": "2026-12-08"
+      },
+      {
+        "label": "Online Shopping: Product Safety",
+        "publisher": "Health Canada",
+        "url": "https://www.canada.ca/en/health-canada/services/buying-consumer-products-online.html",
+        "accessed": "2026-12-08"
+      }
+    ],
+    "factCheckLabel": "Facts checked on December 8, 2026"
+  }
+}

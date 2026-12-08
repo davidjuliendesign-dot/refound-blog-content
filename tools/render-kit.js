@@ -282,6 +282,24 @@ const JOBS = {
         Object.assign(row('walmart', 0, '$357.91', 'Walmart receipt, taxes included', 'var(--gold)'), { printed: 'Whole receipt', name: '40 abbreviated lines on a single till receipt', photo: null })],
       src: 'Data: real receipts scanned with ReFound (product identified when the information is available); product names translated from the merchants’ French pages · the proof required depends on your policy and insurer' }) }
   ,
+  // Enregistrer un produit pour la garantie : la ligne imprimée ne donne pas toujours la marque ni le modèle demandés par le fabricant.
+  'enregistrer-produit-garantie': {
+    file: 'recu-reel', slug: 'walmart',
+    fr: () => ({ eyebrow: 'Trois reçus réels · Walmart, RONA+ et Bureau en Gros', title: 'La ligne du reçu ne dit pas toujours la marque ni le modèle',
+      head: ['<b>Ligne imprimée</b> → <b>produit identifié par ReFound</b> → <b>garantie affichée</b>', 'Badge : garantie et prix payé'],
+      rows: [Object.assign(row('walmart', 2, '1 an', 'fabricant · 34,97 $', 'var(--green)'), { name: 'T-fal Céramique Essential, faitout jumbo de 5 pintes' }),
+        Object.assign(row('walmart', 4, '1 an', 'fabricant · 17,97 $', 'var(--green)'), { name: 'Bouteille inox Minecraft 13,5 oz, Zak Designs' }),
+        row('rona-plus', 3, '15 ans', 'limitée, fabricant · 18,53 $', '#5FD3AE'),
+        Object.assign(row('bureau-en-gros', 16, '2 ans', 'fabricant, estimée · 16,99 $', '#7FA8FF'), { name: 'LEGO Creator 3-en-1, l’araignée (31114)' })],
+      src: 'Données : reçus réels numérisés avec ReFound · garantie quand l’information est disponible ; les conditions du fabricant font foi' }),
+    en: () => ({ eyebrow: 'Three real receipts · Walmart, RONA+ and Staples', title: 'The receipt line doesn’t always show the brand or model',
+      head: ['<b>Printed line</b> → <b>product identified by ReFound</b> → <b>warranty shown</b>', 'Badge: warranty and price paid'],
+      rows: [Object.assign(row('walmart', 2, '1 year', 'manufacturer · $34.97', 'var(--green)'), { name: 'T-fal Ceramic Essential 5-quart jumbo cooker' }),
+        Object.assign(row('walmart', 4, '1 year', 'manufacturer · $17.97', 'var(--green)'), { name: 'Zak Designs Minecraft stainless steel bottle, 13.5 oz' }),
+        Object.assign(row('rona-plus', 3, '15 years', 'limited, manufacturer · $18.53', '#5FD3AE'), { name: 'Saman water-based interior wood varnish, clear, satin, 472 mL' }),
+        row('bureau-en-gros', 16, '2 years', 'manufacturer, estimated · $16.99', '#7FA8FF')],
+      src: 'Data: real receipts scanned with ReFound; some product names translated from the merchants’ French pages · warranty when the information is available; the manufacturer’s terms apply' }) }
+  ,
   // Jouet brisé : quatre reçus réels (Canadian Tire, Bureau en Gros, Dollarama, Decathlon), ligne de jouet → produit → garantie affichée.
   'jouet-brise-retour-garantie': {
     file: 'recus-jouets', slug: 'canadian-tire',
