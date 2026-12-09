@@ -1,0 +1,889 @@
+{
+  "schemaVersion": 1,
+  "slug": "retour-decorations-noel",
+  "frPath": "/blog/retour-decorations-noel",
+  "enPath": "/en/blog/returning-christmas-decorations",
+  "datePublished": "2026-12-09T09:00:00-05:00",
+  "dateModified": "2026-12-09T09:00:00-05:00",
+  "lastFactCheck": "2026-12-09",
+  "cover": {
+    "src": "/images/blog/retour-decorations-noel/cover.png",
+    "width": 1200,
+    "height": 630
+  },
+  "assets": [
+    "cover.png",
+    "apres-les-fetes-fr.png",
+    "apres-les-fetes-en.png",
+    "garanties-recu-fr.png",
+    "garanties-recu-en.png"
+  ],
+  "fr": {
+    "metaTitle": "Retour de décorations de Noël : délais par magasin | ReFound",
+    "metaDescription": "Home Depot : 30 jours. Canadian Tire : règle au bas du reçu. Walmart, RONA : 90 jours. Dates calculées, lumières achetées en solde et garanties.",
+    "keywords": "retour décorations de Noël, retourner lumières de Noël, retour sapin artificiel, décorations des Fêtes Home Depot 30 jours, décorations de Noël Canadian Tire retour, retour après Noël, garantie lumières de Noël, garantie légale Québec",
+    "category": "Guide",
+    "date": "9 décembre 2026",
+    "readingTime": "8 min de lecture",
+    "breadcrumb": "Retourner des décorations de Noël",
+    "eyebrow": "Retours",
+    "h1": "Retourner des décorations de Noël : délais et règles par magasin",
+    "card": {
+      "title": "Retourner des décorations de Noël : délais et règles par magasin (2026)",
+      "subtitle": "Home Depot, Canadian Tire, Walmart, RONA, IKEA : ce qui change pour les décorations, et pourquoi tester vos lumières tout de suite."
+    },
+    "coverAlt": "Guirlande de lumières de Noël à côté d'un reçu dont la partie inférieure, où est imprimée la politique de retour, est surlignée",
+    "intro": [
+      "Réponse courte : les décorations de Noël n'ont pas toujours le délai de retour habituel. Chez **Home Depot**, les décorations de fêtes se retournent **dans les 30 jours**, avec reçu, au lieu de 90. Chez **Canadian Tire**, elles « peuvent être soumises à des restrictions de retour », et la règle exacte est **imprimée sur la moitié inférieure du reçu**. **Walmart** et **RONA** n'annoncent pas de règle particulière : leur délai général de 90 jours s'applique. Chez **IKEA**, c'est 365 jours si l'article n'est pas ouvert, 90 jours s'il l'est.",
+      "Ce guide ajoute ce que les pages officielles ne disent pas : les dates limites calculées pour une décoration achetée aujourd'hui ou en solde le 26 décembre, pourquoi une guirlande achetée après Noël doit être testée tout de suite, et ce qui vous reste une fois le délai de retour passé.",
+      "Politiques vérifiées sur les sites officiels le 9 décembre 2026. Elles peuvent changer : la politique officielle et votre magasin ont le dernier mot."
+    ],
+    "sections": [
+      {
+        "heading": "Peut-on retourner des décorations de Noël?",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Oui, dans la plupart des grands magasins, mais pas toujours dans le délai normal. Au Canada, un magasin n'est pas obligé de reprendre un article qui n'est pas défectueux : « Au Canada, les entreprises ne sont pas obligées d'accepter les articles retournés à moins qu'ils ne soient défectueux », rappelle le Bureau de la consommation. Ce sont donc les politiques des magasins qui décident, et deux d'entre elles traitent les décorations à part."
+          },
+          {
+            "type": "table",
+            "caption": "Retourner une décoration de Noël : ce que disent les politiques officielles (vérifié le 9 décembre 2026)",
+            "headers": [
+              "Magasin",
+              "Délai pour une décoration",
+              "Reçu",
+              "À savoir"
+            ],
+            "rows": [
+              [
+                "Home Depot",
+                "30 jours",
+                "Obligatoire",
+                "Décorations de fêtes dans la liste des articles à 30 jours ; aucun remboursement, échange ni crédit sans reçu"
+              ],
+              [
+                "Canadian Tire",
+                "Selon le reçu",
+                "Fortement recommandé",
+                "Décorations de Noël et d'Halloween « peuvent être soumises à des restrictions » ; règle imprimée au bas du reçu"
+              ],
+              [
+                "Walmart",
+                "90 jours",
+                "Preuve d'achat valide",
+                "Aucune règle propre aux décorations"
+              ],
+              [
+                "RONA",
+                "90 jours",
+                "Reçu original",
+                "État et emballage d'origine ; sans reçu, à la discrétion de RONA, en crédit"
+              ],
+              [
+                "IKEA",
+                "365 jours non ouvert, 90 jours ouvert",
+                "Preuve d'achat demandée",
+                "Sans preuve d'achat : carte de remboursement au prix le plus bas de la dernière année"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Pour tous les détails par magasin, voyez nos guides sur les politiques de [Canadian Tire](/blog/politique-retour-canadian-tire), [Home Depot](/blog/politique-retour-home-depot), [Walmart](/blog/politique-retour-walmart), [RONA](/blog/politique-retour-rona) et [IKEA](/blog/politique-retour-ikea)."
+          }
+        ]
+      },
+      {
+        "heading": "Canadian Tire : la règle des décorations est au bas du reçu",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Chez Canadian Tire, la politique générale donne 90 jours pour un article non ouvert avec reçu, mais elle fait une exception sans la chiffrer : « Les décorations de Noël et d'Halloween peuvent être soumises à des restrictions de retour. » Pour le détail, elle renvoie au magasin ou à « la politique de retour imprimée sur la moitié inférieure du reçu d'achat »."
+          },
+          {
+            "type": "p",
+            "text": "Autrement dit, la règle qui s'applique à votre guirlande n'est pas en ligne : elle est sur le papier qu'on vous remet à la caisse, dans la partie qu'on plie, qu'on déchire ou qui pâlit en premier. Lisez-la avant de quitter le magasin, et gardez le reçu entier."
+          },
+          {
+            "type": "bullets",
+            "items": [
+              "**Sans reçu :** « Les retours, les échanges ou les garanties sur un article sans reçu pourraient ne pas être acceptés. » Le magasin peut faire une recherche de reçu.",
+              "**Article défectueux :** « Un article défectueux est sujet à la garantie du fabricant et sera réparé ou remplacé. »",
+              "**Argent CT :** si vous avez payé ou gagné de l'Argent CT, voyez [ce qui arrive à l'Argent CT lors d'un retour](/blog/argent-canadian-tire-retour)."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Home Depot : 30 jours, et pas de retour sans reçu",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Chez Home Depot, une décoration des Fêtes doit être rapportée dans les 30 jours suivant l'achat, avec le reçu. La politique place « les articles de décoration de fêtes » dans la même liste que les téléviseurs, les ordinateurs et les meubles : ils « doivent être retournés dans les 30 jours », alors que la plupart des articles en ont 90."
+          },
+          {
+            "type": "p",
+            "text": "Pour ces articles, la politique est stricte : « Les retours, y compris les remboursements, les échanges ou les crédits de magasin, ne seront pas effectués sans un reçu. » Un article de cette liste rapporté après 30 jours ou sans reçu peut seulement être envoyé en réparation comme article appartenant au client. Le remboursement se fait sur le mode de paiement d'origine."
+          },
+          {
+            "type": "callout",
+            "tone": "warning",
+            "title": "La politique ne dresse pas la liste des « décorations de fêtes »",
+            "text": "Home Depot ne précise pas si un sapin artificiel, une structure gonflable ou une guirlande lumineuse entre dans cette catégorie. Pour un achat important, demandez à la caisse quel délai s'applique, avant de payer."
+          }
+        ]
+      },
+      {
+        "heading": "Walmart, RONA et IKEA : le délai général s'applique",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Walmart, RONA et IKEA ne publient aucune règle particulière pour les décorations de Noël. Une décoration suit donc leur délai général."
+          },
+          {
+            "type": "bullets",
+            "items": [
+              "**Walmart :** presque tous les articles se retournent « dans les 90 jours », avec une preuve d'achat valide. La politique des Fêtes de Walmart (achats du 1er novembre au 25 décembre, retour jusqu'au 24 janvier 2027) vise les articles non ouverts qui ont normalement 30 jours, comme l'électronique ; une décoration a déjà 90 jours.",
+              "**RONA :** 90 jours, dans l'état et l'emballage d'origine, avec le reçu original. Sans reçu, le retour est à la discrétion de RONA et remboursé au prix le plus bas du système, en crédit ou en carte-cadeau (page consultée en anglais).",
+              "**IKEA :** 365 jours pour un article neuf et non ouvert, 90 jours pour un article ouvert. IKEA demande la preuve d'achat et, si possible, l'emballage (page consultée en anglais)."
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Voici ce que ces règles donnent pour une décoration achetée aujourd'hui, le 9 décembre 2026. Nous avons compté les jours de calendrier à partir de la date d'achat imprimée sur le reçu."
+          },
+          {
+            "type": "table",
+            "caption": "Date limite de retour d'une décoration achetée le 9 décembre 2026 (calcul ReFound)",
+            "headers": [
+              "Magasin",
+              "Délai",
+              "Date limite"
+            ],
+            "rows": [
+              [
+                "Home Depot",
+                "30 jours",
+                "8 janvier 2027"
+              ],
+              [
+                "Walmart",
+                "90 jours",
+                "9 mars 2027"
+              ],
+              [
+                "RONA",
+                "90 jours",
+                "9 mars 2027"
+              ],
+              [
+                "IKEA, article ouvert",
+                "90 jours",
+                "9 mars 2027"
+              ],
+              [
+                "IKEA, neuf et non ouvert",
+                "365 jours",
+                "9 décembre 2027"
+              ],
+              [
+                "Canadian Tire",
+                "Voir le bas du reçu",
+                "Non publiée en ligne"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Lumières achetées en solde après Noël : testez-les tout de suite",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Une guirlande achetée en solde le 26 décembre et rangée sans être branchée aura perdu presque tous ses délais de retour quand vous la ressortirez, en novembre 2027. C'est le piège classique des soldes d'après Noël : on achète pour l'an prochain, mais le délai de retour court à partir d'aujourd'hui."
+          },
+          {
+            "type": "figure",
+            "src": "/images/blog/retour-decorations-noel/apres-les-fetes-fr.png",
+            "width": 1200,
+            "height": 675,
+            "alt": "Ligne du temps pour des lumières achetées le 26 décembre 2026 : retour jusqu'au 25 janvier 2027 chez Home Depot, 26 mars 2027 chez Walmart, RONA et IKEA (ouvert), 26 décembre 2027 chez IKEA si non ouvert ; Canadian Tire selon le reçu ; une garantie d'un an, si la fiche du produit l'indique, dure jusqu'au 26 décembre 2027, après novembre 2027",
+            "caption": "Achat du 26 décembre 2026 : en novembre 2027, seule une garantie (ou un article IKEA jamais ouvert) couvre encore les lumières. Calcul ReFound, vérifié le 9 décembre 2026."
+          },
+          {
+            "type": "p",
+            "text": "Le cas d'IKEA est trompeur : un article non ouvert se retourne pendant 365 jours, mais dès que vous ouvrez la boîte pour tester la guirlande, c'est la règle des 90 jours pour un article ouvert qui compte. En novembre 2027, elle sera dépassée."
+          },
+          {
+            "type": "p",
+            "text": "La seule protection qui dure assez longtemps, c'est la garantie. Si la fiche du produit annonce une garantie d'un an, des lumières achetées le 26 décembre 2026 sont couvertes jusqu'au 26 décembre 2027 : elle couvre encore le jour où vous les ressortez. Encore faut-il savoir qu'elle existe, et retrouver le reçu."
+          },
+          {
+            "type": "steps",
+            "items": [
+              "Branchez chaque guirlande dans les jours suivant l'achat, pendant que le délai de retour court encore.",
+              "Gardez l'emballage jusqu'à ce test : RONA et IKEA parlent de l'emballage d'origine.",
+              "Lisez le bas du reçu Canadian Tire avant de quitter le magasin, et photographiez le reçu entier.",
+              "Notez la garantie indiquée sur la fiche du produit, avec la date d'achat."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Après le délai de retour : garantie et garantie légale",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Quand le délai de retour est passé, une décoration défectueuse peut encore être réparée ou remplacée, mais pas remboursée parce qu'elle ne vous plaît plus. Deux protections restent : la garantie du magasin ou du fabricant, et, au Québec, la garantie légale."
+          },
+          {
+            "type": "h3",
+            "text": "Le reçu ne dit pas quelle garantie vous avez"
+          },
+          {
+            "type": "p",
+            "text": "Sur un reçu réel Canadian Tire de notre kit de test, ReFound a identifié 13 produits. Pour 9 d'entre eux, il a affiché la mention de la fiche du produit : couvert par la garantie du fabricant et, si aucune garantie n'est indiquée, par une garantie d'un an honorée dans tout magasin Canadian Tire. Trois avaient une « garantie spéciale » à demander en magasin, et un n'avait aucune garantie du fabricant. Une ligne n'a pas pu être identifiée. Rien de tout cela n'est imprimé sur le reçu."
+          },
+          {
+            "type": "figure",
+            "src": "/images/blog/retour-decorations-noel/garanties-recu-fr.png",
+            "width": 1200,
+            "height": 675,
+            "alt": "Quatre lignes d'un reçu réel Canadian Tire : PILE ALC AA ENR, piles Energizer, garantie d'un an ; BAT VIC FUS HR, bâton de hockey, garantie spéciale ; TL PRT LRD BN 1, toile de protection, aucune garantie du fabricant ; FO MATRICEE LIC, ligne non identifiée",
+            "caption": "Un reçu réel Canadian Tire : la ligne imprimée ne donne ni le produit exact ni sa garantie. Garantie affichée quand l'information est disponible ; les conditions du fabricant ou du magasin font foi."
+          },
+          {
+            "type": "p",
+            "text": "Ces articles ne sont pas des décorations, et nous ne généralisons pas : chaque produit a sa propre fiche. Mais l'exemple montre le problème. Pour une guirlande achetée chez Canadian Tire, c'est sa fiche qui dit si une garantie s'applique et laquelle. Voyez [comment faire une réclamation de garantie](/blog/reclamation-garantie)."
+          },
+          {
+            "type": "h3",
+            "text": "Au Québec : la garantie légale s'applique aussi aux décorations"
+          },
+          {
+            "type": "p",
+            "text": "La garantie légale du Québec s'applique automatiquement et gratuitement à un bien acheté d'un commerçant : il doit bien fonctionner pendant une durée raisonnable. Les commerçants et les fabricants doivent la respecter, et un commerçant ne peut pas vous obliger à vous adresser au fabricant, précise l'Office de la protection du consommateur. Il faut d'abord aviser le commerçant ou le fabricant par écrit."
+          },
+          {
+            "type": "p",
+            "text": "La nouvelle garantie de bon fonctionnement, en vigueur depuis le 5 octobre 2026, ne vise pas les décorations : sa liste se limite à certains électroménagers (cuisinière, réfrigérateur, laveuse, etc.) et appareils électroniques (téléviseur, ordinateur, cellulaire, tablette, console de jeu vidéo). Voyez [ce que couvre la garantie de bon fonctionnement](/blog/garantie-bon-fonctionnement-quebec)."
+          },
+          {
+            "type": "callout",
+            "tone": "info",
+            "title": "Et si vos lumières font l'objet d'un rappel?",
+            "text": "Un rappel est une autre affaire qu'un retour : c'est l'avis de rappel qui dit quoi faire. Santé Canada publie les rappels de guirlandes lumineuses sur son site. ReFound ne surveille pas les rappels ; voyez [comment retrouver la preuve d'achat d'un produit rappelé](/blog/rappel-produit-recu)."
+          }
+        ]
+      },
+      {
+        "heading": "Avant d'acheter des lumières : vérifiez la certification et l'usage",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Santé Canada recommande d'acheter des lumières « qui portent une marque de certification canadienne, par exemple CSA, cUL ou cETL », et de n'utiliser les lumières et décorations d'intérieur qu'à l'intérieur. Le gouvernement du Québec donne le même conseil pour les lumières homologuées CSA et ULC, et ajoute de ne pas utiliser à l'extérieur des lumières conçues pour l'intérieur, et vice versa."
+          },
+          {
+            "type": "p",
+            "text": "Vérifiez ces deux points sur la boîte avant de payer. Une guirlande d'intérieur achetée pour le balcon devra être rapportée dans le délai de retour du magasin, qui est de 30 jours seulement chez Home Depot."
+          }
+        ]
+      },
+      {
+        "heading": "Ce que le reçu ne règle pas, et comment ReFound aide",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Pour une décoration, le reçu pose trois problèmes : la règle de retour peut être imprimée en bas du papier thermique (Canadian Tire), la ligne abrégée ne dit pas quelle guirlande vous avez achetée, et rien n'indique la garantie qui prendra le relais en novembre prochain."
+          },
+          {
+            "type": "bullets",
+            "items": [
+              "**Une copie lisible du reçu entier :** vous le prenez en photo en rentrant, y compris le bas ; la photo du reçu est ensuite dans le mode retour de l'app, avec le code-barres quand il a été détecté et le mode de paiement.",
+              "**Le produit derrière la ligne :** ReFound identifie le nom réel du produit, avec une image et la garantie, quand l'information est disponible.",
+              "**Une date limite estimée :** elle est calculée selon la politique **générale** du marchand. Pour une décoration chez Home Depot, l'app affichera donc le délai général de 90 jours, pas les 30 jours propres aux décorations : notez vous-même le 30e jour.",
+              "**Des rappels avec ReFound Pro :** 3 jours avant la date limite de retour estimée et 30 jours avant la fin d'une garantie."
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Vous pouvez numériser les reçus de n'importe quel magasin. L'information produit plus riche dépend du marchand et des données disponibles, et ReFound ne décide jamais si un retour est accepté : c'est la politique du magasin qui compte."
+          }
+        ]
+      }
+    ],
+    "faqTitle": "Questions fréquentes",
+    "faq": [
+      {
+        "q": "Peut-on retourner un sapin artificiel après Noël?",
+        "a": "Oui si vous êtes dans le délai du magasin et avez le reçu. Chez Home Depot, comptez 30 jours si le sapin entre dans les « articles de décoration de fêtes » (la politique n'en donne pas la liste) ; chez Walmart et RONA, 90 jours ; chez Canadian Tire, lisez le bas du reçu."
+      },
+      {
+        "q": "Peut-on retourner des décorations sans reçu?",
+        "a": "C'est difficile. Home Depot n'accepte aucun retour sans reçu pour les décorations de fêtes. Canadian Tire indique qu'un retour sans reçu pourrait ne pas être accepté. RONA et IKEA peuvent l'accepter, en crédit ou en carte de remboursement au prix le plus bas. Voyez notre guide du [retour sans reçu](/blog/retour-sans-recu)."
+      },
+      {
+        "q": "Mes lumières achetées l'an dernier ne fonctionnent plus : que faire?",
+        "a": "Le délai de retour est presque toujours passé. Vérifiez la garantie indiquée sur la fiche du produit et, au Québec, la garantie légale ; dans les deux cas, apportez la preuve d'achat avec la date."
+      },
+      {
+        "q": "ReFound connaît-il la règle des décorations de chaque magasin?",
+        "a": "Non. La date limite affichée par ReFound est estimée selon la politique générale du marchand, pas selon les exceptions par catégorie comme les décorations. Pour une décoration, fiez-vous au délai de ce guide ou au bas du reçu."
+      }
+    ],
+    "ctaTitle": "Gardez le reçu de vos décorations, bas compris",
+    "ctaBody": "Photographiez le reçu entier en rentrant : ReFound garde une copie lisible, identifie les articles et affiche leur garantie quand l'information est disponible, pour le jour où une guirlande cessera de fonctionner.",
+    "relatedTitle": "Pour aller plus loin",
+    "related": [
+      {
+        "label": "Retourner un cadeau de Noël",
+        "href": "/blog/retourner-cadeau-noel",
+        "desc": "Reçu-cadeau et dates limites dans les grands magasins."
+      },
+      {
+        "label": "Retourner un article en solde",
+        "href": "/blog/retour-article-en-solde",
+        "desc": "Ventes finales, liquidation et ajustement de prix."
+      },
+      {
+        "label": "Retourner un article ouvert",
+        "href": "/blog/retourner-article-ouvert",
+        "desc": "Ce que les magasins reprennent une fois la boîte ouverte."
+      },
+      {
+        "label": "Application pour les retours",
+        "href": "/application-retours-magasin",
+        "desc": "Retrouver le bon reçu au comptoir."
+      }
+    ],
+    "sourcesTitle": "Sources",
+    "factCheckLabel": "Faits vérifiés le 9 décembre 2026",
+    "sources": [
+      {
+        "label": "Politique de retour et d'échange",
+        "publisher": "Canadian Tire",
+        "url": "https://www.canadiantire.ca/fr/customer-service/returns.html",
+        "accessed": "2026-12-09"
+      },
+      {
+        "label": "Returns and exchanges policy (version anglaise)",
+        "publisher": "Canadian Tire",
+        "url": "https://www.canadiantire.ca/en/customer-service/returns.html",
+        "accessed": "2026-12-09"
+      },
+      {
+        "label": "Politique de retour des marchandises",
+        "publisher": "Home Depot Canada",
+        "url": "https://www.homedepot.ca/fr/accueil/service-a-la-clientele/politique-de-retour-des-marchandises.html",
+        "accessed": "2026-12-09"
+      },
+      {
+        "label": "Return Policy (version anglaise)",
+        "publisher": "Home Depot Canada",
+        "url": "https://homedepot.ca/returns",
+        "accessed": "2026-12-09"
+      },
+      {
+        "label": "Politique de retour standard de Walmart Canada",
+        "publisher": "Walmart Canada",
+        "url": "https://walmart.ca/fr/help/article/politique-de-retour/ce1646b50ba449ffa27d48777e8fb459",
+        "accessed": "2026-12-09"
+      },
+      {
+        "label": "Holiday return policy (page consultée en anglais)",
+        "publisher": "Walmart Canada",
+        "url": "https://www.walmart.ca/en/help/article/holiday-return-policy/ec288f81bac241389fd290e4c76fb6e3",
+        "accessed": "2026-12-09"
+      },
+      {
+        "label": "Returns and refunds (page consultée en anglais)",
+        "publisher": "RONA",
+        "url": "https://rona.ca/en/returns-and-refunds",
+        "accessed": "2026-12-09"
+      },
+      {
+        "label": "Return policy (page consultée en anglais)",
+        "publisher": "IKEA Canada",
+        "url": "https://www.ikea.com/ca/en/customer-service/returns-claims/return-policy",
+        "accessed": "2026-12-09"
+      },
+      {
+        "label": "Remboursement et échange",
+        "publisher": "Bureau de la consommation, Gouvernement du Canada",
+        "url": "https://ised-isde.canada.ca/site/bureau-consommation/fr/pratiques-commerciales-preoccupations-consommateurs/remboursement-echange",
+        "accessed": "2026-12-09"
+      },
+      {
+        "label": "La garantie légale",
+        "publisher": "Éducaloi",
+        "url": "https://educaloi.qc.ca/capsules/la-garantie-legale/",
+        "accessed": "2026-12-09"
+      },
+      {
+        "label": "Application of legal warranties (page consultée en anglais)",
+        "publisher": "Office de la protection du consommateur",
+        "url": "https://www.opc.gouv.qc.ca/en/consumer/topic/warranties/applying-warranty/application-legal-warranties/",
+        "accessed": "2026-12-09"
+      },
+      {
+        "label": "La garantie de bon fonctionnement des électroménagers et appareils électroniques",
+        "publisher": "Éducaloi",
+        "url": "https://educaloi.qc.ca/capsules/la-garantie-de-bon-fonctionnement-des-electromenagers-et-appareils-electroniques/",
+        "accessed": "2026-12-09"
+      },
+      {
+        "label": "Sécurité des décorations, des vêtements et des cadeaux pendant le temps des Fêtes",
+        "publisher": "Santé Canada",
+        "url": "https://www.canada.ca/fr/sante-canada/services/securite-domicile/conseils-securite-pendant-temps-fetes.html",
+        "accessed": "2026-12-09"
+      },
+      {
+        "label": "Holiday decoration, apparel and gift safety (version anglaise)",
+        "publisher": "Health Canada",
+        "url": "https://www.canada.ca/en/health-canada/services/home-safety/tips-holiday-safety.html",
+        "accessed": "2026-12-09"
+      },
+      {
+        "label": "Prévenir les risques d'incendie lorsque vous décorez pour le temps des Fêtes",
+        "publisher": "Gouvernement du Québec",
+        "url": "https://www.quebec.ca/securite-situations-urgence/securite-incendie/prevenir-incendie/decorations-de-noel",
+        "accessed": "2026-12-09"
+      }
+    ]
+  },
+  "en": {
+    "metaTitle": "Returning Christmas Decorations: Store Deadlines | ReFound",
+    "metaDescription": "Home Depot: 30 days. Canadian Tire: rule on your receipt. Walmart, RONA: 90 days. Calculated dates, after-Christmas sale lights and warranties.",
+    "keywords": "return Christmas decorations, return Christmas lights, return artificial Christmas tree, Home Depot holiday décor 30 days, Canadian Tire Christmas décor return, returns after Christmas, Christmas lights warranty, Quebec legal warranty",
+    "category": "Guide",
+    "date": "December 9, 2026",
+    "readingTime": "8 min read",
+    "breadcrumb": "Returning Christmas decorations",
+    "eyebrow": "Returns",
+    "h1": "Returning Christmas decorations: deadlines and rules by store",
+    "card": {
+      "title": "Returning Christmas decorations: deadlines and rules by store (2026)",
+      "subtitle": "Home Depot, Canadian Tire, Walmart, RONA, IKEA: what changes for décor, and why you should test your lights right away."
+    },
+    "coverAlt": "String of Christmas lights next to a receipt whose bottom half, where the return policy is printed, is highlighted",
+    "intro": [
+      "Short answer: Christmas decorations don't always get the usual return window. At **Home Depot**, holiday décor must be returned **within 30 days**, with a receipt, instead of 90. At **Canadian Tire**, décor “may be subject to return restrictions,” and the exact rule is **printed on the bottom half of your receipt**. **Walmart** and **RONA** announce no special rule, so their general 90-day window applies. At **IKEA**, it's 365 days if the item is unopened, 90 days if it's opened.",
+      "This guide adds what the official pages don't: calculated deadlines for décor bought today or on sale on December 26, why a light string bought after Christmas should be tested right away, and what you still have once the return window closes.",
+      "Policies checked on the official websites on December 9, 2026. They can change: the official policy and your store have the final word."
+    ],
+    "sections": [
+      {
+        "heading": "Can you return Christmas decorations?",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Yes, at most large stores, but not always within the normal window. In Canada, a store doesn't have to take back an item that isn't defective, the federal Office of Consumer Affairs points out. Store policies decide, and two of them treat décor separately."
+          },
+          {
+            "type": "table",
+            "caption": "Returning a Christmas decoration: what official policies say (checked December 9, 2026)",
+            "headers": [
+              "Store",
+              "Window for décor",
+              "Receipt",
+              "Good to know"
+            ],
+            "rows": [
+              [
+                "Home Depot",
+                "30 days",
+                "Required",
+                "Holiday décor is on the 30-day list; no refunds, exchanges or store credit without a receipt"
+              ],
+              [
+                "Canadian Tire",
+                "Per receipt",
+                "Strongly recommended",
+                "Christmas and Halloween décor “may be subject to return restrictions”; rule printed on the bottom of the receipt"
+              ],
+              [
+                "Walmart",
+                "90 days",
+                "Valid proof of purchase",
+                "No décor-specific rule"
+              ],
+              [
+                "RONA",
+                "90 days",
+                "Original receipt",
+                "Original condition and packaging; without a receipt, at RONA's discretion, as credit"
+              ],
+              [
+                "IKEA",
+                "365 days unopened, 90 days opened",
+                "Proof of purchase requested",
+                "Without proof of purchase: refund card at the lowest price of the past year"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "For full store details, see our guides to the [Canadian Tire](/en/blog/canadian-tire-return-policy), [Home Depot](/en/blog/home-depot-return-policy), [Walmart](/en/blog/walmart-return-policy), [RONA](/en/blog/rona-return-policy) and [IKEA](/en/blog/ikea-return-policy) return policies."
+          }
+        ]
+      },
+      {
+        "heading": "Canadian Tire: the décor rule is on the bottom of your receipt",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Canadian Tire's general policy gives 90 days for an unopened item with a receipt, but it makes an exception without putting a number on it: “Christmas and Halloween décor may be subject to return restrictions.” For details, it sends you to your store or to “the returns policy printed on the bottom half of your store receipt.”"
+          },
+          {
+            "type": "p",
+            "text": "In other words, the rule for your light string isn't online: it's on the paper you get at checkout, in the part that gets folded, torn off or faded first. Read it before you leave the store, and keep the whole receipt."
+          },
+          {
+            "type": "bullets",
+            "items": [
+              "**No receipt:** “Returns, exchanges or warranties on an item without a receipt may not be accepted.” The store can do a receipt look-up.",
+              "**Defective item:** “A defective item is subject to the manufacturer's warranty and will be repaired or replaced.”",
+              "**CT Money:** if you paid with or earned CT Money, see [what happens to CT Money on a return](/en/blog/canadian-tire-money-returns)."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Home Depot: 30 days, and no returns without a receipt",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "At Home Depot, holiday décor must be brought back within 30 days of purchase, with the receipt. The policy puts “holiday décor items” on the same list as televisions, computers and furniture: they must be returned within 30 days, while most items get 90."
+          },
+          {
+            "type": "p",
+            "text": "For those items, the policy is strict: “Returns including refunds, exchanges or store credit will not be issued without a receipt.” An item from that list brought back after 30 days or without a receipt can only be sent out for repair as customer-owned merchandise. Refunds go back to the original form of payment."
+          },
+          {
+            "type": "callout",
+            "tone": "warning",
+            "title": "The policy doesn't list what counts as “holiday décor”",
+            "text": "Home Depot doesn't say whether an artificial tree, an inflatable or a light string falls into that category. For a big purchase, ask at checkout which window applies, before you pay."
+          }
+        ]
+      },
+      {
+        "heading": "Walmart, RONA and IKEA: the general window applies",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Walmart, RONA and IKEA publish no special rule for Christmas decorations. A decoration follows their general return window."
+          },
+          {
+            "type": "bullets",
+            "items": [
+              "**Walmart:** almost everything can be returned “within 90 days” with a valid proof of purchase. Walmart's holiday policy (purchases from November 1 to December 25, returns until January 24, 2027) covers unopened items that normally have 30 days, like electronics; a decoration already has 90 days.",
+              "**RONA:** 90 days, in original condition and packaging, with the original receipt. Without a receipt, the return is at RONA's discretion and refunded at the lowest system price, as store credit or a gift card.",
+              "**IKEA:** 365 days for a new, unopened item, 90 days for an opened one. IKEA asks for proof of purchase and, if possible, the packaging."
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Here's what those rules mean for a decoration bought today, December 9, 2026. We counted calendar days from the purchase date printed on the receipt."
+          },
+          {
+            "type": "table",
+            "caption": "Return deadline for a decoration bought December 9, 2026 (ReFound calculation)",
+            "headers": [
+              "Store",
+              "Window",
+              "Deadline"
+            ],
+            "rows": [
+              [
+                "Home Depot",
+                "30 days",
+                "January 8, 2027"
+              ],
+              [
+                "Walmart",
+                "90 days",
+                "March 9, 2027"
+              ],
+              [
+                "RONA",
+                "90 days",
+                "March 9, 2027"
+              ],
+              [
+                "IKEA, opened",
+                "90 days",
+                "March 9, 2027"
+              ],
+              [
+                "IKEA, new and unopened",
+                "365 days",
+                "December 9, 2027"
+              ],
+              [
+                "Canadian Tire",
+                "See bottom of receipt",
+                "Not published online"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Lights bought on sale after Christmas: test them right away",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "A light string bought on sale on December 26 and put away without being plugged in will have lost almost every return window by the time you take it out in November 2027. That's the classic after-Christmas sale trap: you buy for next year, but the return clock starts today."
+          },
+          {
+            "type": "figure",
+            "src": "/images/blog/retour-decorations-noel/apres-les-fetes-en.png",
+            "width": 1200,
+            "height": 675,
+            "alt": "Timeline for lights bought December 26, 2026: returns until January 25, 2027 at Home Depot, March 26, 2027 at Walmart, RONA and IKEA (opened), December 26, 2027 at IKEA if unopened; Canadian Tire per receipt; a one-year warranty, if the product page lists one, runs to December 26, 2027, past November 2027",
+            "caption": "Bought December 26, 2026: by November 2027, only a warranty (or a never-opened IKEA item) still covers the lights. ReFound calculation, checked December 9, 2026."
+          },
+          {
+            "type": "p",
+            "text": "IKEA is the tricky one: an unopened item can be returned for 365 days, but as soon as you open the box to test the lights, the 90-day rule for opened items applies. By November 2027, it will have passed."
+          },
+          {
+            "type": "p",
+            "text": "The only protection that lasts long enough is the warranty. If the product page lists a one-year warranty, lights bought December 26, 2026 are covered until December 26, 2027: it still covers the day you take them out. You just need to know it exists, and find the receipt."
+          },
+          {
+            "type": "steps",
+            "items": [
+              "Plug in every light string within days of buying it, while the return window is still open.",
+              "Keep the packaging until you've tested it: RONA and IKEA mention original packaging.",
+              "Read the bottom of a Canadian Tire receipt before leaving the store, and photograph the whole receipt.",
+              "Note the warranty listed on the product page, along with the purchase date."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "After the return window: warranty and legal warranty",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Once the return window has closed, a defective decoration can still be repaired or replaced, but not refunded because you no longer like it. Two protections remain: the store's or manufacturer's warranty and, in Quebec, the legal warranty."
+          },
+          {
+            "type": "h3",
+            "text": "The receipt doesn't tell you which warranty you have"
+          },
+          {
+            "type": "p",
+            "text": "On a real Canadian Tire receipt from our test kit, ReFound identified 13 products. For 9 of them, it showed the wording from the product page: covered by the manufacturer's warranty and, if no warranty is listed, by a one-year warranty honoured at any Canadian Tire store. Three had a “special warranty” to ask about in store, and one had no manufacturer's warranty. One line couldn't be identified. None of this is printed on the receipt."
+          },
+          {
+            "type": "figure",
+            "src": "/images/blog/retour-decorations-noel/garanties-recu-en.png",
+            "width": 1200,
+            "height": 675,
+            "alt": "Four lines from a real Canadian Tire receipt: PILE ALC AA ENR, Energizer batteries, one-year warranty; BAT VIC FUS HR, hockey stick, special warranty; TL PRT LRD BN 1, drop cloth, no manufacturer warranty; FO MATRICEE LIC, unidentified line",
+            "caption": "A real Canadian Tire receipt: the printed line gives neither the exact product nor its warranty. Warranty shown when the information is available; the manufacturer's or store's terms apply."
+          },
+          {
+            "type": "p",
+            "text": "These items aren't decorations, and we're not generalizing: each product has its own page. But the example shows the problem. For a light string bought at Canadian Tire, its product page says whether a warranty applies and which one. See [how to make a warranty claim](/en/blog/how-to-make-a-warranty-claim)."
+          },
+          {
+            "type": "h3",
+            "text": "In Quebec: the legal warranty covers decorations too"
+          },
+          {
+            "type": "p",
+            "text": "Quebec's legal warranty applies automatically and free of charge to goods bought from a merchant: they must work for a reasonable length of time. Merchants and manufacturers must honour it, and “a merchant cannot require that you deal with the manufacturer,” says the Office de la protection du consommateur. You first notify the merchant or manufacturer in writing."
+          },
+          {
+            "type": "p",
+            "text": "The new warranty of good working order, in effect since October 5, 2026, doesn't cover decorations: its list is limited to certain appliances (stove, refrigerator, washer, etc.) and electronics (television, computer, cell phone, tablet, game console). See [what the warranty of good working order covers](/en/blog/quebec-warranty-of-good-working-order)."
+          },
+          {
+            "type": "callout",
+            "tone": "info",
+            "title": "What if your lights are recalled?",
+            "text": "A recall is different from a return: the recall notice tells you what to do. Health Canada publishes light string recalls on its website. ReFound doesn't monitor recalls; see [how to find proof of purchase for a recalled product](/en/blog/product-recall-receipt)."
+          }
+        ]
+      },
+      {
+        "heading": "Before you buy lights: check the certification and the rating",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Health Canada recommends buying lights that “have a Canadian certification mark” such as CSA, cUL or cETL, and using indoor lights and decorations only inside. The Quebec government gives the same advice for lights certified by CSA and ULC, and adds not to use indoor lights outside, or the reverse."
+          },
+          {
+            "type": "p",
+            "text": "Check both on the box before you pay. An indoor light string bought for the balcony will have to go back within the store's return window, which is only 30 days at Home Depot."
+          }
+        ]
+      },
+      {
+        "heading": "What the receipt doesn't solve, and how ReFound helps",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "For décor, the receipt has three problems: the return rule may be printed at the bottom of the thermal paper (Canadian Tire), the abbreviated line doesn't say which light string you bought, and nothing tells you which warranty will take over next November."
+          },
+          {
+            "type": "bullets",
+            "items": [
+              "**A readable copy of the whole receipt:** you photograph it when you get home, bottom included; the receipt photo is then in the app's return mode, with the barcode when it was detected and the payment method.",
+              "**The product behind the line:** ReFound identifies the real product name, with an image and the warranty, when the information is available.",
+              "**An estimated return deadline:** it's calculated from the merchant's **general** policy. For décor at Home Depot, the app will show the general 90-day window, not the 30 days for décor: note day 30 yourself.",
+              "**Reminders with ReFound Pro:** 3 days before the estimated return deadline and 30 days before a warranty ends."
+            ]
+          },
+          {
+            "type": "p",
+            "text": "You can scan receipts from any store. Richer product information depends on the merchant and available data, and ReFound never decides whether a return is accepted: the store's policy is what counts."
+          }
+        ]
+      }
+    ],
+    "faqTitle": "Frequently asked questions",
+    "faq": [
+      {
+        "q": "Can you return an artificial Christmas tree after Christmas?",
+        "a": "Yes, if you're within the store's window and have the receipt. At Home Depot, count 30 days if the tree falls under “holiday décor items” (the policy doesn't list them); at Walmart and RONA, 90 days; at Canadian Tire, read the bottom of the receipt."
+      },
+      {
+        "q": "Can you return decorations without a receipt?",
+        "a": "It's hard. Home Depot accepts no returns without a receipt for holiday décor. Canadian Tire says a return without a receipt may not be accepted. RONA and IKEA may accept it, as credit or a refund card at the lowest price. See our guide to [returns without a receipt](/en/blog/return-without-receipt)."
+      },
+      {
+        "q": "My lights from last year stopped working: what can I do?",
+        "a": "The return window has almost always passed. Check the warranty listed on the product page and, in Quebec, the legal warranty; either way, bring proof of purchase with the date."
+      },
+      {
+        "q": "Does ReFound know each store's décor rule?",
+        "a": "No. The return deadline ReFound shows is estimated from the merchant's general policy, not from category exceptions like décor. For a decoration, rely on the window in this guide or the bottom of the receipt."
+      }
+    ],
+    "ctaTitle": "Keep your décor receipt, bottom included",
+    "ctaBody": "Photograph the whole receipt when you get home: ReFound keeps a readable copy, identifies the items and shows their warranty when the information is available, for the day a light string stops working.",
+    "relatedTitle": "Further reading",
+    "related": [
+      {
+        "label": "Returning Christmas gifts",
+        "href": "/en/blog/returning-christmas-gifts",
+        "desc": "Gift receipts and deadlines at major stores."
+      },
+      {
+        "label": "Returning sale items",
+        "href": "/en/blog/returning-sale-items",
+        "desc": "Final sales, clearance and price adjustments."
+      },
+      {
+        "label": "Returning opened items",
+        "href": "/en/blog/returning-opened-items",
+        "desc": "What stores take back once the box is open."
+      },
+      {
+        "label": "Returns app",
+        "href": "/en/returns-app",
+        "desc": "Find the right receipt at the counter."
+      }
+    ],
+    "sourcesTitle": "Sources",
+    "factCheckLabel": "Facts checked December 9, 2026",
+    "sources": [
+      {
+        "label": "Returns and exchanges policy",
+        "publisher": "Canadian Tire",
+        "url": "https://www.canadiantire.ca/fr/customer-service/returns.html",
+        "accessed": "2026-12-09"
+      },
+      {
+        "label": "Returns and exchanges policy",
+        "publisher": "Canadian Tire",
+        "url": "https://www.canadiantire.ca/en/customer-service/returns.html",
+        "accessed": "2026-12-09"
+      },
+      {
+        "label": "Return policy (French version)",
+        "publisher": "Home Depot Canada",
+        "url": "https://www.homedepot.ca/fr/accueil/service-a-la-clientele/politique-de-retour-des-marchandises.html",
+        "accessed": "2026-12-09"
+      },
+      {
+        "label": "Return Policy",
+        "publisher": "Home Depot Canada",
+        "url": "https://homedepot.ca/returns",
+        "accessed": "2026-12-09"
+      },
+      {
+        "label": "Walmart Canada standard return policy (French version)",
+        "publisher": "Walmart Canada",
+        "url": "https://walmart.ca/fr/help/article/politique-de-retour/ce1646b50ba449ffa27d48777e8fb459",
+        "accessed": "2026-12-09"
+      },
+      {
+        "label": "Holiday return policy",
+        "publisher": "Walmart Canada",
+        "url": "https://www.walmart.ca/en/help/article/holiday-return-policy/ec288f81bac241389fd290e4c76fb6e3",
+        "accessed": "2026-12-09"
+      },
+      {
+        "label": "Returns and refunds",
+        "publisher": "RONA",
+        "url": "https://rona.ca/en/returns-and-refunds",
+        "accessed": "2026-12-09"
+      },
+      {
+        "label": "Return policy",
+        "publisher": "IKEA Canada",
+        "url": "https://www.ikea.com/ca/en/customer-service/returns-claims/return-policy",
+        "accessed": "2026-12-09"
+      },
+      {
+        "label": "Remboursement et échange (page consulted in French)",
+        "publisher": "Office of Consumer Affairs, Government of Canada",
+        "url": "https://ised-isde.canada.ca/site/bureau-consommation/fr/pratiques-commerciales-preoccupations-consommateurs/remboursement-echange",
+        "accessed": "2026-12-09"
+      },
+      {
+        "label": "The legal warranty (in French)",
+        "publisher": "Éducaloi",
+        "url": "https://educaloi.qc.ca/capsules/la-garantie-legale/",
+        "accessed": "2026-12-09"
+      },
+      {
+        "label": "Application of legal warranties",
+        "publisher": "Office de la protection du consommateur",
+        "url": "https://www.opc.gouv.qc.ca/en/consumer/topic/warranties/applying-warranty/application-legal-warranties/",
+        "accessed": "2026-12-09"
+      },
+      {
+        "label": "The warranty of good working order for appliances and electronics (in French)",
+        "publisher": "Éducaloi",
+        "url": "https://educaloi.qc.ca/capsules/la-garantie-de-bon-fonctionnement-des-electromenagers-et-appareils-electroniques/",
+        "accessed": "2026-12-09"
+      },
+      {
+        "label": "Holiday decoration, apparel and gift safety",
+        "publisher": "Health Canada",
+        "url": "https://www.canada.ca/en/health-canada/services/home-safety/tips-holiday-safety.html",
+        "accessed": "2026-12-09"
+      },
+      {
+        "label": "Holiday decoration, apparel and gift safety (French version)",
+        "publisher": "Health Canada",
+        "url": "https://www.canada.ca/fr/sante-canada/services/securite-domicile/conseils-securite-pendant-temps-fetes.html",
+        "accessed": "2026-12-09"
+      },
+      {
+        "label": "Preventing fire risks when decorating for the holidays (in French)",
+        "publisher": "Gouvernement du Québec",
+        "url": "https://www.quebec.ca/securite-situations-urgence/securite-incendie/prevenir-incendie/decorations-de-noel",
+        "accessed": "2026-12-09"
+      }
+    ]
+  }
+}

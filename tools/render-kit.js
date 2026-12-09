@@ -318,7 +318,23 @@ const JOBS = {
         row('bureau-en-gros', 16, '2 years', 'manufacturer, estimated · $16.99', '#7FA8FF'),
         row('dollarama', 12, 'None', 'listed · $3.00', 'var(--muted)'),
         Object.assign(row('decathlon', 6, 'None', 'listed · $30.00', 'var(--muted)'), { printed: 'ILS LEARN100 JR CAKTUS', name: 'Learn 100 kids’ inline skates' })],
-      src: 'Data: real receipts scanned with ReFound; some product names translated from the merchants’ French pages · warranty when the information is available; the manufacturer’s or store’s terms apply' }) }
+      src: 'Data: real receipts scanned with ReFound; some product names translated from the merchants’ French pages · warranty when the information is available; the manufacturer’s or store’s terms apply' }) },
+  'retour-decorations-noel': {
+    file: 'garanties-recu', slug: 'canadian-tire',
+    fr: () => ({ eyebrow: 'Un reçu réel · Canadian Tire', title: 'Même reçu, quatre réponses différentes sur la garantie',
+      head: ['<b>Ligne imprimée</b> → <b>produit identifié par ReFound</b> → <b>garantie affichée</b>', 'Badge : garantie et prix payé'],
+      rows: [row('canadian-tire', 11, '1 an', 'si aucune autre indiquée · 24,99 $', 'var(--green)'),
+        row('canadian-tire', 0, 'Spéciale', 'détails en magasin · 14,99 $', '#5FD3AE'),
+        row('canadian-tire', 6, 'Aucune', 'garantie du fabricant · 22,99 $', 'var(--muted)'),
+        nf(row('canadian-tire', 2, '?', 'ligne non identifiée · 19,98 $', 'var(--gold)'), 'Produit non identifié : la ligne reste telle quelle')],
+      src: 'Données : reçu réel numérisé avec ReFound · garantie quand l’information est disponible ; les conditions du fabricant ou du magasin font foi' }),
+    en: () => ({ eyebrow: 'A real receipt · Canadian Tire', title: 'Same receipt, four different warranty answers',
+      head: ['<b>Printed line</b> → <b>product identified by ReFound</b> → <b>warranty shown</b>', 'Badge: warranty and price paid'],
+      rows: [Object.assign(row('canadian-tire', 11, '1 year', 'if no other is listed · $24.99', 'var(--green)'), { name: 'Energizer MAX AA alkaline batteries, 24-pack' }),
+        Object.assign(row('canadian-tire', 0, 'Special', 'details in store · $14.99', '#5FD3AE'), { name: 'VIC Fused wood street hockey stick, youth, 40 in.' }),
+        Object.assign(row('canadian-tire', 6, 'None', 'manufacturer warranty · $22.99', 'var(--muted)'), { name: 'Bennett heavy-duty plastic drop cloth, 10 x 25 ft, white' }),
+        nf(row('canadian-tire', 2, '?', 'unidentified line · $19.98', 'var(--gold)'), 'Product not identified: the line stays as printed')],
+      src: 'Data: real receipt scanned with ReFound; product names translated from the merchant’s French pages · warranty when the information is available; the manufacturer’s or store’s terms apply' }) }
 };
 
 (async () => {
