@@ -1,0 +1,919 @@
+{
+  "schemaVersion": 1,
+  "slug": "retourner-achat-en-ligne-en-magasin",
+  "frPath": "/blog/retourner-achat-en-ligne-en-magasin",
+  "enPath": "/en/blog/return-online-order-in-store",
+  "datePublished": "2026-12-10T09:00:00-05:00",
+  "dateModified": "2026-12-10T09:00:00-05:00",
+  "lastFactCheck": "2026-12-10",
+  "cover": {
+    "src": "/images/blog/retourner-achat-en-ligne-en-magasin/cover.png",
+    "width": 1200,
+    "height": 630
+  },
+  "assets": [
+    "cover.png",
+    "delais-commande-en-ligne-fr.png",
+    "delais-commande-en-ligne-en.png"
+  ],
+  "fr": {
+    "metaTitle": "Retourner un achat en ligne en magasin : 5 magasins | ReFound",
+    "metaDescription": "Best Buy et Walmart comptent le délai à partir de la livraison, Canadian Tire, Home Depot et IKEA à partir de l'achat. Dates calculées et preuves à apporter.",
+    "keywords": "retourner un achat en ligne en magasin, retour commande en ligne en magasin, retourner commande en ligne, retour achat en ligne Canadian Tire, retour commande Walmart en magasin, retour commande en ligne Best Buy, retour commande Home Depot, retour commande IKEA, frais de livraison remboursés retour, délai de retour commande en ligne",
+    "category": "Guide",
+    "date": "10 décembre 2026",
+    "readingTime": "8 min de lecture",
+    "breadcrumb": "Retourner un achat en ligne en magasin",
+    "eyebrow": "Retours",
+    "h1": "Retourner un achat en ligne en magasin : ce que disent Best Buy, Walmart, Canadian Tire, Home Depot et IKEA",
+    "card": {
+      "title": "Retourner un achat en ligne en magasin : 5 magasins comparés",
+      "subtitle": "Oui, en général, mais le délai ne part pas du même jour partout. Les dates réelles pour une commande du Cyber lundi livrée le 8 décembre, et la preuve à apporter au comptoir."
+    },
+    "coverAlt": "Colis ouvert avec un bordereau de commande surligné, et une flèche vers une vitrine de magasin cochée",
+    "intro": [
+      "Réponse courte : oui, chez Best Buy, Walmart, Canadian Tire, Home Depot et IKEA, un article commandé en ligne peut en général être rapporté dans un magasin au Canada. La différence qui compte est le point de départ du délai : **Best Buy** (30 jours) et **Walmart** (90 jours) le comptent à partir de la **livraison**, alors que **Canadian Tire**, **Home Depot** (90 jours) et **IKEA** (90 jours ouvert, 365 jours non ouvert) le comptent à partir de l'**achat**. Les jours passés dans le camion de livraison sont donc déjà perdus chez ces trois magasins.",
+      "Les exceptions tiennent surtout aux vendeurs tiers (la « Place de marché » de Best Buy, le Marché électronique de Walmart), aux gros articles et aux frais de livraison, rarement remboursés si vous changez d'idée. Faits vérifiés le 10 décembre 2026 sur les pages officielles des cinq magasins."
+    ],
+    "sections": [
+      {
+        "heading": "Peut-on retourner un achat en ligne en magasin? La comparaison",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Oui dans les cinq magasins comparés, avec des exceptions qui visent les vendeurs tiers et les gros articles. Le tableau reprend ce que chaque politique officielle dit des commandes en ligne."
+          },
+          {
+            "type": "table",
+            "caption": "Retour en magasin d'une commande en ligne : règles officielles au 10 décembre 2026",
+            "headers": [
+              "Magasin",
+              "Retour en magasin?",
+              "Délai",
+              "Point de départ",
+              "Exceptions principales"
+            ],
+            "rows": [
+              [
+                "Best Buy",
+                "Oui",
+                "30 jours (la plupart des articles)",
+                "Livraison de la commande",
+                "Produits de la Place de marché : pas en magasin"
+              ],
+              [
+                "Walmart",
+                "Oui",
+                "90 jours (la plupart des articles)",
+                "Réception de la commande",
+                "Articles surdimensionnés ou lourds ; commandes préparées hors du Canada (30 jours) ; Marché électronique : règles du vendeur"
+              ],
+              [
+                "Canadian Tire",
+                "Oui, dans n'importe quel magasin",
+                "90 jours",
+                "Achat",
+                "Décorations de Noël et d'Halloween : restrictions possibles"
+              ],
+              [
+                "Home Depot",
+                "Oui, dans n'importe quel magasin au Canada",
+                "90 jours (30 jours pour certains articles)",
+                "Achat",
+                "Électroménagers : aucun retour ; certaines commandes spéciales : 15 % de frais"
+              ],
+              [
+                "IKEA",
+                "Oui, dans n'importe quel magasin IKEA au Canada",
+                "90 jours ouvert, 365 jours non ouvert",
+                "Achat",
+                "Articles sales, endommagés ou modifiés ; tissus coupés ; rendez-vous exigé à certains endroits"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Un magasin n'est pas tenu d'offrir ces retours quand l'article fonctionne : ce sont des politiques commerciales. Elles peuvent changer, en particulier pendant les Fêtes ; la page officielle de chaque magasin fait foi."
+          }
+        ]
+      },
+      {
+        "heading": "Le délai part-il de la commande ou de la livraison?",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Cela dépend du magasin : à partir de la livraison chez Best Buy et Walmart, à partir de l'achat chez Canadian Tire, Home Depot et IKEA. Best Buy écrit que les articles peuvent être retournés « dans les 30 jours suivant la date de livraison de votre commande en ligne ». Walmart précise : « Achats en ligne : le délai de retour commence à la date de réception de votre commande. »"
+          },
+          {
+            "type": "p",
+            "text": "Chez Canadian Tire, la règle est « dans les 90 jours de la date d'achat », sans mention de la livraison. Home Depot écrit que tout article acheté sur homedepot.ca peut être retourné « dans les 90 jours suivant la date d'achat ». Pour IKEA, les modalités des commandes en ligne prévoient pour un emballage ouvert « notre politique de retour standard de 90 jours à compter de la date d'achat »."
+          },
+          {
+            "type": "callout",
+            "tone": "warning",
+            "title": "La date de livraison n'est pas sur la facture",
+            "text": "Chez Best Buy et Walmart, c'est la date de livraison qui compte, mais elle n'apparaît pas sur la facture de la commande. Elle se trouve dans le courriel de suivi ou de livraison : gardez-le avec la facture."
+          }
+        ]
+      },
+      {
+        "heading": "Exemple calculé : une commande du Cyber lundi livrée le 8 décembre",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Pour la même commande passée le lundi 30 novembre 2026 (Cyber lundi) et livrée le mardi 8 décembre, les dates limites vont du 10 janvier au 8 mars 2027, et jusqu'au 30 novembre 2027 pour un article IKEA non ouvert. Nous avons appliqué la règle générale de chaque magasin à ces deux dates."
+          },
+          {
+            "type": "figure",
+            "src": "/images/blog/retourner-achat-en-ligne-en-magasin/delais-commande-en-ligne-fr.png",
+            "width": 1200,
+            "height": 675,
+            "alt": "Graphique : une commande passée le 30 novembre et livrée le 8 décembre 2026 peut être retournée jusqu'au 10 janvier 2027 chez Best Buy, au 8 mars chez Walmart et au 28 février chez Canadian Tire, Home Depot et IKEA (article ouvert)",
+            "caption": "Calcul ReFound à partir des politiques officielles, vérifiées le 10 décembre 2026. Les huit jours de livraison sont déjà comptés chez Canadian Tire, Home Depot et IKEA."
+          },
+          {
+            "type": "table",
+            "caption": "Commande du 30 novembre 2026, livrée le 8 décembre : dates limites calculées",
+            "headers": [
+              "Magasin",
+              "Règle appliquée",
+              "Date limite calculée"
+            ],
+            "rows": [
+              [
+                "Best Buy",
+                "30 jours après la livraison, ou 10 janvier 2027 pour un achat fait entre le 2 novembre et le 31 décembre 2026 (la date la plus tardive)",
+                "10 janvier 2027 (sans la prolongation : 7 janvier)"
+              ],
+              [
+                "Walmart",
+                "90 jours après la réception",
+                "8 mars 2027"
+              ],
+              [
+                "Walmart, Marché électronique",
+                "La plupart des vendeurs : 30 jours après la livraison",
+                "7 janvier 2027 (selon le vendeur)"
+              ],
+              [
+                "Canadian Tire",
+                "90 jours après l'achat",
+                "28 février 2027"
+              ],
+              [
+                "Home Depot",
+                "90 jours après l'achat ; 30 jours pour les décorations des Fêtes, téléviseurs, ordinateurs, imprimantes, meubles, climatiseurs et génératrices",
+                "28 février 2027 (30 jours : 30 décembre 2026)"
+              ],
+              [
+                "IKEA",
+                "Ouvert : 90 jours après l'achat ; non ouvert : 365 jours",
+                "28 février 2027 / 30 novembre 2027"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Ce que montre le calcul : la même commande donne huit jours de moins chez les magasins qui comptent à partir de l'achat. Une commande livrée lentement, ou un colis qui attend chez un voisin, réduit d'autant le temps pour décider. Nous comptons les jours à partir du lendemain de la date de départ ; la façon de compter peut varier d'un jour au comptoir, alors ne visez pas la dernière journée."
+          },
+          {
+            "type": "callout",
+            "tone": "info",
+            "title": "Et la prolongation des Fêtes de Walmart?",
+            "text": "Walmart indique que sa politique de retour des Fêtes « peut prolonger » la période de retour, mais les dates 2026 n'étaient pas consultables au moment de notre vérification. Pour une commande livrée début décembre, le délai normal de 90 jours mène déjà au mois de mars."
+          }
+        ]
+      },
+      {
+        "heading": "Les exceptions : vendeurs tiers, gros articles, livraison depuis l'étranger",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Un article vendu par un vendeur tiers ou trop gros pour le comptoir ne suit pas toujours la règle du magasin. Vérifiez qui a vendu et expédié l'article avant de vous déplacer."
+          },
+          {
+            "type": "bullets",
+            "items": [
+              "**Best Buy** : « Les produits de la Place de marché ne peuvent pas être retournés dans les magasins Best Buy. » Ils se retournent selon la procédure du vendeur.",
+              "**Walmart, Marché électronique** : la plupart des vendeurs offrent 30 jours, et « le délai de retour commence à la date de livraison de la commande ». En magasin, seuls les articles de moins de 250 $ sont admissibles, avec l'emballage d'origine et le numéro de commande (page consultée en anglais pour le seuil de 250 $). Des frais de retour du vendeur peuvent s'appliquer.",
+              "**Walmart, gros articles** : les articles surdimensionnés (plus de 40 po × 48 po) ou de plus de 100 lb « ne peuvent pas être retournés en succursale » : il faut prévoir une livraison de retour.",
+              "**Walmart, commandes préparées hors du Canada** : 30 jours, et pas de retour en magasin.",
+              "**Home Depot** : les électroménagers ne peuvent être retournés, et certaines commandes spéciales entraînent des frais de remise en stock de 15 %.",
+              "**IKEA** : les produits sales, tachés, endommagés ou modifiés et les tissus coupés sont exclus, et certains magasins exigent un rendez-vous pour les retours."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Frais de livraison : remboursés seulement en cas d'erreur ou de défaut",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Si vous retournez un article parce que vous avez changé d'idée, les frais de livraison payés à la commande ne sont en général pas remboursés. Ils le sont quand l'article est défectueux, endommagé ou n'est pas le bon."
+          },
+          {
+            "type": "table",
+            "caption": "Frais de livraison et retour par la poste, selon la politique officielle",
+            "headers": [
+              "Magasin",
+              "Frais de livraison remboursés?",
+              "Retour sans aller au magasin"
+            ],
+            "rows": [
+              [
+                "Best Buy",
+                "Non, sauf si l'article est jugé défectueux",
+                "Par la poste pour certains articles, avec une étiquette de retour prépayée quand elle est fournie (valide 5 ou 14 jours)"
+              ],
+              [
+                "Walmart",
+                "Seulement si l'article est défectueux ou n'est pas le bon (page consultée en anglais)",
+                "Livraison de retour à prévoir pour les gros articles"
+              ],
+              [
+                "Canadian Tire",
+                "Seulement pour un article endommagé, défectueux ou incorrect",
+                "Contactez Canadian Tire avant d'expédier, sinon les frais de retour sont à vos frais"
+              ],
+              [
+                "Home Depot",
+                "Non précisé sur la page",
+                "Ramassage organisé sans frais après un appel, avec un numéro d'autorisation de retour"
+              ],
+              [
+                "IKEA",
+                "Non, sauf si le retour est dû à une erreur d'IKEA",
+                "Petit article par la poste, à vos frais, après avoir obtenu un numéro de dossier (page consultée en anglais) ; ramassage payant sauf produit endommagé ou défectueux"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Rapporter l'article en magasin évite donc les frais de retour par la poste, mais ne rembourse pas la livraison de départ. Pour un colis payé 15 $ de livraison, ce montant est perdu sur un retour pour changement d'idée."
+          }
+        ]
+      },
+      {
+        "heading": "Quelle preuve apporter au comptoir pour une commande en ligne?",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Apportez la facture de la commande ou son numéro, et la carte utilisée pour payer. Chaque magasin le formule autrement :"
+          },
+          {
+            "type": "bullets",
+            "items": [
+              "**Best Buy** : « Assurez-vous d'avoir votre reçu, une pièce d'identité et votre mode de paiement original. »",
+              "**Walmart** : une preuve d'achat valide ; pour le Marché électronique, la preuve d'achat est le numéro de commande.",
+              "**Canadian Tire** : le numéro de commande pour joindre le service à la clientèle ; le reçu d'une livraison à domicile accompagne les documents d'expédition (page consultée en anglais).",
+              "**Home Depot** : apportez l'article et le courriel « Order in Transit » (commande en route) au magasin (page consultée en anglais). La version française précise qu'aucun retour n'est fait sans reçu.",
+              "**IKEA** : l'article et la preuve d'achat, quelle que soit la façon dont vous avez acheté."
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Le remboursement revient au mode de paiement d'origine dans les cinq politiques. Best Buy rembourse un retour par la poste « dans les 10 jours » suivant la réception, et IKEA « dans un délai de sept (7) jours ouvrables après réception de l'article retourné ». Si vous avez payé avec Apple Pay ou Google Pay, les quatre derniers chiffres sur la facture ne sont pas ceux de votre carte physique : notre guide sur le [remboursement d'un retour](/blog/remboursement-retour-carte) explique pourquoi."
+          }
+        ]
+      },
+      {
+        "heading": "Après le délai de retour : la garantie part de la livraison",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Une fois le délai de retour passé, un article en ligne défectueux relève des garanties, pas d'un remboursement. Au Québec, la garantie de bon fonctionnement couvre de nombreux électroménagers et appareils électroniques neufs achetés depuis le 5 octobre 2026, et elle « s'applique à compter de la date de livraison »."
+          },
+          {
+            "type": "p",
+            "text": "Le gouvernement du Québec précise que cette garantie gratuite « varie de 3 à 6 ans selon le bien visé ». Pour prouver la date, l'Office de la protection du consommateur suggère de conserver tout document qui l'indique : « facture, courriel de suivi ou de confirmation de livraison, bon de livraison, reçu, etc. » Pour une commande en ligne, c'est donc le courriel de livraison qui fixe le point de départ, pendant des années. Les durées par appareil sont dans notre guide sur la [garantie de bon fonctionnement](/blog/garantie-bon-fonctionnement-quebec)."
+          },
+          {
+            "type": "p",
+            "text": "La garantie du fabricant et la garantie légale du Québec s'appliquent aussi à un achat en ligne. Elles mènent à une réparation, un remplacement ou un échange, et ne prolongent pas le délai de retour du magasin."
+          }
+        ]
+      },
+      {
+        "heading": "Ce que la facture ne règle pas seule, et comment ReFound aide",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Pour une commande en ligne, la preuve est éparpillée : la facture dans un courriel, la date de livraison dans un autre, le numéro de commande dans un troisième, parfois un bordereau dans la boîte. Au comptoir, il faut aussi savoir quelle carte a payé."
+          },
+          {
+            "type": "p",
+            "text": "ReFound ne remplace pas ces documents et ne décide pas si un retour est accepté. Il aide à les garder ensemble :"
+          },
+          {
+            "type": "bullets",
+            "items": [
+              "Photographiez la facture ou le bordereau trouvé dans la boîte, ou importez depuis la galerie une capture de la confirmation de commande : la copie reste lisible et se retrouve par magasin, date ou montant.",
+              "ReFound affiche une date limite de retour estimée selon la politique générale du marchand, pas selon les exceptions par catégorie. Pour une commande Best Buy ou Walmart, gardez aussi la date de livraison, puisque c'est elle qui fait partir le délai.",
+              "Au comptoir, le mode retour montre la liste des articles, le mode de paiement, la photo du reçu et son code-barres quand il a été détecté. Les noms de cartes aident à reconnaître la bonne carte, y compris quand vous avez payé avec Apple Pay ou Google Pay.",
+              "Les garanties du magasin ou du fabricant s'affichent avec leur date de fin quand l'information est disponible. Avec ReFound Pro, un rappel arrive 3 jours avant la date limite de retour et 30 jours avant la fin d'une garantie."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Avant d'aller au magasin : la liste",
+        "blocks": [
+          {
+            "type": "steps",
+            "items": [
+              "Vérifiez qui a vendu l'article : le magasin lui-même, ou un vendeur de la Place de marché ou du Marché électronique.",
+              "Calculez le délai à partir de la bonne date : livraison chez Best Buy et Walmart, achat chez Canadian Tire, Home Depot et IKEA.",
+              "Rassemblez la facture ou le numéro de commande, le courriel de livraison et la carte de paiement.",
+              "Remettez l'article dans son emballage avec les accessoires et les manuels.",
+              "Pour un gros article, ne vous déplacez pas : demandez un ramassage ou une livraison de retour.",
+              "Gardez le reçu de retour jusqu'à ce que le remboursement apparaisse sur votre relevé."
+            ]
+          }
+        ]
+      }
+    ],
+    "faqTitle": "Questions fréquentes",
+    "faq": [
+      {
+        "q": "Peut-on retourner une commande Walmart.ca en magasin?",
+        "a": "Oui, dans les 90 jours suivant la réception de la commande, sauf exceptions : les articles surdimensionnés ou de plus de 100 lb, les commandes préparées hors du Canada et, pour le Marché électronique, les articles de 250 $ et plus."
+      },
+      {
+        "q": "Le délai de retour Best Buy part-il de la commande ou de la livraison?",
+        "a": "De la livraison : 30 jours suivant la date de livraison de la commande en ligne pour la plupart des articles. Pour un achat fait entre le 2 novembre et le 31 décembre 2026, le retour est possible jusqu'au 10 janvier 2027 ou jusqu'à la fin du délai normal, selon la date la plus tardive."
+      },
+      {
+        "q": "Les frais de livraison sont-ils remboursés quand on retourne une commande en ligne?",
+        "a": "Pas si vous changez d'idée. Best Buy, Walmart, Canadian Tire et IKEA ne remboursent la livraison que si l'article est défectueux, endommagé, incorrect ou si l'erreur vient du magasin."
+      },
+      {
+        "q": "Faut-il imprimer la facture d'une commande en ligne pour un retour?",
+        "a": "Pas nécessairement : les politiques demandent une preuve d'achat, le reçu ou le numéro de commande. Home Depot demande d'apporter le courriel de commande en route. Une copie lisible de la facture et la carte de paiement évitent les mauvaises surprises au comptoir."
+      }
+    ],
+    "ctaTitle": "Gardez la facture et la date de livraison au même endroit",
+    "ctaBody": "Photographiez le bordereau de votre commande ou importez la confirmation depuis votre galerie : ReFound garde une copie lisible, affiche une date limite de retour estimée et vous aide au comptoir avec la liste des articles et la bonne carte.",
+    "relatedTitle": "Pour aller plus loin",
+    "related": [
+      {
+        "label": "Annuler un achat en ligne au Québec",
+        "href": "/blog/annuler-achat-en-ligne-quebec",
+        "desc": "Quand la loi permet d'annuler, et la rétrofacturation."
+      },
+      {
+        "label": "Politique de retour Best Buy",
+        "href": "/blog/politique-retour-best-buy",
+        "desc": "30 jours et la prolongation des Fêtes 2026."
+      },
+      {
+        "label": "Politique de retour Walmart",
+        "href": "/blog/politique-retour-walmart",
+        "desc": "90 jours pour la plupart des articles."
+      },
+      {
+        "label": "Politique de retour Canadian Tire",
+        "href": "/blog/politique-retour-canadian-tire",
+        "desc": "Délais, reçu et garanties d'échange."
+      },
+      {
+        "label": "Remboursement d'un retour : quelle carte?",
+        "href": "/blog/remboursement-retour-carte",
+        "desc": "Où arrive l'argent, et en combien de temps."
+      },
+      {
+        "label": "Application pour les retours en magasin",
+        "href": "/application-retours-magasin",
+        "desc": "Préparer un retour avec ReFound."
+      }
+    ],
+    "sourcesTitle": "Sources",
+    "sources": [
+      {
+        "label": "Politique de retour et d'échange Best Buy",
+        "publisher": "Best Buy Canada",
+        "url": "https://www.bestbuy.ca/fr-ca/aide/politique-de-retours-et-echanges/politique-de-retour-et-echange-best-buy",
+        "accessed": "2026-12-10"
+      },
+      {
+        "label": "Retourner ou échanger un article en magasin",
+        "publisher": "Best Buy Canada",
+        "url": "https://www.bestbuy.ca/fr-ca/aide/politique-de-retours-et-echanges/retourner-ou-echanger-un-produit-best-buy/retourner-ou-echanger-un-article-en-magasin",
+        "accessed": "2026-12-10"
+      },
+      {
+        "label": "Retourner par la poste un article acheté en ligne",
+        "publisher": "Best Buy Canada",
+        "url": "https://www.bestbuy.ca/fr-ca/aide/politique-de-retours-et-echanges/retourner-ou-echanger-un-produit-best-buy/retourner-par-la-poste-un-article-achete-en-ligne",
+        "accessed": "2026-12-10"
+      },
+      {
+        "label": "Politique de retour",
+        "publisher": "Walmart Canada",
+        "url": "https://walmart.ca/fr/help/article/politique-de-retour/ce1646b50ba449ffa27d48777e8fb459",
+        "accessed": "2026-12-10"
+      },
+      {
+        "label": "Politique de retour du Marché électronique",
+        "publisher": "Walmart Canada",
+        "url": "https://www.walmart.ca/fr/help/article/politique-de-retour-du-marche-electronique/6d9705b4b87e4afa9c747337a55ffe8b",
+        "accessed": "2026-12-10"
+      },
+      {
+        "label": "Return policy (page consultée en anglais)",
+        "publisher": "Walmart Canada",
+        "url": "https://www.walmart.ca/en/help/article/return-policy/5c6aa18cf55d4f13b8753bc0fe343e8a",
+        "accessed": "2026-12-10"
+      },
+      {
+        "label": "Retours et échanges",
+        "publisher": "Canadian Tire",
+        "url": "https://www.canadiantire.ca/fr/customer-service/returns.html",
+        "accessed": "2026-12-10"
+      },
+      {
+        "label": "Returns (page consultée en anglais)",
+        "publisher": "Canadian Tire",
+        "url": "https://www.canadiantire.ca/en/customer-service/returns.html",
+        "accessed": "2026-12-10"
+      },
+      {
+        "label": "Politique de retour des marchandises",
+        "publisher": "Home Depot Canada",
+        "url": "https://www.homedepot.ca/fr/accueil/service-a-la-clientele/politique-de-retour-des-marchandises.html",
+        "accessed": "2026-12-10"
+      },
+      {
+        "label": "Return Policy (page consultée en anglais)",
+        "publisher": "Home Depot Canada",
+        "url": "https://www.homedepot.ca/en/home/customer-support/return-policy.html",
+        "accessed": "2026-12-10"
+      },
+      {
+        "label": "Politique de retour",
+        "publisher": "IKEA Canada",
+        "url": "https://www.ikea.com/ca/fr/customer-service/returns-claims/return-policy/",
+        "accessed": "2026-12-10"
+      },
+      {
+        "label": "Modalités des commandes en ligne",
+        "publisher": "IKEA Canada",
+        "url": "https://www.ikea.com/ca/fr/customer-service/terms-conditions/modalites-commandes-en-ligne-pubc1b2caa1/",
+        "accessed": "2026-12-10"
+      },
+      {
+        "label": "Retourner un achat dans n'importe quel magasin",
+        "publisher": "IKEA Canada",
+        "url": "https://www.ikea.com/ca/fr/customer-service/knowledge/articles/0ce87c24-9107-4cb2-gc8b-3gf4gg5eg771.html",
+        "accessed": "2026-12-10"
+      },
+      {
+        "label": "Des appareils qui marchent : découvrez une nouvelle garantie gratuite",
+        "publisher": "Gouvernement du Québec",
+        "url": "https://www.quebec.ca/nouvelles/actualites/details/des-appareils-qui-marchent-decouvrez-une-nouvelle-garantie-gratuite-72648",
+        "accessed": "2026-12-10"
+      }
+    ],
+    "factCheckLabel": "Faits vérifiés le 10 décembre 2026"
+  },
+  "en": {
+    "metaTitle": "Return an Online Order In Store: 5 Canadian Stores | ReFound",
+    "metaDescription": "Best Buy and Walmart count the return window from delivery; Canadian Tire, Home Depot and IKEA from purchase. Calculated dates and the proof to bring.",
+    "keywords": "return online order in store, return online purchase in store Canada, Canadian Tire online order return, Walmart online order return in store, Best Buy online order return, Home Depot online order return, IKEA online order return, shipping fees refund return, online order return window",
+    "category": "Guide",
+    "date": "December 10, 2026",
+    "readingTime": "8 min read",
+    "breadcrumb": "Returning an online order in store",
+    "eyebrow": "Returns",
+    "h1": "Returning an Online Order In Store: What Best Buy, Walmart, Canadian Tire, Home Depot and IKEA Say",
+    "card": {
+      "title": "Returning an online order in store: 5 stores compared",
+      "subtitle": "Usually yes, but the clock doesn't start on the same day everywhere. Real dates for a Cyber Monday order delivered December 8, and the proof to bring to the counter."
+    },
+    "coverAlt": "Open parcel with a highlighted order slip, and an arrow pointing to a store front with a check mark",
+    "intro": [
+      "Short answer: yes. At Best Buy, Walmart, Canadian Tire, Home Depot and IKEA, an item ordered online can generally be brought back to a store in Canada. What matters is when the clock starts: **Best Buy** (30 days) and **Walmart** (90 days) count from **delivery**, while **Canadian Tire**, **Home Depot** (90 days) and **IKEA** (90 days opened, 365 days unopened) count from **purchase**. At those three stores, the days your parcel spends in transit are already used up.",
+      "The exceptions mostly involve third-party sellers (Best Buy Marketplace, Walmart Marketplace), large items and delivery fees, which are rarely refunded if you simply change your mind. Facts checked December 10, 2026 on the five stores' official pages."
+    ],
+    "sections": [
+      {
+        "heading": "Can you return an online order in store? The comparison",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Yes at all five stores compared, with exceptions for third-party sellers and large items. The table sums up what each official policy says about online orders."
+          },
+          {
+            "type": "table",
+            "caption": "Returning an online order in store: official rules as of December 10, 2026",
+            "headers": [
+              "Store",
+              "In-store return?",
+              "Window",
+              "Clock starts at",
+              "Main exceptions"
+            ],
+            "rows": [
+              [
+                "Best Buy",
+                "Yes",
+                "30 days (most items)",
+                "Delivery of the order",
+                "Marketplace products: not in store"
+              ],
+              [
+                "Walmart",
+                "Yes",
+                "90 days (most items)",
+                "Arrival of the order",
+                "Oversized or heavy items; orders fulfilled outside Canada (30 days); Marketplace: seller's rules"
+              ],
+              [
+                "Canadian Tire",
+                "Yes, at any store",
+                "90 days",
+                "Purchase",
+                "Christmas and Halloween décor may be restricted"
+              ],
+              [
+                "Home Depot",
+                "Yes, at any Canadian store",
+                "90 days (30 days for some items)",
+                "Purchase",
+                "Major appliances: no returns; some special orders: 15% fee"
+              ],
+              [
+                "IKEA",
+                "Yes, at any IKEA store in Canada",
+                "90 days opened, 365 days unopened",
+                "Purchase",
+                "Dirty, damaged or adapted items; cut fabric; appointment required at some locations"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "A store doesn't have to take back an item that works: these are commercial policies. They can change, especially over the holidays, and each store's official page has the final word."
+          }
+        ]
+      },
+      {
+        "heading": "Does the window start at the order or at delivery?",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "It depends on the store: from delivery at Best Buy and Walmart, from purchase at Canadian Tire, Home Depot and IKEA. Best Buy allows returns \"30 days from the date your online order is delivered.\" Walmart starts the 90 days \"on the date of your order's arrival.\""
+          },
+          {
+            "type": "p",
+            "text": "Canadian Tire's rule is \"within 90 days of purchase,\" with no mention of delivery. Home Depot says items purchased on homedepot.ca \"can be returned to any of our Canadian stores within 90 days of purchase.\" IKEA's online ordering terms apply its standard 90-day window, counted from the date of purchase, to opened packaging."
+          },
+          {
+            "type": "callout",
+            "tone": "warning",
+            "title": "The delivery date isn't on the invoice",
+            "text": "At Best Buy and Walmart, the delivery date is what counts, but it doesn't appear on the order invoice. It's in the tracking or delivery email, so keep that email with the invoice."
+          }
+        ]
+      },
+      {
+        "heading": "Worked example: a Cyber Monday order delivered December 8",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "For the same order placed on Monday, November 30, 2026 (Cyber Monday) and delivered on Tuesday, December 8, the deadlines run from January 10 to March 8, 2027, and to November 30, 2027 for an unopened IKEA item. We applied each store's general rule to those two dates."
+          },
+          {
+            "type": "figure",
+            "src": "/images/blog/retourner-achat-en-ligne-en-magasin/delais-commande-en-ligne-en.png",
+            "width": 1200,
+            "height": 675,
+            "alt": "Chart: an order placed November 30 and delivered December 8, 2026 can be returned until January 10, 2027 at Best Buy, March 8 at Walmart and February 28 at Canadian Tire, Home Depot and IKEA (opened item)",
+            "caption": "ReFound calculation based on official policies checked December 10, 2026. The eight days of shipping are already counted at Canadian Tire, Home Depot and IKEA."
+          },
+          {
+            "type": "table",
+            "caption": "Order placed November 30, 2026, delivered December 8: calculated deadlines",
+            "headers": [
+              "Store",
+              "Rule applied",
+              "Calculated deadline"
+            ],
+            "rows": [
+              [
+                "Best Buy",
+                "30 days after delivery, or January 10, 2027 for purchases made November 2 to December 31, 2026 (whichever is later)",
+                "January 10, 2027 (without the extension: January 7)"
+              ],
+              [
+                "Walmart",
+                "90 days after arrival",
+                "March 8, 2027"
+              ],
+              [
+                "Walmart Marketplace",
+                "Most sellers: 30 days after delivery",
+                "January 7, 2027 (depends on the seller)"
+              ],
+              [
+                "Canadian Tire",
+                "90 days after purchase",
+                "February 28, 2027"
+              ],
+              [
+                "Home Depot",
+                "90 days after purchase; 30 days for holiday décor, TVs, computers, printers, furniture, air conditioners and generators",
+                "February 28, 2027 (30 days: December 30, 2026)"
+              ],
+              [
+                "IKEA",
+                "Opened: 90 days after purchase; unopened: 365 days",
+                "February 28, 2027 / November 30, 2027"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "What the calculation shows: the same order gets eight fewer days at stores that count from purchase. A slow delivery, or a parcel sitting at a neighbour's, cuts your decision time by the same amount. We count from the day after the start date; the count can differ by a day at the counter, so don't aim for the last day."
+          },
+          {
+            "type": "callout",
+            "tone": "info",
+            "title": "What about Walmart's holiday extension?",
+            "text": "Walmart says its Holiday Return Policy \"may extend the return periods,\" but the 2026 dates couldn't be viewed when we checked. For an order delivered in early December, the normal 90 days already reach into March."
+          }
+        ]
+      },
+      {
+        "heading": "The exceptions: third-party sellers, large items, orders shipped from abroad",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "An item sold by a third-party seller, or too big for the counter, doesn't always follow the store's rule. Check who sold and shipped the item before you make the trip."
+          },
+          {
+            "type": "bullets",
+            "items": [
+              "**Best Buy**: \"Marketplace product purchases cannot be returned or exchanged at a Best Buy store.\" They follow the seller's return process.",
+              "**Walmart Marketplace**: most sellers offer 30 days, and \"the return time frame begins from your order delivery date.\" In store, only \"items valued less than $250.00 CAD\" are eligible, with all original packaging and the order number. Sellers may charge return shipping.",
+              "**Walmart, large items**: oversized items (larger than 40\" x 48\") and items over 100 lbs \"cannot be returned in-store and require a scheduled return delivery.\"",
+              "**Walmart, orders fulfilled outside Canada**: 30 days, and no in-store returns.",
+              "**Home Depot**: major appliances are non-returnable, and some special orders carry a 15% restocking fee.",
+              "**IKEA**: dirty, stained, damaged or adapted products and cut fabric are excluded, and some locations require an appointment for returns."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Delivery fees: refunded only for errors or defects",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "If you return an item because you changed your mind, the delivery fee you paid is generally not refunded. It is refunded when the item is defective, damaged or the wrong one."
+          },
+          {
+            "type": "table",
+            "caption": "Delivery fees and mail returns, according to the official policy",
+            "headers": [
+              "Store",
+              "Delivery fee refunded?",
+              "Returning without going to the store"
+            ],
+            "rows": [
+              [
+                "Best Buy",
+                "No, unless the item is found to be defective",
+                "By mail for some items, with a prepaid return label when one is provided (valid 5 or 14 days)"
+              ],
+              [
+                "Walmart",
+                "Only if the item is defective or the wrong one",
+                "Scheduled return delivery for large items"
+              ],
+              [
+                "Canadian Tire",
+                "Only for a damaged, defective or incorrect item",
+                "Contact Canadian Tire before shipping, or you pay the return shipping"
+              ],
+              [
+                "Home Depot",
+                "Not stated on the page",
+                "Pickup arranged after a call, with a return authorization number"
+              ],
+              [
+                "IKEA",
+                "No, unless the return is due to IKEA's error",
+                "Small items by mail at your cost, after getting a case number; pickup fee unless the product is damaged or defective"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Bringing the item to a store avoids return postage, but doesn't refund the original delivery. On a parcel with a $15 delivery fee, that money is lost on a change-of-mind return."
+          }
+        ]
+      },
+      {
+        "heading": "What proof to bring to the counter for an online order",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Bring the order invoice or order number, and the card you paid with. Each store puts it differently:"
+          },
+          {
+            "type": "bullets",
+            "items": [
+              "**Best Buy**: \"Make sure you have your receipt, ID, and original payment method so we can process your return.\"",
+              "**Walmart**: a valid proof of purchase; for Marketplace items, that means a valid order number.",
+              "**Canadian Tire**: your order number when you call customer service; for ship-to-home orders, \"the receipt will be provided with your shipping documents.\"",
+              "**Home Depot**: \"Bring the item(s) and your Order in Transit email to your local Home Depot store.\"",
+              "**IKEA**: the item and your proof of purchase, however you bought it."
+            ]
+          },
+          {
+            "type": "p",
+            "text": "All five policies refund to the original payment method. Best Buy refunds a mail return \"within 10 days\" of receiving it, and IKEA processes refunds \"within seven (7) business days after we receive your returned item.\" If you paid with Apple Pay or Google Pay, the last four digits on the invoice aren't your physical card's: our guide to [store return refunds](/en/blog/store-return-refund-card) explains why."
+          }
+        ]
+      },
+      {
+        "heading": "After the return window: the warranty starts at delivery",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Once the return window has passed, a defective online purchase is a warranty matter, not a refund. In Quebec, the warranty of good working order covers many new household appliances and electronic devices bought since October 5, 2026, and it applies from the delivery date."
+          },
+          {
+            "type": "p",
+            "text": "The Quebec government says this free warranty runs 3 to 6 years depending on the item. To prove the date, the Office de la protection du consommateur suggests keeping any document that shows it: an invoice, a tracking or delivery confirmation email, a delivery slip or a receipt (page available in French only). For an online order, the delivery email sets the starting point for years. Durations by device are in our guide to the [warranty of good working order](/en/blog/quebec-warranty-of-good-working-order)."
+          },
+          {
+            "type": "p",
+            "text": "The manufacturer's warranty and Quebec's legal warranty also apply to online purchases. They lead to a repair, replacement or exchange, and they don't extend the store's return window."
+          }
+        ]
+      },
+      {
+        "heading": "What the invoice doesn't solve on its own, and how ReFound helps",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "For an online order, the proof is scattered: the invoice in one email, the delivery date in another, the order number in a third, sometimes a slip in the box. At the counter, you also need to know which card paid."
+          },
+          {
+            "type": "p",
+            "text": "ReFound doesn't replace those documents and never decides whether a return is accepted. It helps keep them together:"
+          },
+          {
+            "type": "bullets",
+            "items": [
+              "Take a photo of the invoice or slip from the box, or import a screenshot of the order confirmation from your gallery: the copy stays readable and you can find it by store, date or amount.",
+              "ReFound shows an estimated return deadline based on the merchant's general policy, not category exceptions. For a Best Buy or Walmart order, also keep the delivery date, since that's when the clock starts.",
+              "At the counter, return mode shows the item list, payment method, receipt photo and its barcode when one was detected. Card names help you pick the right card, including when you paid with Apple Pay or Google Pay.",
+              "Store and manufacturer warranties appear with their end date when the information is available. With ReFound Pro, you get a reminder 3 days before the return deadline and 30 days before a warranty ends."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Before you head to the store: the checklist",
+        "blocks": [
+          {
+            "type": "steps",
+            "items": [
+              "Check who sold the item: the store itself, or a Marketplace seller.",
+              "Count from the right date: delivery at Best Buy and Walmart, purchase at Canadian Tire, Home Depot and IKEA.",
+              "Gather the invoice or order number, the delivery email and the payment card.",
+              "Put the item back in its packaging with accessories and manuals.",
+              "For a large item, don't make the trip: ask for a pickup or a scheduled return delivery.",
+              "Keep the return receipt until the refund shows up on your statement."
+            ]
+          }
+        ]
+      }
+    ],
+    "faqTitle": "Frequently asked questions",
+    "faq": [
+      {
+        "q": "Can you return a Walmart.ca order in store?",
+        "a": "Yes, within 90 days of the order's arrival, with exceptions: oversized items or items over 100 lbs, orders fulfilled outside Canada and, for Marketplace, items worth $250 or more."
+      },
+      {
+        "q": "Does Best Buy's return window start at the order or at delivery?",
+        "a": "At delivery: 30 days from the date your online order is delivered, for most items. For purchases made November 2 to December 31, 2026, you can return until January 10, 2027 or the end of the standard window, whichever is later."
+      },
+      {
+        "q": "Are delivery fees refunded when you return an online order?",
+        "a": "Not if you changed your mind. Best Buy, Walmart, Canadian Tire and IKEA only refund delivery when the item is defective, damaged, incorrect or the error is the store's."
+      },
+      {
+        "q": "Do you need to print the invoice of an online order to return it?",
+        "a": "Not necessarily: policies ask for proof of purchase, a receipt or the order number. Home Depot asks you to bring the Order in Transit email. A readable copy of the invoice and the payment card avoid surprises at the counter."
+      }
+    ],
+    "ctaTitle": "Keep the invoice and the delivery date in one place",
+    "ctaBody": "Snap the slip from your order or import the confirmation from your gallery: ReFound keeps a readable copy, shows an estimated return deadline and helps at the counter with the item list and the right card.",
+    "relatedTitle": "Keep reading",
+    "related": [
+      {
+        "label": "Cancelling an online purchase in Quebec",
+        "href": "/en/blog/cancel-online-purchase-quebec",
+        "desc": "When the law lets you cancel, and chargebacks."
+      },
+      {
+        "label": "Best Buy Canada return policy",
+        "href": "/en/blog/best-buy-canada-return-policy",
+        "desc": "30 days and the 2026 holiday extension."
+      },
+      {
+        "label": "Walmart return policy",
+        "href": "/en/blog/walmart-return-policy",
+        "desc": "90 days for most items."
+      },
+      {
+        "label": "Canadian Tire return policy",
+        "href": "/en/blog/canadian-tire-return-policy",
+        "desc": "Deadlines, receipts and exchange warranties."
+      },
+      {
+        "label": "Store return refunds: which card?",
+        "href": "/en/blog/store-return-refund-card",
+        "desc": "Where the money goes, and how fast."
+      },
+      {
+        "label": "Store returns app",
+        "href": "/en/returns-app",
+        "desc": "Prepare a return with ReFound."
+      }
+    ],
+    "sourcesTitle": "Sources",
+    "sources": [
+      {
+        "label": "Best Buy Return and Exchange Policies",
+        "publisher": "Best Buy Canada",
+        "url": "https://www.bestbuy.ca/en-ca/help/returns-and-exchanges/best-buy-return-and-exchange-policies",
+        "accessed": "2026-12-10"
+      },
+      {
+        "label": "Returning or exchanging an item at a store",
+        "publisher": "Best Buy Canada",
+        "url": "https://www.bestbuy.ca/en-ca/help/returns-and-exchanges/returning-or-exchanging-a-best-buy-product/returning-or-exchanging-an-item-at-a-store",
+        "accessed": "2026-12-10"
+      },
+      {
+        "label": "Returning an item purchased online by mail",
+        "publisher": "Best Buy Canada",
+        "url": "https://www.bestbuy.ca/en-ca/help/returns-and-exchanges/returning-or-exchanging-a-best-buy-product/returning-an-item-purchased-online-by-mail",
+        "accessed": "2026-12-10"
+      },
+      {
+        "label": "Walmart Canada standard return policy",
+        "publisher": "Walmart Canada",
+        "url": "https://www.walmart.ca/en/help/article/walmart-canada-standard-return-policy/6657a60d5a3f4e6cbd1409330b680562",
+        "accessed": "2026-12-10"
+      },
+      {
+        "label": "Return policy (including Marketplace)",
+        "publisher": "Walmart Canada",
+        "url": "https://www.walmart.ca/en/help/article/return-policy/5c6aa18cf55d4f13b8753bc0fe343e8a",
+        "accessed": "2026-12-10"
+      },
+      {
+        "label": "Returns",
+        "publisher": "Canadian Tire",
+        "url": "https://www.canadiantire.ca/en/customer-service/returns.html",
+        "accessed": "2026-12-10"
+      },
+      {
+        "label": "Return Policy",
+        "publisher": "Home Depot Canada",
+        "url": "https://www.homedepot.ca/en/home/customer-support/return-policy.html",
+        "accessed": "2026-12-10"
+      },
+      {
+        "label": "Return policy",
+        "publisher": "IKEA Canada",
+        "url": "https://www.ikea.com/ca/en/customer-service/returns-claims/return-policy/",
+        "accessed": "2026-12-10"
+      },
+      {
+        "label": "Online ordering terms and conditions",
+        "publisher": "IKEA Canada",
+        "url": "https://www.ikea.com/ca/en/customer-service/terms-conditions/online-ordering-terms-and-conditions-pubc1b2caa1/",
+        "accessed": "2026-12-10"
+      },
+      {
+        "label": "Return a purchase to any store",
+        "publisher": "IKEA Canada",
+        "url": "https://www.ikea.com/ca/en/customer-service/knowledge/articles/0ce87c24-9107-4cb2-gc8b-3gf4gg5eg771.html",
+        "accessed": "2026-12-10"
+      },
+      {
+        "label": "Des appareils qui marchent : découvrez une nouvelle garantie gratuite (in French)",
+        "publisher": "Gouvernement du Québec",
+        "url": "https://www.quebec.ca/nouvelles/actualites/details/des-appareils-qui-marchent-decouvrez-une-nouvelle-garantie-gratuite-72648",
+        "accessed": "2026-12-10"
+      }
+    ],
+    "factCheckLabel": "Facts checked December 10, 2026"
+  }
+}
