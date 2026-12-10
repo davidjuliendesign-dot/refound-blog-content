@@ -1,0 +1,223 @@
+{
+  "note": "Contenu des pages FAQ (/faq, /en/faq). Source : facts/product.md (18 novembre 2026). Toute modification passe par ce fichier.",
+  "fr": {
+    "path": "/faq",
+    "metaTitle": "FAQ ReFound : gratuit, Pro, retours, garanties | ReFound",
+    "metaDescription": "Ce que fait ReFound gratuitement, ce qu'ajoute ReFound Pro, comment la date limite de retour est estimée et ce que l'app ne fait pas.",
+    "h1": "Questions fréquentes sur ReFound",
+    "intro": "Les réponses courtes sur ce que fait l'application ReFound, ce qui est gratuit, ce qu'ajoute ReFound Pro et ce que l'app ne fait pas.",
+    "groups": [
+      {
+        "title": "Prix et forfaits",
+        "items": [
+          {
+            "q": "ReFound est-il gratuit?",
+            "a": "Oui. La numérisation de reçus est illimitée et gratuite, tout comme la date limite de retour estimée, le mode retour, les garanties trouvées, le partage d'un reçu et la recherche parmi vos reçus. ReFound Pro, à 4,99 $ par mois ou 39,99 $ par an, ajoute les rappels, la recherche par article et la sauvegarde cloud."
+          },
+          {
+            "q": "Que comprend ReFound Pro?",
+            "a": "ReFound Pro comprend tous les rappels (retour 3 jours avant la date limite, garantie 30 jours avant l'expiration), la recherche par article (par son nom, ou en le montrant à la caméra avec « Trouver avec la caméra ») et la sauvegarde cloud."
+          },
+          {
+            "q": "Combien de reçus puis-je numériser gratuitement?",
+            "a": "Autant que vous voulez. La numérisation est illimitée dans la version gratuite : photo, reçus longs en plusieurs parties et import depuis la galerie."
+          }
+        ]
+      },
+      {
+        "title": "Retours en magasin",
+        "items": [
+          {
+            "q": "Comment ReFound calcule-t-il la date limite de retour?",
+            "a": "C'est une estimation fondée sur la politique générale du marchand (par exemple 90 jours chez Canadian Tire). Elle ne tient pas compte des exceptions par catégorie de produit, comme un délai plus court pour l'électronique : vérifiez la politique du magasin pour ces articles."
+          },
+          {
+            "q": "ReFound garantit-il qu'un retour sera accepté?",
+            "a": "Non. ReFound vous aide à présenter le bon reçu et les bonnes informations, mais l'acceptation d'un retour dépend toujours de la politique du marchand."
+          },
+          {
+            "q": "Qu'est-ce que le mode retour?",
+            "a": "C'est l'écran à montrer au comptoir : le code-barres du reçu quand il a été détecté, le mode de paiement, la photo du reçu et la liste des articles. Ouvert depuis l'onglet Retours, l'article à retourner y est mis en évidence."
+          },
+          {
+            "q": "À quoi servent les noms de cartes?",
+            "a": "Vous associez un nom aux 4 derniers chiffres de chaque carte, en indiquant s'il s'agit de la carte physique ou d'Apple Pay / Google Pay. Au comptoir, vous reconnaissez tout de suite la carte qui a servi à l'achat."
+          }
+        ]
+      },
+      {
+        "title": "Garanties et recherche",
+        "items": [
+          {
+            "q": "Comment ReFound trouve-t-il la garantie d'un article?",
+            "a": "Quand l'information est disponible, ReFound affiche la garantie du magasin (par exemple la garantie d'échange Canadian Tire) ou du fabricant, avec sa date de fin calculée. Certaines garanties sont estimées par IA : les conditions du fabricant ou du magasin font foi."
+          },
+          {
+            "q": "Puis-je retrouver un article précis parmi mes reçus?",
+            "a": "La recherche parmi vos reçus (magasin, date, montant) est gratuite. La recherche par article, par son nom ou avec la caméra, fait partie de ReFound Pro."
+          },
+          {
+            "q": "Puis-je partager mes reçus avec ma famille?",
+            "a": "Oui, un reçu à la fois. Il n'y a pas de dossier partagé."
+          }
+        ]
+      },
+      {
+        "title": "Ce que ReFound ne fait pas",
+        "items": [
+          {
+            "q": "ReFound m'avertit-il des rappels de produits?",
+            "a": "Non. ReFound ne surveille pas les rappels de produits et n'envoie pas d'alerte de rappel."
+          },
+          {
+            "q": "Puis-je utiliser ReFound pour mes notes de frais ou ma comptabilité?",
+            "a": "Non. ReFound ne produit pas de notes de frais, de rapports de dépenses ni d'export comptable automatique."
+          },
+          {
+            "q": "ReFound donne-t-il des remises en argent sur mes reçus?",
+            "a": "Non. ReFound n'est pas une application de remises en argent : il sert à garder des preuves d'achat utiles pour les retours et les garanties."
+          }
+        ]
+      },
+      {
+        "title": "Appareils et magasins",
+        "items": [
+          {
+            "q": "Sur quels appareils ReFound fonctionne-t-il?",
+            "a": "Sur iPhone (App Store) et Android (Google Play)."
+          },
+          {
+            "q": "ReFound fonctionne-t-il avec tous les magasins?",
+            "a": "Vous pouvez numériser les reçus de n'importe quel marchand. L'information produit plus riche dépend du marchand et des données disponibles ; elle est optimisée pour Canadian Tire, Walmart, RONA, Home Depot, Best Buy, Pharmaprix (Shoppers Drug Mart), Loblaws, Provigo, Bureau en Gros, Sports Experts, Canac, BMR, Costco, Dollarama, Tigre Géant et Decathlon."
+          }
+        ]
+      }
+    ],
+    "ctaTitle": "Essayez ReFound gratuitement",
+    "ctaBody": "Numérisez vos reçus pendant qu'ils sont lisibles. Gratuit sur iPhone et Android.",
+    "links": [
+      {
+        "label": "Tarifs : gratuit ou Pro",
+        "href": "/tarifs"
+      },
+      {
+        "label": "Application pour les retours en magasin",
+        "href": "/application-retours-magasin"
+      },
+      {
+        "label": "Application de garanties",
+        "href": "/application-garanties"
+      }
+    ]
+  },
+  "en": {
+    "path": "/en/faq",
+    "metaTitle": "ReFound FAQ: Free, Pro, Returns, Warranties | ReFound",
+    "metaDescription": "What ReFound does for free, what ReFound Pro adds, how the return deadline is estimated, and what the app doesn't do.",
+    "h1": "ReFound frequently asked questions",
+    "intro": "Short answers about what the ReFound app does, what's free, what ReFound Pro adds and what the app doesn't do.",
+    "groups": [
+      {
+        "title": "Pricing and plans",
+        "items": [
+          {
+            "q": "Is ReFound free?",
+            "a": "Yes. Unlimited receipt scanning is free, as are the estimated return deadline, return mode, warranties found, sharing a receipt and searching your receipts. ReFound Pro, at $4.99 a month or $39.99 a year, adds reminders, item search and cloud backup."
+          },
+          {
+            "q": "What's included in ReFound Pro?",
+            "a": "ReFound Pro includes all reminders (return 3 days before the deadline, warranty 30 days before it expires), item search (by name, or by showing the item to the camera with \"Find with camera\") and cloud backup."
+          },
+          {
+            "q": "How many receipts can I scan for free?",
+            "a": "As many as you want. Scanning is unlimited in the free version: photos, long receipts in several parts and imports from your gallery."
+          }
+        ]
+      },
+      {
+        "title": "Store returns",
+        "items": [
+          {
+            "q": "How does ReFound calculate the return deadline?",
+            "a": "It's an estimate based on the merchant's general policy (for example, 90 days at Canadian Tire). It doesn't account for product-category exceptions, such as a shorter window for electronics: check the store's policy for those items."
+          },
+          {
+            "q": "Does ReFound guarantee a return will be accepted?",
+            "a": "No. ReFound helps you show the right receipt and information, but whether a return is accepted always depends on the merchant's policy."
+          },
+          {
+            "q": "What is return mode?",
+            "a": "It's the screen you show at the counter: the receipt's barcode when one was detected, the payment method, the receipt photo and the item list. Opened from the Returns tab, the item you're returning is highlighted."
+          },
+          {
+            "q": "What are card names for?",
+            "a": "You give a name to the last 4 digits of each card, noting whether it's the physical card or Apple Pay / Google Pay. At the counter, you instantly recognize the card used for the purchase."
+          }
+        ]
+      },
+      {
+        "title": "Warranties and search",
+        "items": [
+          {
+            "q": "How does ReFound find an item's warranty?",
+            "a": "When the information is available, ReFound shows the store warranty (for example, the Canadian Tire exchange warranty) or the manufacturer's warranty, with its calculated end date. Some warranties are estimated by AI: the manufacturer's or store's terms prevail."
+          },
+          {
+            "q": "Can I find a specific item in my receipts?",
+            "a": "Searching your receipts (store, date, amount) is free. Item search, by name or with the camera, is part of ReFound Pro."
+          },
+          {
+            "q": "Can I share my receipts with my family?",
+            "a": "Yes, one receipt at a time. There's no shared folder."
+          }
+        ]
+      },
+      {
+        "title": "What ReFound doesn't do",
+        "items": [
+          {
+            "q": "Does ReFound alert me about product recalls?",
+            "a": "No. ReFound doesn't monitor product recalls or send recall alerts."
+          },
+          {
+            "q": "Can I use ReFound for expense reports or bookkeeping?",
+            "a": "No. ReFound doesn't produce expense reports, spending reports or automatic accounting exports."
+          },
+          {
+            "q": "Does ReFound give cash back on my receipts?",
+            "a": "No. ReFound isn't a cash-back app: it keeps proof of purchase you can use for returns and warranties."
+          }
+        ]
+      },
+      {
+        "title": "Devices and stores",
+        "items": [
+          {
+            "q": "Which devices does ReFound work on?",
+            "a": "iPhone (App Store) and Android (Google Play)."
+          },
+          {
+            "q": "Does ReFound work with every store?",
+            "a": "You can scan receipts from any merchant. Richer product information depends on the merchant and the data available; it's optimized for Canadian Tire, Walmart, RONA, Home Depot, Best Buy, Shoppers Drug Mart, Loblaws, Provigo, Staples, Sports Experts, Canac, BMR, Costco, Dollarama, Giant Tiger and Decathlon."
+          }
+        ]
+      }
+    ],
+    "ctaTitle": "Try ReFound for free",
+    "ctaBody": "Scan your receipts while they're still readable. Free on iPhone and Android.",
+    "links": [
+      {
+        "label": "Pricing: free or Pro",
+        "href": "/en/pricing"
+      },
+      {
+        "label": "In-store returns app",
+        "href": "/en/returns-app"
+      },
+      {
+        "label": "Warranty tracker app",
+        "href": "/en/warranty-tracker-app"
+      }
+    ]
+  }
+}

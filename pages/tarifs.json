@@ -1,0 +1,139 @@
+{
+  "note": "Contenu des pages Tarifs (/tarifs, /en/pricing). Source : facts/product.md (18 novembre 2026). Toute modification passe par ce fichier.",
+  "offers": [
+    {
+      "name": "ReFound",
+      "price": "0"
+    },
+    {
+      "name": "ReFound Pro (mensuel)",
+      "price": "4.99",
+      "unit": "MON"
+    },
+    {
+      "name": "ReFound Pro (annuel)",
+      "price": "39.99",
+      "unit": "ANN"
+    }
+  ],
+  "fr": {
+    "path": "/tarifs",
+    "metaTitle": "Tarifs ReFound : gratuit ou Pro à 4,99 $ par mois | ReFound",
+    "metaDescription": "ReFound est gratuit : numérisation illimitée, date limite de retour, mode retour, garanties. ReFound Pro (4,99 $/mois ou 39,99 $/an) ajoute rappels et recherche.",
+    "h1": "Tarifs ReFound : gratuit, ou Pro pour les rappels",
+    "intro": "Réponse courte : ReFound est gratuit pour numériser vos reçus sans limite, voir la date limite de retour estimée et préparer un retour au comptoir. ReFound Pro coûte 4,99 $ par mois ou 39,99 $ par an et ajoute les rappels, la recherche par article et la sauvegarde cloud.",
+    "plans": [
+      {
+        "name": "Gratuit",
+        "price": "0 $",
+        "tagline": "Pour garder et utiliser tous vos reçus",
+        "features": [
+          "Numérisation de reçus illimitée (photo, reçus longs en plusieurs parties, import depuis la galerie)",
+          "Articles enrichis : nom réel du produit, image, lien vers la fiche du marchand, quand l'information est disponible",
+          "Date limite de retour estimée sur chaque reçu",
+          "Mode retour au comptoir : code-barres quand il a été détecté, mode de paiement, photo du reçu, liste des articles",
+          "Noms de cartes (carte physique, Apple Pay ou Google Pay)",
+          "Garanties du magasin ou du fabricant avec date de fin, quand l'information est disponible",
+          "Partage d'un reçu",
+          "Recherche parmi vos reçus (magasin, date, montant)"
+        ]
+      },
+      {
+        "name": "ReFound Pro",
+        "price": "4,99 $ par mois ou 39,99 $ par an",
+        "tagline": "Pour ne plus manquer une date",
+        "features": [
+          "Tout ce qui est gratuit",
+          "Rappel de retour 3 jours avant la date limite",
+          "Rappel de garantie 30 jours avant l'expiration",
+          "Recherche par article : par son nom ou avec « Trouver avec la caméra »",
+          "Sauvegarde cloud"
+        ]
+      }
+    ],
+    "annualNote": "Le forfait annuel revient à 39,99 $ au lieu de 59,88 $ pour 12 mois au tarif mensuel, soit 19,89 $ de moins (environ un tiers).",
+    "whoTitle": "Lequel choisir?",
+    "who": [
+      "La version gratuite suffit si vous voulez surtout garder une copie lisible de vos reçus et présenter le bon reçu au comptoir.",
+      "ReFound Pro est utile si vous oubliez les dates : un rappel arrive avant la fin du délai de retour et avant l'expiration d'une garantie. La recherche par article aide à retrouver un produit sans savoir dans quel reçu il se trouve."
+    ],
+    "notTitle": "Ce que ReFound ne fait pas, gratuit ou Pro",
+    "not": [
+      "Pas de surveillance ni d'alerte de rappel de produits",
+      "Pas de notes de frais, de rapports de dépenses ni d'export comptable automatique",
+      "Pas de remises en argent"
+    ],
+    "ctaTitle": "Commencez gratuitement",
+    "ctaBody": "Téléchargez ReFound sur iPhone ou Android. Vous pourrez passer à Pro plus tard, au besoin.",
+    "links": [
+      {
+        "label": "Questions fréquentes",
+        "href": "/faq"
+      },
+      {
+        "label": "Télécharger ReFound",
+        "href": "/download"
+      }
+    ]
+  },
+  "en": {
+    "path": "/en/pricing",
+    "metaTitle": "ReFound Pricing: Free, or Pro at $4.99 a Month | ReFound",
+    "metaDescription": "ReFound is free: unlimited scanning, return deadlines, return mode, warranties. ReFound Pro ($4.99/month or $39.99/year) adds reminders and item search.",
+    "h1": "ReFound pricing: free, or Pro for reminders",
+    "intro": "Short answer: ReFound is free for unlimited receipt scanning, seeing the estimated return deadline and preparing a return at the counter. ReFound Pro costs $4.99 a month or $39.99 a year and adds reminders, item search and cloud backup.",
+    "plans": [
+      {
+        "name": "Free",
+        "price": "$0",
+        "tagline": "Keep and use all your receipts",
+        "features": [
+          "Unlimited receipt scanning (photos, long receipts in several parts, gallery import)",
+          "Enriched items: real product name, image, link to the merchant's product page, when the information is available",
+          "Estimated return deadline on every receipt",
+          "Return mode at the counter: barcode when detected, payment method, receipt photo, item list",
+          "Card names (physical card, Apple Pay or Google Pay)",
+          "Store or manufacturer warranties with end date, when the information is available",
+          "Share a receipt",
+          "Search your receipts (store, date, amount)"
+        ]
+      },
+      {
+        "name": "ReFound Pro",
+        "price": "$4.99 a month or $39.99 a year",
+        "tagline": "Never miss a date",
+        "features": [
+          "Everything in Free",
+          "Return reminder 3 days before the deadline",
+          "Warranty reminder 30 days before it expires",
+          "Item search: by name or with \"Find with camera\"",
+          "Cloud backup"
+        ]
+      }
+    ],
+    "annualNote": "The annual plan costs $39.99 instead of $59.88 for 12 months at the monthly rate, or $19.89 less (about a third).",
+    "whoTitle": "Which one should you choose?",
+    "who": [
+      "The free version is enough if you mainly want a readable copy of your receipts and the right receipt at the counter.",
+      "ReFound Pro helps if you forget dates: a reminder arrives before the return window closes and before a warranty expires. Item search helps you find a product without knowing which receipt it's on."
+    ],
+    "notTitle": "What ReFound doesn't do, free or Pro",
+    "not": [
+      "No product recall monitoring or alerts",
+      "No expense reports, spending reports or automatic accounting exports",
+      "No cash back"
+    ],
+    "ctaTitle": "Start for free",
+    "ctaBody": "Download ReFound on iPhone or Android. You can upgrade to Pro later if you need it.",
+    "links": [
+      {
+        "label": "Frequently asked questions",
+        "href": "/en/faq"
+      },
+      {
+        "label": "Download ReFound",
+        "href": "/en/download"
+      }
+    ]
+  }
+}
