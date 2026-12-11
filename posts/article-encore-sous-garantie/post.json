@@ -1,0 +1,845 @@
+{
+  "schemaVersion": 1,
+  "slug": "article-encore-sous-garantie",
+  "frPath": "/blog/article-encore-sous-garantie",
+  "enPath": "/en/blog/is-it-still-under-warranty",
+  "datePublished": "2026-12-11T09:00:00-05:00",
+  "dateModified": "2026-12-11T09:00:00-05:00",
+  "lastFactCheck": "2026-12-11",
+  "cover": {
+    "src": "/images/blog/article-encore-sous-garantie/cover.png",
+    "width": 1200,
+    "height": 630
+  },
+  "assets": [
+    "cover.png",
+    "point-de-depart-fr.png",
+    "point-de-depart-en.png",
+    "encore-couvert-fr.png",
+    "encore-couvert-en.png"
+  ],
+  "fr": {
+    "metaTitle": "Comment savoir si un article est encore sous garantie | ReFound",
+    "metaDescription": "Date de départ, durée, preuve à fournir : Apple, LG, Dyson et la loi du Québec comparés, avec cinq vrais reçus vérifiés au 11 décembre 2026.",
+    "keywords": "comment savoir si un article est encore sous garantie, vérifier garantie, encore sous garantie, date de début de garantie, garantie numéro de série, garantie Apple vérifier couverture, garantie LG Canada, garantie Dyson preuve d'achat, garantie de bon fonctionnement Québec, suivre ses garanties",
+    "category": "Guide",
+    "date": "11 décembre 2026",
+    "readingTime": "8 min de lecture",
+    "breadcrumb": "Encore sous garantie?",
+    "eyebrow": "Garanties",
+    "h1": "Comment savoir si un article est encore sous garantie",
+    "card": {
+      "title": "Comment savoir si un article est encore sous garantie (Canada)",
+      "subtitle": "Trois informations à trouver, ce que demandent Apple, LG et Dyson, et cinq vrais reçus vérifiés au 11 décembre 2026."
+    },
+    "coverAlt": "Reçu avec une ligne surlignée relié à un calendrier et à un bouclier de garantie marqué d'un point d'interrogation",
+    "intro": [
+      "Réponse courte : un article est encore sous garantie si la date de départ de la garantie, plus sa durée, tombe après aujourd'hui. Il vous faut donc trois informations : la date de départ (souvent l'achat, parfois la livraison), la durée de chaque garantie qui s'applique (magasin, fabricant, loi) et une preuve de cette date. Pour un appareil Apple, l'appareil affiche lui-même sa couverture ; pour la plupart des autres produits, c'est votre reçu qui permet le calcul.",
+      "Ce guide montre où trouver chacune de ces informations au Canada, ce que demandent Apple, LG et Dyson, ce que la loi ajoute au Québec, puis le calcul fait sur cinq lignes de vrais reçus au 11 décembre 2026.",
+      "Faits vérifiés sur les pages officielles le 11 décembre 2026. Les conditions de chaque garantie font foi."
+    ],
+    "sections": [
+      {
+        "heading": "Les trois informations à trouver",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Pour savoir si un article est couvert, il faut la date de départ, la durée et une preuve de la date. Sans l'une des trois, la réponse reste une supposition."
+          },
+          {
+            "type": "steps",
+            "items": [
+              "**La date de départ.** Chez la plupart des fabricants, c'est la date d'achat. Certains comptent à partir de la livraison quand elle est plus tardive, et la garantie de bon fonctionnement du Québec part toujours de la livraison.",
+              "**La durée de chaque garantie.** Un même produit peut avoir une garantie du magasin, une garantie du fabricant (parfois avec des durées différentes selon la pièce), une garantie prolongée payée et, au Québec, les garanties prévues par la loi.",
+              "**La preuve.** Le reçu, la facture, le courriel de confirmation ou le bon de livraison. C'est ce document qu'on vous demandera au comptoir ou au téléphone."
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Le calcul est ensuite simple : date de départ + durée = date de fin. Si une garantie est terminée, une autre peut encore s'appliquer, parce que le magasin, le fabricant et la loi ne s'arrêtent pas à la même date."
+          }
+        ]
+      },
+      {
+        "heading": "Où trouver la date d'achat ou de livraison",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "La date se trouve d'abord sur le reçu ou la facture. À défaut, cherchez le courriel de confirmation de commande ou de livraison, le bon de livraison, ou l'historique de votre compte en ligne chez le marchand. Le relevé de carte montre une date et un montant, mais rarement le produit acheté."
+          },
+          {
+            "type": "p",
+            "text": "Le Bureau de la consommation du Canada recommande de conserver les reçus de vente et les informations sur le produit, parce que vous en aurez besoin pour une réclamation. Pour la garantie de bon fonctionnement, le gouvernement du Québec suggère de garder tout document qui indique la date de livraison : facture, courriel de suivi ou de confirmation de livraison, bon de livraison et reçu."
+          },
+          {
+            "type": "p",
+            "text": "Sans reçu, tout devient plus difficile. Chez Canadian Tire, la politique prévient que les retours, les échanges ou les garanties sur un article sans reçu pourraient ne pas être acceptés. Notre guide du [retour sans reçu](/blog/retour-sans-recu) montre ce que les grands magasins acceptent quand le papier est perdu."
+          }
+        ]
+      },
+      {
+        "heading": "Où trouver la durée de la garantie",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "La durée est écrite dans le document de garantie du fabricant, dans la boîte ou sur son site, et souvent sur la fiche du produit chez le marchand. Elle n'est presque jamais imprimée sur le reçu."
+          },
+          {
+            "type": "bullets",
+            "items": [
+              "**Sur la fiche du produit.** Canadian Tire indique que les détails sur la garantie figurent dans la page de chaque article.",
+              "**Sur le site du fabricant.** LG Canada publie ses durées par catégorie. Pour un réfrigérateur de marque LG : 1 an pièces et main-d'œuvre, 7 ans sur les pièces du système scellé et 10 ans sur le compresseur linéaire (pièces seulement, selon le modèle). Pour une laveuse : 10 ans sur le moteur DirectDrive (pièce seulement). Pour un téléviseur : 1 an pièces et main-d'œuvre.",
+              "**Dans la garantie elle-même.** La garantie limitée d'Apple au Canada couvre le produit pendant un an à compter de la date de l'achat au détail par l'utilisateur final."
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Un appareil peut donc être encore couvert pour une pièce et ne plus l'être pour le reste. Un réfrigérateur LG de deux ans n'a plus la garantie pièces et main-d'œuvre, mais les pièces de son système scellé et son compresseur restent couverts, selon les conditions du modèle."
+          }
+        ]
+      },
+      {
+        "heading": "Apple : l'appareil affiche lui-même sa couverture",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Pour un iPhone, un iPad ou un Mac, vous n'avez pas à faire le calcul : Apple affiche la couverture dans l'appareil et en ligne."
+          },
+          {
+            "type": "bullets",
+            "items": [
+              "**iPhone ou iPad** : Réglages, puis Général, puis la section sur AppleCare et la garantie (« AppleCare & Warranty » dans l'interface anglaise), puis votre appareil.",
+              "**Mac** : menu Apple, Réglages Système, Général, puis la même section.",
+              "**En ligne** : checkcoverage.apple.com, ou mysupport.apple.com avec votre compte Apple."
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Ces étapes viennent de la page d'aide d'Apple, consultée en anglais. Avant le service, Apple peut quand même exiger les détails de votre preuve d'achat, et sa garantie précise que les résidents du Québec sont assujettis à la législation québécoise sur la protection du consommateur."
+          },
+          {
+            "type": "p",
+            "text": "Pour la plupart des autres marques, aucun outil n'affiche la date de fin à votre place : c'est la date de votre preuve d'achat qui fait foi."
+          }
+        ]
+      },
+      {
+        "heading": "La garantie part de quelle date? Apple, LG, Dyson et la loi comparés",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "La garantie ne part pas toujours du jour où vous payez. Selon la marque ou la loi, elle part de l'achat, de la livraison, ou même de la fabrication quand vous n'avez pas de preuve."
+          },
+          {
+            "type": "figure",
+            "src": "/images/blog/article-encore-sous-garantie/point-de-depart-fr.png",
+            "width": 1200,
+            "height": 675,
+            "alt": "Tableau comparant le point de départ de la garantie, la preuve à fournir et ce qui arrive sans preuve d'achat chez Apple, LG, Dyson et pour la garantie de bon fonctionnement du Québec",
+            "caption": "Point de départ et preuve exigée, selon les pages officielles consultées le 11 décembre 2026."
+          },
+          {
+            "type": "table",
+            "caption": "Point de départ d'une garantie : quatre exemples",
+            "headers": [
+              "Garantie",
+              "Point de départ",
+              "Sans preuve d'achat"
+            ],
+            "rows": [
+              [
+                "Apple, garantie limitée d'un an",
+                "Date de l'achat au détail par l'utilisateur final",
+                "Apple peut exiger les détails de la preuve d'achat avant le service"
+              ],
+              [
+                "LG Canada",
+                "Date d'achat figurant sur la facture de vente",
+                "Le réparateur a le droit de refuser de réparer"
+              ],
+              [
+                "Dyson Canada (page consultée en anglais)",
+                "Date d'achat ou de livraison, la plus tardive des deux",
+                "La garantie part de 90 jours après la date de fabrication, selon les dossiers de Dyson"
+              ],
+              [
+                "Garantie de bon fonctionnement (Québec)",
+                "Date de livraison",
+                "Le Québec suggère de garder tout document qui indique la date"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Le cas Dyson montre pourquoi la preuve compte : sans elle, la garantie est comptée à partir de la fabrication, qui peut précéder votre achat de plusieurs mois. Dyson demande aussi le modèle, le numéro de série, et la date et le lieu d'achat avant tout service."
+          }
+        ]
+      },
+      {
+        "heading": "Cinq vrais reçus : encore couverts le 11 décembre 2026?",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Voici le calcul fait sur cinq lignes de vrais reçus numérisés avec ReFound. La garantie est celle que ReFound a trouvée pour le produit ; la date de fin est la date d'achat plus la durée affichée."
+          },
+          {
+            "type": "figure",
+            "src": "/images/blog/article-encore-sous-garantie/encore-couvert-fr.png",
+            "width": 1200,
+            "height": 675,
+            "alt": "Cinq lignes de vrais reçus Walmart, Bureau en Gros, RONA+ et Canadian Tire avec le produit identifié, la garantie trouvée, la date de fin et la réponse : couvert ou non le 11 décembre 2026",
+            "caption": "Deux articles encore couverts, deux garanties terminées, et une garantie que seul le magasin peut préciser."
+          },
+          {
+            "type": "table",
+            "caption": "Le calcul, ligne par ligne",
+            "headers": [
+              "Ligne du reçu",
+              "Produit identifié",
+              "Garantie trouvée",
+              "Date de fin",
+              "Couvert le 11 déc. 2026?"
+            ],
+            "rows": [
+              [
+                "CER ES 5QT (Walmart, 26 mai 2026)",
+                "T-fal Céramique Essential, faitout jumbo de 5 pintes",
+                "1 an, fabricant",
+                "26 mai 2027",
+                "Oui"
+              ],
+              [
+                "LEGO Creator Araigné (Bureau en Gros, 19 juin 2025)",
+                "LEGO Creator 3-en-1, l'araignée (31114)",
+                "2 ans, fabricant (estimée)",
+                "19 juin 2027",
+                "Oui"
+              ],
+              [
+                "OTR eff sec pte fine (Bureau en Gros, 19 juin 2025)",
+                "Stylet à pointe fine OtterBox",
+                "1 an, fabricant (estimée)",
+                "19 juin 2026",
+                "Non"
+              ],
+              [
+                "NETTOYANT BBQ GRILLE 950ML (RONA+, 19 avril 2026)",
+                "Nettoyant et dégraisseur VALU+ à vaporiser pour barbecue, 950 ml",
+                "Limitée de 90 jours",
+                "18 juillet 2026",
+                "Non"
+              ],
+              [
+                "BAT VIC FUS HR (Canadian Tire, 3 mai 2026)",
+                "Bâton de hockey de ruelle en bois VIC Fused, jeune, 40 po",
+                "Garantie spéciale, renseignements en magasin",
+                "Inconnue",
+                "À vérifier au magasin"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Trois constats. D'abord, deux articles achetés le même jour au même magasin, le LEGO et le stylet, n'ont pas la même date de fin : une garantie se calcule article par article, pas reçu par reçu. Ensuite, aucune de ces durées n'est imprimée sur le reçu, et une ligne comme « OTR eff sec pte fine » ne donne même pas la marque. Enfin, la ligne Canadian Tire montre la limite du calcul : quand la garantie est « spéciale », seul le magasin peut dire jusqu'à quand."
+          },
+          {
+            "type": "p",
+            "text": "Sur le même reçu RONA+, d'autres lignes vont beaucoup plus loin : le vernis Saman affiche une garantie limitée de 15 ans (jusqu'au 19 avril 2041) et les piles AA VALU+, 5 ans (jusqu'au 19 avril 2031). Un reçu de 2026 peut donc servir jusqu'en 2041."
+          },
+          {
+            "type": "callout",
+            "tone": "info",
+            "title": "Une garantie « estimée », c'est quoi?",
+            "text": "Certaines garanties affichées par ReFound sont estimées, quand l'information n'est pas publiée clairement pour ce produit. Elles servent de repère pour savoir quoi vérifier ; les conditions du fabricant ou du magasin font foi."
+          }
+        ]
+      },
+      {
+        "heading": "Au Québec : quand la garantie du fabricant est finie",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Au Québec, la fin de la garantie du fabricant n'est pas la fin de toute protection. Les garanties légales (aptitude du bien à son usage, durée raisonnable, vices cachés) s'appliquent automatiquement et sans frais. Leur durée n'est pas fixe : il faut considérer le prix payé, les clauses du contrat et les conditions d'utilisation du bien."
+          },
+          {
+            "type": "p",
+            "text": "La garantie de bon fonctionnement ajoute des durées fixes pour certains biens achetés ou loués neufs auprès d'un commerçant au Québec à partir du 5 octobre 2026. Elle s'applique à compter de la date de livraison :"
+          },
+          {
+            "type": "table",
+            "caption": "Garantie de bon fonctionnement au Québec (biens neufs achetés depuis le 5 octobre 2026)",
+            "headers": [
+              "Biens",
+              "Durée"
+            ],
+            "rows": [
+              [
+                "Cuisinière, réfrigérateur, congélateur, climatiseur, thermopompe",
+                "6 ans"
+              ],
+              [
+                "Laveuse, sécheuse, lave-vaisselle",
+                "5 ans"
+              ],
+              [
+                "Téléviseur",
+                "4 ans"
+              ],
+              [
+                "Ordinateur, téléphone cellulaire, tablette électronique, console de jeu vidéo",
+                "3 ans"
+              ]
+            ]
+          },
+          {
+            "type": "h3",
+            "text": "Exemple calculé : un téléviseur LG acheté au Vendredi fou"
+          },
+          {
+            "type": "p",
+            "text": "Un téléviseur LG acheté le 27 novembre 2026 chez un commerçant au Québec et livré le 15 décembre 2026 a deux dates de fin différentes. La garantie LG d'un an pièces et main-d'œuvre part de la date d'achat inscrite sur la facture : elle se termine le 27 novembre 2027. La garantie de bon fonctionnement de 4 ans part de la livraison : elle se termine le 15 décembre 2030. Pour la première, gardez la facture ; pour la seconde, gardez aussi le courriel ou le bon de livraison."
+          },
+          {
+            "type": "p",
+            "text": "Un téléviseur acheté avant le 5 octobre 2026 n'a pas cette garantie de bon fonctionnement, mais reste protégé par les garanties légales. Les détails sont dans notre guide de la [garantie de bon fonctionnement](/blog/garantie-bon-fonctionnement-quebec), et la marche à suivre dans [réclamation de garantie](/blog/reclamation-garantie)."
+          }
+        ]
+      },
+      {
+        "heading": "Ce que ReFound fait, et ne fait pas, pour savoir si vous êtes couvert",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Le reçu donne la date ; il donne rarement la garantie. ReFound part de la ligne du reçu pour identifier le produit, puis affiche la garantie du magasin ou du fabricant quand l'information est disponible, avec sa date de fin calculée. Cette partie est gratuite."
+          },
+          {
+            "type": "bullets",
+            "items": [
+              "**Gratuit** : numérisation illimitée des reçus de n'importe quel marchand (photo, reçus longs, import depuis la galerie), produit identifié et garantie avec date de fin quand l'information est disponible, recherche parmi vos reçus par magasin, date ou montant.",
+              "**ReFound Pro** (4,99 $ par mois ou 39,99 $ par an) : un rappel 30 jours avant l'expiration d'une garantie, la recherche par article (par son nom ou en le montrant à la caméra) et la sauvegarde cloud.",
+              "**Ce que l'app ne fait pas** : elle ne décide pas si une réparation sera acceptée, elle ne remplace pas le document de garantie du fabricant, qui fait foi, et elle ne surveille pas les rappels de produits."
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Le jour où un appareil brise, vous savez donc tout de suite quelle garantie vérifier et retrouvez le reçu qui prouve la date. Les détails sont sur la page de l'[application de garanties](/application-garanties) et sur la page des [tarifs](/tarifs)."
+          }
+        ]
+      }
+    ],
+    "faqTitle": "Questions fréquentes",
+    "faq": [
+      {
+        "q": "Puis-je vérifier une garantie avec le numéro de série?",
+        "a": "Chez Apple, oui : checkcoverage.apple.com et les réglages de l'appareil affichent la couverture. Pour beaucoup d'autres marques, le numéro de série sert à identifier l'appareil lors du service (Dyson le demande, par exemple), mais la date qui compte reste celle de votre preuve d'achat ou de livraison."
+      },
+      {
+        "q": "La garantie commence-t-elle à l'achat ou à la livraison?",
+        "a": "Ça dépend de la garantie. Apple et LG comptent à partir de l'achat ; Dyson, à partir de l'achat ou de la livraison, la plus tardive des deux ; la garantie de bon fonctionnement du Québec, à partir de la livraison. Gardez la facture et la preuve de livraison."
+      },
+      {
+        "q": "Un cadeau reçu à Noël est-il garanti à partir de Noël?",
+        "a": "En général, non : la garantie du fabricant part de la date d'achat, pas de la date où le cadeau est déballé. La preuve à garder est le reçu de la personne qui l'a acheté, ou un reçu-cadeau. Voyez aussi [faut-il enregistrer un produit pour la garantie](/blog/enregistrer-produit-garantie)."
+      },
+      {
+        "q": "Que faire si la garantie du fabricant est expirée?",
+        "a": "Au Québec, les garanties légales peuvent encore s'appliquer, selon le prix payé et l'usage, et la garantie de bon fonctionnement couvre certains biens achetés neufs depuis le 5 octobre 2026. Si vous avez acheté une [garantie prolongée](/blog/garantie-prolongee), vérifiez sa date de fin. Ailleurs au Canada, les règles varient selon la province."
+      }
+    ],
+    "ctaTitle": "Sachez jusqu'à quand chaque achat est couvert",
+    "ctaBody": "Numérisez le reçu dès l'achat : ReFound identifie le produit et affiche sa garantie avec la date de fin quand l'information est disponible. Avec ReFound Pro, un rappel arrive 30 jours avant l'expiration.",
+    "relatedTitle": "Pour aller plus loin",
+    "related": [
+      {
+        "label": "Application de garanties",
+        "href": "/application-garanties",
+        "desc": "Garder la preuve d'achat et la date de fin de chaque garantie."
+      },
+      {
+        "label": "Réclamation de garantie",
+        "href": "/blog/reclamation-garantie",
+        "desc": "À qui s'adresser et quoi apporter."
+      },
+      {
+        "label": "Garantie de bon fonctionnement au Québec",
+        "href": "/blog/garantie-bon-fonctionnement-quebec",
+        "desc": "Durées et preuves, depuis le 5 octobre 2026."
+      },
+      {
+        "label": "Combien de temps garder ses reçus",
+        "href": "/blog/combien-de-temps-garder-recus",
+        "desc": "Les durées par type d'achat."
+      }
+    ],
+    "sourcesTitle": "Sources",
+    "sources": [
+      {
+        "label": "Garantie limitée d'un (1) an d'Apple (Canada)",
+        "publisher": "Apple",
+        "url": "https://www.apple.com/legal/warranty/products/warranty-canada-french.html",
+        "accessed": "2026-12-11"
+      },
+      {
+        "label": "Find information about your warranty or AppleCare plan (page consultée en anglais)",
+        "publisher": "Apple",
+        "url": "https://support.apple.com/en-us/HT204293",
+        "accessed": "2026-12-11"
+      },
+      {
+        "label": "Renseignements sur la garantie",
+        "publisher": "LG Électronique Canada",
+        "url": "https://www.lg.com/ca_fr/soutien/garantie",
+        "accessed": "2026-12-11"
+      },
+      {
+        "label": "Dyson Limited Warranty Terms and Conditions (page consultée en anglais)",
+        "publisher": "Dyson Canada",
+        "url": "https://dysoncanada.ca/en/inside-dyson/terms/warranty-terms",
+        "accessed": "2026-12-11"
+      },
+      {
+        "label": "Des appareils qui marchent : découvrez une nouvelle garantie gratuite (13 octobre 2026)",
+        "publisher": "Gouvernement du Québec",
+        "url": "https://www.quebec.ca/nouvelles/actualites/details/des-appareils-qui-marchent-decouvrez-une-nouvelle-garantie-gratuite-72648",
+        "accessed": "2026-12-11"
+      },
+      {
+        "label": "La garantie de bon fonctionnement des électroménagers et appareils électroniques",
+        "publisher": "Éducaloi",
+        "url": "https://educaloi.qc.ca/capsules/la-garantie-de-bon-fonctionnement-des-electromenagers-et-appareils-electroniques/",
+        "accessed": "2026-12-11"
+      },
+      {
+        "label": "Garanties légales (électroménagers)",
+        "publisher": "Office de la protection du consommateur",
+        "url": "https://www.opc.gouv.qc.ca/consommateur/bien-service/bien-consommation/electromenager/garantie/garanties-legales",
+        "accessed": "2026-12-11"
+      },
+      {
+        "label": "Garanties",
+        "publisher": "Bureau de la consommation (Gouvernement du Canada)",
+        "url": "https://ised-isde.canada.ca/site/bureau-consommation/fr/marche-daujourdhui/garanties",
+        "accessed": "2026-12-11"
+      },
+      {
+        "label": "Politique de retour et d'échange",
+        "publisher": "Canadian Tire",
+        "url": "https://www.canadiantire.ca/fr/customer-service/returns.html",
+        "accessed": "2026-12-11"
+      }
+    ],
+    "factCheckLabel": "Faits vérifiés le 11 décembre 2026"
+  },
+  "en": {
+    "metaTitle": "How to Tell If Something Is Still Under Warranty | ReFound",
+    "metaDescription": "Start date, length, proof to provide: Apple, LG, Dyson and Quebec law compared, with five real receipts checked on December 11, 2026.",
+    "keywords": "how to know if something is still under warranty, check warranty status, still under warranty, warranty start date, warranty serial number check, Apple check coverage, LG warranty Canada, Dyson warranty proof of purchase, Quebec warranty of good working order, track warranties",
+    "category": "Guide",
+    "date": "December 11, 2026",
+    "readingTime": "8 min read",
+    "breadcrumb": "Still under warranty?",
+    "eyebrow": "Warranties",
+    "h1": "How to tell if something is still under warranty",
+    "card": {
+      "title": "How to tell if something is still under warranty (Canada)",
+      "subtitle": "Three things to find, what Apple, LG and Dyson ask for, and five real receipts checked on December 11, 2026."
+    },
+    "coverAlt": "Receipt with a highlighted line linked to a calendar and a warranty shield with a question mark",
+    "intro": [
+      "Short answer: an item is still under warranty if the warranty's start date plus its length falls after today. So you need three things: the start date (usually the purchase, sometimes the delivery), the length of each warranty that applies (store, manufacturer, law) and proof of that date. An Apple device shows its own coverage; for most other products, your receipt is what makes the calculation possible.",
+      "This guide shows where to find each piece of information in Canada, what Apple, LG and Dyson ask for, what Quebec law adds, and then runs the calculation on five lines from real receipts as of December 11, 2026.",
+      "Facts checked on the official pages on December 11, 2026. The terms of each warranty prevail."
+    ],
+    "sections": [
+      {
+        "heading": "The three things you need to find",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "To know whether an item is covered, you need the start date, the length and proof of the date. Without any one of them, the answer is a guess."
+          },
+          {
+            "type": "steps",
+            "items": [
+              "**The start date.** For most manufacturers, it's the purchase date. Some count from delivery when it comes later, and Quebec's warranty of good working order always starts at delivery.",
+              "**The length of each warranty.** One product can have a store warranty, a manufacturer warranty (sometimes with different lengths for different parts), a paid extended warranty and, in Quebec, the warranties provided by law.",
+              "**The proof.** The receipt, invoice, confirmation email or delivery slip. That's the document you'll be asked for at the counter or on the phone."
+            ]
+          },
+          {
+            "type": "p",
+            "text": "The calculation is then simple: start date + length = end date. If one warranty has ended, another may still apply, because the store, the manufacturer and the law don't stop on the same date."
+          }
+        ]
+      },
+      {
+        "heading": "Where to find the purchase or delivery date",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The date is on the receipt or invoice first. Failing that, look for the order or delivery confirmation email, the delivery slip, or the order history in your online account with the merchant. A card statement shows a date and an amount, but rarely the product."
+          },
+          {
+            "type": "p",
+            "text": "Canada's Office of Consumer Affairs recommends keeping sales receipts and product information, because you will need them for a claim. For the warranty of good working order, the Quebec government suggests keeping any document that shows the delivery date: invoice, delivery tracking or confirmation email, delivery slip and receipt."
+          },
+          {
+            "type": "p",
+            "text": "Without a receipt, everything gets harder. Canadian Tire's policy warns that returns, exchanges or warranties on an item without a receipt may not be accepted. Our guide to [returns without a receipt](/en/blog/return-without-receipt) shows what the big stores accept when the paper is gone."
+          }
+        ]
+      },
+      {
+        "heading": "Where to find the length of the warranty",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The length is in the manufacturer's warranty document, in the box or on its website, and often on the product page at the store. It's almost never printed on the receipt."
+          },
+          {
+            "type": "bullets",
+            "items": [
+              "**On the product page.** Canadian Tire says warranty details are listed on each item's page.",
+              "**On the manufacturer's site.** LG Canada publishes its terms by category. For an LG-brand refrigerator: 1 year parts and labour, 7 years on sealed system parts and 10 years on the compressor (parts only, depending on the model). For a washer: 10 years on the DirectDrive motor (parts only). For a TV: 1 year parts and labour.",
+              "**In the warranty itself.** Apple's limited warranty in Canada covers the product for one year from the date of original retail purchase by the end-user purchaser."
+            ]
+          },
+          {
+            "type": "p",
+            "text": "So a device can still be covered for one part and not for the rest. A two-year-old LG refrigerator no longer has parts-and-labour coverage, but its sealed system parts and compressor are still covered, subject to the model's terms."
+          }
+        ]
+      },
+      {
+        "heading": "Apple: the device shows its own coverage",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "For an iPhone, iPad or Mac, you don't have to do the math: Apple shows the coverage on the device and online."
+          },
+          {
+            "type": "bullets",
+            "items": [
+              "**iPhone or iPad**: Settings, then General, then AppleCare & Warranty, then your device.",
+              "**Mac**: Apple menu, System Settings, General, then AppleCare & Warranty.",
+              "**Online**: checkcoverage.apple.com, or mysupport.apple.com with your Apple Account."
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Before service, Apple may still require your proof of purchase details, and its warranty states that Quebec residents are governed by that province's consumer protection legislation."
+          },
+          {
+            "type": "p",
+            "text": "For most other brands, no tool shows the end date for you: the date on your proof of purchase is what counts."
+          }
+        ]
+      },
+      {
+        "heading": "When does the warranty start? Apple, LG, Dyson and the law compared",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "A warranty doesn't always start on the day you pay. Depending on the brand or the law, it starts at purchase, at delivery, or even at manufacture when you have no proof."
+          },
+          {
+            "type": "figure",
+            "src": "/images/blog/article-encore-sous-garantie/point-de-depart-en.png",
+            "width": 1200,
+            "height": 675,
+            "alt": "Table comparing the warranty start date, the proof required and what happens without proof of purchase for Apple, LG, Dyson and Quebec's warranty of good working order",
+            "caption": "Start date and proof required, according to the official pages checked on December 11, 2026."
+          },
+          {
+            "type": "table",
+            "caption": "When a warranty starts: four examples",
+            "headers": [
+              "Warranty",
+              "Start date",
+              "Without proof of purchase"
+            ],
+            "rows": [
+              [
+                "Apple one-year limited warranty",
+                "Date of original retail purchase by the end-user purchaser",
+                "Apple may require proof of purchase details before service"
+              ],
+              [
+                "LG Canada",
+                "Purchase date listed on the bill of sale",
+                "The servicer has the right to refuse a repair"
+              ],
+              [
+                "Dyson Canada",
+                "Date of purchase or delivery, whichever is later",
+                "The warranty starts 90 days after the date of manufacture, according to Dyson's records"
+              ],
+              [
+                "Warranty of good working order (Quebec)",
+                "Delivery date",
+                "Quebec suggests keeping any document that shows the date"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Dyson shows why proof matters: without it, the warranty is counted from manufacture, which can be months before you bought the product. Dyson also asks for the model, the serial number, and the date and place of purchase before any service."
+          }
+        ]
+      },
+      {
+        "heading": "Five real receipts: still covered on December 11, 2026?",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Here is the calculation on five lines from real receipts scanned with ReFound. The warranty is the one ReFound found for the product; the end date is the purchase date plus the length shown."
+          },
+          {
+            "type": "figure",
+            "src": "/images/blog/article-encore-sous-garantie/encore-couvert-en.png",
+            "width": 1200,
+            "height": 675,
+            "alt": "Five lines from real Walmart, Staples, RONA+ and Canadian Tire receipts with the product identified, the warranty found, the end date and the answer: covered or not on December 11, 2026",
+            "caption": "Two items still covered, two warranties over, and one warranty only the store can confirm."
+          },
+          {
+            "type": "table",
+            "caption": "The calculation, line by line",
+            "headers": [
+              "Receipt line",
+              "Product identified",
+              "Warranty found",
+              "End date",
+              "Covered on Dec. 11, 2026?"
+            ],
+            "rows": [
+              [
+                "CER ES 5QT (Walmart, May 26, 2026)",
+                "T-fal Ceramic Essential 5-quart jumbo cooker",
+                "1 year, manufacturer",
+                "May 26, 2027",
+                "Yes"
+              ],
+              [
+                "LEGO Creator Araigné (Staples, June 19, 2025)",
+                "LEGO Creator 3-in-1 Spider (31114)",
+                "2 years, manufacturer (estimated)",
+                "June 19, 2027",
+                "Yes"
+              ],
+              [
+                "OTR eff sec pte fine (Staples, June 19, 2025)",
+                "OtterBox fine point stylus",
+                "1 year, manufacturer (estimated)",
+                "June 19, 2026",
+                "No"
+              ],
+              [
+                "NETTOYANT BBQ GRILLE 950ML (RONA+, April 19, 2026)",
+                "VALU+ BBQ grill cleaner and degreaser spray, 950 mL",
+                "90-day limited",
+                "July 18, 2026",
+                "No"
+              ],
+              [
+                "BAT VIC FUS HR (Canadian Tire, May 3, 2026)",
+                "VIC Fused wood street hockey stick, youth, 40 in.",
+                "Special warranty, details in store",
+                "Unknown",
+                "Check with the store"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Three takeaways. First, two items bought the same day at the same store, the LEGO set and the stylus, don't share an end date: warranties are calculated item by item, not receipt by receipt. Second, none of these lengths is printed on the receipt, and a line like “OTR eff sec pte fine” doesn't even give the brand. Third, the Canadian Tire line shows the limit of the calculation: when the warranty is “special”, only the store can say how long it lasts."
+          },
+          {
+            "type": "p",
+            "text": "On the same RONA+ receipt, other lines go much further: the Saman varnish shows a 15-year limited warranty (until April 19, 2041) and the VALU+ AA batteries, 5 years (until April 19, 2031). A 2026 receipt can still be useful in 2041."
+          },
+          {
+            "type": "callout",
+            "tone": "info",
+            "title": "What is an “estimated” warranty?",
+            "text": "Some warranties shown by ReFound are estimated when the information isn't clearly published for that product. They tell you what to check; the manufacturer's or store's terms prevail."
+          }
+        ]
+      },
+      {
+        "heading": "In Quebec: when the manufacturer's warranty has ended",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "In Quebec, the end of the manufacturer's warranty isn't the end of all protection. The legal warranties (fitness for use, reasonable lifetime, hidden defects) apply automatically and free of charge. Their length isn't fixed: the price paid, the contract and the conditions of use all matter."
+          },
+          {
+            "type": "p",
+            "text": "The warranty of good working order adds fixed lengths for certain goods bought or leased new from a Quebec merchant as of October 5, 2026. It applies from the delivery date:"
+          },
+          {
+            "type": "table",
+            "caption": "Quebec warranty of good working order (new goods bought since October 5, 2026)",
+            "headers": [
+              "Goods",
+              "Length"
+            ],
+            "rows": [
+              [
+                "Stove, refrigerator, freezer, air conditioner, heat pump",
+                "6 years"
+              ],
+              [
+                "Washing machine, dryer, dishwasher",
+                "5 years"
+              ],
+              [
+                "Television",
+                "4 years"
+              ],
+              [
+                "Computer (laptop or desktop), cell phone, tablet, video game console",
+                "3 years"
+              ]
+            ]
+          },
+          {
+            "type": "h3",
+            "text": "Worked example: an LG TV bought on Black Friday"
+          },
+          {
+            "type": "p",
+            "text": "An LG TV bought on November 27, 2026 from a Quebec merchant and delivered on December 15, 2026 has two different end dates. LG's one-year parts-and-labour warranty starts from the purchase date on the bill of sale: it ends on November 27, 2027. The four-year warranty of good working order starts at delivery: it ends on December 15, 2030. For the first, keep the invoice; for the second, also keep the delivery email or slip."
+          },
+          {
+            "type": "p",
+            "text": "A TV bought before October 5, 2026 doesn't have the warranty of good working order, but is still protected by the legal warranties. Details are in our guide to the [warranty of good working order](/en/blog/quebec-warranty-of-good-working-order), and the steps in [how to make a warranty claim](/en/blog/how-to-make-a-warranty-claim)."
+          }
+        ]
+      },
+      {
+        "heading": "What ReFound does, and doesn't do, to tell you if you're covered",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The receipt gives you the date; it rarely gives you the warranty. ReFound starts from the receipt line to identify the product, then shows the store or manufacturer warranty when the information is available, with its calculated end date. That part is free."
+          },
+          {
+            "type": "bullets",
+            "items": [
+              "**Free**: unlimited scanning of receipts from any merchant (photo, long receipts, import from your gallery), product identified and warranty with end date when the information is available, search across your receipts by store, date or amount.",
+              "**ReFound Pro** ($4.99 a month or $39.99 a year): a reminder 30 days before a warranty expires, item search (by name or by showing it to the camera) and cloud backup.",
+              "**What the app doesn't do**: it doesn't decide whether a repair will be accepted, it doesn't replace the manufacturer's warranty document, which prevails, and it doesn't monitor product recalls."
+            ]
+          },
+          {
+            "type": "p",
+            "text": "When something breaks, you know right away which warranty to check and can find the receipt that proves the date. Details are on the [warranty tracker app](/en/warranty-tracker-app) page and the [pricing](/en/pricing) page."
+          }
+        ]
+      }
+    ],
+    "faqTitle": "Frequently asked questions",
+    "faq": [
+      {
+        "q": "Can I check a warranty with the serial number?",
+        "a": "With Apple, yes: checkcoverage.apple.com and the device's settings show the coverage. For many other brands, the serial number identifies the device at service time (Dyson asks for it, for example), but the date that counts is still the one on your proof of purchase or delivery."
+      },
+      {
+        "q": "Does a warranty start at purchase or at delivery?",
+        "a": "It depends on the warranty. Apple and LG count from purchase; Dyson from purchase or delivery, whichever is later; Quebec's warranty of good working order from delivery. Keep both the invoice and the proof of delivery."
+      },
+      {
+        "q": "Is a Christmas gift under warranty from Christmas Day?",
+        "a": "Generally not: the manufacturer's warranty starts at the purchase date, not the day the gift is unwrapped. The proof to keep is the buyer's receipt or a gift receipt. See also [do you need to register a product for the warranty](/en/blog/product-registration-warranty)."
+      },
+      {
+        "q": "What if the manufacturer's warranty has expired?",
+        "a": "In Quebec, the legal warranties may still apply, depending on the price paid and the use, and the warranty of good working order covers certain goods bought new since October 5, 2026. If you bought an [extended warranty](/en/blog/extended-warranty-worth-it), check its end date. Elsewhere in Canada, the rules vary by province."
+      }
+    ],
+    "ctaTitle": "Know how long each purchase is covered",
+    "ctaBody": "Scan the receipt when you buy: ReFound identifies the product and shows its warranty with the end date when the information is available. With ReFound Pro, a reminder arrives 30 days before it expires.",
+    "relatedTitle": "Keep reading",
+    "related": [
+      {
+        "label": "Warranty tracker app",
+        "href": "/en/warranty-tracker-app",
+        "desc": "Keep the proof of purchase and each warranty's end date."
+      },
+      {
+        "label": "How to make a warranty claim",
+        "href": "/en/blog/how-to-make-a-warranty-claim",
+        "desc": "Who to contact and what to bring."
+      },
+      {
+        "label": "Quebec warranty of good working order",
+        "href": "/en/blog/quebec-warranty-of-good-working-order",
+        "desc": "Lengths and proof, since October 5, 2026."
+      },
+      {
+        "label": "How long to keep receipts",
+        "href": "/en/blog/how-long-to-keep-receipts",
+        "desc": "Lengths by type of purchase."
+      }
+    ],
+    "sourcesTitle": "Sources",
+    "sources": [
+      {
+        "label": "Apple One (1) Year Limited Warranty (Canada)",
+        "publisher": "Apple",
+        "url": "https://www.apple.com/legal/warranty/products/warranty-canada-english.html",
+        "accessed": "2026-12-11"
+      },
+      {
+        "label": "Find information about your warranty or AppleCare plan",
+        "publisher": "Apple",
+        "url": "https://support.apple.com/en-us/HT204293",
+        "accessed": "2026-12-11"
+      },
+      {
+        "label": "Warranty information",
+        "publisher": "LG Electronics Canada",
+        "url": "https://www.lg.com/ca_en/support/warranty-terms/",
+        "accessed": "2026-12-11"
+      },
+      {
+        "label": "Dyson Limited Warranty Terms and Conditions",
+        "publisher": "Dyson Canada",
+        "url": "https://dysoncanada.ca/en/inside-dyson/terms/warranty-terms",
+        "accessed": "2026-12-11"
+      },
+      {
+        "label": "Des appareils qui marchent : découvrez une nouvelle garantie gratuite, October 13, 2026 (in French)",
+        "publisher": "Gouvernement du Québec",
+        "url": "https://www.quebec.ca/nouvelles/actualites/details/des-appareils-qui-marchent-decouvrez-une-nouvelle-garantie-gratuite-72648",
+        "accessed": "2026-12-11"
+      },
+      {
+        "label": "The warranty of good working order for appliances and electronic devices",
+        "publisher": "Éducaloi",
+        "url": "https://educaloi.qc.ca/en/capsules/the-warranty-of-good-working-order-for-appliances-and-electronic-devices/",
+        "accessed": "2026-12-11"
+      },
+      {
+        "label": "Legal warranties (appliances)",
+        "publisher": "Office de la protection du consommateur",
+        "url": "https://www.opc.gouv.qc.ca/en/consumer/good-service/goods/appliance/warranty/legal-warranties",
+        "accessed": "2026-12-11"
+      },
+      {
+        "label": "Garanties (in French)",
+        "publisher": "Office of Consumer Affairs (Government of Canada)",
+        "url": "https://ised-isde.canada.ca/site/bureau-consommation/fr/marche-daujourdhui/garanties",
+        "accessed": "2026-12-11"
+      },
+      {
+        "label": "Return & exchange policy",
+        "publisher": "Canadian Tire",
+        "url": "https://canadiantire.ca/en/customer-service/returns.html",
+        "accessed": "2026-12-11"
+      }
+    ],
+    "factCheckLabel": "Facts checked on December 11, 2026"
+  }
+}
