@@ -1,0 +1,931 @@
+{
+  "schemaVersion": 1,
+  "slug": "suivre-garanties-electromenagers",
+  "frPath": "/blog/suivre-garanties-electromenagers",
+  "enPath": "/en/blog/track-appliance-warranties",
+  "datePublished": "2026-12-12T09:00:00-05:00",
+  "dateModified": "2026-12-12T09:00:00-05:00",
+  "lastFactCheck": "2026-12-12",
+  "cover": {
+    "src": "/images/blog/suivre-garanties-electromenagers/cover.png",
+    "width": 1200,
+    "height": 630
+  },
+  "assets": [
+    "cover.png",
+    "foyer-garanties-fr.png",
+    "foyer-garanties-en.png"
+  ],
+  "fr": {
+    "metaTitle": "Suivre les garanties de ses électroménagers (Québec 2026) | ReFound",
+    "metaDescription": "Un électroménager a souvent 3 garanties aux dates différentes. Exemple calculé pour 5 appareils, ce qu'il faut noter, et quoi utiliser pour les suivre.",
+    "keywords": "suivre garanties électroménagers, garantie électroménager, garantie réfrigérateur LG, garantie laveuse Samsung, garantie de bon fonctionnement, garantie compresseur, preuve d'achat électroménager, application garanties",
+    "category": "Guide",
+    "date": "12 décembre 2026",
+    "readingTime": "9 min de lecture",
+    "breadcrumb": "Suivre les garanties de ses électroménagers",
+    "eyebrow": "Garanties",
+    "h1": "Comment suivre les garanties de ses électroménagers",
+    "card": {
+      "title": "Comment suivre les garanties de ses électroménagers",
+      "subtitle": "Cinq appareils, 13 dates de fin : un exemple calculé, la fiche à remplir et les façons de s'y retrouver."
+    },
+    "coverAlt": "Réfrigérateur, laveuse et cuisinière, chacun avec des barres de garantie de longueurs différentes",
+    "intro": [
+      "Réponse courte : pour suivre les garanties de vos électroménagers, notez pour chaque appareil la date d'achat, la date de livraison, la marque et le modèle, puis calculez séparément la fin de chaque garantie : la garantie complète du fabricant (souvent 1 an), les garanties sur une pièce précise (compresseur, moteur, jusqu'à 10 ans chez LG et Samsung) et, au Québec, la garantie de bon fonctionnement de 5 ou 6 ans qui part de la livraison. Gardez la facture et le document de livraison au même endroit que ces dates.",
+      "Le problème n'est pas de trouver la durée d'une garantie : c'est de s'y retrouver quand une cuisine compte cinq appareils achetés à des années différentes. Nous avons fait le calcul pour un foyer type : cinq électroménagers donnent 13 dates de fin de garantie, de 2025 à 2036."
+    ],
+    "sections": [
+      {
+        "heading": "Pourquoi un seul électroménager a plusieurs garanties",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Un électroménager a souvent deux ou trois garanties qui finissent à des dates différentes, parce que le fabricant ne couvre pas toutes les pièces aussi longtemps. Chez LG comme chez Samsung, la garantie de base couvre les pièces et la main-d'œuvre pendant un an ; certaines pièces sont ensuite couvertes beaucoup plus longtemps, mais pour la pièce seulement."
+          },
+          {
+            "type": "table",
+            "caption": "Durées publiées par LG Canada et Samsung Canada (vérifiées le 12 décembre 2026)",
+            "headers": [
+              "Appareil",
+              "LG (marque LG)",
+              "Samsung"
+            ],
+            "rows": [
+              [
+                "Réfrigérateur",
+                "1 an pièces et main-d'œuvre ; 7 ans système scellé (pièces seulement) ; 10 ans compresseur linéaire (pièces seulement)",
+                "12 mois pièces et main-d'œuvre ; 10 ans pièces sur le compresseur numérique inverter"
+              ],
+              [
+                "Laveuse",
+                "1 an pièces et main-d'œuvre ; 10 ans moteur DirectDrive (pièce seulement) ; 3 ans tambour en acier inoxydable",
+                "12 mois pièces et main-d'œuvre ; 10 ans pièces sur le moteur numérique inverter"
+              ],
+              [
+                "Lave-vaisselle",
+                "Modèles fabriqués après le 1er mai 2022 : 1 an pièces et main-d'œuvre ; 2 ans carte-mère, panier, revêtement de porte, cuve (pièces seulement)",
+                "12 mois pièces et main-d'œuvre"
+              ],
+              [
+                "Cuisinière",
+                "1 an pièces et main-d'œuvre",
+                "12 mois pièces et main-d'œuvre (5 ans pièces sur certaines surfaces de cuisson, selon le modèle)"
+              ],
+              [
+                "Micro-ondes à hotte",
+                "1 an pièces et main-d'œuvre ; 5 ans magnétron, 10 ans magnétron inverter (pièce seulement)",
+                "12 mois pièces et main-d'œuvre ; 5 ans pièces sur le magnétron"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "« Pièces seulement » veut dire que la garantie fournit la pièce ; la main-d'œuvre, elle, n'est couverte que pendant la première année dans ces deux grilles. Samsung précise que ses durées sont un guide et que des variations peuvent exister. Dans tous les cas, ce sont les conditions du document de garantie de votre modèle qui comptent, pas un tableau général."
+          },
+          {
+            "type": "p",
+            "text": "Les deux marques comptent à partir de l'achat : LG à partir de la date d'achat inscrite sur la facture de vente (climatiseurs exclus), Samsung à partir de la date d'achat par le premier acheteur. LG ajoute que le réparateur peut refuser de réparer si vous ne présentez pas la facture de vente."
+          }
+        ]
+      },
+      {
+        "heading": "Exemple calculé : cinq appareils, 13 dates de fin",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Un foyer avec cinq électroménagers achetés entre 2024 et 2026 doit suivre 13 dates de fin de garantie, et la prochaine à échoir n'est pas celle de l'appareil le plus ancien. Voici un exemple calculé à partir des durées publiées par LG et Samsung et de la garantie de bon fonctionnement du Québec. Les dates d'achat et de livraison sont hypothétiques."
+          },
+          {
+            "type": "figure",
+            "src": "/images/blog/suivre-garanties-electromenagers/foyer-garanties-fr.png",
+            "width": 1200,
+            "height": 675,
+            "alt": "Ligne du temps de 2024 à 2037 pour cinq électroménagers : réfrigérateur LG, micro-ondes LG, lave-vaisselle LG, laveuse Samsung et cuisinière Samsung, avec 13 dates de fin de garantie entre juin 2025 et novembre 2036",
+            "caption": "Exemple calculé par ReFound. Durées : LG Canada, Samsung Canada et gouvernement du Québec, vérifiées le 12 décembre 2026."
+          },
+          {
+            "type": "table",
+            "caption": "Fin de chaque garantie dans l'exemple (au 12 décembre 2026)",
+            "headers": [
+              "Appareil (achat · livraison)",
+              "Garantie",
+              "Fin",
+              "État au 12 déc. 2026"
+            ],
+            "rows": [
+              [
+                "Réfrigérateur LG (15 juin 2024)",
+                "Pièces et main-d'œuvre, 1 an",
+                "15 juin 2025",
+                "Terminée"
+              ],
+              [
+                "Réfrigérateur LG",
+                "Système scellé, 7 ans (pièces)",
+                "15 juin 2031",
+                "En cours"
+              ],
+              [
+                "Réfrigérateur LG",
+                "Compresseur, 10 ans (pièces)",
+                "15 juin 2034",
+                "En cours"
+              ],
+              [
+                "Micro-ondes à hotte LG (8 mars 2025)",
+                "Pièces et main-d'œuvre, 1 an",
+                "8 mars 2026",
+                "Terminée"
+              ],
+              [
+                "Micro-ondes LG",
+                "Magnétron, 5 ans (pièce)",
+                "8 mars 2030",
+                "En cours"
+              ],
+              [
+                "Lave-vaisselle LG (20 oct. · 28 oct. 2026)",
+                "Pièces et main-d'œuvre, 1 an",
+                "20 octobre 2027",
+                "En cours"
+              ],
+              [
+                "Lave-vaisselle LG",
+                "Carte-mère, panier, cuve, 2 ans (pièces)",
+                "20 octobre 2028",
+                "En cours"
+              ],
+              [
+                "Lave-vaisselle LG",
+                "Bon fonctionnement, 5 ans dès la livraison",
+                "28 octobre 2031",
+                "En cours"
+              ],
+              [
+                "Laveuse Samsung (27 nov. · 10 déc. 2026)",
+                "Pièces et main-d'œuvre, 12 mois",
+                "27 novembre 2027",
+                "En cours"
+              ],
+              [
+                "Laveuse Samsung",
+                "Moteur, 10 ans (pièces)",
+                "27 novembre 2036",
+                "En cours"
+              ],
+              [
+                "Laveuse Samsung",
+                "Bon fonctionnement, 5 ans dès la livraison",
+                "10 décembre 2031",
+                "En cours"
+              ],
+              [
+                "Cuisinière Samsung (12 déc. · 19 déc. 2026)",
+                "Pièces et main-d'œuvre, 12 mois",
+                "12 décembre 2027",
+                "En cours"
+              ],
+              [
+                "Cuisinière Samsung",
+                "Bon fonctionnement, 6 ans dès la livraison",
+                "19 décembre 2032",
+                "En cours"
+              ]
+            ]
+          },
+          {
+            "type": "h3",
+            "text": "Ce que le calcul montre"
+          },
+          {
+            "type": "bullets",
+            "items": [
+              "**Les achats des Fêtes finissent en même temps.** Le lave-vaisselle, la laveuse et la cuisinière perdent leur garantie pièces et main-d'œuvre entre le 20 octobre et le 12 décembre 2027. Après ces dates, la main-d'œuvre n'est plus couverte par ces deux fabricants : un problème remarqué en septembre 2027 vaut la peine d'être signalé tout de suite.",
+              "**Un même appareil a deux dates de départ.** La laveuse est garantie par Samsung à partir de l'achat (27 novembre) et par la loi québécoise à partir de la livraison (10 décembre). Le reçu seul ne suffit pas à prouver la seconde.",
+              "**L'appareil le plus vieux n'est pas le moins protégé.** Le réfrigérateur de 2024 a encore son compresseur couvert jusqu'en 2034, mais seulement pour la pièce. Acheté avant le 5 octobre 2026, il n'a pas de garantie de bon fonctionnement.",
+              "**Tous les appareils ne sont pas dans la liste.** Le micro-ondes n'est pas un bien couvert par la garantie de bon fonctionnement ; seule la garantie légale de durée raisonnable s'y ajoute."
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "info",
+            "title": "Comment nous avons compté",
+            "text": "Nous avons ajouté la durée en années à la date d'achat pour les garanties du fabricant, et à la date de livraison pour la garantie de bon fonctionnement. Nous n'avons pas trouvé de règle officielle sur le décompte au jour près : si un appareil brise tout près d'une date de fin, faites la démarche sans attendre."
+          }
+        ]
+      },
+      {
+        "heading": "Ce qu'il faut noter pour chaque appareil",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Pour chaque électroménager, notez sept informations : la marque, le modèle, le numéro de série, la date d'achat, la date de livraison, le magasin, et la durée de chaque garantie avec la pièce qu'elle couvre. Samsung demande d'avoir le numéro de modèle, le numéro de série et la date d'achat en main quand vous appelez le service."
+          },
+          {
+            "type": "bullets",
+            "items": [
+              "**La facture ou le reçu**, pour la date d'achat. Chez LG, sans facture de vente, le réparateur peut refuser la réparation.",
+              "**Le document de livraison** (courriel de confirmation ou de suivi, bon de livraison, facture), pour la garantie de bon fonctionnement. C'est ce que suggère le gouvernement du Québec : conserver tout document indiquant la date de livraison.",
+              "**Le modèle et le numéro de série**, sur la plaque signalétique de l'appareil. Prenez cette plaque en photo le jour de l'installation, pendant que l'appareil est encore accessible.",
+              "**La garantie écrite du modèle**, ou au moins la page de garantie du fabricant à la date d'achat. Le Bureau de la consommation du Canada recommande de lire la garantie et de prendre note de sa date d'expiration.",
+              "**La date de fin de chaque garantie**, calculée une fois pour toutes, et non la seule durée « 1 an » : c'est la date qui vous dit s'il faut appeler le fabricant ou payer la réparation."
+            ]
+          },
+          {
+            "type": "p",
+            "text": "L'enregistrement du produit chez le fabricant n'est généralement pas une condition de la garantie de base : Samsung le recommande pour accélérer le service, et la page de LG ne le demande que pour la garantie de 10 ans de ses climatiseurs. Le Bureau de la consommation conseille tout de même d'enregistrer en ligne les produits nouvellement achetés : c'est une copie de plus de la date d'achat. Voyez [faut-il enregistrer un produit pour la garantie](/blog/enregistrer-produit-garantie)."
+          }
+        ]
+      },
+      {
+        "heading": "Les façons de suivre ses garanties, comparées",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Il existe cinq façons courantes de suivre ses garanties, et aucune ne fait tout : le dossier papier garde les originaux, le tableur calcule les dates, l'app de reçus garde la preuve et rappelle les échéances. Le bon choix dépend de ce qui vous a déjà fait défaut."
+          },
+          {
+            "type": "table",
+            "caption": "Cinq façons de suivre les garanties d'un foyer",
+            "headers": [
+              "Méthode",
+              "Ce qu'elle fait bien",
+              "Ce qu'elle ne fait pas"
+            ],
+            "rows": [
+              [
+                "Dossier ou boîte de papiers",
+                "Garde les originaux : facture, bon de livraison, garantie écrite",
+                "Ne calcule pas les dates ; le papier thermique peut pâlir ; reste à la maison"
+              ],
+              [
+                "Tableur",
+                "Calcule et trie les dates de fin pour tout le foyer",
+                "Ne garde pas la preuve ; ne prévient pas si personne ne l'ouvre"
+              ],
+              [
+                "Photos dans la galerie",
+                "Rapide, toujours sur soi",
+                "Mêlées aux autres photos ; aucune date de fin ni rappel"
+              ],
+              [
+                "Compte chez chaque fabricant",
+                "Lie le numéro de série à votre nom",
+                "Une marque à la fois ; la preuve d'achat reste à fournir"
+              ],
+              [
+                "App de reçus avec garanties",
+                "Garde la preuve d'achat et la date de fin ensemble ; peut rappeler l'échéance",
+                "Dépend des informations disponibles pour le produit ; à compléter avec le document de livraison"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Beaucoup de foyers combinent deux méthodes : un dossier pour les originaux, et un outil numérique pour les dates. Ce qui compte, c'est qu'au moment d'une panne vous trouviez en une minute la preuve d'achat, la date de livraison et la garantie encore en vigueur."
+          }
+        ]
+      },
+      {
+        "heading": "Au Québec : ce qui reste quand la garantie du fabricant est finie",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Au Québec, quand la garantie du fabricant est finie, deux garanties légales peuvent encore s'appliquer : la garantie de bon fonctionnement pour certains appareils achetés neufs depuis le 5 octobre 2026, et la garantie de durée raisonnable pour tous."
+          },
+          {
+            "type": "table",
+            "caption": "Garantie de bon fonctionnement : électroménagers et appareils couverts",
+            "headers": [
+              "Durée (à compter de la livraison)",
+              "Biens couverts"
+            ],
+            "rows": [
+              [
+                "6 ans",
+                "Cuisinière, réfrigérateur, congélateur, climatiseur, thermopompe"
+              ],
+              [
+                "5 ans",
+                "Laveuse, sécheuse, lave-vaisselle"
+              ],
+              [
+                "4 ans",
+                "Téléviseur"
+              ],
+              [
+                "3 ans",
+                "Ordinateur portable ou de bureau, console de jeu vidéo, téléphone cellulaire, tablette électronique"
+              ]
+            ]
+          },
+          {
+            "type": "bullets",
+            "items": [
+              "**Ce qu'elle donne :** une réparation gratuite si l'appareil cesse de bien fonctionner. Selon Éducaloi, le commerçant ou le fabricant paie les pièces, la main-d'œuvre et les frais raisonnables de transport, et vous pouvez vous adresser à l'un ou à l'autre, à votre choix.",
+              "**Ce qu'elle exclut :** l'entretien régulier, et les dommages causés par votre faute.",
+              "**Elle suit l'appareil :** un appareil revendu reste couvert s'il a d'abord été acheté neuf depuis le 5 octobre 2026 et que la garantie est encore en vigueur.",
+              "**La garantie de durée raisonnable** continue de s'appliquer pendant et après cette période. La loi ne fixe pas de durée de vie précise : l'Office de la protection du consommateur précise qu'elle ne dit pas, par exemple, qu'une cuisinière doit durer 10 ans, et qu'il faut tenir compte du prix payé, du contrat et des conditions d'utilisation."
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Pour le détail des durées et des preuves, lisez notre guide sur [la garantie de bon fonctionnement au Québec](/blog/garantie-bon-fonctionnement-quebec). Pour vérifier un seul appareil à une date donnée, voyez [comment savoir si un article est encore sous garantie](/blog/article-encore-sous-garantie)."
+          }
+        ]
+      },
+      {
+        "heading": "Ce que ReFound fait pour suivre vos garanties, et ce qu'il ne fait pas",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "ReFound garde le reçu de chaque achat et, quand l'information est disponible, affiche la garantie de l'article (du magasin ou du fabricant) avec sa date de fin calculée. La version gratuite suffit pour numériser vos reçus et voir ces dates ; ReFound Pro ajoute les rappels."
+          },
+          {
+            "type": "bullets",
+            "items": [
+              "**Gratuit :** numérisation illimitée des reçus de n'importe quel magasin, y compris les longues factures en plusieurs parties ; identification des articles avec leur garantie quand l'information est disponible ; recherche parmi vos reçus par magasin, date ou montant.",
+              "**ReFound Pro (4,99 $ par mois ou 39,99 $ par an) :** un rappel de garantie 30 jours avant l'expiration, un rappel de retour 3 jours avant la date limite, la recherche par article (par son nom ou avec la caméra) et la sauvegarde cloud.",
+              "**Ce qu'il ne remplace pas :** certaines garanties sont estimées, et les conditions du fabricant font foi. Gardez aussi le document de livraison et la garantie écrite du modèle : la garantie de bon fonctionnement part de la livraison, pas du reçu.",
+              "**Ce qu'il ne fait pas :** ReFound ne surveille pas les rappels de produits et ne décide pas si une réparation sera acceptée."
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Dans l'exemple ci-dessus, un rappel 30 jours avant la fin de la garantie pièces et main-d'œuvre tomberait vers le 20 septembre 2027 pour le lave-vaisselle, si sa garantie est connue dans l'app, au moment où il est encore temps de signaler un bruit ou une fuite. Voyez [l'application de garanties](/application-garanties) et [les tarifs gratuit et Pro](/tarifs)."
+          }
+        ]
+      },
+      {
+        "heading": "Quand un électroménager brise : les étapes",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Quand un électroménager brise, commencez par trouver quelle garantie est encore en vigueur à la date de la panne, puis rassemblez la preuve d'achat et la date de livraison avant d'appeler."
+          },
+          {
+            "type": "steps",
+            "items": [
+              "Notez la date de la panne et ce qui ne fonctionne plus (pièce, bruit, code d'erreur).",
+              "Retrouvez la date d'achat et la date de livraison, puis comparez-les aux dates de fin de chaque garantie.",
+              "Si la garantie pièces et main-d'œuvre du fabricant est en cours, appelez le fabricant avec le modèle, le numéro de série et la date d'achat.",
+              "Si seule une garantie « pièces seulement » s'applique, demandez si la pièce en cause est bien celle qui est couverte (compresseur, moteur, magnétron) ; la main-d'œuvre peut être à vos frais.",
+              "Au Québec, si l'appareil est couvert par la garantie de bon fonctionnement, adressez-vous au commerçant ou au fabricant, à votre choix, avec le document qui prouve la date de livraison.",
+              "Gardez une copie de chaque échange et de la facture de réparation avec le reçu d'origine."
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Pour la marche à suivre complète, lisez [comment faire une réclamation de garantie](/blog/reclamation-garantie)."
+          }
+        ]
+      }
+    ],
+    "faqTitle": "Questions fréquentes",
+    "faq": [
+      {
+        "q": "La garantie d'un électroménager commence-t-elle à l'achat ou à la livraison?",
+        "a": "Ça dépend de la garantie. LG et Samsung comptent leur garantie à partir de la date d'achat. Au Québec, la garantie de bon fonctionnement se calcule à partir de la date de livraison. Gardez donc le reçu et le document de livraison."
+      },
+      {
+        "q": "Que veut dire « pièces seulement » sur une garantie de compresseur ou de moteur?",
+        "a": "La garantie fournit la pièce, mais pas la main-d'œuvre. Chez LG et Samsung, la main-d'œuvre est couverte pendant la première année ; ensuite, la pose de la pièce peut être à vos frais, selon les conditions de votre modèle."
+      },
+      {
+        "q": "Faut-il garder le reçu d'un électroménager pendant 10 ans?",
+        "a": "Gardez la preuve d'achat au moins jusqu'à la fin de la garantie la plus longue de l'appareil : 10 ans pour un compresseur ou un moteur garanti 10 ans. LG indique que le réparateur peut refuser de réparer sans la facture de vente."
+      }
+    ],
+    "ctaTitle": "Gardez la preuve d'achat et la date de fin de chaque garantie ensemble",
+    "ctaBody": "Numérisez la facture de vos électroménagers dès la livraison : ReFound garde une copie lisible et affiche la garantie de vos articles quand l'information est disponible. Avec ReFound Pro, vous recevez un rappel 30 jours avant la fin.",
+    "relatedTitle": "Pour aller plus loin",
+    "related": [
+      {
+        "label": "Application de garanties",
+        "href": "/application-garanties",
+        "desc": "Garder la preuve d'achat et la date de fin de chaque garantie."
+      },
+      {
+        "label": "Encore sous garantie?",
+        "href": "/blog/article-encore-sous-garantie",
+        "desc": "Vérifier un appareil à une date donnée."
+      },
+      {
+        "label": "Garantie de bon fonctionnement au Québec",
+        "href": "/blog/garantie-bon-fonctionnement-quebec",
+        "desc": "Durées et preuves, depuis le 5 octobre 2026."
+      },
+      {
+        "label": "Retourner un électroménager",
+        "href": "/blog/retour-electromenager",
+        "desc": "Délais de retour et livraison, par magasin."
+      }
+    ],
+    "sourcesTitle": "Sources",
+    "sources": [
+      {
+        "label": "Renseignements sur la garantie",
+        "publisher": "LG Électronique Canada",
+        "url": "https://www.lg.com/ca_fr/soutien/garantie",
+        "accessed": "2026-12-12"
+      },
+      {
+        "label": "What is covered in your warranty (page consultée en anglais)",
+        "publisher": "Samsung Canada",
+        "url": "https://www.samsung.com/ca/support/warranty/",
+        "accessed": "2026-12-12"
+      },
+      {
+        "label": "Nouvelle garantie de bon fonctionnement en vigueur bientôt (15 septembre 2026)",
+        "publisher": "Gouvernement du Québec",
+        "url": "https://www.quebec.ca/nouvelles/actualites/details/nouvelle-garantie-de-bon-fonctionnement-en-vigueur-bientot-72462",
+        "accessed": "2026-12-12"
+      },
+      {
+        "label": "Des appareils qui marchent : découvrez une nouvelle garantie gratuite (13 octobre 2026)",
+        "publisher": "Gouvernement du Québec",
+        "url": "https://www.quebec.ca/nouvelles/actualites/details/des-appareils-qui-marchent-decouvrez-une-nouvelle-garantie-gratuite-72648",
+        "accessed": "2026-12-12"
+      },
+      {
+        "label": "La garantie de bon fonctionnement des électroménagers et appareils électroniques",
+        "publisher": "Éducaloi",
+        "url": "https://educaloi.qc.ca/capsules/la-garantie-de-bon-fonctionnement-des-electromenagers-et-appareils-electroniques/",
+        "accessed": "2026-12-12"
+      },
+      {
+        "label": "The warranty of good working order for appliances and electronic devices (page consultée en anglais)",
+        "publisher": "Éducaloi",
+        "url": "https://educaloi.qc.ca/en/capsules/the-warranty-of-good-working-order-for-appliances-and-electronic-devices/",
+        "accessed": "2026-12-12"
+      },
+      {
+        "label": "Legal warranties: appliances (page consultée en anglais)",
+        "publisher": "Office de la protection du consommateur",
+        "url": "https://www.opc.gouv.qc.ca/en/consumer/good-service/goods/appliance/warranty/legal-warranties",
+        "accessed": "2026-12-12"
+      },
+      {
+        "label": "Garanties",
+        "publisher": "Bureau de la consommation (Gouvernement du Canada)",
+        "url": "https://ised-isde.canada.ca/site/bureau-consommation/fr/marche-daujourdhui/garanties",
+        "accessed": "2026-12-12"
+      }
+    ],
+    "factCheckLabel": "Faits vérifiés le 12 décembre 2026"
+  },
+  "en": {
+    "metaTitle": "How to Keep Track of Appliance Warranties (Quebec 2026) | ReFound",
+    "metaDescription": "One appliance often has 3 warranties ending on different dates. A calculated example for 5 appliances, what to record, and ways to keep track.",
+    "keywords": "track appliance warranties, appliance warranty, LG refrigerator warranty, Samsung washer warranty, warranty of good working order, compressor warranty, appliance proof of purchase, warranty tracker app",
+    "category": "Guide",
+    "date": "December 12, 2026",
+    "readingTime": "9 min read",
+    "breadcrumb": "Keep track of appliance warranties",
+    "eyebrow": "Warranties",
+    "h1": "How to keep track of your appliance warranties",
+    "card": {
+      "title": "How to keep track of your appliance warranties",
+      "subtitle": "Five appliances, 13 end dates: a calculated example, the details to record and the ways to stay on top of them."
+    },
+    "coverAlt": "Refrigerator, washer and range, each with warranty bars of different lengths",
+    "intro": [
+      "Short answer: to keep track of your appliance warranties, record each appliance's purchase date, delivery date, brand and model, then work out the end of each warranty separately: the manufacturer's full warranty (often 1 year), the warranties on a specific part (compressor, motor, up to 10 years at LG and Samsung) and, in Quebec, the 5- or 6-year warranty of good working order that starts at delivery. Keep the invoice and the delivery document in the same place as those dates.",
+      "The hard part isn't finding how long a warranty lasts. It's keeping it straight when a kitchen has five appliances bought in different years. We ran the numbers for a typical household: five appliances add up to 13 warranty end dates, from 2025 to 2036."
+    ],
+    "sections": [
+      {
+        "heading": "Why one appliance has several warranties",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "An appliance often has two or three warranties that end on different dates, because the manufacturer doesn't cover every part for the same length of time. At both LG and Samsung, the base warranty covers parts and labour for one year; some parts are then covered much longer, but for the part only."
+          },
+          {
+            "type": "table",
+            "caption": "Lengths published by LG Canada and Samsung Canada (checked December 12, 2026)",
+            "headers": [
+              "Appliance",
+              "LG (LG brand)",
+              "Samsung"
+            ],
+            "rows": [
+              [
+                "Refrigerator",
+                "1 year parts & labour; 7-year sealed system (parts only); 10-year compressor (parts only)",
+                "12 months parts & labour; 10-year parts warranty on digital inverter compressors"
+              ],
+              [
+                "Washer",
+                "1 year parts & labour; 10-year DD motor (parts only); 3-year stainless steel drum",
+                "12 months parts & labour; 10-year parts warranty on the digital inverter motor"
+              ],
+              [
+                "Dishwasher",
+                "Models made after May 1, 2022: 1 year parts & labour; 2 years for main PCB, rack, door liner, tub (parts only)",
+                "12 months parts & labour"
+              ],
+              [
+                "Range",
+                "1 year parts & labour",
+                "12 months parts & labour (5-year parts warranty on some cooktops, depending on the model)"
+              ],
+              [
+                "Over-the-range microwave",
+                "1 year parts & labour; 5 years magnetron, 10 years inverter magnetron (parts only)",
+                "12 months parts & labour; 5-year parts warranty on the magnetron"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "\"Parts only\" means the warranty supplies the part; labour is only covered during the first year in both of these schedules. Samsung notes that its periods are a guide and that variations may occur. Either way, the terms in your model's warranty document are what count, not a general table."
+          },
+          {
+            "type": "p",
+            "text": "Both brands count from the purchase: LG from the purchase date listed on the bill of sale (air conditioners excluded), Samsung from the date of purchase by the original purchaser. LG adds that the servicer may refuse a repair if you don't provide the bill of sale."
+          }
+        ]
+      },
+      {
+        "heading": "Calculated example: five appliances, 13 end dates",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "A household with five appliances bought between 2024 and 2026 has 13 warranty end dates to keep track of, and the next one to expire isn't on the oldest appliance. Here is an example calculated from the lengths published by LG and Samsung and from Quebec's warranty of good working order. The purchase and delivery dates are hypothetical."
+          },
+          {
+            "type": "figure",
+            "src": "/images/blog/suivre-garanties-electromenagers/foyer-garanties-en.png",
+            "width": 1200,
+            "height": 675,
+            "alt": "Timeline from 2024 to 2037 for five appliances: LG refrigerator, LG microwave, LG dishwasher, Samsung washer and Samsung range, with 13 warranty end dates between June 2025 and November 2036",
+            "caption": "Example calculated by ReFound. Lengths: LG Canada, Samsung Canada and the Government of Quebec, checked December 12, 2026."
+          },
+          {
+            "type": "table",
+            "caption": "End of each warranty in the example (as of December 12, 2026)",
+            "headers": [
+              "Appliance (purchase · delivery)",
+              "Warranty",
+              "Ends",
+              "Status on Dec. 12, 2026"
+            ],
+            "rows": [
+              [
+                "LG refrigerator (June 15, 2024)",
+                "Parts & labour, 1 year",
+                "June 15, 2025",
+                "Ended"
+              ],
+              [
+                "LG refrigerator",
+                "Sealed system, 7 years (parts)",
+                "June 15, 2031",
+                "Active"
+              ],
+              [
+                "LG refrigerator",
+                "Compressor, 10 years (parts)",
+                "June 15, 2034",
+                "Active"
+              ],
+              [
+                "LG over-the-range microwave (March 8, 2025)",
+                "Parts & labour, 1 year",
+                "March 8, 2026",
+                "Ended"
+              ],
+              [
+                "LG microwave",
+                "Magnetron, 5 years (part)",
+                "March 8, 2030",
+                "Active"
+              ],
+              [
+                "LG dishwasher (Oct. 20 · Oct. 28, 2026)",
+                "Parts & labour, 1 year",
+                "October 20, 2027",
+                "Active"
+              ],
+              [
+                "LG dishwasher",
+                "Main board, rack, tub, 2 years (parts)",
+                "October 20, 2028",
+                "Active"
+              ],
+              [
+                "LG dishwasher",
+                "Good working order, 5 years from delivery",
+                "October 28, 2031",
+                "Active"
+              ],
+              [
+                "Samsung washer (Nov. 27 · Dec. 10, 2026)",
+                "Parts & labour, 12 months",
+                "November 27, 2027",
+                "Active"
+              ],
+              [
+                "Samsung washer",
+                "Motor, 10 years (parts)",
+                "November 27, 2036",
+                "Active"
+              ],
+              [
+                "Samsung washer",
+                "Good working order, 5 years from delivery",
+                "December 10, 2031",
+                "Active"
+              ],
+              [
+                "Samsung range (Dec. 12 · Dec. 19, 2026)",
+                "Parts & labour, 12 months",
+                "December 12, 2027",
+                "Active"
+              ],
+              [
+                "Samsung range",
+                "Good working order, 6 years from delivery",
+                "December 19, 2032",
+                "Active"
+              ]
+            ]
+          },
+          {
+            "type": "h3",
+            "text": "What the numbers show"
+          },
+          {
+            "type": "bullets",
+            "items": [
+              "**Holiday purchases expire together.** The dishwasher, washer and range all lose their parts-and-labour warranty between October 20 and December 12, 2027. After those dates, labour is no longer covered by either manufacturer, so a problem you notice in September 2027 is worth reporting right away.",
+              "**One appliance has two start dates.** Samsung covers the washer from the purchase (November 27); Quebec law covers it from delivery (December 10). The receipt alone doesn't prove the second date.",
+              "**The oldest appliance isn't the least protected.** The 2024 refrigerator still has its compressor covered until 2034, but for the part only. Bought before October 5, 2026, it has no warranty of good working order.",
+              "**Not every appliance is on the list.** The microwave isn't one of the goods covered by the warranty of good working order; only the legal warranty of reasonable lifetime adds to it."
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "info",
+            "title": "How we counted",
+            "text": "We added the length in years to the purchase date for manufacturer warranties, and to the delivery date for the warranty of good working order. We found no official rule on counting to the exact day: if an appliance breaks close to an end date, act without waiting."
+          }
+        ]
+      },
+      {
+        "heading": "What to record for each appliance",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "For each appliance, record seven things: the brand, the model, the serial number, the purchase date, the delivery date, the store, and the length of each warranty along with the part it covers. Samsung asks you to have the model number, serial number and date of purchase ready when you call for service."
+          },
+          {
+            "type": "bullets",
+            "items": [
+              "**The invoice or receipt**, for the purchase date. At LG, without the bill of sale, the servicer may refuse the repair.",
+              "**The delivery document** (confirmation or tracking email, delivery slip, invoice), for the warranty of good working order. That's what the Government of Quebec suggests: keep any document that shows the delivery date.",
+              "**The model and serial number**, from the appliance's rating plate. Take a photo of it on installation day, while the appliance is still easy to reach.",
+              "**The model's written warranty**, or at least the manufacturer's warranty page as of the purchase date. Canada's Office of Consumer Affairs recommends reading the warranty and noting its expiry date.",
+              "**The end date of each warranty**, worked out once, rather than just \"1 year\": the date is what tells you whether to call the manufacturer or pay for the repair."
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Registering the product with the manufacturer generally isn't a condition of the base warranty: Samsung recommends it to speed up service, and LG's page only asks for it for the 10-year warranty on its air conditioners. Canada's Office of Consumer Affairs still advises registering newly bought products online: it's one more record of the purchase date. See [do you need to register a product for the warranty](/en/blog/product-registration-warranty)."
+          }
+        ]
+      },
+      {
+        "heading": "Ways to keep track of warranties, compared",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "There are five common ways to keep track of warranties, and none does everything: a paper file keeps the originals, a spreadsheet calculates the dates, a receipt app keeps the proof and reminds you of deadlines. The right choice depends on what has let you down before."
+          },
+          {
+            "type": "table",
+            "caption": "Five ways to keep track of a household's warranties",
+            "headers": [
+              "Method",
+              "What it does well",
+              "What it doesn't do"
+            ],
+            "rows": [
+              [
+                "File folder or box of papers",
+                "Keeps the originals: invoice, delivery slip, written warranty",
+                "Doesn't calculate dates; thermal paper can fade; stays at home"
+              ],
+              [
+                "Spreadsheet",
+                "Calculates and sorts end dates for the whole household",
+                "Doesn't keep the proof; won't warn you if nobody opens it"
+              ],
+              [
+                "Photos in your camera roll",
+                "Fast, always with you",
+                "Mixed in with other photos; no end date or reminder"
+              ],
+              [
+                "An account with each manufacturer",
+                "Links the serial number to your name",
+                "One brand at a time; you still have to provide proof of purchase"
+              ],
+              [
+                "Receipt app with warranties",
+                "Keeps the proof of purchase and the end date together; can remind you before it ends",
+                "Depends on the information available for the product; add the delivery document yourself"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Many households combine two methods: a folder for the originals and a digital tool for the dates. What matters is that when something breaks, you can find the proof of purchase, the delivery date and the warranty still in force within a minute."
+          }
+        ]
+      },
+      {
+        "heading": "In Quebec: what's left when the manufacturer's warranty ends",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "In Quebec, once the manufacturer's warranty ends, two legal warranties may still apply: the warranty of good working order for certain appliances bought new since October 5, 2026, and the warranty of reasonable lifetime for everything."
+          },
+          {
+            "type": "table",
+            "caption": "Warranty of good working order: appliances and devices covered",
+            "headers": [
+              "Length (from delivery)",
+              "Goods covered"
+            ],
+            "rows": [
+              [
+                "6 years",
+                "Stove, refrigerator, freezer, air conditioner, heat pump"
+              ],
+              [
+                "5 years",
+                "Washer, dryer, dishwasher"
+              ],
+              [
+                "4 years",
+                "Television"
+              ],
+              [
+                "3 years",
+                "Laptop or desktop computer, video game console, cell phone, tablet"
+              ]
+            ]
+          },
+          {
+            "type": "bullets",
+            "items": [
+              "**What it gives you:** a free repair if the appliance stops working properly. According to Éducaloi, the merchant or manufacturer pays for parts, labour and reasonable transportation costs, and you can contact either one, your choice.",
+              "**What it excludes:** regular maintenance, and damage caused by your own fault.",
+              "**It stays with the appliance:** a resold appliance is still covered if it was first bought new on or after October 5, 2026 and the warranty is still in effect.",
+              "**The warranty of reasonable lifetime** keeps applying during and after that period. The law sets no fixed lifetime: Quebec's Office de la protection du consommateur notes that it doesn't say, for example, that a stove must last 10 years, and that the price paid, the contract and the conditions of use must be taken into account."
+            ]
+          },
+          {
+            "type": "p",
+            "text": "For the full lengths and the proof required, read our guide to [Quebec's warranty of good working order](/en/blog/quebec-warranty-of-good-working-order). To check a single appliance on a given date, see [how to tell if something is still under warranty](/en/blog/is-it-still-under-warranty)."
+          }
+        ]
+      },
+      {
+        "heading": "What ReFound does to track your warranties, and what it doesn't",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "ReFound keeps the receipt for each purchase and, when the information is available, shows the item's warranty (store or manufacturer) with its calculated end date. The free version is enough to scan your receipts and see those dates; ReFound Pro adds reminders."
+          },
+          {
+            "type": "bullets",
+            "items": [
+              "**Free:** unlimited scanning of receipts from any store, including long invoices in several parts; item identification with the warranty when the information is available; search through your receipts by store, date or amount.",
+              "**ReFound Pro ($4.99 a month or $39.99 a year):** a warranty reminder 30 days before it expires, a return reminder 3 days before the deadline, search by item (by name or with the camera) and cloud backup.",
+              "**What it doesn't replace:** some warranties are estimated, and the manufacturer's terms prevail. Keep the delivery document and the model's written warranty too: the warranty of good working order starts at delivery, not at the receipt.",
+              "**What it doesn't do:** ReFound doesn't monitor product recalls and doesn't decide whether a repair will be accepted."
+            ]
+          },
+          {
+            "type": "p",
+            "text": "In the example above, a reminder 30 days before the end of the parts-and-labour warranty would land around September 20, 2027 for the dishwasher, if its warranty is known in the app: still time to report a noise or a leak. See [the warranty tracker app](/en/warranty-tracker-app) and [free and Pro pricing](/en/pricing)."
+          }
+        ]
+      },
+      {
+        "heading": "When an appliance breaks: the steps",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "When an appliance breaks, start by finding which warranty is still in force on the date of the breakdown, then gather the proof of purchase and the delivery date before you call."
+          },
+          {
+            "type": "steps",
+            "items": [
+              "Note the date of the breakdown and what no longer works (part, noise, error code).",
+              "Find the purchase date and the delivery date, then compare them with the end date of each warranty.",
+              "If the manufacturer's parts-and-labour warranty is still running, call the manufacturer with the model, serial number and purchase date.",
+              "If only a parts-only warranty applies, ask whether the failed part is the one that's covered (compressor, motor, magnetron); labour may be at your expense.",
+              "In Quebec, if the appliance is covered by the warranty of good working order, contact the merchant or the manufacturer, your choice, with the document that proves the delivery date.",
+              "Keep a copy of every exchange and of the repair invoice with the original receipt."
+            ]
+          },
+          {
+            "type": "p",
+            "text": "For the full process, read [how to make a warranty claim](/en/blog/how-to-make-a-warranty-claim)."
+          }
+        ]
+      }
+    ],
+    "faqTitle": "Frequently asked questions",
+    "faq": [
+      {
+        "q": "Does an appliance warranty start at purchase or at delivery?",
+        "a": "It depends on the warranty. LG and Samsung count their warranty from the purchase date. In Quebec, the warranty of good working order is calculated from the delivery date. So keep both the receipt and the delivery document."
+      },
+      {
+        "q": "What does \"parts only\" mean on a compressor or motor warranty?",
+        "a": "The warranty supplies the part, but not the labour. At LG and Samsung, labour is covered during the first year; after that, installing the part may be at your expense, depending on your model's terms."
+      },
+      {
+        "q": "Should you keep an appliance receipt for 10 years?",
+        "a": "Keep the proof of purchase at least until the appliance's longest warranty ends: 10 years for a compressor or motor covered for 10 years. LG says the servicer may refuse a repair without the bill of sale."
+      }
+    ],
+    "ctaTitle": "Keep the proof of purchase and each warranty's end date together",
+    "ctaBody": "Scan your appliance invoices as soon as they're delivered: ReFound keeps a readable copy and shows your items' warranty when the information is available. With ReFound Pro, you get a reminder 30 days before it ends.",
+    "relatedTitle": "Keep reading",
+    "related": [
+      {
+        "label": "Warranty tracker app",
+        "href": "/en/warranty-tracker-app",
+        "desc": "Keep the proof of purchase and each warranty's end date."
+      },
+      {
+        "label": "Still under warranty?",
+        "href": "/en/blog/is-it-still-under-warranty",
+        "desc": "Check one appliance on a given date."
+      },
+      {
+        "label": "Quebec warranty of good working order",
+        "href": "/en/blog/quebec-warranty-of-good-working-order",
+        "desc": "Lengths and proof, since October 5, 2026."
+      },
+      {
+        "label": "Returning a major appliance",
+        "href": "/en/blog/returning-major-appliances",
+        "desc": "Return windows and delivery, by store."
+      }
+    ],
+    "sourcesTitle": "Sources",
+    "sources": [
+      {
+        "label": "Warranty information",
+        "publisher": "LG Electronics Canada",
+        "url": "https://lg.com/ca_en/support/warranty",
+        "accessed": "2026-12-12"
+      },
+      {
+        "label": "What is covered in your warranty",
+        "publisher": "Samsung Canada",
+        "url": "https://www.samsung.com/ca/support/warranty/",
+        "accessed": "2026-12-12"
+      },
+      {
+        "label": "New protections",
+        "publisher": "Office de la protection du consommateur",
+        "url": "https://www.opc.gouv.qc.ca/en/consumer/new-protections",
+        "accessed": "2026-12-12"
+      },
+      {
+        "label": "The warranty of good working order for appliances and electronic devices",
+        "publisher": "Éducaloi",
+        "url": "https://educaloi.qc.ca/en/capsules/the-warranty-of-good-working-order-for-appliances-and-electronic-devices/",
+        "accessed": "2026-12-12"
+      },
+      {
+        "label": "Des appareils qui marchent : découvrez une nouvelle garantie gratuite (October 13, 2026, page in French)",
+        "publisher": "Government of Quebec",
+        "url": "https://www.quebec.ca/nouvelles/actualites/details/des-appareils-qui-marchent-decouvrez-une-nouvelle-garantie-gratuite-72648",
+        "accessed": "2026-12-12"
+      },
+      {
+        "label": "Legal warranties: appliances",
+        "publisher": "Office de la protection du consommateur",
+        "url": "https://www.opc.gouv.qc.ca/en/consumer/good-service/goods/appliance/warranty/legal-warranties",
+        "accessed": "2026-12-12"
+      },
+      {
+        "label": "Garanties (page in French)",
+        "publisher": "Office of Consumer Affairs (Government of Canada)",
+        "url": "https://ised-isde.canada.ca/site/bureau-consommation/fr/marche-daujourdhui/garanties",
+        "accessed": "2026-12-12"
+      }
+    ],
+    "factCheckLabel": "Facts checked on December 12, 2026"
+  }
+}
