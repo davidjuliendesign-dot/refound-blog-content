@@ -353,7 +353,26 @@ const JOBS = {
         Object.assign(row('canadian-tire', 0, 'Special', 'details in store · $14.99', '#5FD3AE'), { name: 'VIC Fused wood street hockey stick, youth, 40 in.' }),
         Object.assign(row('canadian-tire', 6, 'None', 'manufacturer warranty · $22.99', 'var(--muted)'), { name: 'Bennett heavy-duty plastic drop cloth, 10 x 25 ft, white' }),
         nf(row('canadian-tire', 2, '?', 'unidentified line · $19.98', 'var(--gold)'), 'Product not identified: the line stays as printed')],
-      src: 'Data: real receipt scanned with ReFound; product names translated from the merchant’s French pages · warranty when the information is available; the manufacturer’s or store’s terms apply' }) }
+      src: 'Data: real receipt scanned with ReFound; product names translated from the merchant’s French pages · warranty when the information is available; the manufacturer’s or store’s terms apply' }) },
+  // Copie d'un reçu perdu : 224 jours après l'achat, la recherche de reçu par carte (90 jours) est fermée, les garanties d'un an courent encore.
+  'copie-recu-perdu': {
+    file: 'recu-reel', slug: 'canadian-tire',
+    fr: () => ({ eyebrow: 'Un reçu réel Canadian Tire · acheté le 3 mai 2026 · payé par carte', title: '224 jours plus tard : plus de recherche de reçu, mais des garanties qui courent',
+      head: ['<b>Ligne imprimée</b> → <b>produit identifié par ReFound</b> → <b>garantie</b>', 'Aujourd’hui : <span class="g"><b>13 décembre 2026</b></span>'],
+      rows: [row('canadian-tire', 11, '1 an', 'jusqu’au 3 mai 2027', 'var(--green)'),
+        row('canadian-tire', 15, '1 an', 'jusqu’au 3 mai 2027', 'var(--green)'),
+        row('canadian-tire', 13, '1 an', 'jusqu’au 3 mai 2027', 'var(--green)'),
+        row('canadian-tire', 0, 'Spéciale', 'détails en magasin', '#5FD3AE'),
+        Object.assign(row('canadian-tire', 0, 'Fermés', 'depuis le 1er août 2026', 'var(--gold)'), { printed: 'Tout le reçu', name: 'Retour et recherche de reçu par carte : 90 jours après l’achat', photo: null })],
+      src: 'Données : reçu réel numérisé avec ReFound (garantie quand l’information est disponible ; conditions du fabricant ou du magasin) · recherche de reçu : canadiantire.ca, consulté le 13 déc. 2026 · dates calculées' }),
+    en: () => ({ eyebrow: 'A real Canadian Tire receipt · bought May 3, 2026 · paid by card', title: '224 days later: no more receipt look-up, but warranties still running',
+      head: ['<b>Printed line</b> → <b>product identified by ReFound</b> → <b>warranty</b>', 'Today: <span class="g"><b>December 13, 2026</b></span>'],
+      rows: [Object.assign(row('canadian-tire', 11, '1 year', 'until May 3, 2027', 'var(--green)'), { name: 'Energizer MAX AA alkaline batteries, 24-pack' }),
+        Object.assign(row('canadian-tire', 15, '1 year', 'until May 3, 2027', 'var(--green)'), { name: 'Road Warrior street hockey goalie pads, glove and blocker, youth, 21 in.' }),
+        Object.assign(row('canadian-tire', 13, '1 year', 'until May 3, 2027', 'var(--green)'), { name: 'Mastercraft mini wire wheel brushes, 3-pack' }),
+        Object.assign(row('canadian-tire', 0, 'Special', 'details in store', '#5FD3AE'), { name: 'VIC Fused wood street hockey stick, youth, 40 in.' }),
+        Object.assign(row('canadian-tire', 0, 'Closed', 'since August 1, 2026', 'var(--gold)'), { printed: 'Whole receipt', name: 'Return and card receipt look-up: 90 days after purchase', photo: null })],
+      src: 'Data: real receipt scanned with ReFound (names translated; warranty when the information is available; manufacturer or store terms apply) · look-up: canadiantire.ca, checked Dec. 13, 2026 · calculated dates' }) },
 };
 
 (async () => {

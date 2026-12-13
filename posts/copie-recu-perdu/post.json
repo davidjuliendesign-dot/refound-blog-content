@@ -1,0 +1,965 @@
+{
+  "schemaVersion": 1,
+  "slug": "copie-recu-perdu",
+  "frPath": "/blog/copie-recu-perdu",
+  "enPath": "/en/blog/lost-receipt-copy",
+  "datePublished": "2026-12-13T09:00:00-05:00",
+  "dateModified": "2026-12-13T09:00:00-05:00",
+  "lastFactCheck": "2026-12-13",
+  "cover": {
+    "src": "/images/blog/copie-recu-perdu/cover.png",
+    "width": 1200,
+    "height": 630
+  },
+  "assets": [
+    "cover.png",
+    "ou-trouver-copie-fr.png",
+    "ou-trouver-copie-en.png",
+    "recu-reel-fr.png",
+    "recu-reel-en.png"
+  ],
+  "fr": {
+    "metaTitle": "Reçu perdu : obtenir une copie, magasin par magasin | ReFound",
+    "metaDescription": "Costco, IKEA, Walmart, Home Depot, Metro, Canadian Tire : où trouver une copie d'un reçu perdu, à quelles conditions, et ce qui change après 90 jours.",
+    "keywords": "copie de reçu perdu, reçu perdu, obtenir une copie de reçu, copie reçu Costco, reçu Costco appli, reçu IKEA Family, reçu électronique Home Depot, reçu numérique Walmart, reçu électronique Metro, recherche de reçu Canadian Tire, preuve d'achat garantie",
+    "category": "Guide",
+    "date": "13 décembre 2026",
+    "readingTime": "8 min de lecture",
+    "breadcrumb": "Copie d'un reçu perdu",
+    "eyebrow": "Reçus",
+    "h1": "Reçu perdu : comment obtenir une copie chez Costco, IKEA, Walmart, Home Depot, Metro et Canadian Tire",
+    "card": {
+      "title": "Reçu perdu : comment obtenir une copie, magasin par magasin",
+      "subtitle": "Où est la copie, à quelle condition, et pourquoi la recherche de 90 jours ne suffit pas pour une garantie. Avec un vrai reçu Canadian Tire."
+    },
+    "coverAlt": "Un reçu perdu dessiné en pointillé, une flèche vers une copie lisible validée, une enveloppe et un téléphone",
+    "intro": [
+      "Réponse courte : vous pouvez obtenir une copie d'un reçu perdu seulement si le magasin a relié l'achat à vous au moment de payer. Chez Costco, l'appli donne accès aux reçus des achats en entrepôt et en ligne. Chez IKEA, le reçu se télécharge si vous étiez connecté à IKEA Family pendant l'achat. Chez Walmart, Home Depot et Metro, une copie numérique existe si vous l'avez demandée à la caisse. Chez Canadian Tire et Home Depot, le magasin peut faire une recherche de reçu pour un achat payé par carte, mais seulement pendant 90 jours.",
+      "Ce que ces pages d'aide ne disent pas : après 90 jours, la plupart des recours qui restent sont des garanties, et elles demandent elles aussi une preuve d'achat. Ce guide compare six magasins, calcule la date où la recherche de reçu se ferme pour vos achats des Fêtes, et montre avec un vrai reçu Canadian Tire ce qu'il reste à protéger sept mois après l'achat.",
+      "Pages officielles consultées le 13 décembre 2026. Les politiques peuvent changer : la page du magasin et le personnel ont le dernier mot."
+    ],
+    "sections": [
+      {
+        "heading": "Peut-on obtenir une copie d'un reçu perdu?",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Oui, mais pas partout, et rarement après coup. Un magasin peut réimprimer ou renvoyer un reçu seulement s'il a gardé un lien entre l'achat et vous : un compte en ligne, une carte de membre ou de fidélité, une adresse courriel, ou la carte de paiement utilisée."
+          },
+          {
+            "type": "p",
+            "text": "Il y a donc deux sortes de copies. La **copie en libre-service** (appli, compte en ligne, courriel) dépend de ce que vous avez fait à la caisse. La **recherche de reçu au comptoir** dépend de la carte utilisée et d'un délai. Si vous avez payé comptant sans vous identifier, aucune des pages consultées ne décrit de moyen de retrouver le reçu."
+          },
+          {
+            "type": "callout",
+            "tone": "info",
+            "title": "Un relevé de carte n'est pas un reçu",
+            "text": "Votre relevé bancaire prouve qu'un montant a été payé à un magasin à une date donnée. Il ne dit pas quel article a été acheté. Il sert surtout à donner au personnel la date, le magasin et le montant exacts pour lancer une recherche de reçu."
+          }
+        ]
+      },
+      {
+        "heading": "Magasin par magasin : où chercher une copie",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Costco est le seul des six magasins comparés dont la page officielle décrit un accès aux reçus d'entrepôt dans l'appli, sans étape à faire à la caisse. Ailleurs, la copie existe seulement si vous l'avez demandée au moment de payer."
+          },
+          {
+            "type": "figure",
+            "src": "/images/blog/copie-recu-perdu/ou-trouver-copie-fr.png",
+            "width": 1200,
+            "height": 675,
+            "alt": "Tableau de six magasins : où se trouve la copie du reçu, à quelle condition, et la recherche de reçu au comptoir",
+            "caption": "Où chercher une copie d'un reçu perdu, selon les pages officielles consultées le 13 décembre 2026."
+          },
+          {
+            "type": "table",
+            "caption": "Copie d'un reçu perdu : ce que disent les pages officielles (13 décembre 2026)",
+            "headers": [
+              "Magasin",
+              "Où est la copie",
+              "Condition",
+              "Recherche au comptoir"
+            ],
+            "rows": [
+              [
+                "Costco",
+                "Appli Costco : reçus des achats en entrepôt et en ligne",
+                "Être connecté à son compte dans l'appli",
+                "Non précisé"
+              ],
+              [
+                "IKEA",
+                "IKEA.ca, section Achats : télécharger le reçu",
+                "Être connecté à IKEA Family (ou IKEA Business Network) au moment de l'achat",
+                "Service à la clientèle (clavardage ou 1-866-866-4532)"
+              ],
+              [
+                "Walmart",
+                "Historique d'achats de l'appli, ou reçu électronique par courriel ou texto",
+                "Achat fait à une caisse libre-service",
+                "Non précisé"
+              ],
+              [
+                "Home Depot",
+                "Reçu électronique par courriel, copie du reçu papier",
+                "Inscription faite avant l'achat ; aucun duplicata envoyé",
+                "Crédit, débit ou chèque, 90 derniers jours"
+              ],
+              [
+                "Metro",
+                "Reçu électronique par courriel",
+                "Carte de fidélité liée à un compte metro.ca et présentée à la caisse",
+                "Non précisé"
+              ],
+              [
+                "Canadian Tire",
+                "Aucune copie en libre-service décrite sur la page des retours",
+                "Recherche de reçu au magasin",
+                "Crédit ou débit, 90 jours"
+              ]
+            ]
+          },
+          {
+            "type": "h3",
+            "text": "Costco : les reçus sont dans l'appli"
+          },
+          {
+            "type": "p",
+            "text": "La page de l'appli Costco annonce l'accès « à vos reçus pour les achats en entrepôt et en ligne » (page consultée en anglais : « Access your receipts for in-warehouse and online purchases »). La page ne précise pas jusqu'à quelle date on peut remonter. Si vous avez perdu un reçu Costco, c'est le premier endroit à vérifier. Voyez aussi notre [guide de la politique de retour Costco](/blog/politique-retour-costco)."
+          },
+          {
+            "type": "h3",
+            "text": "IKEA : seulement si vous étiez connecté"
+          },
+          {
+            "type": "p",
+            "text": "Les membres IKEA Family ou IKEA Business Network peuvent se connecter sur IKEA.ca, ouvrir « Purchases » et télécharger le reçu (page consultée en anglais). Pour un achat en magasin, il apparaît seulement si vous étiez connecté à votre compte au moment de l'achat. Sinon, IKEA indique que ce reçu ne peut pas être récupéré. Pour une commande en ligne, la facture est généralement jointe au courriel de confirmation."
+          },
+          {
+            "type": "h3",
+            "text": "Walmart : à la caisse libre-service"
+          },
+          {
+            "type": "p",
+            "text": "Walmart explique qu'en scannant l'identifiant de votre compte Walmart dans l'appli à la caisse libre-service, vous obtenez « une copie numérique de votre reçu » et une « liste détaillée de vos achats en magasin » dans l'historique. Sans compte, la caisse libre-service propose aussi d'envoyer le reçu électronique par courriel ou par message texte. La page ne décrit pas cette option aux caisses avec caissier."
+          },
+          {
+            "type": "h3",
+            "text": "Home Depot : un courriel, mais pas de duplicata"
+          },
+          {
+            "type": "p",
+            "text": "Home Depot offre une copie électronique du reçu papier envoyée par courriel, après inscription avec une carte de crédit ou de débit et une adresse courriel. Le reçu papier est toujours remis, et le reçu électronique sert pour un retour « comme un reçu papier ». Mais Home Depot précise ne pas pouvoir envoyer de duplicata d'un reçu électronique (page consultée en anglais : « We do not have the ability to send duplicate eReceipts »). Au comptoir, les reçus des achats payés par crédit, débit ou chèque au cours des 90 derniers jours peuvent être retrouvés."
+          },
+          {
+            "type": "h3",
+            "text": "Metro : avec la carte de fidélité"
+          },
+          {
+            "type": "p",
+            "text": "Chez Metro, le reçu électronique est offert aux membres dont la carte de fidélité est liée à un compte metro.ca : on présente la carte à la caisse et on accepte l'option. Metro précise qu'il ne peut pas offrir de reçu électronique si la carte n'a pas été présentée, et que la politique de retour en magasin s'applique aux reçus électroniques (page consultée en anglais)."
+          },
+          {
+            "type": "h3",
+            "text": "Canadian Tire : la recherche de reçu"
+          },
+          {
+            "type": "p",
+            "text": "La politique de retour de Canadian Tire propose une recherche de reçu quand vous n'avez pas le vôtre. Selon la version anglaise de la page, elle permet au magasin de vérifier les achats payés par carte de crédit ou de débit dans les 90 jours. La page précise aussi que les retours, les échanges ou les garanties sur un article sans reçu pourraient ne pas être acceptés. Détails dans notre [guide de la politique de retour Canadian Tire](/blog/politique-retour-canadian-tire)."
+          }
+        ]
+      },
+      {
+        "heading": "Après 90 jours, le magasin ne retrouve plus l'achat",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "La recherche de reçu de Canadian Tire et de Home Depot couvre 90 jours après l'achat. Pour un cadeau payé par carte, voici la date où cette porte se ferme. Le calcul compte 90 jours à partir de la date d'achat."
+          },
+          {
+            "type": "table",
+            "caption": "Fin de la recherche de reçu par carte (90 jours), calculée par ReFound",
+            "headers": [
+              "Achat payé par carte le…",
+              "Recherche possible jusqu'au…",
+              "Ce qui reste ensuite"
+            ],
+            "rows": [
+              [
+                "27 novembre 2026 (Vendredi fou)",
+                "25 février 2027",
+                "Votre propre copie du reçu"
+              ],
+              [
+                "13 décembre 2026",
+                "13 mars 2027",
+                "Votre propre copie du reçu"
+              ],
+              [
+                "24 décembre 2026",
+                "24 mars 2027",
+                "Votre propre copie du reçu"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Ces dates coïncident avec le délai de retour général de 90 jours des deux magasins. Pendant cette période, le reçu sert surtout à un remboursement ou à un échange. Après, il sert à une garantie, et c'est là que la recherche ne vous aide plus. Exception : chez Home Depot, un achat fait avec la carte de crédit à la consommation Home Depot peut être retourné dans les 365 jours, mais la page ne prolonge pas la recherche de reçu pour autant."
+          },
+          {
+            "type": "p",
+            "text": "Un de nos reçus de test Home Depot en donne un exemple concret : acheté le 14 septembre 2026, il atteint ses 90 jours aujourd'hui, le 13 décembre 2026. Demain, le reçu papier ou sa copie sera la seule preuve de cet achat. Pour un retour sans aucun reçu, voyez notre guide sur le [retour sans reçu](/blog/retour-sans-recu)."
+          }
+        ]
+      },
+      {
+        "heading": "Un vrai reçu, 224 jours plus tard : ce qu'il reste à prouver",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Sur un reçu réel Canadian Tire du 3 mai 2026, payé par carte, le délai de retour et la recherche de reçu se sont fermés le 1er août 2026. Le 13 décembre 2026, 224 jours après l'achat, neuf lignes ont encore une garantie d'un an selon les fiches du marchand, jusqu'au 3 mai 2027. Pour les faire valoir, il faut la preuve d'achat, et le magasin ne peut plus la retrouver."
+          },
+          {
+            "type": "figure",
+            "src": "/images/blog/copie-recu-perdu/recu-reel-fr.png",
+            "width": 1200,
+            "height": 675,
+            "alt": "Quatre lignes d'un vrai reçu Canadian Tire avec le produit identifié par ReFound et sa garantie, et la recherche de reçu fermée depuis le 1er août 2026",
+            "caption": "Un reçu réel Canadian Tire numérisé avec ReFound. Garanties quand l'information est disponible ; les conditions du fabricant ou du magasin font foi."
+          },
+          {
+            "type": "table",
+            "caption": "Un reçu réel Canadian Tire (3 mai 2026), vu le 13 décembre 2026",
+            "headers": [
+              "Ligne imprimée",
+              "Produit identifié par ReFound",
+              "Garantie trouvée",
+              "Encore couvert le 13 décembre 2026?"
+            ],
+            "rows": [
+              [
+                "PILE ALC AA ENR",
+                "Piles alcalines Energizer MAX double A, paq. 24",
+                "1 an",
+                "Oui, jusqu'au 3 mai 2027"
+              ],
+              [
+                "EQ.H.R RW 4P 21",
+                "Jambières, gant et bloqueur de gardien de hockey de ruelle Road Warrior, jeune, 21 po",
+                "1 an",
+                "Oui, jusqu'au 3 mai 2027"
+              ],
+              [
+                "MINI-MEULE EN L",
+                "Mini brosses circulaires métalliques Mastercraft, paq. 3",
+                "1 an",
+                "Oui, jusqu'au 3 mai 2027"
+              ],
+              [
+                "BAT VIC FUS HR",
+                "Bâton de hockey de ruelle en bois VIC Fused, jeune, 40 po",
+                "Garantie spéciale, détails en magasin",
+                "À vérifier en magasin"
+              ],
+              [
+                "Tout le reçu",
+                "Retour et recherche de reçu par carte",
+                "90 jours",
+                "Non, fermés depuis le 1er août 2026"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Deux constats. D'abord, aucune de ces garanties n'est imprimée sur le reçu : « MINI-MEULE EN L » ne dit ni la marque, ni la garantie. Ensuite, le magasin ne peut plus retrouver ce reçu. Sans copie, chacune de ces garanties repose sur un bout de papier thermique rangé quelque part depuis mai."
+          }
+        ]
+      },
+      {
+        "heading": "Pour une garantie, gardez une copie et l'original",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Au Québec, l'Office de la protection du consommateur conseille de conserver les documents liés à un achat, parce que vous devrez prouver les faits pertinents pour faire valoir vos droits. Pour les reçus imprimés sur papier thermique, il recommande de les numériser ou de les photocopier, l'impression pouvant devenir illisible, tout en gardant l'original."
+          },
+          {
+            "type": "p",
+            "text": "Depuis le 5 octobre 2026, la garantie de bon fonctionnement du Québec couvre certains biens de 3 à 6 ans selon le bien, à compter de la date de livraison. L'Office suggère de garder tout document qui montre cette date : facture, courriel de suivi ou de confirmation de livraison, bon de livraison, reçu. Une copie en libre-service chez le magasin ne remplace pas ces documents si elle disparaît avec votre compte ou n'a jamais été créée. Détails dans notre guide sur la [garantie de bon fonctionnement](/blog/garantie-bon-fonctionnement-quebec)."
+          },
+          {
+            "type": "callout",
+            "tone": "warning",
+            "title": "La garantie ne prolonge pas le délai de retour",
+            "text": "Une garantie donne droit à une réparation, un remplacement ou un échange selon ses conditions, pas à un remboursement. Elle a ses propres règles et sa propre preuve à fournir."
+          }
+        ]
+      },
+      {
+        "heading": "Quelle copie garder : magasin, photo, courriel ou application",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "La copie la plus sûre est celle que vous contrôlez, faite le jour de l'achat. Les copies du magasin sont utiles, mais elles dépendent d'un compte, d'une caisse ou d'une option choisie au bon moment."
+          },
+          {
+            "type": "table",
+            "caption": "Les façons de garder une copie d'un reçu",
+            "headers": [
+              "Copie",
+              "Avantage",
+              "Limite"
+            ],
+            "rows": [
+              [
+                "Compte du magasin (Costco, IKEA Family, Walmart)",
+                "Reçu détaillé, sans effort après coup",
+                "Seulement chez ce magasin, et seulement si l'achat a été relié au compte"
+              ],
+              [
+                "Reçu électronique par courriel (Home Depot, Metro, Walmart)",
+                "Document du magasin, accepté pour un retour selon Home Depot et Metro",
+                "À demander à la caisse ; Home Depot ne renvoie pas de duplicata"
+              ],
+              [
+                "Photo dans la galerie",
+                "Rapide, tout magasin",
+                "Se perd parmi les autres photos ; la ligne abrégée reste illisible"
+              ],
+              [
+                "Application de reçus comme ReFound",
+                "Tous les magasins au même endroit, avec le produit et la garantie quand l'information est disponible",
+                "Il faut numériser le reçu ; gardez aussi l'original pour une garantie"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Pour savoir si une photo est acceptée comme preuve, voyez notre article [photo de reçu et preuve d'achat](/blog/photo-recu-preuve-achat)."
+          }
+        ]
+      },
+      {
+        "heading": "Comment ReFound aide à ne plus dépendre du magasin",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "ReFound garde votre propre copie du reçu, quel que soit le magasin, sans compte chez chaque marchand. La numérisation est gratuite et illimitée : photo, reçus longs en plusieurs parties, ou import depuis la galerie."
+          },
+          {
+            "type": "bullets",
+            "items": [
+              "**Une copie lisible et complète** : magasin, date, total et articles, retrouvables par une recherche parmi vos reçus.",
+              "**Le produit et sa garantie** : ReFound identifie le vrai nom du produit derrière la ligne abrégée et affiche la garantie avec sa date de fin, quand l'information est disponible. C'est ainsi que « MINI-MEULE EN L » devient des brosses Mastercraft avec 1 an de garantie.",
+              "**La date limite de retour estimée** sur chaque reçu, selon la politique générale du marchand. Les exceptions par catégorie de produit restent dans la politique officielle.",
+              "**La carte utilisée** : vous nommez chaque carte d'après ses 4 derniers chiffres (carte physique, Apple Pay ou Google Pay), utile si le magasin doit faire une recherche de reçu.",
+              "**Avec ReFound Pro** (4,99 $ par mois ou 39,99 $ par an) : un rappel 3 jours avant la date limite de retour et 30 jours avant la fin d'une garantie, la recherche par article (par son nom ou avec la caméra) et la sauvegarde cloud."
+            ]
+          },
+          {
+            "type": "p",
+            "text": "ReFound ne décide pas si un retour ou une garantie sera accepté : les conditions du magasin et du fabricant font foi. Voyez comment fonctionne l'[application de reçus ReFound](/application-recus)."
+          }
+        ]
+      },
+      {
+        "heading": "Reçu perdu : la marche à suivre",
+        "blocks": [
+          {
+            "type": "steps",
+            "items": [
+              "Cherchez dans vos courriels : confirmation de commande en ligne, reçu électronique de Home Depot, Metro ou Walmart.",
+              "Ouvrez l'appli ou le compte du magasin : Costco, IKEA Family, historique d'achats Walmart.",
+              "Retrouvez la transaction sur votre relevé : date, magasin, montant et carte utilisée.",
+              "Si l'achat date de moins de 90 jours et a été payé par carte, demandez une recherche de reçu chez Canadian Tire ou Home Depot, avec la carte et une pièce d'identité.",
+              "Après 90 jours, pour un article défectueux, demandez quelles preuves la garantie du magasin ou du fabricant accepte, et rassemblez tout document qui montre la date d'achat ou de livraison.",
+              "Pour le prochain achat : numérisez le reçu le jour même et gardez l'original."
+            ]
+          }
+        ]
+      }
+    ],
+    "faqTitle": "Questions fréquentes",
+    "faq": [
+      {
+        "q": "Peut-on avoir une copie d'un reçu Costco perdu?",
+        "a": "Oui, selon Costco, l'appli donne accès aux reçus des achats en entrepôt et en ligne. Connectez-vous à votre compte dans l'appli. La page ne précise pas jusqu'à quelle date on peut remonter."
+      },
+      {
+        "q": "Home Depot peut-il renvoyer un reçu électronique perdu?",
+        "a": "Non. Home Depot précise ne pas pouvoir envoyer de duplicata d'un reçu électronique. Au comptoir, un achat payé par crédit, débit ou chèque dans les 90 derniers jours peut être retrouvé."
+      },
+      {
+        "q": "Comment retrouver un reçu IKEA perdu?",
+        "a": "Connectez-vous à IKEA Family sur IKEA.ca et ouvrez vos achats. Un achat en magasin y figure seulement si vous étiez connecté au moment de l'achat. Sinon, contactez le service à la clientèle."
+      },
+      {
+        "q": "Canadian Tire peut-il réimprimer un reçu?",
+        "a": "La page des retours décrit une recherche de reçu, qui permet de vérifier un achat payé par carte de crédit ou de débit dans les 90 jours. Elle ne décrit pas de copie en libre-service."
+      },
+      {
+        "q": "Une copie du reçu suffit-elle pour une garantie?",
+        "a": "Cela dépend des conditions du magasin ou du fabricant. Au Québec, l'Office de la protection du consommateur conseille de numériser ou photocopier les reçus thermiques et de garder l'original."
+      }
+    ],
+    "ctaTitle": "Gardez votre propre copie de chaque reçu",
+    "ctaBody": "Numérisez le reçu le jour de l'achat : ReFound garde une copie lisible, identifie le produit et affiche sa garantie quand l'information est disponible, peu importe le magasin.",
+    "relatedTitle": "À lire aussi",
+    "related": [
+      {
+        "label": "Retour sans reçu",
+        "href": "/blog/retour-sans-recu",
+        "desc": "Ce que permettent Canadian Tire, Home Depot, IKEA et Walmart."
+      },
+      {
+        "label": "Photo de reçu et preuve d'achat",
+        "href": "/blog/photo-recu-preuve-achat",
+        "desc": "Ce que les magasins acceptent, mot pour mot."
+      },
+      {
+        "label": "Combien de temps garder ses reçus",
+        "href": "/blog/combien-de-temps-garder-recus",
+        "desc": "Les durées selon l'achat."
+      },
+      {
+        "label": "Application de reçus",
+        "href": "/application-recus",
+        "desc": "Numériser et retrouver tous vos reçus."
+      }
+    ],
+    "sourcesTitle": "Sources",
+    "factCheckLabel": "Faits vérifiés le 13 décembre 2026",
+    "sources": [
+      {
+        "label": "Application Costco : fonctionnalités (page consultée en anglais)",
+        "publisher": "Costco Canada",
+        "url": "https://costco.ca/costco-app.html",
+        "accessed": "2026-12-13"
+      },
+      {
+        "label": "How can I find a receipt or view my purchase history? (page consultée en anglais)",
+        "publisher": "IKEA Canada",
+        "url": "https://www.ikea.com/ca/en/customer-service/knowledge/articles/ce3g6cc7-f15c-4579-864d-ec3b91869420.html",
+        "accessed": "2026-12-13"
+      },
+      {
+        "label": "Identifiant de compte Walmart",
+        "publisher": "Walmart Canada",
+        "url": "https://www.walmart.ca/fr/help/article/identifiant-de-compte-walmart/c06aec9a0039492d8e78564f673d7258",
+        "accessed": "2026-12-13"
+      },
+      {
+        "label": "eReceipts FAQ (page consultée en anglais)",
+        "publisher": "Home Depot Canada",
+        "url": "https://www.homedepot.ca/en/home/customer-support/ereceipts-faq.html",
+        "accessed": "2026-12-13"
+      },
+      {
+        "label": "Politique de retour",
+        "publisher": "Home Depot Canada",
+        "url": "https://www.homedepot.ca/fr/accueil/service-a-la-clientele/politique-de-retour-des-marchandises.html",
+        "accessed": "2026-12-13"
+      },
+      {
+        "label": "E-receipt (page consultée en anglais)",
+        "publisher": "Metro",
+        "url": "https://metro.ca/en/help-center/e-receipt",
+        "accessed": "2026-12-13"
+      },
+      {
+        "label": "Politique de retour",
+        "publisher": "Canadian Tire",
+        "url": "https://www.canadiantire.ca/fr/customer-service/returns.html",
+        "accessed": "2026-12-13"
+      },
+      {
+        "label": "Return policy (version anglaise, recherche de reçu de 90 jours)",
+        "publisher": "Canadian Tire",
+        "url": "https://www.canadiantire.ca/en/customer-service/returns.html",
+        "accessed": "2026-12-13"
+      },
+      {
+        "label": "Conseils : garanties sur les biens",
+        "publisher": "Office de la protection du consommateur",
+        "url": "https://www.opc.gouv.qc.ca/consommateur/sujet/garanties/conseil-bien",
+        "accessed": "2026-12-13"
+      },
+      {
+        "label": "Des appareils qui marchent : découvrez une nouvelle garantie gratuite, 13 octobre 2026",
+        "publisher": "Gouvernement du Québec",
+        "url": "https://www.quebec.ca/nouvelles/actualites/details/des-appareils-qui-marchent-decouvrez-une-nouvelle-garantie-gratuite-72648",
+        "accessed": "2026-12-13"
+      }
+    ]
+  },
+  "en": {
+    "metaTitle": "Lost Receipt? How to Get a Copy, Store by Store | ReFound",
+    "metaDescription": "Costco, IKEA, Walmart, Home Depot, Metro, Canadian Tire: where to find a copy of a lost receipt, the conditions, and what changes after 90 days.",
+    "keywords": "copy of lost receipt, lost receipt, get a copy of a receipt, Costco receipt copy, Costco app receipts, IKEA Family receipt, Home Depot eReceipt, Walmart digital receipt, Metro e-receipt, Canadian Tire receipt look-up, proof of purchase warranty",
+    "category": "Guide",
+    "date": "December 13, 2026",
+    "readingTime": "8 min read",
+    "breadcrumb": "Copy of a lost receipt",
+    "eyebrow": "Receipts",
+    "h1": "Lost receipt: how to get a copy at Costco, IKEA, Walmart, Home Depot, Metro and Canadian Tire",
+    "card": {
+      "title": "Lost receipt: how to get a copy, store by store",
+      "subtitle": "Where the copy is, on what condition, and why the 90-day look-up isn't enough for a warranty. With a real Canadian Tire receipt."
+    },
+    "coverAlt": "A lost receipt drawn as a dashed outline, an arrow to a readable checked copy, an envelope and a phone",
+    "intro": [
+      "Short answer: you can get a copy of a lost receipt only if the store linked the purchase to you when you paid. At Costco, the app gives access to receipts for warehouse and online purchases. At IKEA, you can download the receipt if you were logged in to IKEA Family during the purchase. At Walmart, Home Depot and Metro, a digital copy exists if you asked for it at the till. At Canadian Tire and Home Depot, the store can look up a receipt for a card purchase, but only for 90 days.",
+      "What those help pages leave out: after 90 days, most of the options left are warranties, and they also ask for proof of purchase. This guide compares six stores, calculates when the receipt look-up closes for your holiday purchases, and uses a real Canadian Tire receipt to show what still needs protecting seven months after the purchase.",
+      "Official pages checked December 13, 2026. Policies can change: the store's page and staff have the final word."
+    ],
+    "sections": [
+      {
+        "heading": "Can you get a copy of a lost receipt?",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Yes, but not everywhere, and rarely after the fact. A store can reprint or resend a receipt only if it kept a link between the purchase and you: an online account, a membership or loyalty card, an email address, or the payment card you used."
+          },
+          {
+            "type": "p",
+            "text": "So there are two kinds of copies. A **self-serve copy** (app, online account, email) depends on what you did at the till. A **receipt look-up at the counter** depends on the card you used and a time limit. If you paid cash without identifying yourself, none of the pages reviewed describes a way to find the receipt."
+          },
+          {
+            "type": "callout",
+            "tone": "info",
+            "title": "A card statement is not a receipt",
+            "text": "Your bank statement proves an amount was paid to a store on a given date. It doesn't say which item was bought. It's mostly useful for giving staff the exact date, store and amount to start a receipt look-up."
+          }
+        ]
+      },
+      {
+        "heading": "Store by store: where to look for a copy",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Costco is the only one of the six stores compared whose official page describes access to warehouse receipts in its app, with no step at the till. Everywhere else, the copy exists only if you asked for it when you paid."
+          },
+          {
+            "type": "figure",
+            "src": "/images/blog/copie-recu-perdu/ou-trouver-copie-en.png",
+            "width": 1200,
+            "height": 675,
+            "alt": "Table of six stores: where the receipt copy is, on what condition, and the receipt look-up at the counter",
+            "caption": "Where to look for a copy of a lost receipt, based on official pages checked December 13, 2026."
+          },
+          {
+            "type": "table",
+            "caption": "Copy of a lost receipt: what the official pages say (December 13, 2026)",
+            "headers": [
+              "Store",
+              "Where the copy is",
+              "Condition",
+              "Look-up at the counter"
+            ],
+            "rows": [
+              [
+                "Costco",
+                "Costco app: receipts for warehouse and online purchases",
+                "Signed in to your account in the app",
+                "Not specified"
+              ],
+              [
+                "IKEA",
+                "IKEA.ca, Purchases section: download the receipt",
+                "Logged in to IKEA Family (or IKEA Business Network) at the time of purchase",
+                "Customer service (chat or 1-866-866-4532)"
+              ],
+              [
+                "Walmart",
+                "Purchase history in the app, or eReceipt by email or text",
+                "Purchase made at a self-checkout",
+                "Not specified"
+              ],
+              [
+                "Home Depot",
+                "eReceipt by email, a copy of the paper receipt",
+                "Registered before the purchase; no duplicates sent",
+                "Credit, debit or cheque, last 90 days"
+              ],
+              [
+                "Metro",
+                "E-receipt by email",
+                "Loyalty Card linked to a metro.ca account and shown at the till",
+                "Not specified"
+              ],
+              [
+                "Canadian Tire",
+                "No self-serve copy described on the returns page",
+                "Receipt look-up in store",
+                "Credit or debit, 90 days"
+              ]
+            ]
+          },
+          {
+            "type": "h3",
+            "text": "Costco: receipts are in the app"
+          },
+          {
+            "type": "p",
+            "text": "Costco's app page says you can \"Access your receipts for in-warehouse and online purchases.\" It doesn't say how far back you can go. If you lost a Costco receipt, that's the first place to check. See also our [Costco return policy guide](/en/blog/costco-return-policy)."
+          },
+          {
+            "type": "h3",
+            "text": "IKEA: only if you were logged in"
+          },
+          {
+            "type": "p",
+            "text": "IKEA Family or IKEA Business Network members can log in at IKEA.ca, open \"Purchases\" and download the receipt. An in-store purchase only shows up if you were logged in to your account at the time of purchase. Otherwise, IKEA says that receipt can't be retrieved. For an online order, the invoice is usually attached to the confirmation email."
+          },
+          {
+            "type": "h3",
+            "text": "Walmart: at the self-checkout"
+          },
+          {
+            "type": "p",
+            "text": "Walmart explains that scanning your Walmart Account ID from the app at self-checkout gets you a digital copy of your receipt and an itemized list of your in-store purchases in your purchase history. Without an account, the self-checkout also offers to send the eReceipt by email or text. The page doesn't describe this option at staffed tills."
+          },
+          {
+            "type": "h3",
+            "text": "Home Depot: an email, but no duplicates"
+          },
+          {
+            "type": "p",
+            "text": "Home Depot offers a duplicate electronic copy of the paper receipt by email, after you register with a credit or debit card and an email address. You still get the paper receipt, and eReceipts \"can be used to process returns just like a paper receipt.\" But Home Depot states: \"We do not have the ability to send duplicate eReceipts.\" At the counter, receipts for purchases made with credit, debit or cheque within the last 90 days may be located."
+          },
+          {
+            "type": "h3",
+            "text": "Metro: with the Loyalty Card"
+          },
+          {
+            "type": "p",
+            "text": "At Metro, e-receipts are available to members whose Loyalty Card is linked to a metro.ca account: you show the card at the till and accept the option. Metro says it can't offer an e-receipt if the card wasn't shown, and that the in-store return policy applies to e-receipts."
+          },
+          {
+            "type": "h3",
+            "text": "Canadian Tire: the receipt look-up"
+          },
+          {
+            "type": "p",
+            "text": "Canadian Tire's return policy offers a receipt look-up when you don't have yours. It lets the store verify credit or debit card purchases made within 90 days. The page also says returns, exchanges or warranty claims on an item without a receipt may not be accepted. Details in our [Canadian Tire return policy guide](/en/blog/canadian-tire-return-policy)."
+          }
+        ]
+      },
+      {
+        "heading": "After 90 days, the store can no longer find the purchase",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Canadian Tire's and Home Depot's receipt look-up covers 90 days after the purchase. For a gift paid by card, here is when that door closes. The calculation counts 90 days from the purchase date."
+          },
+          {
+            "type": "table",
+            "caption": "End of the card receipt look-up (90 days), calculated by ReFound",
+            "headers": [
+              "Paid by card on…",
+              "Look-up possible until…",
+              "What's left after"
+            ],
+            "rows": [
+              [
+                "November 27, 2026 (Black Friday)",
+                "February 25, 2027",
+                "Your own copy of the receipt"
+              ],
+              [
+                "December 13, 2026",
+                "March 13, 2027",
+                "Your own copy of the receipt"
+              ],
+              [
+                "December 24, 2026",
+                "March 24, 2027",
+                "Your own copy of the receipt"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "These dates match both stores' general 90-day return window. During that time, the receipt is mostly for a refund or an exchange. After it, the receipt is for a warranty, and that's when the look-up no longer helps. One exception: at Home Depot, a purchase made with a Home Depot Consumer Credit Card can be returned within 365 days, but the page doesn't extend the receipt look-up."
+          },
+          {
+            "type": "p",
+            "text": "One of our Home Depot test receipts shows it plainly: bought on September 14, 2026, it reaches 90 days today, December 13, 2026. From tomorrow, the paper receipt or its copy is the only proof of that purchase. For a return with no receipt at all, see our guide to [returns without a receipt](/en/blog/return-without-receipt)."
+          }
+        ]
+      },
+      {
+        "heading": "A real receipt, 224 days later: what still needs proving",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "On a real Canadian Tire receipt from May 3, 2026, paid by card, the return window and the receipt look-up both closed on August 1, 2026. On December 13, 2026, 224 days after the purchase, nine lines still have a one-year warranty according to the merchant's product pages, until May 3, 2027. Claiming them takes proof of purchase, and the store can no longer find it."
+          },
+          {
+            "type": "figure",
+            "src": "/images/blog/copie-recu-perdu/recu-reel-en.png",
+            "width": 1200,
+            "height": 675,
+            "alt": "Four lines from a real Canadian Tire receipt with the product identified by ReFound and its warranty, and the receipt look-up closed since August 1, 2026",
+            "caption": "A real Canadian Tire receipt scanned with ReFound. Warranties when the information is available; the manufacturer's or store's terms apply."
+          },
+          {
+            "type": "table",
+            "caption": "A real Canadian Tire receipt (May 3, 2026), as of December 13, 2026",
+            "headers": [
+              "Printed line",
+              "Product identified by ReFound",
+              "Warranty found",
+              "Still covered on December 13, 2026?"
+            ],
+            "rows": [
+              [
+                "PILE ALC AA ENR",
+                "Energizer MAX AA alkaline batteries, 24-pack",
+                "1 year",
+                "Yes, until May 3, 2027"
+              ],
+              [
+                "EQ.H.R RW 4P 21",
+                "Road Warrior street hockey goalie pads, glove and blocker, youth, 21 in.",
+                "1 year",
+                "Yes, until May 3, 2027"
+              ],
+              [
+                "MINI-MEULE EN L",
+                "Mastercraft mini wire wheel brushes, 3-pack",
+                "1 year",
+                "Yes, until May 3, 2027"
+              ],
+              [
+                "BAT VIC FUS HR",
+                "VIC Fused wood street hockey stick, youth, 40 in.",
+                "Special warranty, details in store",
+                "Check in store"
+              ],
+              [
+                "Whole receipt",
+                "Return and card receipt look-up",
+                "90 days",
+                "No, closed since August 1, 2026"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Two takeaways. First, none of these warranties is printed on the receipt: \"MINI-MEULE EN L\" gives neither the brand nor the warranty. Second, the store can no longer find this receipt. Without a copy, each of those warranties depends on a slip of thermal paper stored somewhere since May."
+          }
+        ]
+      },
+      {
+        "heading": "For a warranty, keep a copy and the original",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "In Quebec, the Office de la protection du consommateur recommends keeping all documents related to a purchase, because you will have to prove the relevant facts to enforce your rights. For receipts printed on thermal paper, it recommends scanning or photocopying them, since the print can fade, while keeping the original."
+          },
+          {
+            "type": "p",
+            "text": "Since October 5, 2026, Quebec's warranty of good working order covers certain goods for 3 to 6 years depending on the item, starting from the delivery date. The Office suggests keeping any document showing that date: invoice, delivery tracking or confirmation email, delivery slip, receipt. A self-serve copy at the store doesn't replace those documents if it disappears with your account or was never created. Details in our guide to the [warranty of good working order](/en/blog/quebec-warranty-of-good-working-order)."
+          },
+          {
+            "type": "callout",
+            "tone": "warning",
+            "title": "A warranty doesn't extend the return window",
+            "text": "A warranty gives you a repair, a replacement or an exchange under its terms, not a refund. It has its own rules and its own proof to provide."
+          }
+        ]
+      },
+      {
+        "heading": "Which copy to keep: store, photo, email or app",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The safest copy is the one you control, made on the day of purchase. Store copies are useful, but they depend on an account, a till or an option chosen at the right moment."
+          },
+          {
+            "type": "table",
+            "caption": "Ways to keep a copy of a receipt",
+            "headers": [
+              "Copy",
+              "Advantage",
+              "Limit"
+            ],
+            "rows": [
+              [
+                "Store account (Costco, IKEA Family, Walmart)",
+                "Detailed receipt, no effort afterwards",
+                "Only at that store, and only if the purchase was linked to the account"
+              ],
+              [
+                "Email receipt (Home Depot, Metro, Walmart)",
+                "A store document, accepted for returns according to Home Depot and Metro",
+                "Must be requested at the till; Home Depot doesn't resend duplicates"
+              ],
+              [
+                "Photo in your camera roll",
+                "Quick, any store",
+                "Gets lost among other photos; the abbreviated line stays cryptic"
+              ],
+              [
+                "Receipt app like ReFound",
+                "Every store in one place, with the product and warranty when the information is available",
+                "You have to scan the receipt; keep the original too for a warranty"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "To find out whether a photo is accepted as proof, see our article on [receipt photos as proof of purchase](/en/blog/receipt-photo-proof-of-purchase)."
+          }
+        ]
+      },
+      {
+        "heading": "How ReFound helps you stop depending on the store",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "ReFound keeps your own copy of the receipt, from any store, without an account at each retailer. Scanning is free and unlimited: photo, long receipts in several parts, or import from your camera roll."
+          },
+          {
+            "type": "bullets",
+            "items": [
+              "**A readable, complete copy**: store, date, total and items, which you can find by searching your receipts.",
+              "**The product and its warranty**: ReFound identifies the real product name behind the abbreviated line and shows the warranty with its end date, when the information is available. That's how \"MINI-MEULE EN L\" becomes Mastercraft brushes with a 1-year warranty.",
+              "**The estimated return deadline** on every receipt, based on the merchant's general policy. Category exceptions remain in the official policy.",
+              "**The card you used**: you name each card by its last 4 digits (physical card, Apple Pay or Google Pay), useful if the store has to look up a receipt.",
+              "**With ReFound Pro** ($4.99 a month or $39.99 a year): a reminder 3 days before the return deadline and 30 days before a warranty ends, item search (by name or with the camera) and cloud backup."
+            ]
+          },
+          {
+            "type": "p",
+            "text": "ReFound doesn't decide whether a return or warranty claim will be accepted: the store's and manufacturer's terms apply. See how the [ReFound receipt app](/en/receipt-app) works."
+          }
+        ]
+      },
+      {
+        "heading": "Lost receipt: what to do",
+        "blocks": [
+          {
+            "type": "steps",
+            "items": [
+              "Search your email: online order confirmation, eReceipt from Home Depot, Metro or Walmart.",
+              "Open the store's app or account: Costco, IKEA Family, Walmart purchase history.",
+              "Find the transaction on your statement: date, store, amount and card used.",
+              "If the purchase is under 90 days old and was paid by card, ask for a receipt look-up at Canadian Tire or Home Depot, with the card and photo ID.",
+              "After 90 days, for a defective item, ask which proof the store's or manufacturer's warranty accepts, and gather any document showing the purchase or delivery date.",
+              "For your next purchase: scan the receipt the same day and keep the original."
+            ]
+          }
+        ]
+      }
+    ],
+    "faqTitle": "Frequently asked questions",
+    "faq": [
+      {
+        "q": "Can I get a copy of a lost Costco receipt?",
+        "a": "Yes. According to Costco, the app gives access to receipts for warehouse and online purchases. Sign in to your account in the app. The page doesn't say how far back you can go."
+      },
+      {
+        "q": "Can Home Depot resend a lost eReceipt?",
+        "a": "No. Home Depot states it doesn't have the ability to send duplicate eReceipts. At the counter, a purchase made with credit, debit or cheque in the last 90 days may be located."
+      },
+      {
+        "q": "How do I find a lost IKEA receipt?",
+        "a": "Log in to IKEA Family at IKEA.ca and open your purchases. An in-store purchase only appears if you were logged in at the time of purchase. Otherwise, contact customer service."
+      },
+      {
+        "q": "Can Canadian Tire reprint a receipt?",
+        "a": "The returns page describes a receipt look-up, which lets the store verify a credit or debit card purchase made within 90 days. It doesn't describe a self-serve copy."
+      },
+      {
+        "q": "Is a copy of the receipt enough for a warranty?",
+        "a": "It depends on the store's or manufacturer's terms. In Quebec, the Office de la protection du consommateur recommends scanning or photocopying thermal receipts and keeping the original."
+      }
+    ],
+    "ctaTitle": "Keep your own copy of every receipt",
+    "ctaBody": "Scan the receipt on the day you buy: ReFound keeps a readable copy, identifies the product and shows its warranty when the information is available, whatever the store.",
+    "relatedTitle": "Keep reading",
+    "related": [
+      {
+        "label": "Return without a receipt",
+        "href": "/en/blog/return-without-receipt",
+        "desc": "What Canadian Tire, Home Depot, IKEA and Walmart allow."
+      },
+      {
+        "label": "Receipt photo as proof of purchase",
+        "href": "/en/blog/receipt-photo-proof-of-purchase",
+        "desc": "What stores accept, word for word."
+      },
+      {
+        "label": "How long to keep receipts",
+        "href": "/en/blog/how-long-to-keep-receipts",
+        "desc": "Lengths by type of purchase."
+      },
+      {
+        "label": "Receipt app",
+        "href": "/en/receipt-app",
+        "desc": "Scan and find all your receipts."
+      }
+    ],
+    "sourcesTitle": "Sources",
+    "factCheckLabel": "Facts checked December 13, 2026",
+    "sources": [
+      {
+        "label": "Costco app: key features",
+        "publisher": "Costco Canada",
+        "url": "https://costco.ca/costco-app.html",
+        "accessed": "2026-12-13"
+      },
+      {
+        "label": "How can I find a receipt or view my purchase history?",
+        "publisher": "IKEA Canada",
+        "url": "https://www.ikea.com/ca/en/customer-service/knowledge/articles/ce3g6cc7-f15c-4579-864d-ec3b91869420.html",
+        "accessed": "2026-12-13"
+      },
+      {
+        "label": "Walmart Account ID",
+        "publisher": "Walmart Canada",
+        "url": "https://www.walmart.ca/en/help/article/walmart-account-id/0a33c6b07f754399a6cc70003bfe401e",
+        "accessed": "2026-12-13"
+      },
+      {
+        "label": "eReceipts FAQ",
+        "publisher": "Home Depot Canada",
+        "url": "https://www.homedepot.ca/en/home/customer-support/ereceipts-faq.html",
+        "accessed": "2026-12-13"
+      },
+      {
+        "label": "Return Policy",
+        "publisher": "Home Depot Canada",
+        "url": "https://homedepot.ca/returns",
+        "accessed": "2026-12-13"
+      },
+      {
+        "label": "E-receipt",
+        "publisher": "Metro",
+        "url": "https://metro.ca/en/help-center/e-receipt",
+        "accessed": "2026-12-13"
+      },
+      {
+        "label": "Returns",
+        "publisher": "Canadian Tire",
+        "url": "https://www.canadiantire.ca/en/customer-service/returns.html",
+        "accessed": "2026-12-13"
+      },
+      {
+        "label": "Tips: warranties on goods",
+        "publisher": "Office de la protection du consommateur",
+        "url": "https://www.opc.gouv.qc.ca/en/consumer/topic/warranties/tip-good",
+        "accessed": "2026-12-13"
+      },
+      {
+        "label": "Des appareils qui marchent : découvrez une nouvelle garantie gratuite, October 13, 2026 (in French)",
+        "publisher": "Gouvernement du Québec",
+        "url": "https://www.quebec.ca/nouvelles/actualites/details/des-appareils-qui-marchent-decouvrez-une-nouvelle-garantie-gratuite-72648",
+        "accessed": "2026-12-13"
+      }
+    ]
+  }
+}
