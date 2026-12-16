@@ -1,0 +1,1113 @@
+{
+  "schemaVersion": 1,
+  "slug": "suivre-dates-limites-retour",
+  "frPath": "/blog/suivre-dates-limites-retour",
+  "enPath": "/en/blog/track-return-deadlines",
+  "datePublished": "2026-12-16T09:00:00-05:00",
+  "dateModified": "2026-12-16T09:00:00-05:00",
+  "lastFactCheck": "2026-12-16",
+  "cover": {
+    "src": "/images/blog/suivre-dates-limites-retour/cover.png",
+    "width": 1200,
+    "height": 630
+  },
+  "assets": [
+    "cover.png",
+    "recus-reels-fr.png",
+    "recus-reels-en.png",
+    "calendrier-retours-fr.png",
+    "calendrier-retours-en.png"
+  ],
+  "fr": {
+    "metaTitle": "Suivre ses dates limites de retour : 5 méthodes | ReFound",
+    "metaDescription": "Le délai de retour change selon le magasin, l'article et la date de départ. 5 méthodes comparées et 9 achats des Fêtes 2026 calculés.",
+    "keywords": "suivre dates limites de retour, date limite de retour, ne pas manquer un retour, rappel date de retour, délai de retour magasin, application retours, retours des Fêtes 2026",
+    "category": "Guide",
+    "date": "16 décembre 2026",
+    "readingTime": "8 min de lecture",
+    "breadcrumb": "Suivre ses dates limites de retour",
+    "eyebrow": "Retours",
+    "h1": "Comment suivre ses dates limites de retour (et ne plus en manquer)",
+    "card": {
+      "title": "Suivre ses dates limites de retour",
+      "subtitle": "5 méthodes comparées, 14 reçus réels et 9 achats des Fêtes calculés."
+    },
+    "coverAlt": "Trois reçus reliés à un calendrier où trois dates sont marquées d'une pastille de couleur, avec une cloche de rappel",
+    "intro": [
+      "Pour ne pas manquer une date limite de retour, notez la vraie date dès que vous rentrez du magasin : le délai change selon le magasin, selon la catégorie de l'article et selon le point de départ (date d'achat ou date de réception). Gardez le reçu avec cette date, puis programmez un rappel quelques jours avant.",
+      "Le piège, c'est qu'une même sortie de magasinage peut créer plusieurs dates. Dans notre exemple calculé de neuf achats des Fêtes, les dates limites vont du 12 décembre 2026 au 6 décembre 2027. Ce guide compare cinq façons de les suivre, avec ce que chacune fait bien et mal, à partir des politiques officielles vérifiées le 16 décembre 2026."
+    ],
+    "sections": [
+      {
+        "heading": "Une date limite de retour dépend de trois choses",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "La date limite d'un retour se calcule avec trois éléments : la politique du magasin, la catégorie de l'article et la date de départ. Si l'un des trois vous échappe, la date que vous avez en tête peut être fausse de plusieurs semaines."
+          },
+          {
+            "type": "bullets",
+            "items": [
+              "**Le magasin.** Sports Experts rembourse dans les 15 jours et échange dans les 30 jours, avec le reçu original. IKEA reprend un article neuf et non ouvert dans les 365 jours. Canadian Tire, Walmart et Home Depot donnent 90 jours pour la plupart des articles.",
+              "**La catégorie.** Chez Canadian Tire, l'électronique et les trottinettes électriques « doivent être retournés dans les 30 jours », et le matériel électronique pour l'auto dans les 14 jours.",
+              "**La date de départ.** Chez Walmart, pour les achats en ligne, « le délai de retour commence à la date de réception de votre commande ». En magasin, il part de la date d'achat."
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "info",
+            "title": "La date limite est celle du magasin, pas celle de la loi",
+            "text": "Au Québec, « la loi n'oblige pas les commerçants à accepter votre demande » d'échange ou de remboursement d'un bien non défectueux, selon l'Office de la protection du consommateur. Un commerçant qui a une politique doit toutefois respecter les règles qu'il a prévues. Après la date limite, le magasin n'a donc plus à reprendre un article qui fonctionne."
+          }
+        ]
+      },
+      {
+        "heading": "Sur 14 reçus réels, la date limite va de 15 jours à aucune limite",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Sur 14 reçus réels de 14 magasins, que nous utilisons comme reçus de test, la date limite estimée par ReFound va de 15 jours (Sports Experts) à aucune date limite (Tigre Géant). Six magasins sont à 30 jours, cinq à 90 jours. Personne ne retient cela de mémoire."
+          },
+          {
+            "type": "figure",
+            "src": "/images/blog/suivre-dates-limites-retour/recus-reels-fr.png",
+            "width": 1200,
+            "height": 675,
+            "alt": "Graphique à barres : nombre de jours pour retourner un achat sur 14 reçus réels, de 15 jours chez Sports Experts à aucune date limite chez Tigre Géant",
+            "caption": "Délai estimé selon la politique générale de chaque magasin, sur 14 reçus réels. Ce n'est pas le délai des catégories d'exception."
+          },
+          {
+            "type": "table",
+            "caption": "Date d'achat et date limite estimée sur 14 reçus réels (politique générale du magasin)",
+            "headers": [
+              "Magasin",
+              "Date d'achat",
+              "Date limite estimée",
+              "Délai"
+            ],
+            "rows": [
+              [
+                "Sports Experts",
+                "16 mai 2026",
+                "31 mai 2026",
+                "15 jours (remboursement)"
+              ],
+              [
+                "BMR",
+                "18 avril 2026",
+                "18 mai 2026",
+                "30 jours"
+              ],
+              [
+                "Bureau en Gros",
+                "19 juin 2025",
+                "19 juillet 2025",
+                "30 jours"
+              ],
+              [
+                "Maxi",
+                "2 octobre 2026",
+                "1er novembre 2026",
+                "30 jours"
+              ],
+              [
+                "Metro",
+                "23 mars 2026",
+                "22 avril 2026",
+                "30 jours"
+              ],
+              [
+                "Princess Auto",
+                "14 septembre 2025",
+                "14 octobre 2025",
+                "30 jours"
+              ],
+              [
+                "Reitmans",
+                "16 septembre 2026",
+                "16 octobre 2026",
+                "30 jours"
+              ],
+              [
+                "Canadian Tire",
+                "3 mai 2026",
+                "1er août 2026",
+                "90 jours"
+              ],
+              [
+                "Home Depot",
+                "14 septembre 2026",
+                "13 décembre 2026",
+                "90 jours"
+              ],
+              [
+                "RONA",
+                "31 mai 2026",
+                "29 août 2026",
+                "90 jours"
+              ],
+              [
+                "RONA+",
+                "19 avril 2026",
+                "18 juillet 2026",
+                "90 jours"
+              ],
+              [
+                "Walmart",
+                "26 mai 2026",
+                "24 août 2026",
+                "90 jours"
+              ],
+              [
+                "IKEA",
+                "6 septembre 2026",
+                "6 septembre 2027",
+                "365 jours (non ouvert)"
+              ],
+              [
+                "Tigre Géant",
+                "19 juillet 2026",
+                "Aucune date limite",
+                "Aucun délai"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Ce tableau montre aussi la limite de toute estimation générale. Le reçu Canadian Tire contient des piles, des bâtons de hockey et une bâche : pour eux, 90 jours est juste. S'il avait contenu un haut-parleur, le vrai délai aurait été de 30 jours. Nous avons laissé de côté les reçus Costco et Decathlon, dont le délai dépend du type d'article ou du statut de membre."
+          }
+        ]
+      },
+      {
+        "heading": "Dans un même magasin, deux dates limites",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "La plupart des grands magasins ont un délai général et des délais plus courts pour certaines catégories, surtout l'électronique, les téléviseurs et les décorations de fêtes. Ce sont ces articles-là qu'on manque le plus souvent, parce qu'on applique le délai général par habitude."
+          },
+          {
+            "type": "table",
+            "caption": "Délai général et catégories à délai plus court, selon les politiques officielles (vérifié le 16 décembre 2026)",
+            "headers": [
+              "Magasin",
+              "Délai général",
+              "Délai plus court pour…"
+            ],
+            "rows": [
+              [
+                "Canadian Tire",
+                "90 jours, article non ouvert, avec reçu",
+                "30 jours : électronique, trottinettes électriques, déshumidificateurs, climatiseurs portatifs. 14 jours : électronique pour l'auto. Décorations de Noël et d'Halloween : restrictions possibles"
+              ],
+              [
+                "Home Depot",
+                "90 jours, avec reçu",
+                "30 jours : décorations de fêtes, climatiseurs, génératrices, meubles, téléviseurs, imprimantes, ordinateurs, équipements à essence"
+              ],
+              [
+                "Walmart",
+                "90 jours",
+                "Électronique grand public, par exemple : téléphones déverrouillés ou prépayés, appareils photo, ordinateurs portatifs (30 jours)"
+              ],
+              [
+                "Best Buy",
+                "30 jours",
+                "Cellulaires et appareils sans fil : 15 jours"
+              ],
+              [
+                "Costco",
+                "Pas de délai fixe pour la plupart des articles (garantie de satisfaction)",
+                "90 jours : téléviseurs, gros électroménagers, projecteurs, ordinateurs, tablettes, cellulaires et autres appareils électroniques"
+              ],
+              [
+                "IKEA",
+                "365 jours, article neuf et non ouvert",
+                "Article ouvert : 90 jours. Matelas : 90 jours"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Les détails par magasin sont dans nos guides de la [politique de retour Canadian Tire](/blog/politique-retour-canadian-tire) et de la [politique de retour Best Buy](/blog/politique-retour-best-buy)."
+          }
+        ]
+      },
+      {
+        "heading": "Exemple calculé : neuf achats des Fêtes, neuf dates limites",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Un foyer qui fait neuf achats entre le 27 novembre et le 17 décembre 2026 se retrouve avec des dates limites qui s'étalent sur un an, et la première est déjà passée le 12 décembre. Nous avons calculé chaque date en ajoutant le délai officiel à la date d'achat (ou de réception) ; la date exacte retenue par le magasin peut varier d'un jour."
+          },
+          {
+            "type": "figure",
+            "src": "/images/blog/suivre-dates-limites-retour/calendrier-retours-fr.png",
+            "width": 1200,
+            "height": 675,
+            "alt": "Ligne du temps de décembre 2026 à mars 2027 : dates limites de retour de neuf achats des Fêtes, du 12 décembre 2026 au 17 mars 2027, et une au 6 décembre 2027",
+            "caption": "Neuf achats, neuf dates : l'électronique arrive à échéance en premier. Calcul à partir des politiques officielles vérifiées le 16 décembre 2026."
+          },
+          {
+            "type": "table",
+            "caption": "Neuf achats des Fêtes 2026 et leur date limite de retour (calcul ReFound)",
+            "headers": [
+              "Achat",
+              "Magasin et date",
+              "Règle",
+              "Date limite"
+            ],
+            "rows": [
+              [
+                "Cellulaire",
+                "Best Buy, 27 novembre",
+                "15 jours, exclu de la prolongation des Fêtes",
+                "12 décembre 2026 (passée)"
+              ],
+              [
+                "Ordinateur portable",
+                "Best Buy, 27 novembre",
+                "30 jours, ou le 10 janvier 2027 si c’est plus tard",
+                "10 janvier 2027"
+              ],
+              [
+                "Haut-parleur Bluetooth",
+                "Canadian Tire, 5 décembre",
+                "30 jours (électronique)",
+                "4 janvier 2027"
+              ],
+              [
+                "Téléviseur",
+                "Home Depot, 12 décembre",
+                "30 jours (téléviseurs)",
+                "11 janvier 2027"
+              ],
+              [
+                "Coffret d’outils",
+                "Canadian Tire, 5 décembre",
+                "90 jours",
+                "5 mars 2027"
+              ],
+              [
+                "Lampe, boîte ouverte",
+                "IKEA, 6 décembre",
+                "90 jours (article ouvert)",
+                "6 mars 2027"
+              ],
+              [
+                "Perceuse",
+                "Home Depot, 12 décembre",
+                "90 jours",
+                "12 mars 2027"
+              ],
+              [
+                "Téléviseur",
+                "Costco, 13 décembre",
+                "90 jours (téléviseurs)",
+                "13 mars 2027"
+              ],
+              [
+                "Poêle commandée en ligne",
+                "Walmart.ca, reçue le 17 décembre",
+                "90 jours à partir de la réception",
+                "17 mars 2027"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Trois constats. D'abord, les trois appareils électroniques arrivent à échéance entre le 4 et le 11 janvier, en plein retour au travail. Ensuite, le cellulaire acheté le Vendredi fou n'a que 15 jours et n'a pas droit à la prolongation des Fêtes de Best Buy, qui vise les achats du 2 novembre au 31 décembre 2026. Enfin, si la lampe IKEA était restée dans sa boîte, elle aurait jusqu'au 6 décembre 2027 : ouvrir un article raccourcit son délai de neuf mois."
+          },
+          {
+            "type": "p",
+            "text": "Une estimation fondée sur le délai général du magasin aurait affiché 90 jours pour le haut-parleur et le téléviseur Home Depot, soit environ deux mois de trop. C'est pourquoi la vérification de la catégorie reste votre travail, quelle que soit la méthode. Pour les achats du 26 décembre, voyez notre guide [retourner un achat du Boxing Day](/blog/retour-achat-boxing-day)."
+          }
+        ]
+      },
+      {
+        "heading": "Cinq façons de suivre ses dates limites, comparées",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Aucune méthode ne fait tout. Le reçu papier prouve l'achat mais ne vous prévient de rien ; le calendrier vous prévient mais ne calcule rien ; une app de reçus calcule une date estimée pour tous les magasins, sans connaître les exceptions par catégorie."
+          },
+          {
+            "type": "table",
+            "caption": "Ce que fait chaque méthode (✓ oui, ✗ non)",
+            "headers": [
+              "Méthode",
+              "Reçu lisible plus tard",
+              "Date calculée pour vous",
+              "Rappel avant la date",
+              "Exceptions par catégorie",
+              "Tous les magasins au même endroit"
+            ],
+            "rows": [
+              [
+                "Reçu papier dans une enveloppe",
+                "✗ le papier thermique pâlit",
+                "✗",
+                "✗",
+                "Seulement si vous lisez la politique",
+                "✓ si vous y mettez tout"
+              ],
+              [
+                "Photo dans la galerie + calendrier",
+                "✓",
+                "✗ vous calculez",
+                "✓ si vous créez l’événement",
+                "✓ si vous la vérifiez",
+                "✗ mêlée aux autres photos"
+              ],
+              [
+                "Reçu électronique par courriel",
+                "✓",
+                "Selon le magasin",
+                "✗",
+                "Selon le magasin",
+                "✗ un courriel par magasin"
+              ],
+              [
+                "Compte ou app du magasin",
+                "✓",
+                "Selon le magasin",
+                "Selon le magasin",
+                "Selon le magasin",
+                "✗ un magasin à la fois"
+              ],
+              [
+                "App de reçus (ex. ReFound)",
+                "✓ copie numérique",
+                "✓ estimée selon la politique générale",
+                "✓ avec ReFound Pro (3 jours avant)",
+                "✗ à vérifier vous-même",
+                "✓ reçus de tout marchand"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "La combinaison qui couvre tout est simple : une copie numérique du reçu avec une date calculée, plus une vérification de la catégorie pour l'électronique, les téléviseurs, les meubles et les décorations. La photo du reçu reste une bonne preuve d'appoint, mais gardez aussi l'original : voyez [photo de reçu et preuve d'achat](/blog/photo-recu-preuve-achat)."
+          }
+        ]
+      },
+      {
+        "heading": "La méthode en six gestes",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Le bon moment pour noter une date limite, c'est en rentrant du magasin, pendant que le reçu est lisible et que vous savez encore ce que vous avez acheté."
+          },
+          {
+            "type": "steps",
+            "items": [
+              "**Numérisez ou photographiez le reçu le jour même**, avant qu'il se froisse ou pâlisse.",
+              "**Repérez les articles à délai court** : électronique, téléviseurs, cellulaires, meubles, décorations de fêtes. Vérifiez leur délai sur la page officielle du magasin.",
+              "**Pour une commande en ligne, notez la date de réception** si le magasin compte à partir de la livraison, comme Walmart.",
+              "**Programmez un rappel quelques jours avant la date la plus proche**, pas avant la date générale du magasin.",
+              "**Gardez l'emballage et n'ouvrez pas l'article** tant que vous hésitez : Canadian Tire exige un article non ouvert dans son emballage d'origine, et IKEA passe de 365 à 90 jours pour un article ouvert.",
+              "**Avant d'y aller, réunissez le reçu, la carte de paiement et l'article complet.** Évitez le 26 décembre : Best Buy ne fait aucun retour ce jour-là."
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Pour le jour du retour, notre guide [faire un retour en magasin avec son téléphone](/blog/comment-faire-retour-magasin-avec-telephone) explique quoi montrer au comptoir."
+          }
+        ]
+      },
+      {
+        "heading": "Date limite passée : ce qui reste possible",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Après la date limite, le magasin n'a plus à reprendre un article qui fonctionne, mais un article défectueux reste couvert par la garantie du fabricant et, au Québec, par la garantie légale. Ce n'est plus un remboursement : c'est une réparation, un remplacement ou un échange."
+          },
+          {
+            "type": "p",
+            "text": "Au Québec, la garantie de bon fonctionnement couvre depuis le 5 octobre 2026 plusieurs appareils neufs à compter de leur livraison : 3 ans pour un cellulaire, un ordinateur, une console ou une tablette, 4 ans pour un téléviseur. Le téléviseur de notre exemple, qui ne se retourne plus après le 11 janvier 2027, resterait couvert jusqu'en décembre 2030 s'il était livré le 12 décembre 2026. Voyez [comment savoir si un article est encore sous garantie](/blog/article-encore-sous-garantie)."
+          }
+        ]
+      },
+      {
+        "heading": "Ce que ReFound fait pour vos dates limites, et ce qu’il ne fait pas",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "ReFound, gratuit sur iPhone et Android, affiche une date limite de retour estimée sur chaque reçu numérisé, selon la politique générale du magasin. Vous numérisez les reçus de n'importe quel marchand, en photo, en plusieurs parties pour un long reçu, ou depuis la galerie."
+          },
+          {
+            "type": "bullets",
+            "items": [
+              "**Gratuit :** numérisation illimitée, date limite estimée, recherche parmi vos reçus (magasin, date, montant) et mode retour au comptoir, avec le code-barres du reçu quand il a été détecté, le mode de paiement, la photo du reçu et l'article à retourner mis en évidence.",
+              "**ReFound Pro (4,99 $ par mois ou 39,99 $ par an) :** rappel de retour 3 jours avant la date limite estimée, rappel de garantie 30 jours avant l'expiration, recherche par article et sauvegarde cloud. Le détail est sur la page [tarifs](/tarifs).",
+              "**Ce que ReFound ne fait pas :** il ne connaît pas les délais par catégorie (30 jours pour un téléviseur chez Home Depot, par exemple) et ne décide jamais si un retour sera accepté. Pour ces articles, notez la vraie date vous-même."
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Pour voir comment le mode retour fonctionne au comptoir, consultez la page [application pour retours en magasin](/application-retours-magasin)."
+          }
+        ]
+      }
+    ],
+    "faqTitle": "Questions fréquentes",
+    "faq": [
+      {
+        "q": "Le délai de retour part-il de la date d'achat ou de la livraison?",
+        "a": "Ça dépend du magasin. En magasin, il part de la date d'achat imprimée sur le reçu. Pour un achat en ligne, Walmart compte à partir de la date de réception de la commande ; d'autres magasins comptent à partir de l'achat. Notre guide [retourner un achat en ligne en magasin](/blog/retourner-achat-en-ligne-en-magasin) compare cinq marchands."
+      },
+      {
+        "q": "Un magasin doit-il accepter un retour après la date limite?",
+        "a": "Non. Au Québec, la loi n'oblige pas les commerçants à reprendre un bien non défectueux, et le Bureau de la consommation du Canada dit la même chose. Un article défectueux peut toutefois être couvert par une garantie après la date limite."
+      },
+      {
+        "q": "Les rappels de retour de ReFound sont-ils gratuits?",
+        "a": "Non. La date limite estimée est visible gratuitement sur chaque reçu, mais les rappels (3 jours avant la date limite estimée pour un retour, 30 jours avant l'expiration d'une garantie) font partie de ReFound Pro, à 4,99 $ par mois ou 39,99 $ par an."
+      },
+      {
+        "q": "Comment savoir si mon article a un délai plus court?",
+        "a": "Lisez la politique officielle du magasin : les exceptions visent surtout l'électronique, les téléviseurs, les cellulaires, les meubles et les décorations de fêtes. Chez Canadian Tire, la politique imprimée sur le reçu peut aussi préciser les restrictions sur les décorations de Noël."
+      }
+    ],
+    "ctaTitle": "Notez vos dates limites en rentrant du magasin",
+    "ctaBody": "Numérisez le reçu dans ReFound dès votre retour : la date limite estimée s'affiche sur le reçu, et vous le retrouvez au comptoir avec le mode retour. Pour l'électronique et les téléviseurs, ajoutez la date plus courte de la politique officielle.",
+    "relatedTitle": "Pour aller plus loin",
+    "related": [
+      {
+        "label": "Retourner un cadeau de Noël",
+        "href": "/blog/retourner-cadeau-noel",
+        "desc": "Reçu-cadeau et dates limites des achats faits avant Noël."
+      },
+      {
+        "label": "Retour d'un achat du Boxing Day",
+        "href": "/blog/retour-achat-boxing-day",
+        "desc": "Les dates calculées pour un achat du 26 décembre."
+      },
+      {
+        "label": "Suivre les garanties de ses électroménagers",
+        "href": "/blog/suivre-garanties-electromenagers",
+        "desc": "Après le retour, les garanties à suivre."
+      },
+      {
+        "label": "Application pour retours en magasin",
+        "href": "/application-retours-magasin",
+        "desc": "Le mode retour de ReFound au comptoir."
+      }
+    ],
+    "sourcesTitle": "Sources",
+    "sources": [
+      {
+        "label": "Politique de retour et d'échange",
+        "publisher": "Canadian Tire",
+        "url": "https://www.canadiantire.ca/fr/customer-service/returns.html",
+        "accessed": "2026-12-16"
+      },
+      {
+        "label": "Politique de retour des marchandises",
+        "publisher": "Home Depot Canada",
+        "url": "https://www.homedepot.ca/fr/accueil/service-a-la-clientele/politique-de-retour-des-marchandises.html",
+        "accessed": "2026-12-16"
+      },
+      {
+        "label": "Politique de retour (page consultée en français)",
+        "publisher": "Walmart Canada",
+        "url": "https://walmart.ca/fr/help/article/politique-de-retour/ce1646b50ba449ffa27d48777e8fb459",
+        "accessed": "2026-12-16"
+      },
+      {
+        "label": "Extended Holiday Returns (page consultée en anglais)",
+        "publisher": "Best Buy Canada",
+        "url": "https://www.bestbuy.ca/en-ca/help/holiday-shopping-at-best-buy/extended-holiday-returns",
+        "accessed": "2026-12-16"
+      },
+      {
+        "label": "Return policy (page consultée en anglais)",
+        "publisher": "IKEA Canada",
+        "url": "https://www.ikea.com/ca/en/customer-service/returns-claims/return-policy",
+        "accessed": "2026-12-16"
+      },
+      {
+        "label": "Membership Conditions & Regulations (page consultée en anglais)",
+        "publisher": "Costco Canada",
+        "url": "https://www.costco.ca/f/-/membership-conditions-regulations?langId=-24",
+        "accessed": "2026-12-16"
+      },
+      {
+        "label": "Return policy: in-store purchases (page consultée en anglais)",
+        "publisher": "Sports Experts",
+        "url": "https://sportsexperts.ca/en-CA/faq/return-policy-instore-purchases",
+        "accessed": "2026-12-16"
+      },
+      {
+        "label": "Échange et remboursement d'un bien non défectueux",
+        "publisher": "Office de la protection du consommateur",
+        "url": "https://www.opc.gouv.qc.ca/consommateur/sujet/echange/remboursement/bien/bien-non-defectueux",
+        "accessed": "2026-12-16"
+      },
+      {
+        "label": "Questions et réponses sur les achats des Fêtes",
+        "publisher": "Office de la protection du consommateur",
+        "url": "https://www.opc.gouv.qc.ca/actualite/conseils/article/questions-et-reponses-sur-les-achats-des-fetes",
+        "accessed": "2026-12-16"
+      },
+      {
+        "label": "Remboursements et échanges",
+        "publisher": "Bureau de la consommation, Gouvernement du Canada",
+        "url": "https://ised-isde.canada.ca/site/bureau-consommation/fr/pratiques-commerciales-preoccupations-consommateurs/remboursement-echange",
+        "accessed": "2026-12-16"
+      },
+      {
+        "label": "Avis sur la garantie légale et la garantie de bon fonctionnement",
+        "publisher": "Office de la protection du consommateur",
+        "url": "https://cdn.opc.gouv.qc.ca/media/documents/commercant/pratique-commerce/garantie/avis-garantie-legale_gbf.pdf",
+        "accessed": "2026-12-16"
+      }
+    ],
+    "factCheckLabel": "Faits vérifiés le 16 décembre 2026"
+  },
+  "en": {
+    "metaTitle": "How to Keep Track of Return Deadlines: 5 Methods | ReFound",
+    "metaDescription": "Return deadlines change by store, item and start date. 5 tracking methods compared, plus 9 holiday 2026 purchases with calculated deadlines.",
+    "keywords": "track return deadlines, return deadline, never miss a return, return deadline reminder, store return window, returns app, holiday returns 2026",
+    "category": "Guide",
+    "date": "December 16, 2026",
+    "readingTime": "8 min read",
+    "breadcrumb": "Keeping track of return deadlines",
+    "eyebrow": "Returns",
+    "h1": "How to Keep Track of Return Deadlines (and Stop Missing Them)",
+    "card": {
+      "title": "Keeping track of return deadlines",
+      "subtitle": "5 methods compared, 14 real receipts and 9 holiday purchases calculated."
+    },
+    "coverAlt": "Three receipts linked to a calendar with three dates marked by coloured dots, and a reminder bell",
+    "intro": [
+      "To avoid missing a return deadline, write down the real date as soon as you get home from the store: the window changes by store, by item category and by starting point (purchase date or delivery date). Keep the receipt with that date, then set a reminder a few days before.",
+      "The catch is that one shopping trip can create several dates. In our calculated example of nine holiday purchases, deadlines run from December 12, 2026 to December 6, 2027. This guide compares five ways to keep track of them, what each does well and badly, based on official policies checked on December 16, 2026."
+    ],
+    "sections": [
+      {
+        "heading": "A return deadline depends on three things",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "A return deadline comes from three things: the store policy, the item category and the starting date. Miss one and the date you have in mind can be off by several weeks."
+          },
+          {
+            "type": "bullets",
+            "items": [
+              "**The store.** Sports Experts refunds within 15 days and exchanges within 30 days, with the original receipt. IKEA takes back new, unopened items within 365 days. Canadian Tire, Walmart and Home Depot give 90 days for most items.",
+              "**The category.** At Canadian Tire, electronics and e-scooters \"may only be returned within 30 days,\" and auto electronics within 14 days.",
+              "**The starting date.** At Walmart, for online purchases, the return period starts on the date you receive your order (French policy page: « à la date de réception de votre commande »). In store, it starts on the purchase date."
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "info",
+            "title": "The deadline is the store's, not the law's",
+            "text": "In Quebec, the law does not require merchants to accept an exchange or refund of a non-defective item, according to the Office de la protection du consommateur. A merchant that has a policy must, however, follow the rules it set. After the deadline, the store no longer has to take back an item that works."
+          }
+        ]
+      },
+      {
+        "heading": "Across 14 real receipts, deadlines range from 15 days to none",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Across 14 real receipts from 14 stores that we use as test receipts, the return deadline estimated by ReFound ranges from 15 days (Sports Experts) to no deadline at all (Giant Tiger). Six stores are at 30 days, five at 90 days. Nobody keeps that in their head."
+          },
+          {
+            "type": "figure",
+            "src": "/images/blog/suivre-dates-limites-retour/recus-reels-en.png",
+            "width": 1200,
+            "height": 675,
+            "alt": "Bar chart: number of days to return a purchase on 14 real receipts, from 15 days at Sports Experts to no deadline at Giant Tiger",
+            "caption": "Window estimated from each store's general policy, on 14 real receipts. Not the window for exception categories."
+          },
+          {
+            "type": "table",
+            "caption": "Purchase date and estimated deadline on 14 real receipts (store's general policy)",
+            "headers": [
+              "Store",
+              "Purchase date",
+              "Estimated deadline",
+              "Window"
+            ],
+            "rows": [
+              [
+                "Sports Experts",
+                "May 16, 2026",
+                "May 31, 2026",
+                "15 days (refund)"
+              ],
+              [
+                "BMR",
+                "April 18, 2026",
+                "May 18, 2026",
+                "30 days"
+              ],
+              [
+                "Staples (Bureau en Gros)",
+                "June 19, 2025",
+                "July 19, 2025",
+                "30 days"
+              ],
+              [
+                "Maxi",
+                "October 2, 2026",
+                "November 1, 2026",
+                "30 days"
+              ],
+              [
+                "Metro",
+                "March 23, 2026",
+                "April 22, 2026",
+                "30 days"
+              ],
+              [
+                "Princess Auto",
+                "September 14, 2025",
+                "October 14, 2025",
+                "30 days"
+              ],
+              [
+                "Reitmans",
+                "September 16, 2026",
+                "October 16, 2026",
+                "30 days"
+              ],
+              [
+                "Canadian Tire",
+                "May 3, 2026",
+                "August 1, 2026",
+                "90 days"
+              ],
+              [
+                "Home Depot",
+                "September 14, 2026",
+                "December 13, 2026",
+                "90 days"
+              ],
+              [
+                "RONA",
+                "May 31, 2026",
+                "August 29, 2026",
+                "90 days"
+              ],
+              [
+                "RONA+",
+                "April 19, 2026",
+                "July 18, 2026",
+                "90 days"
+              ],
+              [
+                "Walmart",
+                "May 26, 2026",
+                "August 24, 2026",
+                "90 days"
+              ],
+              [
+                "IKEA",
+                "September 6, 2026",
+                "September 6, 2027",
+                "365 days (unopened)"
+              ],
+              [
+                "Giant Tiger",
+                "July 19, 2026",
+                "No deadline",
+                "No time limit"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "The table also shows the limit of any general estimate. The Canadian Tire receipt has batteries, street hockey sticks and a tarp: for those, 90 days is right. Had it included a speaker, the real window would have been 30 days. We left out the Costco and Decathlon receipts, whose window depends on the type of item or on membership status."
+          }
+        ]
+      },
+      {
+        "heading": "One store, two deadlines",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Most big stores have a general window and shorter windows for some categories, mainly electronics, TVs and holiday décor. Those are the items people miss most often, because they apply the general window out of habit."
+          },
+          {
+            "type": "table",
+            "caption": "General window and shorter-window categories, from official policies (checked December 16, 2026)",
+            "headers": [
+              "Store",
+              "General window",
+              "Shorter window for…"
+            ],
+            "rows": [
+              [
+                "Canadian Tire",
+                "90 days, unopened, with receipt",
+                "30 days: electronics, e-scooters, dehumidifiers, portable ACs. 14 days: auto electronics. Christmas and Halloween décor: may be restricted"
+              ],
+              [
+                "Home Depot",
+                "90 days, with receipt",
+                "30 days: holiday décor, air conditioners, generators, furniture, TVs, printers, computers, gas-powered equipment"
+              ],
+              [
+                "Walmart",
+                "90 days",
+                "Consumer electronics, for example: unlocked or prepaid phones, cameras, laptops (30 days)"
+              ],
+              [
+                "Best Buy",
+                "30 days",
+                "Cellular and wireless devices: 15 days"
+              ],
+              [
+                "Costco",
+                "No fixed limit for most items (satisfaction guarantee)",
+                "90 days: TVs, major appliances, projectors, computers, tablets, cell phones and other electronics"
+              ],
+              [
+                "IKEA",
+                "365 days, new and unopened",
+                "Opened item: 90 days. Mattresses: 90 days"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Store-by-store details are in our guides to the [Canadian Tire return policy](/en/blog/canadian-tire-return-policy) and the [Best Buy return policy](/en/blog/best-buy-canada-return-policy)."
+          }
+        ]
+      },
+      {
+        "heading": "Worked example: nine holiday purchases, nine deadlines",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "A household that makes nine purchases between November 27 and December 17, 2026 ends up with deadlines spread over a year, and the first one already passed on December 12. We calculated each date by adding the official window to the purchase (or delivery) date; the exact date the store uses may differ by a day."
+          },
+          {
+            "type": "figure",
+            "src": "/images/blog/suivre-dates-limites-retour/calendrier-retours-en.png",
+            "width": 1200,
+            "height": 675,
+            "alt": "Timeline from December 2026 to March 2027: return deadlines for nine holiday purchases, from December 12, 2026 to March 17, 2027, plus one on December 6, 2027",
+            "caption": "Nine purchases, nine dates: electronics come due first. Calculated from official policies checked December 16, 2026."
+          },
+          {
+            "type": "table",
+            "caption": "Nine 2026 holiday purchases and their return deadline (ReFound calculation)",
+            "headers": [
+              "Purchase",
+              "Store and date",
+              "Rule",
+              "Deadline"
+            ],
+            "rows": [
+              [
+                "Cell phone",
+                "Best Buy, November 27",
+                "15 days, excluded from the holiday extension",
+                "December 12, 2026 (passed)"
+              ],
+              [
+                "Laptop",
+                "Best Buy, November 27",
+                "30 days, or January 10, 2027 if later",
+                "January 10, 2027"
+              ],
+              [
+                "Bluetooth speaker",
+                "Canadian Tire, December 5",
+                "30 days (electronics)",
+                "January 4, 2027"
+              ],
+              [
+                "TV",
+                "Home Depot, December 12",
+                "30 days (TVs)",
+                "January 11, 2027"
+              ],
+              [
+                "Tool set",
+                "Canadian Tire, December 5",
+                "90 days",
+                "March 5, 2027"
+              ],
+              [
+                "Lamp, box opened",
+                "IKEA, December 6",
+                "90 days (opened item)",
+                "March 6, 2027"
+              ],
+              [
+                "Drill",
+                "Home Depot, December 12",
+                "90 days",
+                "March 12, 2027"
+              ],
+              [
+                "TV",
+                "Costco, December 13",
+                "90 days (TVs)",
+                "March 13, 2027"
+              ],
+              [
+                "Frying pan ordered online",
+                "Walmart.ca, received December 17",
+                "90 days from delivery",
+                "March 17, 2027"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Three takeaways. First, the three electronics come due between January 4 and 11, right when everyone is back at work. Second, the cell phone bought on Black Friday only has 15 days and doesn't get Best Buy's holiday extension, which covers purchases from November 2 to December 31, 2026. Third, had the IKEA lamp stayed in its box, it would have until December 6, 2027: opening an item cut its window by nine months."
+          },
+          {
+            "type": "p",
+            "text": "An estimate based on the store's general window would have shown 90 days for the speaker and the Home Depot TV, about two months too many. That's why checking the category stays your job, whatever the method. For December 26 purchases, see our guide to [returning Boxing Day purchases](/en/blog/boxing-day-returns)."
+          }
+        ]
+      },
+      {
+        "heading": "Five ways to track return deadlines, compared",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "No method does everything. A paper receipt proves the purchase but warns you of nothing; a calendar warns you but calculates nothing; a receipt app calculates an estimated date for every store, without knowing category exceptions."
+          },
+          {
+            "type": "table",
+            "caption": "What each method does (✓ yes, ✗ no)",
+            "headers": [
+              "Method",
+              "Receipt readable later",
+              "Date calculated for you",
+              "Reminder before the date",
+              "Category exceptions",
+              "All stores in one place"
+            ],
+            "rows": [
+              [
+                "Paper receipt in an envelope",
+                "✗ thermal paper fades",
+                "✗",
+                "✗",
+                "Only if you read the policy",
+                "✓ if you put everything there"
+              ],
+              [
+                "Photo in your camera roll + calendar",
+                "✓",
+                "✗ you calculate",
+                "✓ if you create the event",
+                "✓ if you check it",
+                "✗ mixed with other photos"
+              ],
+              [
+                "Emailed e-receipt",
+                "✓",
+                "Depends on the store",
+                "✗",
+                "Depends on the store",
+                "✗ one email per store"
+              ],
+              [
+                "Store account or app",
+                "✓",
+                "Depends on the store",
+                "Depends on the store",
+                "Depends on the store",
+                "✗ one store at a time"
+              ],
+              [
+                "Receipt app (e.g. ReFound)",
+                "✓ digital copy",
+                "✓ estimated from the general policy",
+                "✓ with ReFound Pro (3 days before)",
+                "✗ check it yourself",
+                "✓ receipts from any merchant"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "The combination that covers everything is simple: a digital copy of the receipt with a calculated date, plus a category check for electronics, TVs, furniture and décor. A photo of the receipt is good backup proof, but keep the original too: see [receipt photos as proof of purchase](/en/blog/receipt-photo-proof-of-purchase)."
+          }
+        ]
+      },
+      {
+        "heading": "The method in six steps",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The right time to note a return deadline is when you get home from the store, while the receipt is readable and you still remember what you bought."
+          },
+          {
+            "type": "steps",
+            "items": [
+              "**Scan or photograph the receipt the same day**, before it gets crumpled or fades.",
+              "**Spot the short-window items**: electronics, TVs, cell phones, furniture, holiday décor. Check their window on the store's official page.",
+              "**For an online order, note the delivery date** if the store counts from delivery, like Walmart.",
+              "**Set a reminder a few days before the earliest date**, not before the store's general date.",
+              "**Keep the packaging and don't open the item** while you're undecided: Canadian Tire requires an unopened item in its original packaging, and IKEA drops from 365 to 90 days for an opened item.",
+              "**Before you go, gather the receipt, the payment card and the complete item.** Avoid December 26: Best Buy processes no returns that day."
+            ]
+          },
+          {
+            "type": "p",
+            "text": "For return day itself, our guide to [returning items in store with your phone](/en/blog/how-to-return-items-in-store-with-your-phone) explains what to show at the counter."
+          }
+        ]
+      },
+      {
+        "heading": "Deadline passed: what's still possible",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "After the deadline, the store no longer has to take back an item that works, but a defective item is still covered by the manufacturer's warranty and, in Quebec, by the legal warranty. It's no longer a refund: it's a repair, a replacement or an exchange."
+          },
+          {
+            "type": "p",
+            "text": "In Quebec, since October 5, 2026, the warranty of good working order covers several new devices from their delivery date: 3 years for a cell phone, computer, game console or tablet, 4 years for a TV. The TV in our example, which can no longer be returned after January 11, 2027, would stay covered until December 2030 if it was delivered on December 12, 2026. See [how to tell if something is still under warranty](/en/blog/is-it-still-under-warranty)."
+          }
+        ]
+      },
+      {
+        "heading": "What ReFound does for your deadlines, and what it doesn't",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "ReFound, free on iPhone and Android, shows an estimated return deadline on every scanned receipt, based on the store's general policy. You can scan receipts from any merchant, as a photo, in several parts for a long receipt, or from your camera roll."
+          },
+          {
+            "type": "bullets",
+            "items": [
+              "**Free:** unlimited scanning, estimated deadline, search across your receipts (store, date, amount) and return mode at the counter, with the receipt barcode when it was detected, the payment method, the receipt photo and the item to return highlighted.",
+              "**ReFound Pro ($4.99 a month or $39.99 a year):** return reminder 3 days before the estimated deadline, warranty reminder 30 days before expiry, item search and cloud backup. Details are on the [pricing](/en/pricing) page.",
+              "**What ReFound doesn't do:** it doesn't know category windows (30 days for a TV at Home Depot, for example) and never decides whether a return will be accepted. For those items, note the real date yourself."
+            ]
+          },
+          {
+            "type": "p",
+            "text": "To see how return mode works at the counter, visit the [in-store returns app](/en/returns-app) page."
+          }
+        ]
+      }
+    ],
+    "faqTitle": "Frequently asked questions",
+    "faq": [
+      {
+        "q": "Does the return window start on the purchase date or the delivery date?",
+        "a": "It depends on the store. In store, it starts on the purchase date printed on the receipt. For an online purchase, Walmart counts from the date you receive the order; other stores count from the purchase. Our guide to [returning an online order in store](/en/blog/return-online-order-in-store) compares five merchants."
+      },
+      {
+        "q": "Does a store have to accept a return after the deadline?",
+        "a": "No. In Quebec, the law doesn't require merchants to take back a non-defective item, and Canada's Office of Consumer Affairs says the same. A defective item can still be covered by a warranty after the deadline."
+      },
+      {
+        "q": "Are ReFound's return reminders free?",
+        "a": "No. The estimated deadline is visible for free on every receipt, but reminders (3 days before the estimated return deadline, 30 days before a warranty expires) are part of ReFound Pro, at $4.99 a month or $39.99 a year."
+      },
+      {
+        "q": "How do I know if my item has a shorter window?",
+        "a": "Read the store's official policy: exceptions mainly cover electronics, TVs, cell phones, furniture and holiday décor. At Canadian Tire, the policy printed on the receipt may also spell out restrictions on Christmas décor."
+      }
+    ],
+    "ctaTitle": "Note your deadlines when you get home",
+    "ctaBody": "Scan the receipt in ReFound as soon as you're back: the estimated deadline shows on the receipt, and you'll find it at the counter with return mode. For electronics and TVs, add the shorter date from the official policy.",
+    "relatedTitle": "Keep reading",
+    "related": [
+      {
+        "label": "Returning Christmas gifts",
+        "href": "/en/blog/returning-christmas-gifts",
+        "desc": "Gift receipts and deadlines for purchases made before Christmas."
+      },
+      {
+        "label": "Returning Boxing Day purchases",
+        "href": "/en/blog/boxing-day-returns",
+        "desc": "Calculated deadlines for a December 26 purchase."
+      },
+      {
+        "label": "Keeping track of appliance warranties",
+        "href": "/en/blog/track-appliance-warranties",
+        "desc": "After the return window, the warranties to track."
+      },
+      {
+        "label": "In-store returns app",
+        "href": "/en/returns-app",
+        "desc": "ReFound's return mode at the counter."
+      }
+    ],
+    "sourcesTitle": "Sources",
+    "sources": [
+      {
+        "label": "Return and exchange policy",
+        "publisher": "Canadian Tire",
+        "url": "https://www.canadiantire.ca/en/customer-service/returns.html",
+        "accessed": "2026-12-16"
+      },
+      {
+        "label": "Return policy",
+        "publisher": "Home Depot Canada",
+        "url": "https://homedepot.ca/returns",
+        "accessed": "2026-12-16"
+      },
+      {
+        "label": "Return policy (page checked in French)",
+        "publisher": "Walmart Canada",
+        "url": "https://walmart.ca/fr/help/article/politique-de-retour/ce1646b50ba449ffa27d48777e8fb459",
+        "accessed": "2026-12-16"
+      },
+      {
+        "label": "Extended Holiday Returns",
+        "publisher": "Best Buy Canada",
+        "url": "https://www.bestbuy.ca/en-ca/help/holiday-shopping-at-best-buy/extended-holiday-returns",
+        "accessed": "2026-12-16"
+      },
+      {
+        "label": "Return policy",
+        "publisher": "IKEA Canada",
+        "url": "https://www.ikea.com/ca/en/customer-service/returns-claims/return-policy",
+        "accessed": "2026-12-16"
+      },
+      {
+        "label": "Membership Conditions & Regulations",
+        "publisher": "Costco Canada",
+        "url": "https://www.costco.ca/f/-/membership-conditions-regulations?langId=-24",
+        "accessed": "2026-12-16"
+      },
+      {
+        "label": "Return policy: in-store purchases",
+        "publisher": "Sports Experts",
+        "url": "https://sportsexperts.ca/en-CA/faq/return-policy-instore-purchases",
+        "accessed": "2026-12-16"
+      },
+      {
+        "label": "Exchanges and refunds for non-defective goods (page checked in French)",
+        "publisher": "Office de la protection du consommateur (Quebec)",
+        "url": "https://www.opc.gouv.qc.ca/consommateur/sujet/echange/remboursement/bien/bien-non-defectueux",
+        "accessed": "2026-12-16"
+      },
+      {
+        "label": "Holiday shopping Q&A (page checked in French)",
+        "publisher": "Office de la protection du consommateur (Quebec)",
+        "url": "https://www.opc.gouv.qc.ca/actualite/conseils/article/questions-et-reponses-sur-les-achats-des-fetes",
+        "accessed": "2026-12-16"
+      },
+      {
+        "label": "Refunds and exchanges (page checked in French)",
+        "publisher": "Office of Consumer Affairs, Government of Canada",
+        "url": "https://ised-isde.canada.ca/site/bureau-consommation/fr/pratiques-commerciales-preoccupations-consommateurs/remboursement-echange",
+        "accessed": "2026-12-16"
+      },
+      {
+        "label": "Notice on the legal warranty and the warranty of good working order (French)",
+        "publisher": "Office de la protection du consommateur (Quebec)",
+        "url": "https://cdn.opc.gouv.qc.ca/media/documents/commercant/pratique-commerce/garantie/avis-garantie-legale_gbf.pdf",
+        "accessed": "2026-12-16"
+      }
+    ],
+    "factCheckLabel": "Facts checked December 16, 2026"
+  }
+}
