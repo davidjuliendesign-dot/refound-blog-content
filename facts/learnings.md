@@ -53,3 +53,58 @@ Recalcul : `python3 -c` sur `kit/receipts.json` (lignes, `printed` ≤ 20 caract
 
 À remplir par David : ce que les utilisateurs demandent, les problèmes rencontrés en magasin, ce que l'app
 réussit ou rate. Rien n'est écrit ici sans lui.
+
+Dit par David le 18 décembre 2026 (après un an à bâtir ReFound) :
+- Les lecteurs de documents et scanners existants ne conviennent pas à la lecture des reçus ni à une
+  utilisation quotidienne vraiment utile : ils sont faits pour des documents, pas pour des reçus.
+- La lecture OCR des lecteurs existants n'est pas assez précise sur les reçus.
+- Le problème de base : savoir ce qui est sur son reçu (les lignes abrégées ne disent pas ce qu'on a acheté).
+- Les numéros de carte sont différents avec Apple Pay : les derniers chiffres sur le reçu ne sont pas ceux de
+  la carte physique, ce qui complique un retour.
+- Le retour avec son téléphone, en reproduisant le code-barres du reçu.
+- Le scan des reçus longs.
+- ReFound pense autrement : on ne se contente pas de faire comme les autres, on crée une nouvelle solution,
+  qui se transformera peut-être un jour en une solution 100 % automatique au moment de l'achat.
+
+Comment l'utiliser :
+- Ces constats se présentent comme l'expérience de ReFound (« en un an à bâtir ReFound, nous avons constaté
+  que… »), jamais comme un test chiffré : David n'a pas donné de chiffres de précision, n'en invente aucun.
+- Les lecteurs de documents sont une CATÉGORIE : ne nomme aucune app concurrente et ne lui attribue aucune
+  faiblesse (skill, section 16). Décris ce dont un reçu a besoin et ce qu'un outil fait pour des documents.
+- Ce que fait ReFound pour chaque problème vient UNIQUEMENT de facts/product.md : nom réel du produit
+  (enrichissement), date limite de retour estimée, garanties quand l'information est disponible, noms de
+  cartes (carte physique ou Apple Pay / Google Pay), mode retour (code-barres du reçu quand il a été détecté),
+  reçus longs en plusieurs parties.
+- La solution 100 % automatique est une VISION, pas une fonctionnalité : au plus une phrase, au conditionnel
+  (« un jour, peut-être »), jamais dans un titre, une meta ou une promesse.
+- Les faits externes (ex. pourquoi Apple Pay affiche d'autres chiffres) se vérifient à la source officielle
+  (Apple, Google) comme tout autre fait.
+
+## 4. Ce qu'on ne dévoile JAMAIS (pour ne pas se faire copier)
+
+On partage les PROBLÈMES et le RÉSULTAT pour l'utilisateur, jamais le COMMENT :
+- aucun fournisseur, modèle d'IA ou d'OCR, technique de lecture, de découpage ou de reconnaissance ;
+- aucune méthode d'enrichissement (comment on trouve le produit, la fiche, l'image ou la garantie),
+  aucune source de données, aucune « recette » par marchand ;
+- aucun taux de précision interne, aucune architecture, aucun nom de composant interne ;
+- aucune fonctionnalité future au-delà de la phrase de vision de la section 3.
+En cas de doute : décrire ce que voit l'utilisateur dans l'app, pas ce qui se passe derrière.
+
+## 5. Série « Ce que ReFound a appris » (sujets à traiter, un à la fois, dans l'ordre)
+
+Avant chaque sujet, vérifier la cannibalisation avec le sitemap. Pages codées déjà en ligne sur des sujets
+voisins (ne pas viser la même intention, y renvoyer) : /blog/comment-faire-retour-magasin-avec-telephone,
+/blog/recu-efface-quoi-faire, /blog/comment-numeriser-recus-application-mobile,
+/blog/comment-choisir-application-recus.
+
+1. Pilier (comparaison, intention d'achat) : pourquoi un scanner de documents ou la photo dans la galerie ne
+   suffit pas pour des reçus, et ce qu'il faut vraiment pour un retour ou une garantie. Les problèmes vus en
+   un an (sections 1 et 3), ce que fait ReFound pour chacun (facts/product.md).
+2. Savoir ce qui est sur son reçu : les lignes abrégées décodées (79 % des lignes de nos reçus de test font
+   20 caractères ou moins), exemples réels du kit.
+3. Apple Pay et Google Pay : pourquoi les derniers chiffres sur le reçu ne sont pas ceux de votre carte, et
+   comment reconnaître la bonne carte au comptoir (vérifier chez Apple et Google ; noms de cartes dans ReFound).
+4. Scanner un reçu long (Costco, épicerie, rénovation) sans perdre de lignes : ce qui se perd avec une seule
+   photo ; reçus longs en plusieurs parties dans ReFound.
+5. Le retour au comptoir avec son téléphone, vu sous l'angle du code-barres du reçu : seulement si l'angle
+   ne recoupe pas /blog/comment-faire-retour-magasin-avec-telephone ; sinon, intégrer ce constat au pilier.
