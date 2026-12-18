@@ -354,6 +354,25 @@ const JOBS = {
         Object.assign(row('canadian-tire', 6, 'None', 'manufacturer warranty · $22.99', 'var(--muted)'), { name: 'Bennett heavy-duty plastic drop cloth, 10 x 25 ft, white' }),
         nf(row('canadian-tire', 2, '?', 'unidentified line · $19.98', 'var(--gold)'), 'Product not identified: the line stays as printed')],
       src: 'Data: real receipt scanned with ReFound; product names translated from the merchant’s French pages · warranty when the information is available; the manufacturer’s or store’s terms apply' }) },
+  // Scanner de documents vs app de reçus : ce que la copie montre (ligne imprimée) et ce qu'il faut savoir pour un retour ou une garantie. Cinq lignes de quatre reçus réels.
+  'scanner-recus-scanner-documents': {
+    file: 'copie-vs-reponses', slug: 'canadian-tire',
+    fr: () => ({ eyebrow: 'Quatre reçus réels · Home Depot, Walmart, RONA+, Canadian Tire', title: 'La copie montre la ligne, pas le délai ni la garantie',
+      head: ['<b>Ce que montre la copie</b> → <b>produit identifié par ReFound</b> → <b>ce qu’il faut savoir</b>', 'Aucune garantie n’est imprimée sur ces reçus'],
+      rows: [row('home-depot', 3, 'Retour', '90 jours · jusqu’au 13 déc. 2026', 'var(--gold)'),
+        row('walmart', 2, '1 an', 'fabricant · jusqu’au 26 mai 2027', 'var(--green)'),
+        row('rona-plus', 3, '15 ans', 'garantie limitée du fabricant', 'var(--green)'),
+        row('rona-plus', 6, 'À vie', 'garantie du fabricant', 'var(--green)'),
+        Object.assign(row('canadian-tire', 15, '1 an', 'fabricant · jusqu’au 3 mai 2027', 'var(--green)'), { name: 'Jambières, gant et bloqueur de gardien Road Warrior, 21 po' })],
+      src: 'Reçus réels numérisés avec ReFound · délai estimé selon la politique générale du magasin · garantie quand l’information est disponible ; conditions du fabricant ou du magasin' }),
+    en: () => ({ eyebrow: 'Four real receipts · Home Depot, Walmart, RONA+, Canadian Tire', title: 'The copy shows the line, not the deadline or the warranty',
+      head: ['<b>What the copy shows</b> → <b>product identified by ReFound</b> → <b>what you need to know</b>', 'None of these receipts prints a warranty'],
+      rows: [row('home-depot', 3, 'Return', '90 days · until Dec. 13, 2026', 'var(--gold)'),
+        Object.assign(row('walmart', 2, '1 year', 'manufacturer · until May 26, 2027', 'var(--green)'), { name: 'T-fal Ceramic Essential 5-quart jumbo cooker' }),
+        Object.assign(row('rona-plus', 3, '15 years', 'limited manufacturer warranty', 'var(--green)'), { name: 'Saman water-based interior wood varnish, clear, satin, 472 mL' }),
+        Object.assign(row('rona-plus', 6, 'Lifetime', 'manufacturer warranty', 'var(--green)'), { name: 'DAP Silicone Plus white kitchen and bath caulk, 319 mL' }),
+        Object.assign(row('canadian-tire', 15, '1 year', 'manufacturer · until May 3, 2027', 'var(--green)'), { name: 'Road Warrior goalie pads, glove and blocker, 21 in.' })],
+      src: 'Real receipts scanned with ReFound; some names translated · deadline estimated from the store’s general policy · warranty when the information is available; manufacturer or store terms apply' }) },
   // Copie d'un reçu perdu : 224 jours après l'achat, la recherche de reçu par carte (90 jours) est fermée, les garanties d'un an courent encore.
   'copie-recu-perdu': {
     file: 'recu-reel', slug: 'canadian-tire',

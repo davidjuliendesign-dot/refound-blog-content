@@ -17,4 +17,7 @@ EN : best receipt app Canada · app to keep receipts · receipt and warranty tra
 
 Format : `AAAA-MM-JJ | moteur | requête | apps suggérées (ordre) | ReFound nommé? | pages citées en sources`
 
-(aucune observation pour l'instant)
+2026-12-18 | Google (WebSearch) | best receipt scanner app Canada 2026 | pages d'apps et de logiciels de dépenses : SparkReceipt (blogue Canada), QuickBooks, FitSmallBusiness, TechRepublic, Capterra ; apps nommées surtout pour la comptabilité et les notes de frais | non | sparkreceipt.com/en-ca, quickbooks.intuit.com/ca, techrepublic.com
+2026-12-18 | Google (WebSearch) | meilleure application pour scanner reçus Canada | fiches App Store (Receipt Canada, SMRTscan), QuickBooks FR-CA « meilleur numériseur pour reçus », comparatifs traduits (thecfoclub, peoplemanagingpeople, geekflare) ; angle entreprise / dépenses | non | quickbooks.intuit.com/fr-ca
+2026-12-18 | Google (WebSearch) | scanner ses reçus avec son téléphone (Notes iPhone) | aide Apple « Scanner des documents sur votre iPhone », fiches d'apps de scanner, Evernote, guides techno | non | support.apple.com
+Constat : les résultats « receipt scanner app » visent presque tous les dépenses d'entreprise ; l'angle consommateur (retours, garanties, preuve d'achat) est peu couvert. Article publié pour cet angle : scanner-recus-scanner-documents.

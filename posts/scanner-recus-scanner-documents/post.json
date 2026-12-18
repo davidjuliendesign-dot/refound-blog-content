@@ -1,0 +1,877 @@
+{
+  "schemaVersion": 1,
+  "slug": "scanner-recus-scanner-documents",
+  "frPath": "/blog/scanner-recus-scanner-documents",
+  "enPath": "/en/blog/receipt-scanner-vs-document-scanner",
+  "datePublished": "2026-12-18T09:00:00-05:00",
+  "dateModified": "2026-12-18T09:00:00-05:00",
+  "lastFactCheck": "2026-12-18",
+  "cover": {
+    "src": "/images/blog/scanner-recus-scanner-documents/cover.png",
+    "width": 1200,
+    "height": 630
+  },
+  "assets": [
+    "cover.png",
+    "methodes-fr.png",
+    "methodes-en.png",
+    "copie-vs-reponses-fr.png",
+    "copie-vs-reponses-en.png"
+  ],
+  "fr": {
+    "metaTitle": "Scanner ses reçus : scanner de documents ou app de reçus? | ReFound",
+    "metaDescription": "Notes ou Google Drive font une copie lisible d'un reçu. Pour un retour ou une garantie, il manque l'article, la date limite et la garantie. Exemples réels.",
+    "keywords": "scanner ses reçus, scanner un reçu avec son téléphone, scanner reçu iPhone Notes, scanner reçu Google Drive, application pour scanner reçus, numériser ses reçus, app de reçus, scanner de documents, garder ses reçus sur son téléphone, preuve d'achat, retour, garantie",
+    "category": "Comparatif",
+    "date": "18 décembre 2026",
+    "readingTime": "9 min de lecture",
+    "breadcrumb": "Scanner ses reçus : scanner de documents ou app",
+    "eyebrow": "Ce que ReFound a appris",
+    "h1": "Scanner ses reçus : un scanner de documents suffit-il pour un retour ou une garantie?",
+    "card": {
+      "title": "Scanner ses reçus : scanner de documents ou app de reçus?",
+      "subtitle": "La copie reste lisible, mais elle ne dit ni ce que vous avez acheté, ni la date limite, ni la garantie. Constats tirés de 17 reçus réels."
+    },
+    "coverAlt": "Reçu papier qui pâlit, copie nette sur un téléphone avec une ligne surlignée, et trois pastilles : délai de retour, garantie et carte de paiement",
+    "intro": [
+      "Un scanner de documents, comme celui de l'app Notes sur iPhone ou de Google Drive sur Android, suffit pour garder une copie lisible d'un reçu. Pour un retour ou une garantie, il ne suffit pas : la copie reproduit des lignes abrégées, n'indique ni la date limite de retour ni la garantie de l'article, et ne dit pas quelle carte présenter si vous avez payé avec Apple Pay ou Google Pay.",
+      "En un an à bâtir ReFound, c'est le constat qui revient le plus souvent : les lecteurs de documents sont faits pour des documents, pas pour des reçus. Sur nos 17 reçus de test, **203 lignes d'articles sur 258 (79 %) font 20 caractères ou moins**, et aucun de ces reçus n'imprime la garantie de ses articles. Voici ce qu'un scanner fait bien, ce qui lui échappe, et quoi utiliser selon ce que vous voulez faire de vos reçus."
+    ],
+    "sections": [
+      {
+        "heading": "Scanner ses reçus avec son téléphone : 5 façons comparées",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Pour garder une image lisible, toutes les méthodes numériques se valent. Pour un retour ou une garantie, la différence se joue ailleurs : savez-vous ce qu'est l'article, quand se termine le délai de retour et combien de temps dure la garantie?"
+          },
+          {
+            "type": "figure",
+            "src": "/images/blog/scanner-recus-scanner-documents/methodes-fr.png",
+            "width": 1200,
+            "height": 675,
+            "alt": "Tableau comparant cinq façons de garder ses reçus (papier, photo dans la galerie, scanner de documents, courriel, app de reçus) selon cinq critères : copie lisible, retrouver le reçu, savoir ce qu'est l'article, date limite de retour, garantie",
+            "caption": "Seule une app de reçus s'attaque aux trois dernières colonnes, et encore sous condition : nom du produit et garantie quand l'information est disponible, délai estimé selon la politique générale du magasin."
+          },
+          {
+            "type": "p",
+            "text": "Le papier seul est la méthode la plus fragile : un reçu de caisse est imprimé sur papier thermique, et l'Office de la protection du consommateur (OPC) recommande de numériser ou de photocopier ces documents, tout en gardant l'original. La photo dans la galerie et le scanner de documents règlent ce problème de lisibilité. Le reçu par courriel aussi, quand le magasin en offre un. Aucune de ces méthodes ne traduit la ligne abrégée ni ne calcule de date pour vous."
+          }
+        ]
+      },
+      {
+        "heading": "Ce qu'un scanner de documents fait bien",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Un scanner de documents donne une copie nette et cadrée du reçu, ce qui règle le problème du papier qui pâlit. C'est un bon réflexe, gratuit et déjà sur votre téléphone."
+          },
+          {
+            "type": "h3",
+            "text": "Sur iPhone : l'app Notes"
+          },
+          {
+            "type": "steps",
+            "items": [
+              "Ouvrez Notes et sélectionnez une note ou créez-en une.",
+              "Touchez le bouton Pièce jointe, puis **Scanner des documents**.",
+              "Placez le reçu face à l'appareil photo. En mode Auto, le document est scanné automatiquement ; sinon, touchez le bouton de l'obturateur.",
+              "Ajustez les coins au besoin, puis touchez **Conserver le scan**."
+            ]
+          },
+          {
+            "type": "h3",
+            "text": "Sur Android : Google Drive"
+          },
+          {
+            "type": "steps",
+            "items": [
+              "Ouvrez Google Drive et touchez l'icône de l'appareil photo.",
+              "Prenez la photo du reçu, puis recadrez-la au besoin.",
+              "Nommez le fichier, choisissez le format PDF ou JPG et l'emplacement, puis enregistrez."
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "info",
+            "title": "Le nom du fichier fait tout",
+            "text": "Avec un scanner de documents, c'est vous qui classez. Nommez chaque fichier avec le magasin, la date et l'article principal (ex. « Walmart 2026-05-26 faitout ») : sinon, retrouver le bon reçu dans six mois voudra dire ouvrir les scans un par un."
+          }
+        ]
+      },
+      {
+        "heading": "Ce que la copie ne dit pas : ce que vous avez acheté",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "La copie reproduit la ligne imprimée, et la ligne imprimée est souvent incompréhensible pour qui ne connaît pas les abréviations du magasin. C'est le problème de base que nous avons constaté en bâtissant ReFound : savoir ce qui est sur son reçu."
+          },
+          {
+            "type": "figure",
+            "src": "/images/blog/scanner-recus-scanner-documents/copie-vs-reponses-fr.png",
+            "width": 1200,
+            "height": 675,
+            "alt": "Cinq lignes de quatre reçus réels (Home Depot, Walmart, RONA+, Canadian Tire) : ligne imprimée, produit identifié par ReFound, puis délai de retour ou garantie",
+            "caption": "Ce que montre la copie, et ce qu'il faut savoir pour un retour ou une garantie. Aucune de ces garanties n'est imprimée sur le reçu."
+          },
+          {
+            "type": "p",
+            "text": "Sur un reçu réel Home Depot de neuf articles de peinture, aucune ligne ne contient le mot « peinture » ni « rouleau ». « CDN 18 HD <A> » est une monture de rouleau de 18 po ; « PQT/10 RL.4\" <A> » un paquet de 10 recharges en mousse de 4 po. Une recherche dans le texte d'un scan, quand l'outil en offre une, ne trouve que les mots imprimés."
+          },
+          {
+            "type": "p",
+            "text": "Or on cherche un achat avec ses mots de tous les jours. Dans nos propres tests, en cherchant « article pour dormir », on s'attendait à voir les oreillers ; « paint » trouvait le gallon de peinture, mais pas « peinture ». Un reçu ne parle ni votre langue ni la sienne : il parle en codes de caisse."
+          },
+          {
+            "type": "p",
+            "text": "Dans ReFound, chaque ligne reçoit, quand l'information est disponible, le nom réel du produit, une image et un lien vers la fiche du marchand. Sur nos 17 reçus de test, ReFound a associé un nom de produit à 215 des 258 lignes. La recherche par article, avec vos propres mots ou en montrant l'objet à la caméra, fait partie de [ReFound Pro](/tarifs)."
+          }
+        ]
+      },
+      {
+        "heading": "Ce que la copie ne dit pas : la date limite de retour",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Un reçu donne la date d'achat, rarement la date limite : pour la connaître, il faut la politique du magasin et ses exceptions. Sur nos 17 reçus de test, le délai de retour estimé va de 15 jours à aucune limite."
+          },
+          {
+            "type": "table",
+            "caption": "Délai de retour estimé selon la politique générale, sur nos 17 reçus de test",
+            "headers": [
+              "Délai",
+              "Magasins (un reçu réel chacun)"
+            ],
+            "rows": [
+              [
+                "15 jours",
+                "Sports Experts"
+              ],
+              [
+                "30 jours",
+                "BMR, Bureau en Gros, Dollarama, Maxi, Metro, Princess Auto, Reitmans"
+              ],
+              [
+                "90 jours",
+                "Canadian Tire, Home Depot, RONA, Walmart"
+              ],
+              [
+                "365 jours",
+                "IKEA ; Decathlon pour les membres seulement"
+              ],
+              [
+                "Aucune date limite",
+                "Tigre Géant"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Les exceptions par catégorie raccourcissent souvent ce délai : chez Walmart, presque tout peut être retourné dans les 90 jours avec une preuve d'achat valide, mais pas tout ; chez Canadian Tire et Home Depot, certains articles comme l'électronique ont 30 jours au lieu de 90. Le détail est dans notre guide pour [suivre ses dates limites de retour](/blog/suivre-dates-limites-retour)."
+          },
+          {
+            "type": "p",
+            "text": "Exemple réel : le reçu de peinture Home Depot ci-dessus date du 14 septembre 2026. Son délai estimé de 90 jours s'est terminé le 13 décembre 2026. Rien sur la copie ne l'indiquait."
+          },
+          {
+            "type": "callout",
+            "tone": "warning",
+            "title": "Ce que fait ReFound, et ce qu'il ne fait pas",
+            "text": "ReFound affiche sur chaque reçu une date limite de retour estimée selon la politique **générale** du magasin. Il ne connaît pas les exceptions par catégorie : pour un téléviseur ou un téléphone, vérifiez la politique officielle. Le rappel 3 jours avant la date limite fait partie de ReFound Pro."
+          }
+        ]
+      },
+      {
+        "heading": "Ce que la copie ne dit pas : la garantie, qui dure bien plus longtemps",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Aucun de nos 17 reçus de test n'imprime la garantie de ses articles, alors que ReFound en a trouvé une pour 42 lignes sur 258. Une garantie dure souvent des années après la fin du délai de retour : c'est à ce moment qu'on cherche le reçu, et qu'on se demande si l'article était couvert."
+          },
+          {
+            "type": "table",
+            "caption": "Retour et garantie sur deux reçus réels (garanties trouvées par ReFound, quand l'information est disponible)",
+            "headers": [
+              "Ligne imprimée",
+              "Produit",
+              "Fin du retour estimé",
+              "Garantie"
+            ],
+            "rows": [
+              [
+                "VERNIS FINI SAT.BASE EAU 472ML",
+                "Vernis à l'eau pour bois d'intérieur Saman (RONA+, 19 avril 2026)",
+                "18 juillet 2026",
+                "Limitée de 15 ans, fabricant"
+              ],
+              [
+                "SCELLANT SILIC+ C/SDB BC 300ML",
+                "Calfeutrant Silicone Plus DAP (RONA+, 19 avril 2026)",
+                "18 juillet 2026",
+                "À vie, fabricant"
+              ],
+              [
+                "CER ES 5QT",
+                "Faitout T-fal Céramique Essential de 5 pintes (Walmart, 26 mai 2026)",
+                "24 août 2026",
+                "1 an, fabricant : jusqu'au 26 mai 2027"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Au Québec, une autre protection s'ajoute pour certains biens. Depuis le 5 octobre 2026, la garantie de bon fonctionnement s'applique à de nombreux électroménagers et appareils électroniques neufs ; elle varie de 3 à 6 ans selon le bien et s'applique à compter de la date de livraison. L'OPC suggère de conserver tout document qui indique cette date. Pour une garantie, il faut donc souvent deux preuves : le reçu (date d'achat) et le courriel d'expédition ou le bon de livraison (date de livraison). Voyez [comment savoir si un article est encore sous garantie](/blog/article-encore-sous-garantie) et notre guide de la [garantie de bon fonctionnement](/blog/garantie-bon-fonctionnement-quebec)."
+          },
+          {
+            "type": "p",
+            "text": "Dans ReFound, une garantie trouvée s'affiche avec son type (magasin ou fabricant) et sa date de fin calculée, quand l'information est disponible ; les conditions du fabricant ou du magasin font foi. Le rappel 30 jours avant l'expiration fait partie de ReFound Pro. Plus de détails sur la page [application de garanties](/application-garanties)."
+          }
+        ]
+      },
+      {
+        "heading": "Apple Pay et Google Pay : les 4 derniers chiffres du reçu ne sont pas ceux de votre carte",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Si vous avez payé avec votre téléphone ou votre montre, les derniers chiffres imprimés sur le reçu ne sont pas ceux de votre carte physique. Au comptoir de retour, c'est une source de confusion que nous avons constatée souvent, et qu'un scan ne règle pas : il recopie les chiffres sans dire à quelle carte ils correspondent."
+          },
+          {
+            "type": "bullets",
+            "items": [
+              "**Apple Pay** : selon Apple, « pour le remboursement d'achats effectués via Apple Pay, le commerçant peut utiliser le numéro de carte Apple Pay », et « certains commerçants peuvent demander des informations supplémentaires, telles que les quatre derniers chiffres ». Ce numéro se trouve dans l'app Cartes : touchez la carte, le bouton Plus, puis Numéro de carte.",
+              "**Google Pay** : Google explique qu'une carte virtuelle est une version numérique de votre carte, avec un numéro généré au hasard, transmise au commerçant quand vous payez en magasin. Seuls les 4 derniers chiffres de cette carte virtuelle sont affichés."
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Dans ReFound, vous associez un nom aux 4 derniers chiffres de chaque carte, en indiquant si c'est la carte physique ou Apple Pay / Google Pay. Au retour, vous savez quelle carte présenter. Il s'agit des 4 derniers chiffres, pas du numéro complet de la carte."
+          }
+        ]
+      },
+      {
+        "heading": "Les reçus longs : une seule photo ne suffit pas toujours",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Un long reçu d'épicerie ou de rénovation dépasse souvent ce qu'une photo cadre lisiblement : il faut alors plusieurs images, qui doivent rester ensemble. Sur nos 17 reçus de test, 3 ont plus de 20 lignes d'articles : 44 chez Maxi, 40 chez Walmart et 23 chez RONA+."
+          },
+          {
+            "type": "p",
+            "text": "Avec un scanner de documents, chaque partie peut devenir un fichier séparé, ou une page d'un même PDF si vous pensez à les numériser d'un coup. Et la ligne qui compte pour un retour est souvent au milieu. Dans ReFound, un reçu long se numérise en plusieurs parties et reste un seul reçu, gratuitement."
+          }
+        ]
+      },
+      {
+        "heading": "Au comptoir : ce que les magasins demandent vraiment",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "La plupart des grands magasins demandent le reçu original ou une preuve d'achat valide. Une copie numérique vous aide à retrouver l'information et à la montrer, mais c'est le magasin qui décide de ce qu'il accepte."
+          },
+          {
+            "type": "bullets",
+            "items": [
+              "**Canadian Tire** : la plupart des articles non ouverts se retournent avec le reçu dans les 90 jours suivant l'achat. Sans reçu, le magasin offre une recherche de reçu pour les achats par carte de crédit ou de débit faits dans les 90 jours.",
+              "**Walmart** : avec une preuve d'achat valide, presque tout peut être retourné ou remplacé dans les 90 jours, sauf exceptions.",
+              "**Home Depot** : les achats en magasin se retournent dans les 90 jours avec un reçu valide ; certains articles ont 30 jours et ne sont pas retournés sans reçu.",
+              "**Best Buy** : la plupart des produits se retournent dans les 30 jours suivant l'achat en magasin, et la politique demande le reçu original (la facture)."
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Pour savoir si une photo ou une copie est acceptée, voyez [photo de reçu : preuve d'achat valide pour un retour?](/blog/photo-recu-preuve-achat). Dans ReFound, le mode retour regroupe ce qu'on vous demande au comptoir : le code-barres du reçu quand il a été détecté, le mode de paiement, la photo du reçu et la liste des articles, avec l'article à retourner mis en évidence. ReFound ne décide jamais si un retour est accepté. Plus de détails : [faire un retour en magasin avec son téléphone](/blog/comment-faire-retour-magasin-avec-telephone)."
+          }
+        ]
+      },
+      {
+        "heading": "Scanner de documents ou app de reçus : lequel choisir?",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Si vous voulez seulement archiver une copie, un scanner de documents suffit. Si vous gardez vos reçus pour des retours et des garanties, une app de reçus fait le travail que le scanner vous laisse : dire ce que vous avez acheté, quand le retour se termine et combien de temps dure la garantie."
+          },
+          {
+            "type": "table",
+            "caption": "ReFound : gratuit ou Pro (iPhone et Android)",
+            "headers": [
+              "Gratuit",
+              "ReFound Pro (4,99 $ par mois ou 39,99 $ par an)"
+            ],
+            "rows": [
+              [
+                "Numérisation illimitée : photo, reçus longs en plusieurs parties, import depuis la galerie",
+                "Rappels de retour (3 jours avant) et de garantie (30 jours avant)"
+              ],
+              [
+                "Nom réel du produit, image, lien vers la fiche et garantie, quand l'information est disponible",
+                "Recherche par article, par son nom ou avec la caméra"
+              ],
+              [
+                "Date limite de retour estimée, mode retour, noms de cartes",
+                "Sauvegarde cloud"
+              ],
+              [
+                "Partage d'un reçu, recherche parmi ses reçus (magasin, date, montant)",
+                "—"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "ReFound n'est pas fait pour tout. Ce n'est pas une app de notes de frais ni d'export comptable, il ne surveille pas les rappels de produits et il ne donne pas de remises en argent. Vous pouvez numériser les reçus de n'importe quel marchand ; l'information produit plus riche dépend du marchand et des données disponibles. Voyez la page [application de reçus](/application-recus) et les [tarifs](/tarifs)."
+          },
+          {
+            "type": "p",
+            "text": "Dans tous les cas, gardez l'original d'un reçu important : l'OPC le recommande pour pouvoir faire valoir vos droits, même quand vous en avez une copie."
+          }
+        ]
+      }
+    ],
+    "faqTitle": "Questions fréquentes",
+    "faq": [
+      {
+        "q": "Peut-on scanner ses reçus avec l'app Notes de l'iPhone?",
+        "a": "Oui. Dans Notes, touchez le bouton Pièce jointe, puis Scanner des documents, et placez le reçu face à l'appareil photo. Vous obtenez une copie lisible, mais la ligne reste abrégée et la copie n'indique ni la date limite de retour ni la garantie."
+      },
+      {
+        "q": "Une copie numérisée remplace-t-elle le reçu original?",
+        "a": "Pas toujours. Certains magasins demandent le reçu original pour un retour, et l'OPC recommande de garder l'original même quand vous avez numérisé un reçu sur papier thermique. Voyez [photo de reçu : preuve d'achat valide?](/blog/photo-recu-preuve-achat)."
+      },
+      {
+        "q": "Quelle est la différence entre un scanner de documents et une app de reçus?",
+        "a": "Un scanner de documents garde une image du reçu. Une app de reçus comme ReFound garde aussi l'information utile pour un retour ou une garantie : le nom réel du produit, la date limite de retour estimée et la garantie, quand l'information est disponible."
+      },
+      {
+        "q": "ReFound est-il gratuit?",
+        "a": "Oui, la numérisation illimitée, l'identification des produits, la date limite estimée, le mode retour et les noms de cartes sont gratuits, sur iPhone et Android. ReFound Pro (4,99 $ par mois ou 39,99 $ par an) ajoute les rappels, la recherche par article et la sauvegarde cloud. Voyez les [tarifs](/tarifs)."
+      },
+      {
+        "q": "ReFound connaît-il les délais de retour par catégorie de produit?",
+        "a": "Non. La date limite est estimée selon la politique générale du magasin. Pour l'électronique, les téléphones ou d'autres catégories à délai plus court, vérifiez la politique officielle du magasin."
+      }
+    ],
+    "ctaTitle": "Gardez la copie, et ce que le reçu ne dit pas",
+    "ctaBody": "Numérisez vos reçus dans ReFound : la copie reste lisible, et vous voyez le nom réel des articles, la date limite de retour estimée et la garantie quand l'information est disponible. Gratuit sur iPhone et Android.",
+    "relatedTitle": "Pour aller plus loin",
+    "related": [
+      {
+        "label": "Application de reçus",
+        "href": "/application-recus",
+        "desc": "Ce que fait ReFound avec chaque reçu."
+      },
+      {
+        "label": "Tarifs ReFound",
+        "href": "/tarifs",
+        "desc": "Ce qui est gratuit et ce qui est dans ReFound Pro."
+      },
+      {
+        "label": "Photo de reçu : preuve d'achat valide?",
+        "href": "/blog/photo-recu-preuve-achat",
+        "desc": "Ce que demandent les magasins, mot pour mot."
+      },
+      {
+        "label": "Suivre ses dates limites de retour",
+        "href": "/blog/suivre-dates-limites-retour",
+        "desc": "Exceptions par catégorie et méthodes de suivi."
+      }
+    ],
+    "sourcesTitle": "Sources",
+    "factCheckLabel": "Faits vérifiés le 18 décembre 2026",
+    "sources": [
+      {
+        "label": "Scanner des documents sur votre iPhone ou iPad",
+        "publisher": "Apple",
+        "url": "https://support.apple.com/fr-afri/108963",
+        "accessed": "2026-12-18"
+      },
+      {
+        "label": "Obtenir un remboursement pour des achats effectués avec des cartes de crédit ou de débit via Apple Pay",
+        "publisher": "Apple",
+        "url": "https://support.apple.com/fr-afri/118270",
+        "accessed": "2026-12-18"
+      },
+      {
+        "label": "Scan documents with Google Drive (page consultée en anglais)",
+        "publisher": "Google",
+        "url": "https://support.google.com/drive/answer/3145835?hl=en",
+        "accessed": "2026-12-18"
+      },
+      {
+        "label": "Keep your payment info safe (cartes virtuelles ; page consultée en anglais)",
+        "publisher": "Google",
+        "url": "https://support.google.com/googlepay/answer/7643925?hl=en",
+        "accessed": "2026-12-18"
+      },
+      {
+        "label": "Consumer Tips: Before Purchasing Goods (papier thermique, garder l'original ; page consultée en anglais)",
+        "publisher": "Office de la protection du consommateur",
+        "url": "https://www.opc.gouv.qc.ca/en/consumer/topic/warranties/tip-good",
+        "accessed": "2026-12-18"
+      },
+      {
+        "label": "Des appareils qui marchent : découvrez une nouvelle garantie gratuite",
+        "publisher": "Gouvernement du Québec",
+        "url": "https://www.quebec.ca/nouvelles/actualites/details/des-appareils-qui-marchent-decouvrez-une-nouvelle-garantie-gratuite-72648",
+        "accessed": "2026-12-18"
+      },
+      {
+        "label": "New protections (garantie de bon fonctionnement ; page consultée en anglais)",
+        "publisher": "Office de la protection du consommateur",
+        "url": "https://www.opc.gouv.qc.ca/en/consumer/new-protections",
+        "accessed": "2026-12-18"
+      },
+      {
+        "label": "Returns (page consultée en anglais)",
+        "publisher": "Canadian Tire",
+        "url": "https://www.canadiantire.ca/en/customer-service/returns.html",
+        "accessed": "2026-12-18"
+      },
+      {
+        "label": "Politique de retour",
+        "publisher": "Walmart Canada",
+        "url": "https://walmart.ca/fr/help/article/politique-de-retour/ce1646b50ba449ffa27d48777e8fb459",
+        "accessed": "2026-12-18"
+      },
+      {
+        "label": "Politique de retour des marchandises",
+        "publisher": "Home Depot Canada",
+        "url": "https://www.homedepot.ca/fr/accueil/service-a-la-clientele/politique-de-retour-des-marchandises.html",
+        "accessed": "2026-12-18"
+      },
+      {
+        "label": "Best Buy Return and Exchange Policies (page consultée en anglais)",
+        "publisher": "Best Buy Canada",
+        "url": "https://www.bestbuy.ca/en-ca/help/returns-and-exchanges/best-buy-return-and-exchange-policies",
+        "accessed": "2026-12-18"
+      }
+    ]
+  },
+  "en": {
+    "metaTitle": "Receipt Scanner App vs Document Scanner for Returns | ReFound",
+    "metaDescription": "Notes or Google Drive give you a readable copy. For a return or a warranty, you also need the item, the deadline and the warranty. Real receipt examples.",
+    "keywords": "receipt scanner app, scan receipts with phone, scan receipts iPhone Notes, scan receipts Google Drive, document scanner for receipts, digitize receipts, keep receipts on phone, receipt app Canada, proof of purchase, returns, warranty",
+    "category": "Comparison",
+    "date": "December 18, 2026",
+    "readingTime": "9 min read",
+    "breadcrumb": "Receipt scanner app vs document scanner",
+    "eyebrow": "What ReFound learned",
+    "h1": "Receipt scanner app vs document scanner: is a scan enough for returns and warranties?",
+    "card": {
+      "title": "Receipt scanner app vs document scanner",
+      "subtitle": "The copy stays readable, but it doesn't tell you what you bought, the return deadline or the warranty. Findings from 17 real receipts."
+    },
+    "coverAlt": "Fading paper receipt, a sharp copy on a phone with one line highlighted, and three badges: return deadline, warranty and payment card",
+    "intro": [
+      "A document scanner, like the one in the Notes app on iPhone or in Google Drive on Android, is enough to keep a readable copy of a receipt. For a return or a warranty, it isn't: the copy reproduces abbreviated lines, shows neither the return deadline nor the item's warranty, and doesn't tell you which card to present if you paid with Apple Pay or Google Pay.",
+      "In a year of building ReFound, this is the finding that keeps coming back: document scanners are made for documents, not receipts. On our 17 test receipts, **203 of 258 item lines (79%) are 20 characters or fewer**, and none of these receipts prints the warranty of its items. Here's what a scanner does well, what it misses, and what to use depending on what you need your receipts for."
+    ],
+    "sections": [
+      {
+        "heading": "Scanning receipts with your phone: 5 ways compared",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "To keep a readable image, every digital method works. For a return or a warranty, the difference is elsewhere: do you know what the item is, when the return window ends and how long the warranty lasts?"
+          },
+          {
+            "type": "figure",
+            "src": "/images/blog/scanner-recus-scanner-documents/methodes-en.png",
+            "width": 1200,
+            "height": 675,
+            "alt": "Table comparing five ways to keep receipts (paper, camera roll photo, document scanner, email, receipt app) on five criteria: readable copy, finding the receipt, knowing what the item is, return deadline, warranty",
+            "caption": "Only a receipt app tackles the last three columns, and only with conditions: product name and warranty when the information is available, deadline estimated from the store's general policy."
+          },
+          {
+            "type": "p",
+            "text": "Paper alone is the most fragile option: till receipts are printed on thermal paper, and Quebec's Office de la protection du consommateur (OPC) recommends scanning or photocopying them while keeping the original. A camera roll photo and a document scanner solve the readability problem. So does an emailed receipt, when the store offers one. None of these methods decodes the abbreviated line or works out a date for you."
+          }
+        ]
+      },
+      {
+        "heading": "What a document scanner does well",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "A document scanner gives you a sharp, cropped copy of the receipt, which solves the fading paper problem. It's a good habit, free, and already on your phone."
+          },
+          {
+            "type": "h3",
+            "text": "On iPhone: the Notes app"
+          },
+          {
+            "type": "steps",
+            "items": [
+              "Open Notes and select a note or create a new one.",
+              "Tap the Attachment button, then **Scan Documents**.",
+              "Place the receipt in view of the camera. In Auto mode, the document scans automatically; otherwise, tap the Shutter button.",
+              "Adjust the corners if needed, then tap **Keep Scan**."
+            ]
+          },
+          {
+            "type": "h3",
+            "text": "On Android: Google Drive"
+          },
+          {
+            "type": "steps",
+            "items": [
+              "Open Google Drive and tap the camera icon.",
+              "Take the photo of the receipt, then crop it if needed.",
+              "Name the file, choose PDF or JPG and a location, then save."
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "info",
+            "title": "The file name does all the work",
+            "text": "With a document scanner, you do the filing. Name each file with the store, the date and the main item (e.g. \"Walmart 2026-05-26 cooker\"): otherwise, finding the right receipt in six months means opening scans one by one."
+          }
+        ]
+      },
+      {
+        "heading": "What the copy doesn't tell you: what you bought",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The copy reproduces the printed line, and the printed line is often meaningless if you don't know the store's abbreviations. That's the basic problem we ran into while building ReFound: knowing what's on your receipt."
+          },
+          {
+            "type": "figure",
+            "src": "/images/blog/scanner-recus-scanner-documents/copie-vs-reponses-en.png",
+            "width": 1200,
+            "height": 675,
+            "alt": "Five lines from four real receipts (Home Depot, Walmart, RONA+, Canadian Tire): printed line, product identified by ReFound, then return deadline or warranty",
+            "caption": "What the copy shows, and what you need to know for a return or a warranty. None of these warranties is printed on the receipt."
+          },
+          {
+            "type": "p",
+            "text": "On a real Home Depot receipt with nine painting items, no line contains the word \"paint\" or \"roller\". \"CDN 18 HD <A>\" is an 18-inch paint roller cage; \"PQT/10 RL.4\\\" <A>\" is a 10-pack of 4-inch foam refills. A text search in a scan, when the tool offers one, only finds the printed words."
+          },
+          {
+            "type": "p",
+            "text": "Yet people look for a purchase in their own everyday words. In our own tests, searching for \"article pour dormir\" (something to sleep with) was expected to bring up the pillows; \"paint\" found the gallon of paint, but the French \"peinture\" didn't. A receipt speaks neither your language nor its own: it speaks till codes."
+          },
+          {
+            "type": "p",
+            "text": "In ReFound, each line gets the real product name, an image and a link to the merchant's product page, when the information is available. On our 17 test receipts, ReFound matched a product name to 215 of 258 lines. Item search, in your own words or by showing the item to the camera, is part of [ReFound Pro](/en/pricing)."
+          }
+        ]
+      },
+      {
+        "heading": "What the copy doesn't tell you: the return deadline",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "A receipt gives the purchase date, rarely the deadline: to know it, you need the store's policy and its exceptions. On our 17 test receipts, the estimated return window ranges from 15 days to no limit."
+          },
+          {
+            "type": "table",
+            "caption": "Return window estimated from the general policy, on our 17 test receipts",
+            "headers": [
+              "Window",
+              "Stores (one real receipt each)"
+            ],
+            "rows": [
+              [
+                "15 days",
+                "Sports Experts"
+              ],
+              [
+                "30 days",
+                "BMR, Staples (Bureau en Gros), Dollarama, Maxi, Metro, Princess Auto, Reitmans"
+              ],
+              [
+                "90 days",
+                "Canadian Tire, Home Depot, RONA, Walmart"
+              ],
+              [
+                "365 days",
+                "IKEA; Decathlon for members only"
+              ],
+              [
+                "No deadline",
+                "Giant Tiger (Tigre Géant)"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Category exceptions often shorten that window: at Walmart, almost everything can be returned within 90 days with valid proof of purchase, but not everything; at Canadian Tire and Home Depot, some items such as electronics get 30 days instead of 90. The details are in our guide to [tracking return deadlines](/en/blog/track-return-deadlines)."
+          },
+          {
+            "type": "p",
+            "text": "Real example: the Home Depot paint receipt above is dated September 14, 2026. Its estimated 90-day window ended on December 13, 2026. Nothing on the copy said so."
+          },
+          {
+            "type": "callout",
+            "tone": "warning",
+            "title": "What ReFound does, and what it doesn't",
+            "text": "ReFound shows an estimated return deadline on each receipt, based on the store's **general** policy. It doesn't know category exceptions: for a TV or a phone, check the official policy. The reminder 3 days before the deadline is part of ReFound Pro."
+          }
+        ]
+      },
+      {
+        "heading": "What the copy doesn't tell you: the warranty, which lasts much longer",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "None of our 17 test receipts prints the warranty of its items, yet ReFound found one for 42 of 258 lines. A warranty often runs for years after the return window closes: that's when people look for the receipt and wonder whether the item was covered."
+          },
+          {
+            "type": "table",
+            "caption": "Return and warranty on two real receipts (warranties found by ReFound, when the information is available)",
+            "headers": [
+              "Printed line",
+              "Product",
+              "Estimated return end",
+              "Warranty"
+            ],
+            "rows": [
+              [
+                "VERNIS FINI SAT.BASE EAU 472ML",
+                "Saman water-based interior wood varnish (RONA+, April 19, 2026)",
+                "July 18, 2026",
+                "15-year limited, manufacturer"
+              ],
+              [
+                "SCELLANT SILIC+ C/SDB BC 300ML",
+                "DAP Silicone Plus caulk (RONA+, April 19, 2026)",
+                "July 18, 2026",
+                "Lifetime, manufacturer"
+              ],
+              [
+                "CER ES 5QT",
+                "T-fal Ceramic Essential 5-quart cooker (Walmart, May 26, 2026)",
+                "August 24, 2026",
+                "1 year, manufacturer: until May 26, 2027"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "In Quebec, another protection applies to some goods. Since October 5, 2026, the warranty of good working order covers many new appliances and electronic devices; it ranges from 3 to 6 years depending on the item and runs from the delivery date. The OPC suggests keeping any document that shows that date. For a warranty you often need two proofs: the receipt (purchase date) and the shipping email or delivery slip (delivery date). See [how to tell if something is still under warranty](/en/blog/is-it-still-under-warranty) and our guide to the [warranty of good working order](/en/blog/quebec-warranty-of-good-working-order)."
+          },
+          {
+            "type": "p",
+            "text": "In ReFound, a warranty that was found shows its type (store or manufacturer) and its calculated end date, when the information is available; the manufacturer's or store's terms apply. The reminder 30 days before expiry is part of ReFound Pro. More on the [warranty tracker app](/en/warranty-tracker-app) page."
+          }
+        ]
+      },
+      {
+        "heading": "Apple Pay and Google Pay: the last 4 digits on the receipt aren't your card's",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "If you paid with your phone or watch, the last digits printed on the receipt aren't those of your physical card. At the returns counter, it's a source of confusion we've seen often, and a scan doesn't fix it: it copies the digits without saying which card they belong to."
+          },
+          {
+            "type": "bullets",
+            "items": [
+              "**Apple Pay**: according to Apple, for refunds \"the merchant might use the Apple Pay card number of your payment card in Wallet\", and \"some merchants might ask for more information, such as the last four digits of the Apple Pay card number\". You'll find it in the Wallet app: tap the card, the More button, then Card Number.",
+              "**Google Pay**: Google explains that a virtual card is a digital version of your actual card, with a randomly generated number, shared with the merchant when you pay in store. Only the last 4 digits of that virtual card are shown."
+            ]
+          },
+          {
+            "type": "p",
+            "text": "In ReFound, you give a name to the last 4 digits of each card, noting whether it's the physical card or Apple Pay / Google Pay. At the counter, you know which card to present. It's the last 4 digits, not the full card number."
+          }
+        ]
+      },
+      {
+        "heading": "Long receipts: one photo isn't always enough",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "A long grocery or renovation receipt often doesn't fit legibly in one photo: you then need several images, which must stay together. On our 17 test receipts, 3 have more than 20 item lines: 44 at Maxi, 40 at Walmart and 23 at RONA+."
+          },
+          {
+            "type": "p",
+            "text": "With a document scanner, each part can become a separate file, or a page of the same PDF if you remember to scan them in one go. And the line that matters for a return is often in the middle. In ReFound, a long receipt is scanned in several parts and stays one receipt, for free."
+          }
+        ]
+      },
+      {
+        "heading": "At the counter: what stores actually ask for",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Most major stores ask for the original receipt or valid proof of purchase. A digital copy helps you find the information and show it, but the store decides what it accepts."
+          },
+          {
+            "type": "bullets",
+            "items": [
+              "**Canadian Tire**: most unopened items can be returned with a receipt within 90 days of purchase. Without the receipt, the store offers a receipt look-up for credit or debit card purchases made within 90 days.",
+              "**Walmart**: with valid proof of purchase, almost everything can be returned or replaced within 90 days, with exceptions.",
+              "**Home Depot**: in-store purchases can be returned within 90 days with a valid receipt; some items get 30 days and aren't returned without a receipt.",
+              "**Best Buy**: most products can be returned within 30 days of an in-store purchase, and the policy asks for the original receipt (invoice)."
+            ]
+          },
+          {
+            "type": "p",
+            "text": "To find out whether a photo or copy is accepted, see [is a photo of a receipt valid proof of purchase?](/en/blog/receipt-photo-proof-of-purchase). In ReFound, return mode gathers what the counter asks for: the receipt barcode when it was detected, the payment method, the receipt photo and the item list, with the item to return highlighted. ReFound never decides whether a return is accepted. More: [returning items in store with your phone](/en/blog/how-to-return-items-in-store-with-your-phone)."
+          }
+        ]
+      },
+      {
+        "heading": "Document scanner or receipt scanner app: which one?",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "If you only want to archive a copy, a document scanner is enough. If you keep receipts for returns and warranties, a receipt app does the work the scanner leaves to you: telling you what you bought, when the return window ends and how long the warranty lasts."
+          },
+          {
+            "type": "table",
+            "caption": "ReFound: free or Pro (iPhone and Android)",
+            "headers": [
+              "Free",
+              "ReFound Pro ($4.99 a month or $39.99 a year)"
+            ],
+            "rows": [
+              [
+                "Unlimited scanning: photo, long receipts in several parts, import from your photo library",
+                "Return reminders (3 days before) and warranty reminders (30 days before)"
+              ],
+              [
+                "Real product name, image, link to the product page and warranty, when the information is available",
+                "Item search, by name or with the camera"
+              ],
+              [
+                "Estimated return deadline, return mode, card names",
+                "Cloud backup"
+              ],
+              [
+                "Sharing a receipt, searching your receipts (store, date, amount)",
+                "—"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "ReFound isn't built for everything. It isn't an expense-report or accounting-export app, it doesn't monitor product recalls and it doesn't give cash back. You can scan receipts from any merchant; richer product information depends on the merchant and available data. See the [receipt app](/en/receipt-app) page and [pricing](/en/pricing)."
+          },
+          {
+            "type": "p",
+            "text": "Either way, keep the original of an important receipt: the OPC recommends it so you can enforce your rights, even when you have a copy."
+          }
+        ]
+      }
+    ],
+    "faqTitle": "Frequently asked questions",
+    "faq": [
+      {
+        "q": "Can I scan receipts with the iPhone Notes app?",
+        "a": "Yes. In Notes, tap the Attachment button, then Scan Documents, and place the receipt in view of the camera. You get a readable copy, but the line stays abbreviated and the copy shows neither the return deadline nor the warranty."
+      },
+      {
+        "q": "Does a scanned copy replace the original receipt?",
+        "a": "Not always. Some stores ask for the original receipt for a return, and Quebec's OPC recommends keeping the original even after scanning a thermal-paper receipt. See [is a photo of a receipt valid proof of purchase?](/en/blog/receipt-photo-proof-of-purchase)."
+      },
+      {
+        "q": "What's the difference between a document scanner and a receipt scanner app?",
+        "a": "A document scanner keeps an image of the receipt. A receipt app like ReFound also keeps what you need for a return or a warranty: the real product name, the estimated return deadline and the warranty, when the information is available."
+      },
+      {
+        "q": "Is ReFound free?",
+        "a": "Yes: unlimited scanning, product identification, the estimated deadline, return mode and card names are free, on iPhone and Android. ReFound Pro ($4.99 a month or $39.99 a year) adds reminders, item search and cloud backup. See [pricing](/en/pricing)."
+      },
+      {
+        "q": "Does ReFound know return windows by product category?",
+        "a": "No. The deadline is estimated from the store's general policy. For electronics, phones or other categories with a shorter window, check the store's official policy."
+      }
+    ],
+    "ctaTitle": "Keep the copy, and what the receipt doesn't say",
+    "ctaBody": "Scan your receipts in ReFound: the copy stays readable, and you see the items' real names, the estimated return deadline and the warranty when the information is available. Free on iPhone and Android.",
+    "relatedTitle": "Keep reading",
+    "related": [
+      {
+        "label": "Receipt app",
+        "href": "/en/receipt-app",
+        "desc": "What ReFound does with each receipt."
+      },
+      {
+        "label": "ReFound pricing",
+        "href": "/en/pricing",
+        "desc": "What's free and what's in ReFound Pro."
+      },
+      {
+        "label": "Is a receipt photo valid proof of purchase?",
+        "href": "/en/blog/receipt-photo-proof-of-purchase",
+        "desc": "What stores ask for, word for word."
+      },
+      {
+        "label": "Tracking return deadlines",
+        "href": "/en/blog/track-return-deadlines",
+        "desc": "Category exceptions and tracking methods."
+      }
+    ],
+    "sourcesTitle": "Sources",
+    "factCheckLabel": "Facts checked on December 18, 2026",
+    "sources": [
+      {
+        "label": "How to scan documents on your iPhone or iPad",
+        "publisher": "Apple",
+        "url": "https://support.apple.com/en-by/108963",
+        "accessed": "2026-12-18"
+      },
+      {
+        "label": "Get a refund for purchases made with credit or debit cards using Apple Pay",
+        "publisher": "Apple",
+        "url": "https://support.apple.com/HT212779",
+        "accessed": "2026-12-18"
+      },
+      {
+        "label": "Scan documents with Google Drive",
+        "publisher": "Google",
+        "url": "https://support.google.com/drive/answer/3145835?hl=en",
+        "accessed": "2026-12-18"
+      },
+      {
+        "label": "Keep your payment info safe (virtual cards)",
+        "publisher": "Google",
+        "url": "https://support.google.com/googlepay/answer/7643925?hl=en",
+        "accessed": "2026-12-18"
+      },
+      {
+        "label": "Consumer Tips: Before Purchasing Goods (thermal paper, keep the original)",
+        "publisher": "Office de la protection du consommateur",
+        "url": "https://www.opc.gouv.qc.ca/en/consumer/topic/warranties/tip-good",
+        "accessed": "2026-12-18"
+      },
+      {
+        "label": "New protections (warranty of good working order)",
+        "publisher": "Office de la protection du consommateur",
+        "url": "https://www.opc.gouv.qc.ca/en/consumer/new-protections",
+        "accessed": "2026-12-18"
+      },
+      {
+        "label": "Des appareils qui marchent : découvrez une nouvelle garantie gratuite (page in French)",
+        "publisher": "Gouvernement du Québec",
+        "url": "https://www.quebec.ca/nouvelles/actualites/details/des-appareils-qui-marchent-decouvrez-une-nouvelle-garantie-gratuite-72648",
+        "accessed": "2026-12-18"
+      },
+      {
+        "label": "Returns",
+        "publisher": "Canadian Tire",
+        "url": "https://www.canadiantire.ca/en/customer-service/returns.html",
+        "accessed": "2026-12-18"
+      },
+      {
+        "label": "Politique de retour (page in French)",
+        "publisher": "Walmart Canada",
+        "url": "https://walmart.ca/fr/help/article/politique-de-retour/ce1646b50ba449ffa27d48777e8fb459",
+        "accessed": "2026-12-18"
+      },
+      {
+        "label": "Politique de retour des marchandises (page in French)",
+        "publisher": "Home Depot Canada",
+        "url": "https://www.homedepot.ca/fr/accueil/service-a-la-clientele/politique-de-retour-des-marchandises.html",
+        "accessed": "2026-12-18"
+      },
+      {
+        "label": "Best Buy Return and Exchange Policies",
+        "publisher": "Best Buy Canada",
+        "url": "https://www.bestbuy.ca/en-ca/help/returns-and-exchanges/best-buy-return-and-exchange-policies",
+        "accessed": "2026-12-18"
+      }
+    ]
+  }
+}

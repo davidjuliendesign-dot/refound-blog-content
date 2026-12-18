@@ -27,6 +27,12 @@ Règles :
   Home Depot, RONA, Walmart), 365 jours (IKEA ; Decathlon pour les membres seulement), aucune date limite
   (Tigre Géant). Costco : ne pas utiliser la date du kit (voir `kit/README.md`).
 
+- **3 reçus sur 17 ont plus de 20 lignes d'articles** : Maxi & Cie (44), Walmart (40), RONA+ (23). Un reçu
+  long tient souvent sur plusieurs photos (calculé le 18 décembre 2026).
+- **Sur le reçu Home Depot (9 articles de peinture), aucune ligne imprimée ne contient « peinture » ni
+  « rouleau »** (ex. « CDN 18 HD <A> » = monture de rouleau de 18 po) : une recherche dans le texte d'un scan ne
+  trouve que les mots imprimés (calculé le 18 décembre 2026).
+
 Recalcul : `python3 -c` sur `kit/receipts.json` (lignes, `printed` ≤ 20 caractères, `name` différent de
 `printed`, `warranty.duration` présent, écart `returnDeadline` - `date`).
 
@@ -108,7 +114,7 @@ voisins (ne pas viser la même intention, y renvoyer) : /blog/comment-faire-reto
 
 1. Pilier (comparaison, intention d'achat) : pourquoi un scanner de documents ou la photo dans la galerie ne
    suffit pas pour des reçus, et ce qu'il faut vraiment pour un retour ou une garantie. Les problèmes vus en
-   un an (sections 1 et 3), ce que fait ReFound pour chacun (facts/product.md).
+   un an (sections 1 et 3), ce que fait ReFound pour chacun (facts/product.md). — publié : scanner-recus-scanner-documents (18 décembre 2026).
 2. Savoir ce qui est sur son reçu : les lignes abrégées décodées (79 % des lignes de nos reçus de test font
    20 caractères ou moins), exemples réels du kit.
 3. Apple Pay et Google Pay : pourquoi les derniers chiffres sur le reçu ne sont pas ceux de votre carte, et
