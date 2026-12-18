@@ -66,6 +66,15 @@ Dit par David le 18 décembre 2026 (après un an à bâtir ReFound) :
 - ReFound pense autrement : on ne se contente pas de faire comme les autres, on crée une nouvelle solution,
   qui se transformera peut-être un jour en une solution 100 % automatique au moment de l'achat.
 
+Tirés des messages de David à l'agent Vibecode de l'app mobile (27-29 septembre 2026, ses tests réels) :
+- Les gens cherchent un achat avec leurs mots de tous les jours, pas avec ceux du reçu : en cherchant
+  « article pour dormir », David s'attendait à voir les oreillers.
+- La recherche doit marcher dans les deux langues : « paint » trouvait le gallon de peinture, mais pas « peinture ».
+- Les fautes de frappe sont normales (« literie » / « laiterie ») et une recherche ne doit pas pour autant
+  mélanger les résultats : en cherchant « chandail noir », on ne veut pas voir des graines de chia noires.
+- Un reçu long tient sur plusieurs photos, et il faut pouvoir les partager ensemble, en un seul partage.
+(Dans facts/product.md, la recherche par article est dans ReFound Pro : ne jamais la dire gratuite.)
+
 Comment l'utiliser :
 - Ces constats se présentent comme l'expérience de ReFound (« en un an à bâtir ReFound, nous avons constaté
   que… »), jamais comme un test chiffré : David n'a pas donné de chiffres de précision, n'en invente aucun.
@@ -106,5 +115,7 @@ voisins (ne pas viser la même intention, y renvoyer) : /blog/comment-faire-reto
    comment reconnaître la bonne carte au comptoir (vérifier chez Apple et Google ; noms de cartes dans ReFound).
 4. Scanner un reçu long (Costco, épicerie, rénovation) sans perdre de lignes : ce qui se perd avec une seule
    photo ; reçus longs en plusieurs parties dans ReFound.
-5. Le retour au comptoir avec son téléphone, vu sous l'angle du code-barres du reçu : seulement si l'angle
+5. Retrouver un article acheté il y a des mois quand le reçu dit « HLT NEO WK 4LB » : chercher avec ses
+   propres mots, en français ou en anglais (constats de recherche ci-dessus ; recherche par article = Pro).
+6. Le retour au comptoir avec son téléphone, vu sous l'angle du code-barres du reçu : seulement si l'angle
    ne recoupe pas /blog/comment-faire-retour-magasin-avec-telephone ; sinon, intégrer ce constat au pilier.
