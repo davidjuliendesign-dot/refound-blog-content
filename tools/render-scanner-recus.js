@@ -2,7 +2,8 @@
 // Gabarits :
 //  - cover() : couverture 1200×630 sans texte dépendant de la langue (reçu papier → scanner de documents (page
 //    plate) vs reçu « compris » : ligne surlignée, pastilles retour / garantie / carte).
-//  - methods() : matrice méthodes × critères (5 × 5), une pastille par cellule : vert = oui, doré = sous condition,
+//  - frame() : reçu court vs reçu long dans le même cadre de scanner (texte qui rapetisse), lignes réelles du kit.
+//  - methods() (non utilisé dans la version finale de l'article, gardé comme gabarit) : matrice méthodes × critères (5 × 5), une pastille par cellule : vert = oui, doré = sous condition,
 //    gris = à faire soi-même / non. Réutilisable pour toute comparaison « façons de faire » à critères qualitatifs.
 const { chromium } = require('playwright');
 const fs = require('fs'); const path = require('path');
@@ -50,10 +51,50 @@ function cover() {
   <div class="pills">
     <div class="pill"><div class="dot" style="background:#F6B82822;border:3px solid var(--gold);color:var(--gold)">90</div><div class="bar2" style="width:150px;background:var(--gold)"></div></div>
     <div class="pill"><div class="dot" style="background:#1EB88522;border:3px solid var(--green);color:var(--green)">✓</div><div class="bar2" style="width:230px;background:var(--green)"></div></div>
-    <div class="pill"><div class="dot" style="background:#8491A422;border:3px solid var(--muted);color:var(--fg);font-size:22px">••••</div><div class="bar2" style="width:110px;background:var(--muted)"></div></div>
   </div>
   <img class="logo" src="${LOGO}"></div>`;
 }
+
+
+// frame() : schéma « le scanner cadre les 4 coins, pas le texte » : deux cadres de téléphone de même taille,
+// reçu court (texte grand) vs reçu long (texte minuscule), avec les vraies lignes de deux reçus du kit.
+// Ce n'est pas une capture d'écran : marqueurs de coins dessinés, aucune interface d'app.
+const KIT = JSON.parse(fs.readFileSync(path.join(S, '..', 'kit/receipts.json'), 'utf8')).receipts;
+const esc = x => String(x).replace(/\\u0026/g, '&').replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function frame(t) {
+  const rec = slug => KIT.find(r => r.slug === slug).items.map(i => `<div class="l"><span>${esc(i.printed)}</span><span>${Number(i.total).toFixed(2).replace('.', t.dec)}</span></div>`).join('');
+  const box = (slug, fs, lh, label, sub, color) => `<div class="col"><div class="ph"><div class="vf"><div class="rw">
+      <i class="c tl"></i><i class="c tr"></i><i class="c bl"></i><i class="c br"></i>
+      <div class="rc" style="font-size:${fs}px;line-height:${lh}">${rec(slug)}</div></div></div></div>
+    <div class="lb"><b class="h" style="color:${color}">${label}</b><span>${sub}</span></div></div>`;
+  return `<style>${CSS}
+  .wrap{width:1200px;height:675px;padding:36px 56px 26px;display:flex;flex-direction:column}
+  .eyebrow{color:var(--green);font-weight:700;letter-spacing:.12em;text-transform:uppercase;font-size:15px}
+  h1{font-size:31px;line-height:1.12;margin-top:6px;font-weight:800}
+  .cols{display:flex;gap:60px;justify-content:center;margin-top:16px}
+  .col{display:flex;gap:22px;align-items:center}
+  .ph{width:200px;height:400px;border-radius:30px;background:#0E1116;border:3px solid #2E3440;padding:22px 12px}
+  .vf{position:relative;height:100%;display:flex;align-items:center;justify-content:center}
+  .rw{position:relative;flex:0 0 auto}.rc{width:max-content;background:#F4F1E8;color:#2A2D33;font-family:ui-monospace,Menlo,monospace;font-weight:700;padding:6% 7%;max-height:100%;overflow:hidden}
+  .l{display:flex;justify-content:space-between;gap:6px;white-space:nowrap}
+  .c{position:absolute;width:16px;height:16px;border-color:var(--gold);border-style:solid;border-width:0}
+  .tl{top:-6px;left:-6px;border-top-width:4px;border-left-width:4px}.tr{top:-6px;right:-6px;border-top-width:4px;border-right-width:4px}
+  .bl{bottom:-6px;left:-6px;border-bottom-width:4px;border-left-width:4px}.br{bottom:-6px;right:-6px;border-bottom-width:4px;border-right-width:4px}
+  .lb{width:250px;display:flex;flex-direction:column;gap:8px}.lb b{font-size:24px;line-height:1.15}.lb span{color:var(--muted);font-size:16px;line-height:1.35}
+  </style><div class="wrap"><div class="eyebrow">${t.eyebrow}</div><h1 class="h">${t.title}</h1>
+  <div class="cols">${box('home-depot', 8.2, 1.6, t.a[0], t.a[1], 'var(--green)')}${box('maxi', 4.8, 1.45, t.b[0], t.b[1], 'var(--gold)')}</div>
+  <div class="foot"><p>${t.src}</p><img src="${LOGO}"></div></div>`;
+}
+const F = {
+  fr: { dec: ',', eyebrow: 'Ce que ReFound a appris · reçus longs', title: 'Le scanner cadre les 4 coins du reçu, peu importe la taille du texte',
+    a: ['Reçu court : 9 lignes', 'Le reçu remplit le cadre : le texte reste assez grand pour être lu.'],
+    b: ['Reçu long : 44 lignes', 'Pour faire entrer les 4 coins, on recule : le texte devient presque illisible, même pour un lecteur de texte (OCR).'],
+    src: 'Schéma ReFound, pas une capture d’écran · lignes de deux reçus réels (Home Depot, Maxi) dessinées à la même taille d’écran · le scanner repère les coins du document (aide Apple et Google)' },
+  en: { dec: '.', eyebrow: 'What ReFound learned · long receipts', title: 'The scanner frames the receipt’s 4 corners, whatever the text size',
+    a: ['Short receipt: 9 lines', 'The receipt fills the frame: the text stays large enough to read.'],
+    b: ['Long receipt: 44 lines', 'To fit all 4 corners, you step back: the text becomes almost unreadable, even for a text reader (OCR).'],
+    src: 'ReFound diagram, not a screenshot · lines from two real receipts (Home Depot, Maxi) drawn at the same screen size · the scanner detects the document’s corners (Apple and Google help)' }
+};
 
 // t: {eyebrow,title,cols:[...5],rows:[[label, [k,text]x5]], legend:[g,o,n], src}
 function methods(t) {
@@ -114,8 +155,8 @@ const M = {
   await p.screenshot({ path: path.join(out, 'cover.png') }); await p.close();
   for (const l of ['fr', 'en']) {
     p = await b.newPage({ viewport: { width: 1200, height: 675 } });
-    await p.setContent(methods(M[l])); await p.evaluate(() => document.fonts.ready);
-    await p.screenshot({ path: path.join(out, `methodes-${l}.png`) }); await p.close();
+    await p.setContent(frame(F[l])); await p.evaluate(() => document.fonts.ready);
+    await p.screenshot({ path: path.join(out, `quatre-coins-${l}.png`) }); await p.close();
   }
   await b.close();
 })();

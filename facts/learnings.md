@@ -72,6 +72,25 @@ Dit par David le 18 décembre 2026 (après un an à bâtir ReFound) :
 - ReFound pense autrement : on ne se contente pas de faire comme les autres, on crée une nouvelle solution,
   qui se transformera peut-être un jour en une solution 100 % automatique au moment de l'achat.
 
+Dit par David le 18 décembre 2026 (retour sur l'article scanner-recus-scanner-documents) :
+- Un scanner de documents ne connaît pas la grosseur du texte : il trouve les 4 coins du reçu et prend la photo,
+  peu importe la taille du texte. Pour un reçu vraiment long, il faut se reculer très loin et le texte devient
+  pratiquement illisible, même pour les lecteurs qui doivent en sortir le texte. C'est là que la plupart des
+  scanners de reçus échouent.
+- Les lecteurs OCR (comme ceux intégrés chez Apple ou Google) sortent les lettres, mais ne comprennent pas le
+  contenu. ReFound fait lire le reçu par l'OCR, puis le fait analyser par l'IA pour qu'elle comprenne ce que c'est,
+  ce qui permet parfois de rattraper des erreurs de l'OCR grâce au contexte.
+  (À publier seulement ainsi : « ReFound utilise l'OCR et l'IA pour comprendre le reçu ; le contexte aide parfois
+  à rattraper une erreur de lecture ». Pas de « meilleur lecteur OCR » (superlatif invérifiable), aucun
+  fournisseur, aucune étape technique : section 4.)
+- Pour un retour en magasin, ReFound reproduit le code-barres déjà imprimé sur le reçu, que les marchands
+  utilisent pour retrouver la transaction dans leur propre système. Beaucoup de gens croient que l'information est
+  dans le code-barres, mais ce n'est pas le cas : elle est dans le système du marchand, et la lecture du
+  code-barres lui dit où aller chercher la transaction, qui doit donc déjà exister. Un faux code-barres ou un faux
+  reçu ne fonctionne pas, car la transaction ne serait pas répertoriée dans le système du magasin.
+  (Pour le sujet 6 de la série. Un fait sur le fonctionnement des systèmes de caisse se vérifie à une source
+  officielle avant d'être généralisé ; sinon, le présenter comme ce que ReFound a constaté.)
+
 Tirés des messages de David à l'agent Vibecode de l'app mobile (27-29 septembre 2026, ses tests réels) :
 - Les gens cherchent un achat avec leurs mots de tous les jours, pas avec ceux du reçu : en cherchant
   « article pour dormir », David s'attendait à voir les oreillers.
@@ -107,6 +126,9 @@ En cas de doute : décrire ce que voit l'utilisateur dans l'app, pas ce qui se p
 
 ## 5. Série « Ce que ReFound a appris » (sujets à traiter, un à la fois, dans l'ordre)
 
+Règle (David, 18 décembre 2026) : un article = UN point. Ne pas couvrir dans un article les sujets prévus
+pour d'autres articles de la série ; y renvoyer une fois qu'ils sont publiés.
+
 Avant chaque sujet, vérifier la cannibalisation avec le sitemap. Pages codées déjà en ligne sur des sujets
 voisins (ne pas viser la même intention, y renvoyer) : /blog/comment-faire-retour-magasin-avec-telephone,
 /blog/recu-efface-quoi-faire, /blog/comment-numeriser-recus-application-mobile,
@@ -114,7 +136,8 @@ voisins (ne pas viser la même intention, y renvoyer) : /blog/comment-faire-reto
 
 1. Pilier (comparaison, intention d'achat) : pourquoi un scanner de documents ou la photo dans la galerie ne
    suffit pas pour des reçus, et ce qu'il faut vraiment pour un retour ou une garantie. Les problèmes vus en
-   un an (sections 1 et 3), ce que fait ReFound pour chacun (facts/product.md). — publié : scanner-recus-scanner-documents (18 décembre 2026).
+   un an (sections 1 et 3), ce que fait ReFound pour chacun (facts/product.md). — publié : scanner-recus-scanner-documents (18 décembre 2026 ; resserré le même jour sur le cadrage des
+   reçus longs et la lecture sans compréhension, à la demande de David).
 2. Savoir ce qui est sur son reçu : les lignes abrégées décodées (79 % des lignes de nos reçus de test font
    20 caractères ou moins), exemples réels du kit.
 3. Apple Pay et Google Pay : pourquoi les derniers chiffres sur le reçu ne sont pas ceux de votre carte, et
@@ -125,3 +148,5 @@ voisins (ne pas viser la même intention, y renvoyer) : /blog/comment-faire-reto
    propres mots, en français ou en anglais (constats de recherche ci-dessus ; recherche par article = Pro).
 6. Le retour au comptoir avec son téléphone, vu sous l'angle du code-barres du reçu : seulement si l'angle
    ne recoupe pas /blog/comment-faire-retour-magasin-avec-telephone ; sinon, intégrer ce constat au pilier.
+   Angle donné par David le 18 déc. 2026 : le code-barres ne contient pas l'achat, il dit au magasin où trouver
+   la transaction dans son système ; ReFound reproduit ce code-barres ; un faux code-barres ne marche pas.
