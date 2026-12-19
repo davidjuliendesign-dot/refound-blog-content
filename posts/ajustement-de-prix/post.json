@@ -4,8 +4,8 @@
   "frPath": "/blog/ajustement-de-prix",
   "enPath": "/en/blog/price-adjustment-after-purchase",
   "datePublished": "2026-11-11T09:00:00-05:00",
-  "dateModified": "2026-11-11T09:00:00-05:00",
-  "lastFactCheck": "2026-11-11",
+  "dateModified": "2026-12-19T09:00:00-05:00",
+  "lastFactCheck": "2026-12-19",
   "cover": {
     "src": "/images/blog/ajustement-de-prix/cover.png",
     "width": 1200,
@@ -18,8 +18,8 @@
   ],
   "fr": {
     "metaTitle": "Ajustement de prix après l'achat : Walmart, Best Buy, IKEA | ReFound",
-    "metaDescription": "Le prix a baissé après votre achat? Délais d'ajustement de prix chez Walmart, Best Buy, IKEA, Home Depot et Decathlon, et calcul pour le Vendredi fou 2026.",
-    "keywords": "ajustement de prix, ajustement de prix après achat, baisse de prix après achat remboursement, ajustement de prix Walmart, ajustement de prix Best Buy, ajustement de prix IKEA, ajustement de prix Vendredi fou 2026, protection de prix Canada, appariement de prix, différence de prix reçu",
+    "metaDescription": "Le prix a baissé après votre achat? Délais d'ajustement de prix chez Walmart, Best Buy, IKEA, Home Depot et Decathlon, et calcul pour le Boxing Day 2026.",
+    "keywords": "ajustement de prix, ajustement de prix après achat, baisse de prix après achat remboursement, ajustement de prix Walmart, ajustement de prix Best Buy, ajustement de prix IKEA, ajustement de prix Boxing Day 2026, baisse de prix après achat Boxing Day, protection de prix Canada, appariement de prix, différence de prix reçu",
     "category": "Guide",
     "date": "11 novembre 2026",
     "readingTime": "8 min de lecture",
@@ -28,12 +28,12 @@
     "h1": "Ajustement de prix après l'achat : quels magasins remboursent la différence?",
     "card": {
       "title": "Le prix a baissé après votre achat? Délais par magasin",
-      "subtitle": "Walmart, Best Buy, IKEA, Home Depot, Decathlon : qui rembourse la différence, dans quel délai, et la date d'achat qui couvre le Vendredi fou 2026."
+      "subtitle": "Walmart, Best Buy, IKEA, Home Depot, Decathlon : qui rembourse la différence, dans quel délai, et si un achat du Vendredi fou couvre une baisse au Boxing Day 2026."
     },
-    "coverAlt": "Reçu stylisé montrant un aspirateur acheté 349,99 le 11 novembre puis à 279,99 le 27 novembre, une différence de 70 $, et une pastille « +30 jours »",
+    "coverAlt": "Reçu stylisé montrant un aspirateur acheté 349,99 le 27 novembre (Vendredi fou) puis à 279,99 le 26 décembre (Boxing Day), une différence de 70 $, et une pastille « +30 jours »",
     "intro": [
       "Réponse courte : plusieurs grands détaillants canadiens remboursent la différence si leur propre prix baisse peu après votre achat, à condition de présenter le reçu à temps. **Walmart, Best Buy et IKEA** donnent **30 jours**, **Home Depot** aussi, mais seulement pour les **gros électroménagers**, et **Decathlon** donne **14 jours**. Chaque magasin ajoute ses conditions : article identique, prix réduit encore en vigueur, exclusion des liquidations ou de certaines offres limitées.",
-      "Ce guide compare les politiques officielles vérifiées le 11 novembre 2026, calcule la date d'achat la plus ancienne qui permet de profiter d'une baisse du **Vendredi fou (27 novembre 2026)** et explique pourquoi la ligne abrégée d'un reçu peut compliquer la demande."
+      "Ce guide compare les politiques officielles vérifiées le 19 décembre 2026, calcule si un achat du Vendredi fou est encore couvert par une baisse du **Boxing Day (26 décembre 2026)** et explique pourquoi la ligne abrégée d'un reçu peut compliquer la demande."
     ],
     "sections": [
       {
@@ -58,11 +58,11 @@
         "blocks": [
           {
             "type": "p",
-            "text": "Le délai le plus courant est de 30 jours après l'achat, avec le reçu. Les conditions, elles, varient beaucoup d'un magasin à l'autre : voici ce que disent les pages officielles consultées le 11 novembre 2026."
+            "text": "Le délai le plus courant est de 30 jours après l'achat, avec le reçu. Les conditions, elles, varient beaucoup d'un magasin à l'autre : voici ce que disent les pages officielles consultées le 19 décembre 2026."
           },
           {
             "type": "table",
-            "caption": "Baisse du prix du magasin après l'achat : politiques officielles (vérifiées le 11 novembre 2026)",
+            "caption": "Baisse du prix du magasin après l'achat : politiques officielles (vérifiées le 19 décembre 2026)",
             "headers": [
               "Magasin",
               "Délai",
@@ -85,25 +85,25 @@
               [
                 "IKEA",
                 "30 jours après la date d'achat",
-                "Même numéro d'article. Demande faite pendant la période de promotion. Exclus : services, aliments, articles « Tel quel », comptoirs et panneaux muraux sur mesure. Offres limitées dans le temps ou en quantité possiblement exclues",
+                "Même numéro d'article. Demande faite pendant la période de promotion. Ne se combine pas avec une autre offre ou un rabais (coupon) déjà appliqué au même article. Exclus : services, aliments, articles « Tel quel », comptoirs et panneaux muraux sur mesure",
                 "Reçu ou numéro de commande"
               ],
               [
                 "Home Depot",
                 "30 jours après l'achat",
-                "Gros électroménagers seulement (laveuses, sécheuses, réfrigérateurs et congélateurs de plus de 12 pi³, cuisinières, fours et tables de cuisson encastrés, lave-vaisselle encastrés, etc.). Une baisse chez un concurrent ne compte pas",
+                "Gros électroménagers seulement (laveuses, sécheuses, réfrigérateurs et congélateurs de plus de 12 pi³, cuisinières, fours et tables de cuisson encastrés, lave-vaisselle, et aussi centres à boissons et celliers encastrés, micro-ondes à hotte intégrée et hottes). Une baisse chez un concurrent ne compte pas",
                 "Reçu original ou preuve d'achat, au comptoir de service"
               ],
               [
                 "Decathlon",
                 "14 jours après la date d'achat",
-                "Le prix réduit doit être encore en vigueur au moment de la demande. Achat en magasin : demande en magasin. Achat en ligne : formulaire du service à la clientèle. Exclu : Decathlon Pro",
+                "Un seul ajustement par achat. Le prix réduit doit être encore en vigueur au moment de la demande. Achat en magasin : demande en magasin. Achat en ligne : formulaire du service à la clientèle. Exclu : Decathlon Pro",
                 "Preuve d'achat"
               ],
               [
                 "RONA",
                 "Appariement jusqu'à 30 jours après l'achat",
-                "Prix d'un concurrent en vigueur le jour de votre achat. La page ne décrit pas d'ajustement si RONA baisse son propre prix",
+                "Prix d'un concurrent en vigueur le jour de votre achat. Les prix du Vendredi fou, du Cyber Monday et du Boxing Day (jour ou semaine) sont exclus. La page ne décrit pas d'ajustement si RONA baisse son propre prix",
                 "Preuve de l'achat original chez RONA"
               ],
               [
@@ -124,7 +124,7 @@
             "type": "callout",
             "tone": "info",
             "title": "Et Costco?",
-            "text": "Costco Canada publie une politique d'ajustement de prix sur son site de service à la clientèle, mais la page n'était pas accessible à notre vérification le 11 novembre 2026. Nous ne reprenons donc pas ses conditions ici : consultez-la directement avant de vous y fier."
+            "text": "Costco Canada publie une politique d'ajustement de prix sur son site de service à la clientèle, mais la page n'était pas accessible à notre vérification du 11 novembre 2026, et notre recherche du 19 décembre 2026 n'a pas trouvé la page canadienne. Nous ne reprenons donc pas ses conditions ici : consultez-la directement avant de vous y fier."
           },
           {
             "type": "p",
@@ -133,65 +133,70 @@
         ]
       },
       {
-        "heading": "Vendredi fou 2026 : la date d'achat qui compte",
+        "heading": "Boxing Day 2026 : un achat du Vendredi fou est-il encore couvert?",
         "blocks": [
           {
             "type": "p",
-            "text": "Pour profiter d'une baisse du Vendredi fou le 27 novembre 2026, un achat fait le **28 octobre 2026 ou après** reste dans une fenêtre de 30 jours, et un achat fait le **13 novembre ou après** reste dans une fenêtre de 14 jours. Ces dates sont calculées par ReFound à partir des délais officiels."
+            "text": "Oui, mais de justesse : un achat fait le **27 novembre 2026** (Vendredi fou) reste dans une fenêtre de 30 jours jusqu'au **27 décembre 2026**, le lendemain du Boxing Day. Dans une fenêtre de 14 jours, il est sorti depuis le 11 décembre. Pour qu'une baisse du 26 décembre compte, l'achat doit dater du **26 novembre 2026 ou après** (30 jours) ou du **12 décembre 2026 ou après** (14 jours). Ces dates sont calculées par ReFound à partir des délais officiels."
           },
           {
             "type": "p",
-            "text": "Le graphique part d'un achat fait aujourd'hui, le 11 novembre 2026. Chez Walmart, Best Buy, IKEA et Home Depot (gros électroménagers), la fenêtre de 30 jours se termine le 11 décembre et couvre le Vendredi fou. Chez Decathlon, la fenêtre de 14 jours se termine le 25 novembre, deux jours avant."
+            "text": "Le graphique part d'un achat fait le Vendredi fou. Chez Walmart, Best Buy, IKEA et Home Depot (gros électroménagers), la fenêtre de 30 jours se termine le 27 décembre et couvre le Boxing Day avec un seul jour de marge. Chez Decathlon, la fenêtre de 14 jours se termine le 11 décembre, deux semaines avant."
           },
           {
             "type": "figure",
             "src": "/images/blog/ajustement-de-prix/fenetres-ajustement-fr.png",
             "width": 1200,
             "height": 675,
-            "alt": "Graphique : pour un achat le 11 novembre 2026, la fenêtre d'ajustement de prix se termine le 11 décembre chez Walmart, Best Buy, IKEA et Home Depot (gros électroménagers), et le 25 novembre chez Decathlon, avant le Vendredi fou du 27 novembre",
-            "caption": "Pour un achat le 11 novembre 2026, seule la fenêtre de 14 jours de Decathlon se termine avant le Vendredi fou. Calcul ReFound d'après les politiques officielles, vérifiées le 11 novembre 2026."
+            "alt": "Graphique : pour un achat le 27 novembre 2026 (Vendredi fou), la fenêtre d'ajustement de prix se termine le 27 décembre chez Walmart, Best Buy, IKEA et Home Depot (gros électroménagers), un jour après le Boxing Day du 26 décembre, et le 11 décembre chez Decathlon",
+            "caption": "Pour un achat le Vendredi fou 2026, seule la fenêtre de 14 jours de Decathlon se termine avant le Boxing Day. Calcul ReFound d'après les politiques officielles, vérifiées le 19 décembre 2026."
           },
           {
             "type": "table",
-            "caption": "Date d'achat la plus ancienne pour qu'une baisse de prix tombe dans la fenêtre (calcul ReFound)",
+            "caption": "Votre date d'achat couvre-t-elle une baisse au Boxing Day, le 26 décembre 2026? (calcul ReFound)",
             "headers": [
-              "Le prix baisse le…",
-              "Fenêtre de 30 jours (Walmart, Best Buy, IKEA, Home Depot électroménagers)",
-              "Fenêtre de 14 jours (Decathlon)"
+              "Date d'achat",
+              "Fin de la fenêtre de 30 jours (Walmart, Best Buy, IKEA, Home Depot électroménagers)",
+              "Fin de la fenêtre de 14 jours (Decathlon)"
             ],
             "rows": [
               [
-                "Vendredi fou, 27 novembre 2026",
-                "Achat le 28 octobre ou après",
-                "Achat le 13 novembre ou après"
+                "27 novembre 2026 (Vendredi fou)",
+                "27 décembre 2026 : Boxing Day couvert, à un jour près",
+                "11 décembre 2026 : Boxing Day non couvert"
               ],
               [
-                "Cyber Monday, 30 novembre 2026",
-                "Achat le 31 octobre ou après",
-                "Achat le 16 novembre ou après"
+                "30 novembre 2026 (Cyber Monday)",
+                "30 décembre 2026 : couvert",
+                "14 décembre 2026 : non couvert"
               ],
               [
-                "Lendemain de Noël, 26 décembre 2026",
-                "Achat le 26 novembre ou après",
-                "Achat le 12 décembre ou après"
+                "12 décembre 2026",
+                "11 janvier 2027 : couvert",
+                "26 décembre 2026 : couvert, le dernier jour"
+              ],
+              [
+                "19 décembre 2026",
+                "18 janvier 2027 : couvert",
+                "2 janvier 2027 : couvert"
               ]
             ]
           },
           {
             "type": "p",
-            "text": "Les politiques ne précisent pas si le jour de l'achat compte comme le premier jour. Faites votre demande au moins un jour avant la date du tableau pour éviter un refus à la limite."
+            "text": "Les politiques ne précisent pas si le jour de l'achat compte comme le premier jour. Pour un achat du Vendredi fou, faites la demande dès le 26 décembre plutôt que le 27, pour éviter un refus à la limite. Et chez Walmart, l'achat doit avoir été fait en magasin."
           },
           {
             "type": "h3",
-            "text": "Les conditions qui comptent le plus pendant les soldes"
+            "text": "Les conditions qui comptent le plus pendant le Boxing Day"
           },
           {
             "type": "bullets",
             "items": [
-              "**Best Buy** affiche une garantie « Black Friday Price » du 19 novembre au 27 novembre 2026 : un article portant cette mention ne doit pas baisser davantage pendant la vente, et s'il baisse quand même, la demande suit la même procédure d'appariement.",
-              "**IKEA** exige que la demande soit faite pendant la période de promotion. Si la vente se termine avant que vous passiez au magasin, la fenêtre de 30 jours ne suffit plus. Les offres limitées dans le temps ou en quantité peuvent aussi être exclues : lisez les conditions de l'offre.",
+              "**Best Buy** affiche deux garanties pour les Fêtes 2026 (page consultée en anglais) : un article marqué « Boxing Day Price Now » garde le même prix pendant la vente, à partir du 24 décembre 2026 et le jour du Boxing Day, le 26 décembre ; un article marqué « Lowest Price of Dec. » ne doit pas baisser davantage pendant tout le mois de décembre 2026, Boxing Day compris.",
+              "**IKEA** exige que la demande soit faite pendant la période de promotion. Si la vente se termine avant que vous passiez au magasin, la fenêtre de 30 jours ne suffit plus. L'ajustement ne se combine pas non plus avec une autre offre ou un coupon déjà appliqué au même article.",
               "**Walmart** exclut les articles en liquidation. Une baisse « Clearance » ne donne donc pas droit au remboursement de la différence.",
-              "**Decathlon** demande que le prix réduit soit encore en vigueur au moment de la demande. Une vente d'une seule journée doit être réclamée le jour même."
+              "**Decathlon** demande que le prix réduit soit encore en vigueur au moment de la demande et n'accorde qu'un ajustement par achat. Une vente d'une seule journée doit être réclamée le jour même."
             ]
           }
         ]
@@ -254,6 +259,10 @@
           },
           {
             "type": "p",
+            "text": "Le problème dépasse cet exemple. Sur nos reçus de test (17 reçus réels de 17 magasins), **203 lignes sur 258 (79 %) font 20 caractères ou moins**. Sur un reçu IKEA réel, « BJÖRKASEN laptp stnd » est le support pour ordinateur portable BJÖRKÅSEN, beige, et « GULVIAL hand twl 40x » l'essuie-mains GULVIAL beige : la couleur n'est pas imprimée, alors qu'IKEA exige un numéro d'article identique."
+          },
+          {
+            "type": "p",
             "text": "Deux autres obstacles reviennent souvent. Le papier thermique pâlit avec la chaleur et le temps (voyez [quoi faire avec un reçu effacé](/blog/recu-efface-quoi-faire)). Et le reçu n'est pas toujours entre les mains de la personne qui voit la baisse de prix."
           },
           {
@@ -308,7 +317,7 @@
       },
       {
         "q": "Best Buy fait-il des ajustements de prix?",
-        "a": "Oui. Si Best Buy réduit son propre prix après votre achat, présentez le reçu original dans les 30 jours suivant l'achat. Pour le Vendredi fou 2026, les articles marqués « Black Friday Price » ont une garantie du 19 au 27 novembre 2026."
+        "a": "Oui. Si Best Buy réduit son propre prix après votre achat, présentez le reçu original dans les 30 jours suivant l'achat. Pour les Fêtes 2026, un article marqué « Boxing Day Price Now » garde son prix du 24 au 26 décembre 2026, et un article marqué « Lowest Price of Dec. » ne doit pas baisser davantage en décembre 2026."
       },
       {
         "q": "Quel est le délai d'ajustement de prix chez IKEA?",
@@ -350,37 +359,37 @@
         "label": "Pricing policy (price drop refund within 30 days)",
         "publisher": "Walmart Canada",
         "url": "https://www.walmart.ca/en/help/article/pricing-policy/0677cc5f171e42509e9dbf66ba09be7a",
-        "accessed": "2026-11-11"
+        "accessed": "2026-12-19"
       },
       {
         "label": "Prix (remboursement de la différence)",
         "publisher": "Walmart Canada",
         "url": "https://www.walmart.ca/fr/help/article/prix/f748be9369fd474ca5a1e153c6a1a8a3",
-        "accessed": "2026-11-11"
+        "accessed": "2026-12-19"
       },
       {
         "label": "Making Sure You Get the Best Price",
         "publisher": "Best Buy Canada",
         "url": "https://www.bestbuy.ca/en-ca/help/holiday-shopping-at-best-buy/making-sure-you-get-the-best-price",
-        "accessed": "2026-11-11"
+        "accessed": "2026-12-19"
       },
       {
         "label": "Price Adjustment Policy",
         "publisher": "IKEA Canada",
         "url": "https://www.ikea.com/ca/en/customer-service/terms-conditions/price-adjustment-policy-pub77233d80",
-        "accessed": "2026-11-11"
+        "accessed": "2026-12-19"
       },
       {
         "label": "What is The Home Depot's price guarantee?",
         "publisher": "The Home Depot Canada",
         "url": "https://www.homedepot.ca/en/home/customer-support/home-depot-price-guarantee.html",
-        "accessed": "2026-11-11"
+        "accessed": "2026-12-19"
       },
       {
         "label": "Price Adjustment Policy",
         "publisher": "Decathlon Canada",
         "url": "https://decathlon.ca/en/help/Price-Adjustment-Policy",
-        "accessed": "2026-11-11"
+        "accessed": "2026-12-19"
       },
       {
         "label": "What is your price adjustment policy?",
@@ -392,27 +401,33 @@
         "label": "In-store price guarantee",
         "publisher": "RONA",
         "url": "https://rona.ca/en/in-store-price-guarantee",
-        "accessed": "2026-11-11"
+        "accessed": "2026-12-19"
       },
       {
         "label": "Price match information and policies",
         "publisher": "Staples Canada",
         "url": "https://help.staples.ca/hc/en-us/articles/360026191891-Price-match-information-and-policies",
-        "accessed": "2026-11-11"
+        "accessed": "2026-12-19"
       },
       {
         "label": "Pricing policy",
         "publisher": "Canadian Tire",
-        "url": "https://www.canadiantire.ca/en/customer-service/policies/pricing.html",
-        "accessed": "2026-11-11"
+        "url": "https://www.canadiantire.ca/en/customer-service/policies/pricing-policy.html",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "Returns",
+        "publisher": "Canadian Tire",
+        "url": "https://www.canadiantire.ca/en/customer-service/returns.html",
+        "accessed": "2026-12-19"
       }
     ],
-    "factCheckLabel": "Faits vérifiés le 11 novembre 2026"
+    "factCheckLabel": "Faits vérifiés le 19 décembre 2026"
   },
   "en": {
     "metaTitle": "Price Adjustment After Purchase: Walmart, Best Buy, IKEA | ReFound",
-    "metaDescription": "Price dropped after you bought it? Price adjustment windows at Walmart, Best Buy, IKEA, Home Depot and Decathlon, plus the Black Friday 2026 math.",
-    "keywords": "price adjustment, price adjustment after purchase, price drop after purchase refund, Walmart price adjustment Canada, Best Buy price adjustment, IKEA price adjustment, Black Friday 2026 price adjustment, price protection Canada, price match, price difference receipt",
+    "metaDescription": "Price dropped after you bought it? Price adjustment windows at Walmart, Best Buy, IKEA, Home Depot and Decathlon, plus the Boxing Day 2026 math.",
+    "keywords": "price adjustment, price adjustment after purchase, price drop after purchase refund, Walmart price adjustment Canada, Best Buy price adjustment, IKEA price adjustment, Boxing Day 2026 price adjustment, price drop after Black Friday purchase, price protection Canada, price match, price difference receipt",
     "category": "Guide",
     "date": "November 11, 2026",
     "readingTime": "8 min read",
@@ -421,12 +436,12 @@
     "h1": "Price Adjustment After Purchase: Which Canadian Stores Refund the Difference?",
     "card": {
       "title": "Price dropped after you bought it? Windows by store",
-      "subtitle": "Walmart, Best Buy, IKEA, Home Depot, Decathlon: who refunds the difference, how long you have, and the purchase date that covers Black Friday 2026."
+      "subtitle": "Walmart, Best Buy, IKEA, Home Depot, Decathlon: who refunds the difference, how long you have, and whether a Black Friday purchase covers a Boxing Day 2026 drop."
     },
-    "coverAlt": "Stylized receipt showing a vacuum bought for 349.99 on November 11, then 279.99 on November 27, a $70 difference, and a \"+30 days\" badge",
+    "coverAlt": "Stylized receipt showing a vacuum bought for 349.99 on November 27 (Black Friday), then 279.99 on December 26 (Boxing Day), a $70 difference, and a \"+30 days\" badge",
     "intro": [
       "Short answer: several major Canadian retailers refund the difference if their own price drops shortly after you buy, as long as you bring the receipt in time. **Walmart, Best Buy and IKEA** give you **30 days**, **Home Depot** does too but only for **major appliances**, and **Decathlon** gives **14 days**. Each store adds its own conditions: an identical item, a lower price still in effect, and exclusions for clearance or some limited offers.",
-      "This guide compares the official policies as checked on November 11, 2026, works out the earliest purchase date that still lets you benefit from a **Black Friday (November 27, 2026)** price drop, and explains why an abbreviated receipt line can get in the way of your claim."
+      "This guide compares the official policies as checked on December 19, 2026, works out whether a Black Friday purchase is still covered by a **Boxing Day (December 26, 2026)** price drop, and explains why an abbreviated receipt line can get in the way of your claim."
     ],
     "sections": [
       {
@@ -451,11 +466,11 @@
         "blocks": [
           {
             "type": "p",
-            "text": "The most common window is 30 days after purchase, with the receipt. The conditions vary a lot from store to store: here is what the official pages said on November 11, 2026."
+            "text": "The most common window is 30 days after purchase, with the receipt. The conditions vary a lot from store to store: here is what the official pages said on December 19, 2026."
           },
           {
             "type": "table",
-            "caption": "Store's own price drop after purchase: official policies (checked November 11, 2026)",
+            "caption": "Store's own price drop after purchase: official policies (checked December 19, 2026)",
             "headers": [
               "Store",
               "Window",
@@ -478,25 +493,25 @@
               [
                 "IKEA",
                 "30 days after the original purchase date",
-                "Identical article number. Request made during the promotional sale period. Excluded: services, food, As-is items, custom countertops and wall panels. Time-limited or limited-quantity offers may be excluded",
+                "Identical article number. Request made during the promotional sale period. Can't be combined with another offer or a discount (coupon) already applied to the same item. Excluded: services, food, As-is items, custom countertops and wall panels",
                 "Receipt or order number"
               ],
               [
                 "Home Depot",
                 "30 days after purchase",
-                "Major appliances only (washers, dryers, refrigerators and freezers over 12 cu. ft., ranges, built-in wall ovens and cooktops, built-in dishwashers, etc.). A competitor's price drop doesn't count",
+                "Major appliances only (washers, dryers, refrigerators and freezers over 12 cu. ft., ranges, built-in wall ovens and cooktops, dishwashers, plus built-in beverage and wine centres, over-the-range microwaves and range hoods). A competitor's price drop doesn't count",
                 "Original receipt or proof of purchase, at the Service Desk"
               ],
               [
                 "Decathlon",
                 "14 days after the original purchase date",
-                "The lower price must still be in effect when you ask. In-store purchase: ask in store. Online purchase: customer service form. Excluded: Decathlon Pro",
+                "One adjustment per purchase. The lower price must still be in effect when you ask. In-store purchase: ask in store. Online purchase: customer service form. Excluded: Decathlon Pro",
                 "Proof of purchase"
               ],
               [
                 "RONA",
                 "Price match up to 30 days after purchase",
-                "Competitor's price in effect on your purchase date. The page doesn't describe an adjustment if RONA lowers its own price",
+                "Competitor's price in effect on your purchase date. Black Friday, Cyber Monday and Boxing Day (day or week) prices are excluded. The page doesn't describe an adjustment if RONA lowers its own price",
                 "Proof of the original RONA purchase"
               ],
               [
@@ -517,7 +532,7 @@
             "type": "callout",
             "tone": "info",
             "title": "What about Costco?",
-            "text": "Costco Canada publishes a price adjustment policy on its customer service site, but the page was not accessible to our check on November 11, 2026. We don't repeat its terms here: read it directly before relying on it."
+            "text": "Costco Canada publishes a price adjustment policy on its customer service site, but the page was not accessible to our check on November 11, 2026, and our search on December 19, 2026 did not turn up the Canadian page. We don't repeat its terms here: read it directly before relying on it."
           },
           {
             "type": "p",
@@ -526,65 +541,70 @@
         ]
       },
       {
-        "heading": "Black Friday 2026: the purchase date that matters",
+        "heading": "Boxing Day 2026: is a Black Friday purchase still covered?",
         "blocks": [
           {
             "type": "p",
-            "text": "To benefit from a Black Friday price drop on November 27, 2026, a purchase made on **October 28, 2026 or later** is still inside a 30-day window, and a purchase made on **November 13 or later** is still inside a 14-day window. ReFound calculated these dates from the official windows."
+            "text": "Yes, but only just: a purchase made on **November 27, 2026** (Black Friday) stays inside a 30-day window until **December 27, 2026**, the day after Boxing Day. In a 14-day window, it has been out since December 11. For a December 26 price drop to count, the purchase has to be dated **November 26, 2026 or later** (30 days) or **December 12, 2026 or later** (14 days). ReFound calculated these dates from the official windows."
           },
           {
             "type": "p",
-            "text": "The chart starts from a purchase made today, November 11, 2026. At Walmart, Best Buy, IKEA and Home Depot (major appliances), the 30-day window ends on December 11 and covers Black Friday. At Decathlon, the 14-day window ends on November 25, two days before."
+            "text": "The chart starts from a Black Friday purchase. At Walmart, Best Buy, IKEA and Home Depot (major appliances), the 30-day window ends on December 27 and covers Boxing Day with a single day to spare. At Decathlon, the 14-day window ends on December 11, two weeks before."
           },
           {
             "type": "figure",
             "src": "/images/blog/ajustement-de-prix/fenetres-ajustement-en.png",
             "width": 1200,
             "height": 675,
-            "alt": "Chart: for a purchase on November 11, 2026, the price adjustment window ends December 11 at Walmart, Best Buy, IKEA and Home Depot (major appliances), and November 25 at Decathlon, before Black Friday on November 27",
-            "caption": "For a purchase on November 11, 2026, only Decathlon's 14-day window ends before Black Friday. ReFound calculation based on official policies, checked November 11, 2026."
+            "alt": "Chart: for a purchase on November 27, 2026 (Black Friday), the price adjustment window ends December 27 at Walmart, Best Buy, IKEA and Home Depot (major appliances), one day after Boxing Day on December 26, and December 11 at Decathlon",
+            "caption": "For a Black Friday 2026 purchase, only Decathlon's 14-day window ends before Boxing Day. ReFound calculation based on official policies, checked December 19, 2026."
           },
           {
             "type": "table",
-            "caption": "Earliest purchase date for a price drop to fall inside the window (ReFound calculation)",
+            "caption": "Does your purchase date cover a Boxing Day price drop on December 26, 2026? (ReFound calculation)",
             "headers": [
-              "Price drops on…",
-              "30-day window (Walmart, Best Buy, IKEA, Home Depot appliances)",
-              "14-day window (Decathlon)"
+              "Purchase date",
+              "End of 30-day window (Walmart, Best Buy, IKEA, Home Depot appliances)",
+              "End of 14-day window (Decathlon)"
             ],
             "rows": [
               [
-                "Black Friday, November 27, 2026",
-                "Bought October 28 or later",
-                "Bought November 13 or later"
+                "November 27, 2026 (Black Friday)",
+                "December 27, 2026: Boxing Day covered, by one day",
+                "December 11, 2026: Boxing Day not covered"
               ],
               [
-                "Cyber Monday, November 30, 2026",
-                "Bought October 31 or later",
-                "Bought November 16 or later"
+                "November 30, 2026 (Cyber Monday)",
+                "December 30, 2026: covered",
+                "December 14, 2026: not covered"
               ],
               [
-                "Boxing Day, December 26, 2026",
-                "Bought November 26 or later",
-                "Bought December 12 or later"
+                "December 12, 2026",
+                "January 11, 2027: covered",
+                "December 26, 2026: covered, on the last day"
+              ],
+              [
+                "December 19, 2026",
+                "January 18, 2027: covered",
+                "January 2, 2027: covered"
               ]
             ]
           },
           {
             "type": "p",
-            "text": "The policies don't say whether the purchase day counts as day one. Make your request at least a day before the date in the table to avoid a refusal at the limit."
+            "text": "The policies don't say whether the purchase day counts as day one. For a Black Friday purchase, ask on December 26 rather than the 27th to avoid a refusal at the limit. And at Walmart, the purchase has to have been made in a store."
           },
           {
             "type": "h3",
-            "text": "The conditions that matter most during sales"
+            "text": "The conditions that matter most on Boxing Day"
           },
           {
             "type": "bullets",
             "items": [
-              "**Best Buy** has a \"Black Friday Price\" guarantee from November 19 through November 27, 2026: an item with that badge shouldn't go any lower during the sale, and if it does, you request the difference through the same price match process.",
-              "**IKEA** requires the request to be made during the promotional sale period. If the sale ends before you get to the store, the 30-day window no longer helps. Time-limited or limited-quantity offers may also be excluded: read the offer's terms.",
+              "**Best Buy** lists two guarantees for the 2026 holidays: an item marked \"Boxing Day Price Now\" keeps the same price during the sale, starting December 24, 2026 and including Boxing Day, December 26; an item marked \"Lowest Price of Dec.\" shouldn't go any lower throughout December 2026, Boxing Day included.",
+              "**IKEA** requires the request to be made during the promotional sale period. If the sale ends before you get to the store, the 30-day window no longer helps. The adjustment also can't be combined with another offer or a coupon already applied to the same item.",
               "**Walmart** excludes clearance items. A Clearance markdown doesn't qualify for a refund of the difference.",
-              "**Decathlon** requires the lower price to still be in effect when you ask. A one-day sale has to be claimed that day."
+              "**Decathlon** requires the lower price to still be in effect when you ask and allows one adjustment per purchase. A one-day sale has to be claimed that day."
             ]
           }
         ]
@@ -647,6 +667,10 @@
           },
           {
             "type": "p",
+            "text": "The problem goes beyond this example. On our test receipts (17 real receipts from 17 stores), **203 of 258 lines (79%) are 20 characters or less**. On a real IKEA receipt, \"BJÖRKASEN laptp stnd\" is the BJÖRKÅSEN laptop stand in beige, and \"GULVIAL hand twl 40x\" the beige GULVIAL hand towel: the colour isn't printed, yet IKEA requires an identical article number."
+          },
+          {
+            "type": "p",
             "text": "Two other obstacles come up often. Thermal paper fades with heat and time (see [what to do with a faded receipt](/en/blog/faded-receipt-what-to-do)). And the receipt isn't always with the person who spots the price drop."
           },
           {
@@ -701,7 +725,7 @@
       },
       {
         "q": "Does Best Buy Canada do price adjustments?",
-        "a": "Yes. If Best Buy lowers its own price after your purchase, bring your original receipt within 30 days of purchase. For Black Friday 2026, items marked \"Black Friday Price\" have a guarantee from November 19 to 27, 2026."
+        "a": "Yes. If Best Buy lowers its own price after your purchase, bring your original receipt within 30 days of purchase. For the 2026 holidays, an item marked \"Boxing Day Price Now\" keeps its price from December 24 to 26, 2026, and an item marked \"Lowest Price of Dec.\" shouldn't go any lower in December 2026."
       },
       {
         "q": "What is IKEA Canada's price adjustment window?",
@@ -743,37 +767,37 @@
         "label": "Pricing policy (price drop refund within 30 days)",
         "publisher": "Walmart Canada",
         "url": "https://www.walmart.ca/en/help/article/pricing-policy/0677cc5f171e42509e9dbf66ba09be7a",
-        "accessed": "2026-11-11"
+        "accessed": "2026-12-19"
       },
       {
         "label": "Prix (remboursement de la différence)",
         "publisher": "Walmart Canada",
         "url": "https://www.walmart.ca/fr/help/article/prix/f748be9369fd474ca5a1e153c6a1a8a3",
-        "accessed": "2026-11-11"
+        "accessed": "2026-12-19"
       },
       {
         "label": "Making Sure You Get the Best Price",
         "publisher": "Best Buy Canada",
         "url": "https://www.bestbuy.ca/en-ca/help/holiday-shopping-at-best-buy/making-sure-you-get-the-best-price",
-        "accessed": "2026-11-11"
+        "accessed": "2026-12-19"
       },
       {
         "label": "Price Adjustment Policy",
         "publisher": "IKEA Canada",
         "url": "https://www.ikea.com/ca/en/customer-service/terms-conditions/price-adjustment-policy-pub77233d80",
-        "accessed": "2026-11-11"
+        "accessed": "2026-12-19"
       },
       {
         "label": "What is The Home Depot's price guarantee?",
         "publisher": "The Home Depot Canada",
         "url": "https://www.homedepot.ca/en/home/customer-support/home-depot-price-guarantee.html",
-        "accessed": "2026-11-11"
+        "accessed": "2026-12-19"
       },
       {
         "label": "Price Adjustment Policy",
         "publisher": "Decathlon Canada",
         "url": "https://decathlon.ca/en/help/Price-Adjustment-Policy",
-        "accessed": "2026-11-11"
+        "accessed": "2026-12-19"
       },
       {
         "label": "What is your price adjustment policy?",
@@ -785,21 +809,27 @@
         "label": "In-store price guarantee",
         "publisher": "RONA",
         "url": "https://rona.ca/en/in-store-price-guarantee",
-        "accessed": "2026-11-11"
+        "accessed": "2026-12-19"
       },
       {
         "label": "Price match information and policies",
         "publisher": "Staples Canada",
         "url": "https://help.staples.ca/hc/en-us/articles/360026191891-Price-match-information-and-policies",
-        "accessed": "2026-11-11"
+        "accessed": "2026-12-19"
       },
       {
         "label": "Pricing policy",
         "publisher": "Canadian Tire",
-        "url": "https://www.canadiantire.ca/en/customer-service/policies/pricing.html",
-        "accessed": "2026-11-11"
+        "url": "https://www.canadiantire.ca/en/customer-service/policies/pricing-policy.html",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "Returns",
+        "publisher": "Canadian Tire",
+        "url": "https://www.canadiantire.ca/en/customer-service/returns.html",
+        "accessed": "2026-12-19"
       }
     ],
-    "factCheckLabel": "Facts checked November 11, 2026"
+    "factCheckLabel": "Facts checked December 19, 2026"
   }
 }

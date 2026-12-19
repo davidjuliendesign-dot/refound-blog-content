@@ -1,5 +1,5 @@
 // Visuels de posts/ajustement-de-prix. Usage: node render-ajustement-prix.js <outDir> [prefix]
-// calendar() de render-walmart.js réutilisé pour des fenêtres d'ajustement de prix (achat le même jour, fins différentes, repère Vendredi fou).
+// calendar() de render-walmart.js réutilisé pour des fenêtres d'ajustement de prix (achat le Vendredi fou, fins différentes, repère Boxing Day ; mis à jour le 19 déc. 2026).
 const { chromium } = require('playwright');
 const fs = require('fs'); const path = require('path');
 const S = __dirname;
@@ -83,26 +83,26 @@ function calendar(t) {
 }
 
 const C = {
-  fr: { eyebrow: 'Achat le 11 novembre 2026', title: 'Jusqu’à quand une baisse de prix compte-t-elle?',
+  fr: { eyebrow: 'Achat le Vendredi fou, 27 novembre 2026', title: 'Une baisse au Boxing Day compte-t-elle encore?',
     ln: 'Fenêtre d’ajustement de prix', le: '',
-    rows: [['Walmart', 'Achat en magasin, 30 jours, avec reçu', '2026-11-11', '2026-12-11', null, '11 déc.'],
-      ['Best Buy', 'Son propre prix réduit, 30 jours', '2026-11-11', '2026-12-11', null, '11 déc.'],
-      ['IKEA', '30 jours, demande pendant la promotion', '2026-11-11', '2026-12-11', null, '11 déc.'],
-      ['Home Depot', 'Gros électroménagers seulement, 30 jours', '2026-11-11', '2026-12-11', null, '11 déc.'],
-      ['Decathlon', '14 jours, prix réduit encore en vigueur', '2026-11-11', '2026-11-25', null, '25 nov.', 1]],
-    axis: ['2026-11-01', '2026-12-31'], marker: ['2026-11-27', 'Vendredi fou · 27 nov.'],
-    ticks: [['2026-11-01', '1er nov.'], ['2026-11-15', '15 nov.'], ['2026-12-01', '1er déc.'], ['2026-12-15', '15 déc.'], ['2026-12-31', '31 déc.']],
-    src: 'Calcul ReFound d’après les politiques officielles · vérifié le 11 novembre 2026 · à l’échelle' },
-  en: { eyebrow: 'Bought on November 11, 2026', title: 'Until when does a price drop count?',
+    rows: [['Walmart', 'Achat en magasin, 30 jours, avec reçu', '2026-11-27', '2026-12-27', null, '27 déc.'],
+      ['Best Buy', 'Son propre prix réduit, 30 jours', '2026-11-27', '2026-12-27', null, '27 déc.'],
+      ['IKEA', '30 jours, demande pendant la promotion', '2026-11-27', '2026-12-27', null, '27 déc.'],
+      ['Home Depot', 'Gros électroménagers seulement, 30 jours', '2026-11-27', '2026-12-27', null, '27 déc.'],
+      ['Decathlon', '14 jours, prix réduit encore en vigueur', '2026-11-27', '2026-12-11', null, '11 déc.', 1]],
+    axis: ['2026-11-15', '2027-01-05'], marker: ['2026-12-26', 'Boxing Day · 26 déc.'],
+    ticks: [['2026-11-15', '15 nov.'], ['2026-12-01', '1er déc.'], ['2026-12-15', '15 déc.'], ['2027-01-01', '1er janv.']],
+    src: 'Calcul ReFound d’après les politiques officielles · vérifié le 19 décembre 2026 · à l’échelle' },
+  en: { eyebrow: 'Bought on Black Friday, November 27, 2026', title: 'Does a Boxing Day price drop still count?',
     ln: 'Price adjustment window', le: '',
-    rows: [['Walmart', 'In-store purchase, 30 days, with receipt', '2026-11-11', '2026-12-11', null, 'Dec 11'],
-      ['Best Buy', 'Its own price reduced, 30 days', '2026-11-11', '2026-12-11', null, 'Dec 11'],
-      ['IKEA', '30 days, ask during the promotion', '2026-11-11', '2026-12-11', null, 'Dec 11'],
-      ['Home Depot', 'Major appliances only, 30 days', '2026-11-11', '2026-12-11', null, 'Dec 11'],
-      ['Decathlon', '14 days, lower price still in effect', '2026-11-11', '2026-11-25', null, 'Nov 25', 1]],
-    axis: ['2026-11-01', '2026-12-31'], marker: ['2026-11-27', 'Black Friday · Nov 27'],
-    ticks: [['2026-11-01', 'Nov 1'], ['2026-11-15', 'Nov 15'], ['2026-12-01', 'Dec 1'], ['2026-12-15', 'Dec 15'], ['2026-12-31', 'Dec 31']],
-    src: 'ReFound calculation based on official policies · checked November 11, 2026 · to scale' }
+    rows: [['Walmart', 'In-store purchase, 30 days, with receipt', '2026-11-27', '2026-12-27', null, 'Dec 27'],
+      ['Best Buy', 'Its own price reduced, 30 days', '2026-11-27', '2026-12-27', null, 'Dec 27'],
+      ['IKEA', '30 days, ask during the promotion', '2026-11-27', '2026-12-27', null, 'Dec 27'],
+      ['Home Depot', 'Major appliances only, 30 days', '2026-11-27', '2026-12-27', null, 'Dec 27'],
+      ['Decathlon', '14 days, lower price still in effect', '2026-11-27', '2026-12-11', null, 'Dec 11', 1]],
+    axis: ['2026-11-15', '2027-01-05'], marker: ['2026-12-26', 'Boxing Day · Dec 26'],
+    ticks: [['2026-11-15', 'Nov 15'], ['2026-12-01', 'Dec 1'], ['2026-12-15', 'Dec 15'], ['2027-01-01', 'Jan 1']],
+    src: 'ReFound calculation based on official policies · checked December 19, 2026 · to scale' }
 };
 
 function cover() {
@@ -122,9 +122,9 @@ function cover() {
   </style><div class="c"><div class="left"><img src="${LOGO}"><div class="big h"><em>$</em>&#8202;↓</div>
   <div class="chips"><div class="chip h" style="color:var(--gold)">14</div><div class="chip h" style="color:var(--green)">30</div></div></div>
   <div class="r"><div class="t">REÇU · RECEIPT</div>
-  <div class="l"><span>11/11/2026</span><span></span></div>
+  <div class="l"><span>27/11/2026</span><span></span></div>
   <div class="l"><span>ASPIRATEUR / VACUUM</span><span>349,99</span></div>
-  <hr><div class="l"><span>27/11/2026</span><span>★</span></div>
+  <hr><div class="l"><span>26/12/2026</span><span>★</span></div>
   <div class="l"><span><s>349,99</s></span><span class="n">279,99</span></div>
   <div class="l"><span>Δ</span><span class="n">−70,00</span></div><hr>
   <div style="height:54px;background:repeating-linear-gradient(90deg,#2A2D33 0 3px,transparent 3px 6px,#2A2D33 6px 7px,transparent 7px 11px)"></div></div>
