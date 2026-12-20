@@ -1,0 +1,707 @@
+{
+  "schemaVersion": 1,
+  "slug": "comprendre-recu-lignes-abregees",
+  "frPath": "/blog/comprendre-recu-lignes-abregees",
+  "enPath": "/en/blog/how-to-read-a-receipt",
+  "datePublished": "2026-12-20T09:00:00-05:00",
+  "dateModified": "2026-12-20T09:00:00-05:00",
+  "lastFactCheck": "2026-12-20",
+  "cover": {
+    "src": "/images/blog/comprendre-recu-lignes-abregees/cover.png",
+    "width": 1200,
+    "height": 630
+  },
+  "assets": [
+    "cover.png",
+    "lignes-fr.png",
+    "lignes-en.png",
+    "types-lignes-fr.png",
+    "types-lignes-en.png"
+  ],
+  "fr": {
+    "metaTitle": "Comprendre son reçu : que veulent dire les lignes abrégées? | ReFound",
+    "metaDescription": "« BAT VIC FUS HR », « ECOFRAIS », « CONSIGNE » : comment savoir ce qu'est chaque ligne de votre reçu. 258 lignes de vrais reçus décodées par ReFound.",
+    "keywords": "comprendre son reçu, lire un reçu de caisse, abréviations reçu, que veut dire sur mon reçu, ligne abrégée reçu, écofrais reçu, consigne reçu, numéro d'article reçu, reçu Québec, application reçus",
+    "category": "Guide",
+    "date": "20 décembre 2026",
+    "readingTime": "7 min de lecture",
+    "breadcrumb": "Comprendre son reçu : les lignes abrégées",
+    "eyebrow": "Ce que ReFound a appris",
+    "h1": "Comprendre son reçu : que veulent dire les lignes abrégées?",
+    "card": {
+      "title": "Comprendre son reçu : que veulent dire les lignes abrégées?",
+      "subtitle": "79 % des lignes de nos reçus de test font 20 caractères ou moins. Comment savoir ce que vous avez acheté, ligne par ligne."
+    },
+    "coverAlt": "Reçu papier aux lignes abrégées sous une loupe, relié à des fiches de produits identifiés",
+    "intro": [
+      "Une ligne de reçu comme « BAT VIC FUS HR » est le nom du produit raccourci par la caisse du magasin : des mots coupés à deux ou trois lettres, parfois un seul mot comme « Jupes », parfois une ligne qui n'est pas un produit du tout (« ECOFRAIS », « CONSIGNE »). Pour savoir ce que c'est, cherchez le numéro d'article sur le site du magasin, comparez avec l'emballage ou le prix, ou numérisez le reçu dans une app qui associe le nom complet du produit.",
+      "Savoir ce qui est sur son reçu, c'est le problème de base que nous avons rencontré en un an à bâtir ReFound. Sur les 258 lignes d'articles de nos 17 reçus de test, 203 (79 %) font 20 caractères ou moins. Voici ce que nous avons appris en les décodant, avec de vraies lignes."
+    ],
+    "sections": [
+      {
+        "heading": "Pourquoi les lignes d'un reçu sont-elles abrégées?",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Le reçu imprime la courte description que le magasin a enregistrée dans sa caisse, pas le nom écrit sur l'emballage. Elle suffit au caissier et au système du magasin, mais elle dit rarement clairement ce que vous avez acheté."
+          },
+          {
+            "type": "p",
+            "text": "Sur nos 17 reçus de test (17 magasins du Québec et d'Ottawa, 2025-2026), la ligne imprimée est presque toujours plus courte que le nom du produit : « DETRT NTTY LIQ » pour un détartrant liquide pour cafetière de 414 mL, « GULVIAL bath twl 70x » pour une serviette de bain IKEA. Aucun de ces reçus n'explique ses abréviations."
+          },
+          {
+            "type": "figure",
+            "src": "/images/blog/comprendre-recu-lignes-abregees/lignes-fr.png",
+            "width": 1200,
+            "height": 675,
+            "alt": "Graphique à barres : sur 258 lignes de 17 reçus réels, 203 font 20 caractères ou moins, ReFound a associé un nom plus complet à 215, 42 ont une garantie trouvée, 25 tiennent en un seul mot et 11 ne sont pas des produits",
+            "caption": "Ce que nous avons constaté sur 258 lignes d'articles de 17 reçus réels (calcul ReFound, 20 décembre 2026)."
+          }
+        ]
+      },
+      {
+        "heading": "Ce que nous avons constaté sur 258 lignes de vrais reçus",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Une ligne de reçu se range presque toujours dans l'un de cinq types. Les reconnaître aide à savoir où chercher."
+          },
+          {
+            "type": "table",
+            "caption": "Vraies lignes de nos reçus de test et le produit que ReFound leur a associé (noms traduits de l'anglais au besoin)",
+            "headers": [
+              "Ligne imprimée",
+              "Magasin",
+              "Produit associé par ReFound",
+              "Type de ligne"
+            ],
+            "rows": [
+              [
+                "BAT VIC FUS HR",
+                "Canadian Tire",
+                "Bâton de hockey de ruelle en bois VIC Fused, jeune, 40 po",
+                "Mots coupés"
+              ],
+              [
+                "DETRT NTTY LIQ",
+                "Canadian Tire",
+                "Détartrant liquide Urnex pour cafetière, 414 mL",
+                "Mots coupés"
+              ],
+              [
+                "Jupes",
+                "Reitmans",
+                "Jupe maxi à enfiler",
+                "Un seul mot (le rayon)"
+              ],
+              [
+                "SHORTS",
+                "Walmart",
+                "Short en jersey George pour petits garçons",
+                "Un seul mot (le rayon)"
+              ],
+              [
+                "KALAS bwl mixed colo",
+                "IKEA",
+                "KALAS Bol, multicolore",
+                "Nom de gamme + anglais abrégé"
+              ],
+              [
+                "KH 500 BLUE XS 48-52 cm",
+                "Decathlon",
+                "Casque de vélo 500 pour enfants",
+                "Modèle + taille, en anglais"
+              ],
+              [
+                "CDN 18 HD <A>",
+                "Home Depot",
+                "Monture de rouleau à peinture de 18 po",
+                "Sigles"
+              ],
+              [
+                "ECOFRAIS",
+                "Canadian Tire",
+                "(pas un produit)",
+                "Frais"
+              ],
+              [
+                "CONSIGNE 1",
+                "Maxi & Cie",
+                "(pas un produit)",
+                "Consigne"
+              ]
+            ]
+          },
+          {
+            "type": "bullets",
+            "items": [
+              "**203 lignes sur 258 (79 %) font 20 caractères ou moins.** Le reçu seul dit rarement clairement ce qu'on a acheté.",
+              "**25 lignes tiennent en un seul mot**, souvent le rayon plutôt que l'article : « SHORTS », « T-SHIRT » ou « BOUTEILLE » chez Walmart, « Jupes » chez Reitmans, « LIVRE » chez Dollarama.",
+              "**11 lignes ne sont pas des produits** : écofrais, consignes, bons du fabricant, coupons, renouvellement d'adhésion.",
+              "**Des lettres de code s'ajoutent au nom.** Sur notre reçu Home Depot, les 9 lignes finissent par « <A> ». Sur notre reçu Maxi & Cie, les 40 lignes de produits finissent par des lettres comme « RJ », « FRJ » ou « FPRJ ». Ces lettres ne font pas partie du nom du produit, et le reçu ne dit pas ce qu'elles signifient : seul le magasin peut l'expliquer.",
+              "**Aucun mot clé n'est garanti.** Sur notre reçu Home Depot de 9 articles de peinture, aucune ligne ne contient « peinture » ni « rouleau ». Chercher « rouleau » dans le texte d'un scan ne trouve donc rien."
+            ]
+          },
+          {
+            "type": "figure",
+            "src": "/images/blog/comprendre-recu-lignes-abregees/types-lignes-fr.png",
+            "width": 1200,
+            "height": 675,
+            "alt": "Cinq lignes de vrais reçus avec le produit associé par ReFound : BAT VIC FUS HR, Jupes, KALAS bwl mixed colo, CDN 18 HD <A> et CONSIGNE 1",
+            "caption": "Cinq vraies lignes, cinq façons d'abréger un achat. Nom du produit associé par ReFound à partir de la ligne imprimée."
+          }
+        ]
+      },
+      {
+        "heading": "ECOFRAIS, CONSIGNE, BON FABR : les lignes qui ne sont pas des produits",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Une ligne sans produit ajoute ou retire un montant lié à un achat : un frais environnemental, une consigne, un rabais ou une adhésion. Sur nos reçus Canadian Tire et Maxi & Cie, l'écofrais et la consigne sont imprimés juste sous l'article qu'ils concernent."
+          },
+          {
+            "type": "h3",
+            "text": "CONSIGNE : le montant remboursé quand vous rapportez le contenant"
+          },
+          {
+            "type": "p",
+            "text": "Au Québec, la consigne est de 0,10 $ pour la plupart des contenants de boisson et de 0,25 $ pour les contenants en verre de 500 mL à 2 litres, selon le [règlement sur la consigne](https://www.legisquebec.gouv.qc.ca/fr/document/rc/Q-2,%20r.%2016.1). Le même règlement oblige le détaillant à faire apparaître le montant de la consigne sur la facture, sur la ligne qui suit le montant de la vente. C'est ce que montre notre reçu Maxi & Cie : « CONSIGNE 1 » à 1,20 $ est imprimée juste sous « PC EAU PET FRMB FPRJ », une ligne d'eau PC."
+          },
+          {
+            "type": "h3",
+            "text": "ECOFRAIS : un frais lié à la récupération du produit"
+          },
+          {
+            "type": "p",
+            "text": "L'écofrais, ou frais de gestion environnementale, sert à financer la récupération et le recyclage de certains produits, et les produits visés varient selon la province ([FAQ de RONA](https://www.rona.ca/documents/rona/specialpages/ecofrais/faq_FR_FINAL.pdf), [ministère de l'Environnement du Québec](https://www.environnement.gouv.qc.ca/matieres/consigne-collecte/reglementations-responsabilite-elargie-fiche-internalisation-affichage.pdf)). Sur notre reçu Canadian Tire, trois lignes « ECOFRAIS » (0,65 $, 0,64 $ et 1,44 $) suivent une bouteille de butane et deux paquets de piles."
+          },
+          {
+            "type": "h3",
+            "text": "BON FABR, coupons et adhésion"
+          },
+          {
+            "type": "p",
+            "text": "« BON FABR » est un bon de réduction du fabricant : sur notre reçu Maxi & Cie, deux lignes retirent 0,75 $ chacune. « RENOUV PRIVI » sur un reçu Costco est le renouvellement de l'adhésion Privilège."
+          }
+        ]
+      },
+      {
+        "heading": "Comment savoir ce qu'est un article sur votre reçu",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Le moyen le plus sûr est de partir d'un indice exact du reçu (numéro d'article, prix, date) plutôt que de deviner l'abréviation. Voici les méthodes, de la plus rapide à la plus longue."
+          },
+          {
+            "type": "steps",
+            "items": [
+              "**Cherchez le numéro d'article sur le site du magasin.** Sur un reçu Canadian Tire, chaque ligne est accompagnée d'un numéro de produit en trois groupes de chiffres, comme 083-5519-0 ([exemples sur notre page Canadian Tire](/marchands/recus-canadian-tire)). IKEA recommande de chercher le nom du produit, le numéro d'article ou le type de produit dans la barre de recherche de son site ([IKEA Canada](https://www.ikea.com/ca/fr/customer-service/knowledge/articles/4d00480c-d3cg-4dg5-80f8-5416g2c60568.html)).",
+              "**Comparez le prix.** Un prix de 14,99 $ ou de 31,54 $ est souvent plus parlant qu'une abréviation : cherchez-le dans vos commandes, vos courriels ou l'emballage.",
+              "**Gardez l'emballage ou l'étiquette quelques jours.** Le nom complet, la marque et le modèle y sont écrits, ce qui n'est pas le cas du reçu.",
+              "**Consultez l'historique d'achats du magasin, s'il existe.** Membre IKEA Family, vous voyez vos achats en magasin dans la section « Achats » de votre compte, mais pas ceux faits avant de créer le compte ([IKEA Canada](https://www.ikea.com/ca/fr/customer-service/knowledge/articles/ce3g6cc7-f15c-4579-864d-ec3b91869420.html)). Voir aussi [comment obtenir une copie d'un reçu perdu](/blog/copie-recu-perdu).",
+              "**Numérisez le reçu tant que vous vous souvenez de l'achat.** Une app de reçus qui associe un nom de produit à chaque ligne vous évite de refaire l'enquête des mois plus tard, le jour d'un retour ou d'une garantie."
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "info",
+            "title": "Un scan ne décode rien tout seul",
+            "text": "Une photo ou un scanner de documents garde la ligne telle qu'elle est imprimée. La lecture du texte (OCR) sort les lettres « CDN 18 HD », pas « monture de rouleau ». Nous l'expliquons dans [Scanner ses reçus : pourquoi un scanner de documents ne suffit pas](/blog/scanner-recus-scanner-documents)."
+          }
+        ]
+      },
+      {
+        "heading": "Pourquoi c'est utile de savoir quelle ligne est quel article",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Savoir quelle ligne correspond à quel article sert à vérifier un prix à la caisse, à remplir un retour et à retrouver une garantie que le reçu n'imprime pas."
+          },
+          {
+            "type": "bullets",
+            "items": [
+              "**Vérifier un prix au Québec.** Selon la [Politique d'exactitude des prix](https://www.opc.gouv.qc.ca/consommateur/sujet/prix-rabais/politique/application) de l'Office de la protection du consommateur, quand le prix lu à la caisse est plus élevé que le prix annoncé, le commerçant visé doit vous remettre l'article gratuitement s'il est annoncé à 15 $ ou moins, ou vous le vendre au prix annoncé réduit de 15 $ au-delà. Ces commerçants doivent utiliser un lecteur optique et remettre un reçu de caisse détaillé. Le montant est passé de 10 $ à 15 $ le 7 mai 2025 ([Gouvernement du Québec](https://www.quebec.ca/nouvelles/actualites/details/des-pourboires-calcules-avant-les-taxes-et-des-prix-plus-clairs-a-lepicerie-62679)). Certains articles sont exclus, dont les vêtements et les chaussures.",
+              "**Ailleurs au Canada**, les détaillants qui participent au Code volontaire sur la lecture optique des prix, administré par le Conseil canadien du commerce de détail, remettent l'article gratuitement s'il vaut moins de 10 $, ou accordent 10 $ de réduction au-delà ([Bureau de la concurrence](https://competition-bureau.canada.ca/en/node/131), page consultée en anglais).",
+              "**Faire un retour.** Au comptoir, il faut montrer quel article on rapporte. Sur un reçu de 44 lignes comme notre reçu Maxi & Cie, il faut retrouver la bonne ligne parmi des abréviations comme « SW JOGGER FPRJ ».",
+              "**Retrouver une garantie.** Sur nos 258 lignes, 42 ont une garantie trouvée (41 du fabricant, 1 limitée), alors qu'aucun de ces reçus n'imprime la garantie de l'article. Sans le nom exact du produit, impossible de lire ses conditions de garantie. Voir [comment savoir si un article est encore sous garantie](/blog/article-encore-sous-garantie)."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Ce que ReFound fait d'une ligne abrégée",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "ReFound utilise l'OCR et l'IA pour lire le reçu, puis associe à chaque ligne le nom réel du produit, son image, le lien vers sa fiche chez le marchand et sa garantie, quand l'information est disponible. C'est gratuit, sur iPhone et Android."
+          },
+          {
+            "type": "bullets",
+            "items": [
+              "**Ce que nous avons obtenu sur nos reçus de test** : ReFound a associé un nom de produit plus complet à 215 des 258 lignes. Les autres restent telles qu'imprimées, par exemple « CTLTT SRLNG PORC RJ » chez Maxi & Cie ou « FO MATRICEE LIC » chez Canadian Tire. Vous pouvez numériser les reçus de n'importe quel marchand ; l'information produit plus riche dépend du marchand et des données disponibles.",
+              "**Les longs reçus** se numérisent en plusieurs parties et restent un seul reçu.",
+              "**Chaque reçu montre une date limite de retour estimée**, calculée selon la politique générale du marchand (pas les exceptions par catégorie : vérifiez-les dans la politique du magasin).",
+              "**Retrouver un reçu** par magasin, date ou montant est gratuit. **Chercher un article** par son nom, ou en le montrant à la caméra, fait partie de [ReFound Pro](/tarifs) (4,99 $ par mois ou 39,99 $ par an)."
+            ]
+          },
+          {
+            "type": "p",
+            "text": "ReFound ne remplace pas la politique du magasin et ne décide pas si un retour est accepté : il vous aide à savoir ce que vous avez acheté, et à le retrouver. Voir [l'application de reçus](/application-recus)."
+          }
+        ]
+      }
+    ],
+    "faqTitle": "Questions fréquentes",
+    "faq": [
+      {
+        "q": "Que veut dire « ECOFRAIS » sur un reçu?",
+        "a": "C'est un frais environnemental qui sert à financer la récupération et le recyclage de certains produits, comme les piles ou la peinture. Ce n'est pas un produit. Sur notre reçu Canadian Tire, chaque ligne « ECOFRAIS » suit l'article qu'elle concerne."
+      },
+      {
+        "q": "Que veut dire « CONSIGNE » sur un reçu d'épicerie?",
+        "a": "C'est le montant de la consigne des contenants de boisson, remboursé quand vous les rapportez. Au Québec, il est de 0,10 $ pour la plupart des contenants et de 0,25 $ pour le verre de 500 mL à 2 litres, et il doit apparaître sur la facture, sous le montant de la vente."
+      },
+      {
+        "q": "Comment retrouver un produit avec le numéro imprimé sur le reçu?",
+        "a": "Tapez le numéro d'article dans la barre de recherche du site du magasin. IKEA le recommande dans son aide en ligne ; sur un reçu Canadian Tire, le numéro de produit a la forme 083-5519-0. Si rien ne sort, comparez le prix et la date avec vos commandes ou l'emballage."
+      },
+      {
+        "q": "Que veulent dire les lettres à la fin des lignes, comme « RJ » ou « <A> »?",
+        "a": "Ce sont des codes du magasin, pas une partie du nom du produit. Sur nos reçus, toutes les lignes de produits Maxi & Cie finissent par des lettres comme « RJ » ou « FPRJ », et toutes les lignes Home Depot par « <A> ». Le reçu ne les explique pas : demandez au magasin."
+      },
+      {
+        "q": "ReFound peut-il décoder toutes les lignes d'un reçu?",
+        "a": "Non. Sur nos 17 reçus de test, ReFound a associé un nom de produit plus complet à 215 des 258 lignes ; les autres restent telles qu'imprimées. L'information produit plus riche dépend du marchand et des données disponibles."
+      }
+    ],
+    "ctaTitle": "Sachez ce que vous avez acheté, ligne par ligne",
+    "ctaBody": "Numérisez vos reçus dans ReFound pendant que vous vous souvenez de l'achat : chaque ligne reçoit le nom réel du produit, son image et sa garantie, quand l'information est disponible. Gratuit sur iPhone et Android.",
+    "relatedTitle": "Pour aller plus loin",
+    "related": [
+      {
+        "label": "Scanner ses reçus : scanner de documents ou app?",
+        "href": "/blog/scanner-recus-scanner-documents",
+        "desc": "Pourquoi une copie du reçu ne dit pas ce qu'on a acheté."
+      },
+      {
+        "label": "Reçus Canadian Tire : comprendre les codes produits",
+        "href": "/marchands/recus-canadian-tire",
+        "desc": "Les numéros de produit et descriptions d'un reçu Canadian Tire."
+      },
+      {
+        "label": "Reçus Home Depot : décoder les descriptions",
+        "href": "/marchands/recus-home-depot",
+        "desc": "Des lignes Home Depot décodées une à une."
+      },
+      {
+        "label": "Application de reçus",
+        "href": "/application-recus",
+        "desc": "Ce que fait ReFound avec chaque reçu."
+      }
+    ],
+    "sourcesTitle": "Sources",
+    "sources": [
+      {
+        "label": "Politique d'exactitude des prix",
+        "publisher": "Office de la protection du consommateur",
+        "url": "https://www.opc.gouv.qc.ca/consommateur/sujet/prix-rabais/politique/application",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "Des pourboires calculés avant les taxes et des prix plus clairs à l'épicerie (7 mai 2025)",
+        "publisher": "Gouvernement du Québec",
+        "url": "https://www.quebec.ca/nouvelles/actualites/details/des-pourboires-calcules-avant-les-taxes-et-des-prix-plus-clairs-a-lepicerie-62679",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "Scanner price accuracy (page consultée en anglais)",
+        "publisher": "Bureau de la concurrence Canada",
+        "url": "https://competition-bureau.canada.ca/en/node/131",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "Épicerie à prix abordable : Code volontaire sur la lecture optique des prix",
+        "publisher": "Innovation, Sciences et Développement économique Canada",
+        "url": "https://www.ised-isde.canada.ca/site/bureau-consommation/fr/epicerie-a-prix-abordable",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "Règlement visant l'élaboration, la mise en œuvre et le soutien financier d'un système de consigne de certains contenants (Q-2, r. 16.1)",
+        "publisher": "LégisQuébec",
+        "url": "https://www.legisquebec.gouv.qc.ca/fr/document/rc/Q-2,%20r.%2016.1",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "Montants de consigne des contenants consignés depuis le 1er mars 2025",
+        "publisher": "Consignaction",
+        "url": "https://consignaction.ca/wp-content/uploads/2025/01/affichage-montants-consigne-art21-phase2.pdf",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "Internalisation et affichage du montant de la contribution",
+        "publisher": "Ministère de l'Environnement du Québec",
+        "url": "https://www.environnement.gouv.qc.ca/matieres/consigne-collecte/reglementations-responsabilite-elargie-fiche-internalisation-affichage.pdf",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "Écofrais : foire aux questions",
+        "publisher": "RONA",
+        "url": "https://www.rona.ca/documents/rona/specialpages/ecofrais/faq_FR_FINAL.pdf",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "J'ai une question sur un produit IKEA, où puis-je chercher?",
+        "publisher": "IKEA Canada",
+        "url": "https://www.ikea.com/ca/fr/customer-service/knowledge/articles/4d00480c-d3cg-4dg5-80f8-5416g2c60568.html",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "Comment puis-je trouver un reçu ou consulter mon historique d'achats?",
+        "publisher": "IKEA Canada",
+        "url": "https://www.ikea.com/ca/fr/customer-service/knowledge/articles/ce3g6cc7-f15c-4579-864d-ec3b91869420.html",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "factCheckLabel": "Faits vérifiés le 20 décembre 2026"
+  },
+  "en": {
+    "metaTitle": "How to read a receipt: what do abbreviated item lines mean? | ReFound",
+    "metaDescription": "“BAT VIC FUS HR”, “ECOFRAIS”, “CONSIGNE”: how to tell what each line on your receipt is. 258 lines from real Canadian receipts, decoded by ReFound.",
+    "keywords": "how to read a receipt, receipt abbreviations, what does this mean on my receipt, abbreviated item on receipt, eco fee on receipt, deposit on receipt Quebec, item number on receipt, receipt app Canada",
+    "category": "Guide",
+    "date": "December 20, 2026",
+    "readingTime": "7 min read",
+    "breadcrumb": "How to read a receipt: abbreviated lines",
+    "eyebrow": "What ReFound learned",
+    "h1": "How to read a receipt: what do abbreviated item lines mean?",
+    "card": {
+      "title": "How to read a receipt: what do abbreviated item lines mean?",
+      "subtitle": "79% of the lines on our test receipts are 20 characters or fewer. How to tell what you bought, line by line."
+    },
+    "coverAlt": "Paper receipt with abbreviated lines under a magnifying glass, linked to identified product cards",
+    "intro": [
+      "A receipt line like “BAT VIC FUS HR” is the product name shortened by the store's checkout system: words cut to two or three letters, sometimes a single word like “Jupes” (skirts), sometimes a line that isn't a product at all (“ECOFRAIS”, “CONSIGNE”). To find out what it is, look up the item number on the store's website, compare it with the packaging or the price, or scan the receipt in an app that matches the full product name.",
+      "Knowing what's on your receipt is the basic problem we ran into in a year of building ReFound. Of the 258 item lines on our 17 test receipts, 203 (79%) are 20 characters or fewer. Here is what we learned decoding them, with real lines. Many are in French: these are Quebec receipts."
+    ],
+    "sections": [
+      {
+        "heading": "Why are receipt lines abbreviated?",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The receipt prints the short description the store entered in its checkout system, not the name on the package. It's enough for the cashier and the store's system, but it rarely says clearly what you bought."
+          },
+          {
+            "type": "p",
+            "text": "On our 17 test receipts (17 stores in Quebec and Ottawa, 2025-2026), the printed line is almost always shorter than the product name: “DETRT NTTY LIQ” for a 414 mL liquid coffee maker descaler, “GULVIAL bath twl 70x” for an IKEA bath towel. None of these receipts explains its abbreviations."
+          },
+          {
+            "type": "figure",
+            "src": "/images/blog/comprendre-recu-lignes-abregees/lignes-en.png",
+            "width": 1200,
+            "height": 675,
+            "alt": "Bar chart: out of 258 lines on 17 real receipts, 203 are 20 characters or fewer, ReFound matched a fuller name to 215, 42 have a warranty found, 25 are a single word and 11 are not products",
+            "caption": "What we found on 258 item lines from 17 real receipts (ReFound calculation, December 20, 2026)."
+          }
+        ]
+      },
+      {
+        "heading": "What we found on 258 lines from real receipts",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "A receipt line almost always falls into one of five types. Recognizing the type tells you where to look."
+          },
+          {
+            "type": "table",
+            "caption": "Real lines from our test receipts and the product ReFound matched to them (names translated from French where needed)",
+            "headers": [
+              "Printed line",
+              "Store",
+              "Product matched by ReFound",
+              "Type of line"
+            ],
+            "rows": [
+              [
+                "BAT VIC FUS HR",
+                "Canadian Tire",
+                "VIC Fused wood street hockey stick, youth, 40 in.",
+                "Cut words"
+              ],
+              [
+                "DETRT NTTY LIQ",
+                "Canadian Tire",
+                "Urnex liquid coffee maker descaler, 414 mL",
+                "Cut words"
+              ],
+              [
+                "Jupes",
+                "Reitmans",
+                "Pull-on maxi skirt",
+                "One word (the department)"
+              ],
+              [
+                "SHORTS",
+                "Walmart",
+                "George jersey shorts for toddler boys",
+                "One word (the department)"
+              ],
+              [
+                "KALAS bwl mixed colo",
+                "IKEA",
+                "KALAS bowl, multicolour",
+                "Range name + shortened English"
+              ],
+              [
+                "KH 500 BLUE XS 48-52 cm",
+                "Decathlon",
+                "Kids' 500 bike helmet",
+                "Model + size"
+              ],
+              [
+                "CDN 18 HD <A>",
+                "Home Depot",
+                "18 inch paint roller cage",
+                "Initials"
+              ],
+              [
+                "ECOFRAIS",
+                "Canadian Tire",
+                "(not a product)",
+                "Fee"
+              ],
+              [
+                "CONSIGNE 1",
+                "Maxi & Cie",
+                "(not a product)",
+                "Deposit"
+              ]
+            ]
+          },
+          {
+            "type": "bullets",
+            "items": [
+              "**203 of 258 lines (79%) are 20 characters or fewer.** The receipt alone rarely says clearly what you bought.",
+              "**25 lines are a single word**, often the department rather than the item: “SHORTS”, “T-SHIRT” or “BOUTEILLE” (bottle) at Walmart, “Jupes” at Reitmans, “LIVRE” (book) at Dollarama.",
+              "**11 lines are not products**: eco fees, deposits, manufacturer coupons, coupons, a membership renewal.",
+              "**Code letters get added to the name.** On our Home Depot receipt, all 9 lines end with “<A>”. On our Maxi & Cie receipt, all 40 product lines end with letters such as “RJ”, “FRJ” or “FPRJ”. These letters are not part of the product name, and the receipt doesn't say what they mean: only the store can explain them.",
+              "**No keyword is guaranteed.** On our Home Depot receipt for 9 paint supplies, no line contains “paint” or “roller” (or their French equivalents). Searching a scan's text for “roller” finds nothing."
+            ]
+          },
+          {
+            "type": "figure",
+            "src": "/images/blog/comprendre-recu-lignes-abregees/types-lignes-en.png",
+            "width": 1200,
+            "height": 675,
+            "alt": "Five lines from real receipts with the product matched by ReFound: BAT VIC FUS HR, Jupes, KALAS bwl mixed colo, CDN 18 HD <A> and CONSIGNE 1",
+            "caption": "Five real lines, five ways a purchase gets shortened. Product name matched by ReFound from the printed line."
+          }
+        ]
+      },
+      {
+        "heading": "ECOFRAIS, CONSIGNE, BON FABR: lines that aren't products",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "A line without a product adds or removes an amount tied to a purchase: an environmental fee, a deposit, a discount or a membership. On our Canadian Tire and Maxi & Cie receipts, the eco fee and the deposit are printed right under the item they relate to."
+          },
+          {
+            "type": "h3",
+            "text": "CONSIGNE: the deposit refunded when you return the container"
+          },
+          {
+            "type": "p",
+            "text": "In Quebec, the deposit is $0.10 for most beverage containers and $0.25 for glass containers of 500 mL to 2 litres, under the [deposit regulation](https://www.legisquebec.gouv.qc.ca/fr/document/rc/Q-2,%20r.%2016.1) (page consulted in French). The same regulation requires the retailer to show the deposit amount on the invoice, on the line after the sale amount. That's what our Maxi & Cie receipt shows: “CONSIGNE 1” at $1.20 is printed right under “PC EAU PET FRMB FPRJ”, a PC water line."
+          },
+          {
+            "type": "h3",
+            "text": "ECOFRAIS: a fee tied to recovering the product"
+          },
+          {
+            "type": "p",
+            "text": "An eco fee, or environmental handling fee, funds the recovery and recycling of certain products, and the products covered vary by province ([RONA FAQ](https://www.rona.ca/documents/rona/specialpages/ecofrais/faq_EN_FINAL.pdf), [Quebec Environment Ministry](https://www.environnement.gouv.qc.ca/matieres/consigne-collecte/reglementations-responsabilite-elargie-fiche-internalisation-affichage.pdf), in French). On our Canadian Tire receipt, three “ECOFRAIS” lines ($0.65, $0.64 and $1.44) follow a butane bottle and two packs of batteries."
+          },
+          {
+            "type": "h3",
+            "text": "BON FABR, coupons and membership"
+          },
+          {
+            "type": "p",
+            "text": "“BON FABR” is a manufacturer's coupon: on our Maxi & Cie receipt, two lines take off $0.75 each. “RENOUV PRIVI” on a Costco receipt is the renewal of a Costco “Privilège” membership."
+          }
+        ]
+      },
+      {
+        "heading": "How to find out what an item on your receipt is",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The surest way is to start from an exact clue on the receipt (item number, price, date) rather than guessing the abbreviation. Here are the methods, from fastest to slowest."
+          },
+          {
+            "type": "steps",
+            "items": [
+              "**Look up the item number on the store's website.** On a Canadian Tire receipt, each line comes with a product number in three groups of digits, such as 083-5519-0 ([examples on our Canadian Tire page](/en/merchants/canadian-tire-receipts)). IKEA recommends searching for the product name, item number or product type in the search bar of its website ([IKEA Canada](https://www.ikea.com/ca/en/customer-service/knowledge/articles/4d00480c-d3cg-4dg5-80f8-5416g2c60568.html)).",
+              "**Compare the price.** A price of $14.99 or $31.54 often says more than an abbreviation: look for it in your orders, your emails or on the packaging.",
+              "**Keep the packaging or label for a few days.** The full name, brand and model are written there, which isn't the case on the receipt.",
+              "**Check the store's purchase history, if it has one.** As an IKEA Family member, you can see your in-store purchases under “Purchases” in your account, but not those made before you registered ([IKEA Canada](https://www.ikea.com/ca/en/customer-service/knowledge/articles/ce3g6cc7-f15c-4579-864d-ec3b91869420.html)). See also [how to get a copy of a lost receipt](/en/blog/lost-receipt-copy).",
+              "**Scan the receipt while you still remember the purchase.** A receipt app that matches a product name to each line saves you from redoing the detective work months later, on the day of a return or a warranty claim."
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "info",
+            "title": "A scan doesn't decode anything on its own",
+            "text": "A photo or a document scanner keeps the line exactly as printed. Text recognition (OCR) gives you the letters “CDN 18 HD”, not “roller cage”. We explain this in [Receipt scanner vs document scanner](/en/blog/receipt-scanner-vs-document-scanner)."
+          }
+        ]
+      },
+      {
+        "heading": "Why it helps to know which line is which item",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Knowing which line matches which item lets you check a price at the checkout, make a return and find a warranty the receipt doesn't print."
+          },
+          {
+            "type": "bullets",
+            "items": [
+              "**Checking a price in Quebec.** Under the [Price Accuracy Policy](https://www.opc.gouv.qc.ca/en/consumer/topic/price-discount/store/higher-price/price-accuracy-policy) of Quebec's Office de la protection du consommateur, when the price at the cash register is higher than the advertised price, a merchant subject to the policy must give you the item free of charge if it is advertised at $15 or less, or sell it at the advertised price with an additional $15 discount above that. These merchants must use an optical scanner and give a detailed cash register receipt. The amount went from $10 to $15 on May 7, 2025 ([Government of Quebec](https://www.quebec.ca/nouvelles/actualites/details/des-pourboires-calcules-avant-les-taxes-et-des-prix-plus-clairs-a-lepicerie-62679), in French). Some items are excluded, including clothing and shoes.",
+              "**Elsewhere in Canada**, retailers that take part in the Scanner Price Accuracy Code, run by the Retail Council of Canada, give the item free if it is worth less than $10, or a $10 reduction above that ([Competition Bureau](https://competition-bureau.canada.ca/en/node/131)).",
+              "**Making a return.** At the counter, you have to show which item you're bringing back. On a 44-line receipt like our Maxi & Cie one, you have to find the right line among abbreviations like “SW JOGGER FPRJ”.",
+              "**Finding a warranty.** Of our 258 lines, 42 have a warranty found (41 manufacturer, 1 limited), yet none of these receipts prints the item's warranty. Without the exact product name, you can't read its warranty terms. See [how to tell if something is still under warranty](/en/blog/is-it-still-under-warranty)."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "What ReFound does with an abbreviated line",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "ReFound uses OCR and AI to read the receipt, then matches each line to the product's real name, its image, a link to its page at the merchant and its warranty, when the information is available. It's free, on iPhone and Android."
+          },
+          {
+            "type": "bullets",
+            "items": [
+              "**What we got on our test receipts**: ReFound matched a fuller product name to 215 of the 258 lines. The rest stay as printed, for example “CTLTT SRLNG PORC RJ” at Maxi & Cie or “FO MATRICEE LIC” at Canadian Tire. You can scan receipts from any merchant; richer product information depends on the merchant and the data available.",
+              "**Long receipts** can be scanned in several parts and stay a single receipt.",
+              "**Each receipt shows an estimated return deadline**, based on the merchant's general policy (not category exceptions: check those in the store's policy).",
+              "**Finding a receipt** by store, date or amount is free. **Searching for an item** by its name, or by showing it to the camera, is part of [ReFound Pro](/en/pricing) ($4.99 a month or $39.99 a year)."
+            ]
+          },
+          {
+            "type": "p",
+            "text": "ReFound doesn't replace the store's policy and doesn't decide whether a return is accepted: it helps you know what you bought, and find it again. See [the receipt app](/en/receipt-app)."
+          }
+        ]
+      }
+    ],
+    "faqTitle": "Frequently asked questions",
+    "faq": [
+      {
+        "q": "What does “ECOFRAIS” mean on a receipt?",
+        "a": "It's an environmental fee that funds the recovery and recycling of certain products, such as batteries or paint. It isn't a product. On our Canadian Tire receipt, each “ECOFRAIS” line follows the item it relates to."
+      },
+      {
+        "q": "What does “CONSIGNE” mean on a grocery receipt?",
+        "a": "It's the deposit on beverage containers, refunded when you bring them back. In Quebec, it is $0.10 for most containers and $0.25 for glass of 500 mL to 2 litres, and it must appear on the invoice, under the sale amount."
+      },
+      {
+        "q": "How do I find a product from the number printed on the receipt?",
+        "a": "Type the item number into the search bar of the store's website. IKEA recommends this in its online help; on a Canadian Tire receipt, the product number looks like 083-5519-0. If nothing comes up, compare the price and date with your orders or the packaging."
+      },
+      {
+        "q": "What do the letters at the end of lines, like “RJ” or “<A>”, mean?",
+        "a": "They are store codes, not part of the product name. On our receipts, every Maxi & Cie product line ends with letters such as “RJ” or “FPRJ”, and every Home Depot line with “<A>”. The receipt doesn't explain them: ask the store."
+      },
+      {
+        "q": "Can ReFound decode every line on a receipt?",
+        "a": "No. On our 17 test receipts, ReFound matched a fuller product name to 215 of the 258 lines; the rest stay as printed. Richer product information depends on the merchant and the data available."
+      }
+    ],
+    "ctaTitle": "Know what you bought, line by line",
+    "ctaBody": "Scan your receipts in ReFound while you still remember the purchase: each line gets the product's real name, its image and its warranty, when the information is available. Free on iPhone and Android.",
+    "relatedTitle": "Keep reading",
+    "related": [
+      {
+        "label": "Receipt scanner vs document scanner",
+        "href": "/en/blog/receipt-scanner-vs-document-scanner",
+        "desc": "Why a copy of the receipt doesn't tell you what you bought."
+      },
+      {
+        "label": "Canadian Tire receipts: product codes",
+        "href": "/en/merchants/canadian-tire-receipts",
+        "desc": "Product numbers and descriptions on a Canadian Tire receipt."
+      },
+      {
+        "label": "Home Depot receipts: decoding descriptions",
+        "href": "/en/merchants/home-depot-receipts",
+        "desc": "Home Depot lines decoded one by one."
+      },
+      {
+        "label": "Receipt app",
+        "href": "/en/receipt-app",
+        "desc": "What ReFound does with each receipt."
+      }
+    ],
+    "sourcesTitle": "Sources",
+    "sources": [
+      {
+        "label": "Price Accuracy Policy",
+        "publisher": "Office de la protection du consommateur (Quebec)",
+        "url": "https://www.opc.gouv.qc.ca/en/consumer/topic/price-discount/store/higher-price/price-accuracy-policy",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "Des pourboires calculés avant les taxes et des prix plus clairs à l'épicerie, May 7, 2025 (page in French)",
+        "publisher": "Government of Quebec",
+        "url": "https://www.quebec.ca/nouvelles/actualites/details/des-pourboires-calcules-avant-les-taxes-et-des-prix-plus-clairs-a-lepicerie-62679",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "Scanner price accuracy",
+        "publisher": "Competition Bureau Canada",
+        "url": "https://competition-bureau.canada.ca/en/node/131",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "Quebec deposit regulation, Q-2, r. 16.1 (page consulted in French)",
+        "publisher": "LégisQuébec",
+        "url": "https://www.legisquebec.gouv.qc.ca/fr/document/rc/Q-2,%20r.%2016.1",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "Deposit amounts for containers since March 1, 2025",
+        "publisher": "Consignaction",
+        "url": "https://consignaction.ca/wp-content/uploads/2025/01/affichage-montants-consigne-art21-phase2.pdf",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "Internalisation et affichage du montant de la contribution (page in French)",
+        "publisher": "Quebec Environment Ministry",
+        "url": "https://www.environnement.gouv.qc.ca/matieres/consigne-collecte/reglementations-responsabilite-elargie-fiche-internalisation-affichage.pdf",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "Eco fees: frequently asked questions",
+        "publisher": "RONA",
+        "url": "https://www.rona.ca/documents/rona/specialpages/ecofrais/faq_EN_FINAL.pdf",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "I have a question about an IKEA product, where do I search for it?",
+        "publisher": "IKEA Canada",
+        "url": "https://www.ikea.com/ca/en/customer-service/knowledge/articles/4d00480c-d3cg-4dg5-80f8-5416g2c60568.html",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "How do I find a receipt or view my purchase history?",
+        "publisher": "IKEA Canada",
+        "url": "https://www.ikea.com/ca/en/customer-service/knowledge/articles/ce3g6cc7-f15c-4579-864d-ec3b91869420.html",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "factCheckLabel": "Facts checked December 20, 2026"
+  }
+}

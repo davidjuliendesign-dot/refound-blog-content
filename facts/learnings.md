@@ -32,6 +32,14 @@ Règles :
 - **Sur le reçu Home Depot (9 articles de peinture), aucune ligne imprimée ne contient « peinture » ni
   « rouleau »** (ex. « CDN 18 HD <A> » = monture de rouleau de 18 po) : une recherche dans le texte d'un scan ne
   trouve que les mots imprimés (calculé le 18 décembre 2026).
+- **25 lignes sur 258 tiennent en un seul mot**, souvent le rayon plutôt que l'article (« SHORTS », « T-SHIRT »,
+  « BOUTEILLE » chez Walmart, « Jupes » chez Reitmans, « LIVRE » chez Dollarama) (calculé le 20 décembre 2026).
+- **11 lignes sur 258 ne sont pas des produits** : écofrais (3, Canadian Tire), consignes (2, Maxi), bons du fabricant
+  (2, Maxi), coupon (Bureau en Gros), promotion « 2 for $1.25 » (Dollarama), renouvellement d'adhésion (Costco), ligne
+  « TIMBRE » à 0 $ (Maxi). L'écofrais et la consigne sont imprimés juste sous l'article concerné (calculé le 20 décembre 2026).
+- **Des lettres de code s'ajoutent au nom** : les 9 lignes du reçu Home Depot finissent par « <A> » ; les 40 lignes de
+  produits du reçu Maxi & Cie finissent par « RJ », « FRJ », « FPRJ », « RQ » ou « Q » (pas les 4 lignes de consigne et
+  de bons). Le reçu n'en donne pas le sens : ne pas l'inventer (calculé le 20 décembre 2026).
 
 Recalcul : `python3 -c` sur `kit/receipts.json` (lignes, `printed` ≤ 20 caractères, `name` différent de
 `printed`, `warranty.duration` présent, écart `returnDeadline` - `date`).
@@ -139,7 +147,7 @@ voisins (ne pas viser la même intention, y renvoyer) : /blog/comment-faire-reto
    un an (sections 1 et 3), ce que fait ReFound pour chacun (facts/product.md). — publié : scanner-recus-scanner-documents (18 décembre 2026 ; resserré le même jour sur le cadrage des
    reçus longs et la lecture sans compréhension, à la demande de David).
 2. Savoir ce qui est sur son reçu : les lignes abrégées décodées (79 % des lignes de nos reçus de test font
-   20 caractères ou moins), exemples réels du kit.
+   20 caractères ou moins), exemples réels du kit. — publié : comprendre-recu-lignes-abregees (20 décembre 2026).
 3. Apple Pay et Google Pay : pourquoi les derniers chiffres sur le reçu ne sont pas ceux de votre carte, et
    comment reconnaître la bonne carte au comptoir (vérifier chez Apple et Google ; noms de cartes dans ReFound).
 4. Scanner un reçu long (Costco, épicerie, rénovation) sans perdre de lignes : ce qui se perd avec une seule

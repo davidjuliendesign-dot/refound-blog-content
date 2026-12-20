@@ -373,6 +373,25 @@ const JOBS = {
         Object.assign(row('rona-plus', 6, 'Lifetime', 'manufacturer warranty', 'var(--green)'), { name: 'DAP Silicone Plus white kitchen and bath caulk, 319 mL' }),
         Object.assign(row('canadian-tire', 15, '1 year', 'manufacturer · until May 3, 2027', 'var(--green)'), { name: 'Road Warrior goalie pads, glove and blocker, 21 in.' })],
       src: 'Real receipts scanned with ReFound; some names translated · deadline estimated from the store’s general policy · warranty when the information is available; manufacturer or store terms apply' }) },
+  // Comprendre son reçu : cinq types de lignes abrégées (mots coupés, un seul mot, nom de gamme, code du magasin, ligne qui n'est pas un produit), cinq reçus réels.
+  'comprendre-recu-lignes-abregees': {
+    file: 'types-lignes', slug: 'canadian-tire',
+    fr: () => ({ eyebrow: 'Cinq reçus réels · Canadian Tire, Reitmans, IKEA, Home Depot, Maxi & Cie', title: 'Cinq lignes réelles, cinq façons d’abréger un achat',
+      head: ['<b>Ligne imprimée</b> → <b>ce que ReFound en a tiré</b> → <b>type de ligne</b>', 'Le reçu n’explique aucune abréviation'],
+      rows: [row('canadian-tire', 0, 'Mots coupés', 'chaque mot réduit à 2 ou 3 lettres', 'var(--gold)'),
+        row('reitmans', 2, 'Un seul mot', 'le rayon, pas l’article', 'var(--gold)'),
+        Object.assign(row('ikea', 4, 'Nom de gamme', 'suivi d’anglais abrégé', 'var(--gold)'), { name: 'KALAS Bol, multicolore' }),
+        Object.assign(row('home-depot', 3, 'Sigles', 'aucun mot « rouleau »', 'var(--gold)'), { name: 'Monture de rouleau à peinture de 18 po, dégagement rapide' }),
+        Object.assign(row('maxi', 6, 'Pas un produit', 'imprimée sous la boisson consignée', 'var(--muted)'), { name: 'Consigne : montant remboursé quand on rapporte le contenant', photo: null })],
+      src: 'Données : reçus réels numérisés avec ReFound (nom du produit associé par l’app ; un nom traduit de l’anglais) · consigne : Règlement Q-2, r. 16.1, consulté le 20 déc. 2026' }),
+    en: () => ({ eyebrow: 'Five real receipts · Canadian Tire, Reitmans, IKEA, Home Depot, Maxi & Cie', title: 'Five real lines, five ways a purchase gets shortened',
+      head: ['<b>Printed line</b> → <b>what ReFound got from it</b> → <b>type of line</b>', 'The receipt explains none of it'],
+      rows: [Object.assign(row('canadian-tire', 0, 'Cut words', 'each word cut to 2 or 3 letters', 'var(--gold)'), { name: 'VIC Fused wood street hockey stick, youth, 40 in.' }),
+        Object.assign(row('reitmans', 2, 'One word', 'the department, not the item', 'var(--gold)'), { name: 'Pull-on maxi skirt' }),
+        Object.assign(row('ikea', 4, 'Range name', 'followed by shortened English', 'var(--gold)'), { name: 'KALAS bowl, multicolour' }),
+        Object.assign(row('home-depot', 3, 'Initials', 'no “roller” in the line', 'var(--gold)'), { name: '18 inch paint roller cage with quick release' }),
+        Object.assign(row('maxi', 6, 'Not a product', 'printed under the deposit drink', 'var(--muted)'), { name: 'Deposit: refunded when you bring back the container', photo: null })],
+      src: 'Data: real receipts scanned with ReFound (product name matched by the app; some names translated from French) · deposit: Quebec Regulation Q-2, r. 16.1, checked Dec. 20, 2026' }) },
   // Copie d'un reçu perdu : 224 jours après l'achat, la recherche de reçu par carte (90 jours) est fermée, les garanties d'un an courent encore.
   'copie-recu-perdu': {
     file: 'recu-reel', slug: 'canadian-tire',
