@@ -1,0 +1,363 @@
+{
+  "note": "Contenu de la page produit Application de reçus (/application-recus, /en/receipt-app). Sources : facts/product.md (18 novembre 2026), facts/learnings.md (sections 1 à 3), kit/receipts.json. Rédigé le 21 décembre 2026. Toute modification passe par ce fichier. Pas encore branché au site : aucune commande d'import des pages n'existe.",
+  "lastReviewed": "2026-12-21",
+  "searchTerms": {
+    "fr": {
+      "main": "application de reçus",
+      "variants": [
+        "application pour garder ses reçus",
+        "application pour scanner ses reçus",
+        "application de numérisation de reçus",
+        "meilleure application de reçus Canada",
+        "application reçus et garanties",
+        "garder ses reçus sur son téléphone",
+        "application reçus gratuite",
+        "application reçus Android",
+        "application reçus Québec"
+      ],
+      "source": "WebSearch du 21 décembre 2026 (saisie semi-automatique Google bloquée par le réseau) : titres des résultats pour « meilleure application reçus Canada gratuit » et « application pour garder ses reçus garanties Québec », plus la liste de requêtes suivies de facts/ai-visibility.md. Aucun volume de recherche connu."
+    },
+    "en": {
+      "main": "receipt app",
+      "variants": [
+        "receipt scanner app",
+        "receipt app Canada",
+        "app to keep receipts",
+        "receipt and warranty tracker app",
+        "keep receipts on your phone",
+        "free receipt app",
+        "receipt app for Android",
+        "receipt organizer app"
+      ],
+      "source": "WebSearch du 21 décembre 2026 : titres des résultats pour « best receipt app Canada free keep receipts warranties returns » et « reddit app to keep track of receipts and warranties » (surtout des fiches App Store : « Receipt & Warranty », « Keep Receipt », « Receipt Scanner »). Aucun volume de recherche connu."
+    }
+  },
+  "fr": {
+    "path": "/application-recus",
+    "metaTitle": "Application de reçus gratuite pour retours et garanties | ReFound",
+    "metaDescription": "ReFound, l'application de reçus gratuite sur iPhone et Android : numérisez vos reçus, voyez ce que vous avez acheté, la date limite de retour et la garantie.",
+    "h1": "Application de reçus : gardez vos reçus et sachez ce qu'ils disent",
+    "intro": "Réponse courte : ReFound est une application de reçus canadienne, gratuite sur iPhone et Android. Vous photographiez un reçu de n'importe quel magasin ; l'app en garde une copie lisible, met un nom de produit plus clair sur les lignes abrégées quand l'information est disponible, affiche la date limite de retour estimée et les garanties trouvées. ReFound Pro (4,99 $ par mois ou 39,99 $ par an) ajoute les rappels, la recherche par article et la sauvegarde cloud.",
+    "sections": [
+      {
+        "id": "a-quoi-ca-sert",
+        "title": "À quoi sert une application de reçus comme ReFound?",
+        "answer": "Une application de reçus garde une copie de vos reçus sur votre téléphone. ReFound va un pas plus loin : elle vous dit ce que le reçu ne dit pas clairement, soit ce que vous avez acheté, jusqu'à quand vous pouvez le retourner et s'il y a une garantie.",
+        "body": [
+          "ReFound est faite pour les consommateurs et les familles : les achats du quotidien, les retours en magasin et les garanties. Ce n'est pas une app de comptabilité, de notes de frais ni de remises en argent.",
+          "En un an à bâtir ReFound, nous avons constaté que le problème de base n'est pas de garder le papier, mais de savoir ce qui est écrit dessus : les lignes abrégées ne disent pas ce qu'on a acheté."
+        ]
+      },
+      {
+        "id": "constats",
+        "title": "Ce que nous avons constaté sur de vrais reçus",
+        "answer": "Sur nos 17 reçus de test, venant de 17 magasins du Québec et d'Ottawa, 203 lignes d'articles sur 258 (79 %) font 20 caractères ou moins. Le reçu seul dit rarement clairement ce qu'on a acheté.",
+        "list": [
+          "ReFound a associé un nom de produit plus complet à 215 des 258 lignes.",
+          "42 lignes sur 258 ont une garantie trouvée, alors qu'aucun de ces reçus n'imprime la garantie de l'article.",
+          "Le délai de retour estimé va de 15 jours à aucune limite selon le magasin : 15 jours chez Sports Experts, 30 jours chez BMR ou Dollarama, 90 jours chez Canadian Tire, Home Depot, RONA et Walmart, 365 jours chez IKEA, aucune date limite chez Tigre Géant.",
+          "3 reçus sur 17 ont plus de 20 lignes d'articles (Maxi & Cie : 44, Walmart : 40, RONA+ : 23). Un reçu long tient souvent sur plusieurs photos."
+        ],
+        "note": "Chiffres calculés le 18 et le 20 décembre 2026 sur nos reçus de test (kit de 17 reçus réels). Ce ne sont pas des statistiques d'utilisateurs."
+      },
+      {
+        "id": "exemple",
+        "title": "Exemple réel : de la ligne imprimée à la garantie",
+        "answer": "Sur un reçu réel de Walmart (Gatineau, 26 mai 2026), la ligne « CER ES 5QT » ne dit pas grand-chose. ReFound y a associé le faitout T-fal Céramique Essential de 5 pintes, avec une garantie du fabricant d'un an.",
+        "table": {
+          "headers": ["Sur le reçu", "Ce que ReFound affiche", "Date limite de retour estimée", "Garantie trouvée"],
+          "rows": [
+            ["CER ES 5QT (Walmart, 26 mai 2026, 34,97 $)", "T-fal Céramique Essential, Faitout Jumbo de 5 pintes", "24 août 2026 (90 jours, politique générale de Walmart)", "Fabricant, 1 an, soit jusqu'au 26 mai 2027 environ"],
+            ["VERNIS FINI SAT.BASE EAU 472ML (RONA+, 19 avril 2026, 18,53 $)", "Vernis à l'eau pour bois d'intérieur Saman, clair, fini satiné, 472 ml", "18 juillet 2026 (90 jours, politique générale de RONA)", "Fabricant, limitée de 15 ans"]
+          ]
+        },
+        "body": [
+          "Les deux délais de retour sont passés, mais les garanties courent encore. C'est le cas typique où un reçu sert après le délai de retour : la garantie ne permet pas un remboursement, mais elle peut donner droit à une réparation ou à un remplacement, selon les conditions du fabricant, qui font foi.",
+          "Au Québec, la garantie légale et la garantie de bon fonctionnement (en vigueur depuis le 5 octobre 2026 pour certains biens) s'ajoutent à celle du fabricant. Voir comment savoir si un article est encore sous garantie."
+        ],
+        "note": "Reçus réels tirés de nos reçus de test. La date de fin de garantie est calculée à partir de la date d'achat ; les conditions du fabricant peuvent prévoir un autre point de départ."
+      },
+      {
+        "id": "comment-ca-marche",
+        "title": "Comment ça marche, en 5 étapes",
+        "answer": "Vous photographiez le reçu, ReFound le lit et l'organise, puis vous le retrouvez au moment d'un retour ou d'une réclamation de garantie.",
+        "steps": [
+          "Photographiez le reçu, ou importez une photo depuis votre galerie. Un reçu long se prend en plusieurs parties.",
+          "ReFound utilise l'OCR et l'IA pour lire le reçu : magasin, date, montant et articles.",
+          "Les articles reçoivent un nom de produit plus clair, une image, un lien vers la fiche du marchand et la garantie, quand l'information est disponible.",
+          "La date limite de retour estimée s'affiche sur le reçu, selon la politique générale du magasin.",
+          "Au comptoir, le mode retour montre le code-barres du reçu (quand il a été détecté), le mode de paiement, la photo du reçu et la liste des articles, avec l'article à retourner mis en évidence."
+        ]
+      },
+      {
+        "id": "problemes",
+        "title": "Les problèmes du quotidien que ReFound règle",
+        "answer": "ReFound répond aux situations qu'on vit au comptoir des retours : ne pas savoir ce qu'une ligne veut dire, ne pas reconnaître la carte utilisée, perdre des lignes d'un long reçu, oublier une date.",
+        "list": [
+          "« C'est quoi, HLT NEO WK 4LB? » : le nom de produit plus clair s'affiche à côté de la ligne imprimée, quand l'information est disponible.",
+          "« Avec quelle carte j'ai payé? » : avec Apple Pay ou Google Pay, les derniers chiffres imprimés sur le reçu ne sont pas ceux de la carte physique. Dans ReFound, vous donnez un nom aux 4 derniers chiffres de chaque carte et indiquez s'il s'agit de la carte physique ou d'Apple Pay / Google Pay.",
+          "« Le reçu ne tient pas dans une photo » : un reçu long se numérise en plusieurs parties.",
+          "« Le papier a pâli » : la copie dans l'app reste lisible, même quand le papier thermique s'efface.",
+          "« J'ai laissé passer la date » : la date limite de retour estimée est visible sur chaque reçu ; avec ReFound Pro, un rappel arrive 3 jours avant, et 30 jours avant la fin d'une garantie."
+        ]
+      },
+      {
+        "id": "gratuit-ou-pro",
+        "title": "Qu'est-ce qui est gratuit, et qu'est-ce qui est dans ReFound Pro?",
+        "answer": "L'essentiel est gratuit, sans limite de reçus. ReFound Pro, à 4,99 $ par mois ou 39,99 $ par an, ajoute les rappels, la recherche par article et la sauvegarde cloud.",
+        "table": {
+          "headers": ["Fonction", "Gratuit", "ReFound Pro"],
+          "rows": [
+            ["Numérisation de reçus de tout magasin (photo, reçus longs, galerie)", "Illimitée", "Illimitée"],
+            ["Nom de produit plus clair, image, lien, garantie (quand disponibles)", "Oui", "Oui"],
+            ["Date limite de retour estimée", "Oui", "Oui"],
+            ["Mode retour au comptoir et noms de cartes", "Oui", "Oui"],
+            ["Partage d'un reçu", "Oui", "Oui"],
+            ["Recherche parmi vos reçus (magasin, date, montant)", "Oui", "Oui"],
+            ["Rappel de retour (3 jours avant) et de garantie (30 jours avant)", "Non", "Oui"],
+            ["Recherche par article, par son nom ou avec « Trouver avec la caméra »", "Non", "Oui"],
+            ["Sauvegarde cloud", "Non", "Oui"]
+          ]
+        },
+        "body": [
+          "Le forfait annuel revient à 39,99 $ au lieu de 59,88 $ pour 12 mois au tarif mensuel. Détails sur la page Tarifs."
+        ]
+      },
+      {
+        "id": "magasins",
+        "title": "Avec quels magasins ReFound fonctionne-t-elle?",
+        "answer": "Vous pouvez numériser les reçus de n'importe quel magasin. L'information produit plus riche dépend du marchand et des données disponibles.",
+        "body": [
+          "Marchands optimisés : Canadian Tire, Walmart, RONA, Home Depot, Best Buy, Shoppers Drug Mart (Pharmaprix), Loblaws, Provigo, Staples (Bureau en Gros), Sports Experts, Canac, BMR, Costco, Dollarama, Giant Tiger (Tigre Géant) et Decathlon.",
+          "Une page marchand ou un marchand optimisé n'implique aucun partenariat : c'est toujours la politique du magasin qui décide si un retour est accepté."
+        ]
+      },
+      {
+        "id": "ne-fait-pas",
+        "title": "Ce que ReFound ne fait pas",
+        "answer": "ReFound n'est ni une app de remises en argent, ni une app de comptabilité, et elle ne surveille pas les rappels de produits.",
+        "list": [
+          "Pas de remises en argent (ce n'est pas une app où l'on scanne ses reçus pour gagner des points).",
+          "Pas de notes de frais, de rapports de dépenses ni d'export comptable automatique.",
+          "Pas de surveillance ni d'alerte de rappel de produits.",
+          "Pas de dossier partagé : on partage un reçu à la fois.",
+          "La date limite de retour est estimée selon la politique générale du magasin, pas selon les exceptions par catégorie (par exemple un délai plus court pour l'électronique). Vérifiez la politique officielle pour ces produits."
+        ]
+      },
+      {
+        "id": "confidentialite",
+        "title": "Confidentialité",
+        "answer": "Les noms de cartes s'appuient seulement sur les 4 derniers chiffres imprimés sur le reçu. Le détail de la collecte et de l'utilisation des données est dans la politique de confidentialité.",
+        "body": [
+          "ReFound utilise l'OCR et l'IA pour transformer l'information du reçu en données d'achat structurées. Comme pour toute application, lisez la politique de confidentialité pour savoir quelles données sont traitées et où."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "ReFound est-elle vraiment gratuite?",
+        "a": "Oui. La numérisation est illimitée et gratuite, tout comme la date limite de retour estimée, le mode retour, les garanties trouvées, le partage d'un reçu et la recherche parmi vos reçus. ReFound Pro (4,99 $ par mois ou 39,99 $ par an) ajoute les rappels, la recherche par article et la sauvegarde cloud."
+      },
+      {
+        "q": "ReFound fonctionne-t-elle sur Android?",
+        "a": "Oui. ReFound est offerte sur iPhone (App Store) et sur Android (Google Play)."
+      },
+      {
+        "q": "Puis-je numériser un reçu de n'importe quel magasin?",
+        "a": "Oui. Tous les reçus se numérisent. Le nom de produit plus clair, l'image, le lien et la garantie dépendent du marchand et des données disponibles ; ils sont plus fréquents chez les marchands optimisés."
+      },
+      {
+        "q": "ReFound me dit-elle si un article est encore sous garantie?",
+        "a": "Quand l'information est disponible, ReFound affiche le type de garantie (magasin ou fabricant) et sa date de fin calculée. Sur nos reçus de test, une garantie a été trouvée pour 42 lignes sur 258. Les conditions du fabricant ou du magasin font foi."
+      },
+      {
+        "q": "Est-ce une application de remises en argent ou de notes de frais?",
+        "a": "Non. ReFound ne donne pas de remises en argent et ne fait pas de notes de frais, de rapports de dépenses ni d'export comptable. Elle sert à garder une preuve d'achat utile pour les retours et les garanties."
+      },
+      {
+        "q": "Mon conjoint peut-il voir mes reçus?",
+        "a": "Vous pouvez partager un reçu à la fois, par exemple quand c'est l'autre personne qui va au comptoir des retours. Il n'y a pas de dossier partagé."
+      }
+    ],
+    "cta": {
+      "title": "Numérisez votre prochain reçu en rentrant",
+      "body": "ReFound est gratuite sur iPhone et Android. Gardez une copie lisible, voyez ce que vous avez acheté et jusqu'à quand vous pouvez le retourner.",
+      "href": "/download",
+      "label": "Télécharger ReFound"
+    },
+    "links": [
+      { "label": "Tarifs : gratuit ou Pro", "href": "/tarifs" },
+      { "label": "Questions fréquentes", "href": "/faq" },
+      { "label": "Télécharger ReFound", "href": "/download" },
+      { "label": "Application pour retours en magasin", "href": "/application-retours-magasin" },
+      { "label": "Application de garanties", "href": "/application-garanties" },
+      { "label": "Comprendre son reçu : que veulent dire les lignes abrégées?", "href": "/blog/comprendre-recu-lignes-abregees" },
+      { "label": "Scanner ses reçus : scanner de documents ou app de reçus?", "href": "/blog/scanner-recus-scanner-documents" },
+      { "label": "Comment savoir si un article est encore sous garantie", "href": "/blog/article-encore-sous-garantie" }
+    ]
+  },
+  "en": {
+    "path": "/en/receipt-app",
+    "metaTitle": "Free Receipt App for Returns and Warranties | ReFound",
+    "metaDescription": "ReFound is a free receipt app for iPhone and Android: scan receipts, see what you bought, your return deadline and warranty, and find them at the counter.",
+    "h1": "Receipt app: keep your receipts and know what they say",
+    "intro": "Short answer: ReFound is a Canadian receipt app, free on iPhone and Android. You snap a receipt from any store; the app keeps a readable copy, puts a clearer product name on abbreviated lines when the information is available, and shows the estimated return deadline and any warranty found. ReFound Pro ($4.99 a month or $39.99 a year) adds reminders, item search and cloud backup.",
+    "sections": [
+      {
+        "id": "what-it-does",
+        "title": "What is a receipt app like ReFound for?",
+        "answer": "A receipt app keeps a copy of your receipts on your phone. ReFound goes one step further: it tells you what the receipt doesn't say clearly, namely what you bought, how long you have to return it and whether there's a warranty.",
+        "body": [
+          "ReFound is built for consumers and families: everyday purchases, in-store returns and warranties. It is not an accounting, expense report or cash-back app.",
+          "In a year of building ReFound, we found that the basic problem isn't keeping the paper, it's knowing what's printed on it: abbreviated lines don't tell you what you bought."
+        ]
+      },
+      {
+        "id": "findings",
+        "title": "What we found on real receipts",
+        "answer": "On our 17 test receipts, from 17 stores in Quebec and Ottawa, 203 of 258 item lines (79%) are 20 characters or less. The receipt alone rarely says clearly what you bought.",
+        "list": [
+          "ReFound matched a fuller product name to 215 of the 258 lines.",
+          "42 of 258 lines have a warranty found, even though none of these receipts prints the item's warranty.",
+          "The estimated return window ranges from 15 days to no limit depending on the store: 15 days at Sports Experts, 30 days at BMR or Dollarama, 90 days at Canadian Tire, Home Depot, RONA and Walmart, 365 days at IKEA, no deadline at Giant Tiger.",
+          "3 of 17 receipts have more than 20 item lines (Maxi & Cie: 44, Walmart: 40, RONA+: 23). A long receipt often takes several photos."
+        ],
+        "note": "Figures calculated on December 18 and 20, 2026 from our test receipts (a kit of 17 real receipts). These are not user statistics."
+      },
+      {
+        "id": "example",
+        "title": "Real example: from the printed line to the warranty",
+        "answer": "On a real Walmart receipt (Gatineau, May 26, 2026), the line \"CER ES 5QT\" doesn't say much. ReFound matched it to the T-fal Ceramic Essential 5-quart Jumbo cooker, with a one-year manufacturer warranty.",
+        "table": {
+          "headers": ["On the receipt", "What ReFound shows", "Estimated return deadline", "Warranty found"],
+          "rows": [
+            ["CER ES 5QT (Walmart, May 26, 2026, $34.97)", "T-fal Céramique Essential, 5-quart Jumbo cooker", "August 24, 2026 (90 days, Walmart's general policy)", "Manufacturer, 1 year, so until about May 26, 2027"],
+            ["VERNIS FINI SAT.BASE EAU 472ML (RONA+, April 19, 2026, $18.53)", "Saman water-based interior wood varnish, clear, satin, 472 ml", "July 18, 2026 (90 days, RONA's general policy)", "Manufacturer, limited 15 years"]
+          ]
+        },
+        "body": [
+          "Both return windows have closed, but the warranties are still running. This is the typical case where a receipt matters after the return window: a warranty doesn't give you a refund, but it can mean a repair or a replacement, under the manufacturer's terms, which prevail.",
+          "In Quebec, the legal warranty and the warranty of good working order (in force since October 5, 2026 for certain goods) come on top of the manufacturer's. See how to tell if something is still under warranty."
+        ],
+        "note": "Real receipts from our test receipts. The warranty end date is calculated from the purchase date; the manufacturer's terms may use another start date."
+      },
+      {
+        "id": "how-it-works",
+        "title": "How it works, in 5 steps",
+        "answer": "You snap the receipt, ReFound reads and organizes it, and you find it when it's time for a return or a warranty claim.",
+        "steps": [
+          "Take a photo of the receipt, or import one from your gallery. A long receipt can be captured in several parts.",
+          "ReFound uses OCR and AI to read the receipt: store, date, amount and items.",
+          "Items get a clearer product name, an image, a link to the merchant's product page and the warranty, when the information is available.",
+          "The estimated return deadline shows on the receipt, based on the store's general policy.",
+          "At the counter, return mode shows the receipt barcode (when it was detected), the payment method, the receipt photo and the item list, with the item to return highlighted."
+        ]
+      },
+      {
+        "id": "problems",
+        "title": "Everyday problems ReFound solves",
+        "answer": "ReFound is built for what happens at the return counter: not knowing what a line means, not recognizing the card you used, losing lines from a long receipt, forgetting a date.",
+        "list": [
+          "\"What is HLT NEO WK 4LB?\": the clearer product name appears next to the printed line, when the information is available.",
+          "\"Which card did I pay with?\": with Apple Pay or Google Pay, the last digits printed on the receipt aren't those of the physical card. In ReFound, you name the last 4 digits of each card and mark whether it's the physical card or Apple Pay / Google Pay.",
+          "\"The receipt doesn't fit in one photo\": a long receipt is scanned in several parts.",
+          "\"The paper faded\": the copy in the app stays readable, even when thermal paper fades.",
+          "\"I missed the date\": the estimated return deadline is visible on every receipt; with ReFound Pro, a reminder arrives 3 days before, and 30 days before a warranty ends."
+        ]
+      },
+      {
+        "id": "free-or-pro",
+        "title": "What's free, and what's in ReFound Pro?",
+        "answer": "The essentials are free, with no receipt limit. ReFound Pro, at $4.99 a month or $39.99 a year, adds reminders, item search and cloud backup.",
+        "table": {
+          "headers": ["Feature", "Free", "ReFound Pro"],
+          "rows": [
+            ["Receipt scanning from any store (photo, long receipts, gallery)", "Unlimited", "Unlimited"],
+            ["Clearer product name, image, link, warranty (when available)", "Yes", "Yes"],
+            ["Estimated return deadline", "Yes", "Yes"],
+            ["Return mode at the counter and card names", "Yes", "Yes"],
+            ["Share a receipt", "Yes", "Yes"],
+            ["Search your receipts (store, date, amount)", "Yes", "Yes"],
+            ["Return reminder (3 days before) and warranty reminder (30 days before)", "No", "Yes"],
+            ["Item search, by name or with \"Find with camera\"", "No", "Yes"],
+            ["Cloud backup", "No", "Yes"]
+          ]
+        },
+        "body": [
+          "The annual plan costs $39.99 instead of $59.88 for 12 months at the monthly rate. Details on the Pricing page."
+        ]
+      },
+      {
+        "id": "stores",
+        "title": "Which stores does ReFound work with?",
+        "answer": "You can scan receipts from any store. Richer product information depends on the merchant and the data available.",
+        "body": [
+          "Optimized merchants: Canadian Tire, Walmart, RONA, Home Depot, Best Buy, Shoppers Drug Mart (Pharmaprix), Loblaws, Provigo, Staples (Bureau en Gros), Sports Experts, Canac, BMR, Costco, Dollarama, Giant Tiger (Tigre Géant) and Decathlon.",
+          "A merchant page or an optimized merchant doesn't mean a partnership: the store's policy always decides whether a return is accepted."
+        ]
+      },
+      {
+        "id": "does-not-do",
+        "title": "What ReFound doesn't do",
+        "answer": "ReFound is not a cash-back app or an accounting app, and it doesn't monitor product recalls.",
+        "list": [
+          "No cash back (it isn't an app where you scan receipts to earn points).",
+          "No expense reports, spending reports or automatic accounting exports.",
+          "No product recall monitoring or alerts.",
+          "No shared folder: you share one receipt at a time.",
+          "The return deadline is estimated from the store's general policy, not from category exceptions (for example a shorter window for electronics). Check the official policy for those products."
+        ]
+      },
+      {
+        "id": "privacy",
+        "title": "Privacy",
+        "answer": "Card names rely only on the last 4 digits printed on the receipt. How data is collected and used is explained in the privacy policy.",
+        "body": [
+          "ReFound uses OCR and AI to turn receipt information into structured purchase data. As with any app, read the privacy policy to see what data is processed and where."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Is ReFound really free?",
+        "a": "Yes. Scanning is unlimited and free, as are the estimated return deadline, return mode, warranties found, sharing a receipt and searching your receipts. ReFound Pro ($4.99 a month or $39.99 a year) adds reminders, item search and cloud backup."
+      },
+      {
+        "q": "Does ReFound work on Android?",
+        "a": "Yes. ReFound is available on iPhone (App Store) and Android (Google Play)."
+      },
+      {
+        "q": "Can I scan a receipt from any store?",
+        "a": "Yes. Every receipt can be scanned. The clearer product name, image, link and warranty depend on the merchant and the data available; they're more common at optimized merchants."
+      },
+      {
+        "q": "Does ReFound tell me if something is still under warranty?",
+        "a": "When the information is available, ReFound shows the warranty type (store or manufacturer) and its calculated end date. On our test receipts, a warranty was found for 42 of 258 lines. The manufacturer's or store's terms prevail."
+      },
+      {
+        "q": "Is it a cash-back or expense report app?",
+        "a": "No. ReFound doesn't give cash back and doesn't do expense reports, spending reports or accounting exports. It keeps proof of purchase that's useful for returns and warranties."
+      },
+      {
+        "q": "Can my partner see my receipts?",
+        "a": "You can share one receipt at a time, for example when the other person is the one going to the return counter. There is no shared folder."
+      }
+    ],
+    "cta": {
+      "title": "Scan your next receipt when you get home",
+      "body": "ReFound is free on iPhone and Android. Keep a readable copy, see what you bought and how long you have to return it.",
+      "href": "/en/download",
+      "label": "Download ReFound"
+    },
+    "links": [
+      { "label": "Pricing: free or Pro", "href": "/en/pricing" },
+      { "label": "Frequently asked questions", "href": "/en/faq" },
+      { "label": "Download ReFound", "href": "/en/download" },
+      { "label": "In-store returns app", "href": "/en/returns-app" },
+      { "label": "Warranty tracker app", "href": "/en/warranty-tracker-app" },
+      { "label": "How to read a receipt: what do abbreviated item lines mean?", "href": "/en/blog/how-to-read-a-receipt" },
+      { "label": "Receipt scanner app vs document scanner", "href": "/en/blog/receipt-scanner-vs-document-scanner" },
+      { "label": "How to tell if something is still under warranty", "href": "/en/blog/is-it-still-under-warranty" }
+    ]
+  }
+}
