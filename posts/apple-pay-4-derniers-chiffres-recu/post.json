@@ -1,0 +1,675 @@
+{
+  "schemaVersion": 1,
+  "slug": "apple-pay-4-derniers-chiffres-recu",
+  "frPath": "/blog/apple-pay-4-derniers-chiffres-recu",
+  "enPath": "/en/blog/apple-pay-last-4-digits-receipt",
+  "datePublished": "2026-12-22T09:00:00-05:00",
+  "dateModified": "2026-12-22T09:00:00-05:00",
+  "lastFactCheck": "2026-12-22",
+  "cover": {
+    "src": "/images/blog/apple-pay-4-derniers-chiffres-recu/cover.png",
+    "width": 1200,
+    "height": 630
+  },
+  "assets": [
+    "cover.png",
+    "une-carte-plusieurs-numeros-fr.png",
+    "une-carte-plusieurs-numeros-en.png",
+    "recherche-vs-garantie-fr.png",
+    "recherche-vs-garantie-en.png"
+  ],
+  "fr": {
+    "metaTitle": "Apple Pay : 4 derniers chiffres du reçu différents? | ReFound",
+    "metaDescription": "Les 4 derniers chiffres du reçu ne sont pas ceux de votre carte? Avec Apple Pay ou Google Pay, chaque appareil a son numéro. Comment trouver la bonne carte.",
+    "keywords": "4 derniers chiffres Apple Pay, 4 derniers chiffres reçu différents, numéro de carte Apple Pay, 4 derniers chiffres qui changent Apple Pay, mauvaise carte sur le reçu, Google Pay 4 derniers chiffres, carte virtuelle Google Wallet, Apple Watch numéro de carte, retour Apple Pay, recherche de reçu carte",
+    "category": "Guide",
+    "date": "22 décembre 2026",
+    "readingTime": "8 min de lecture",
+    "breadcrumb": "Apple Pay : les 4 derniers chiffres du reçu",
+    "eyebrow": "Ce que ReFound a appris",
+    "h1": "Apple Pay : pourquoi les 4 derniers chiffres du reçu ne sont pas ceux de votre carte",
+    "card": {
+      "title": "Apple Pay : pourquoi les 4 derniers chiffres du reçu ne sont pas ceux de votre carte",
+      "subtitle": "Une carte peut avoir un numéro par appareil. Comment savoir quelle carte, ou quel téléphone, apporter au comptoir."
+    },
+    "coverAlt": "Une carte de paiement reliée à un téléphone et à une montre, chacun avec ses propres 4 derniers chiffres, au-dessus d'un reçu",
+    "intro": [
+      "Réponse courte : quand vous payez avec Apple Pay ou Google Pay, le magasin ne reçoit pas le numéro de votre carte, mais un autre numéro créé pour votre téléphone ou votre montre. Les 4 derniers chiffres imprimés sur le reçu peuvent donc être ceux de cet appareil, pas ceux de la carte dans votre portefeuille. Pour les trouver : app Cartes sur iPhone (la carte, puis Plus, puis Numéro de carte), Données de la carte sur Apple Watch, ou la carte dans Google Wallet.",
+      "En un an à bâtir ReFound, nous avons constaté que ces chiffres compliquent souvent un retour : le reçu dit « •••• 1234 », aucune carte du portefeuille ne finit par 1234, et on ne sait plus quel appareil a payé. Voici pourquoi, combien de numéros une seule carte peut avoir dans un foyer, et pendant combien de temps ces 4 chiffres servent vraiment au magasin."
+    ],
+    "sections": [
+      {
+        "heading": "Pourquoi les 4 derniers chiffres du reçu sont différents de ceux de votre carte",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Les 4 derniers chiffres du reçu sont différents parce qu'Apple Pay et Google Pay ne transmettent jamais le vrai numéro de votre carte au magasin. Apple explique que la banque ou l'émetteur de la carte crée un « Device Account Number » (numéro de compte de l'appareil) propre à l'appareil, qui est chiffré et stocké dans une puce de sécurité du téléphone ou de la montre, et n'est jamais stocké sur les serveurs d'Apple ni sauvegardé dans iCloud. En magasin, c'est ce numéro, avec un code de sécurité à usage unique, qui est remis au terminal."
+          },
+          {
+            "type": "p",
+            "text": "Google fait la même chose avec ce qu'il appelle une carte virtuelle : quand vous payez en magasin, le marchand reçoit « un numéro généré aléatoirement qui remplace le vrai numéro de votre carte » (page d'aide consultée en anglais). La carte virtuelle est créée automatiquement quand vous ajoutez une carte admissible à Google Wallet."
+          },
+          {
+            "type": "callout",
+            "tone": "info",
+            "title": "Pas toujours le même numéro sur le reçu",
+            "text": "Selon la documentation de Stripe, un processeur de paiement, Apple et Google transmettent aussi au système de paiement les 4 derniers chiffres de la vraie carte. Selon le système de caisse du magasin, un reçu peut donc afficher les chiffres de l'appareil ou ceux de la carte. Si les chiffres du reçu ne correspondent à aucune de vos cartes physiques, vérifiez vos appareils."
+          }
+        ]
+      },
+      {
+        "heading": "Une carte, plusieurs numéros : un par appareil",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Une même carte peut avoir autant de numéros qu'il y a d'appareils où vous l'avez ajoutée. Apple précise que les cartes ajoutées à l'Apple Watch « ont leurs propres Device Account Numbers », distincts de ceux de l'iPhone, et que rien n'est copié d'un appareil à l'autre quand on ajoute la carte sur un deuxième appareil. Sur le site Google Wallet, la fiche d'une carte affiche la liste des cartes virtuelles « disponibles sur différents appareils »."
+          },
+          {
+            "type": "p",
+            "text": "Dans un foyer, le compte monte vite. Voici un exemple construit à partir de ces règles (les cartes et appareils sont fictifs, le calcul suit les pages d'Apple et de Google) :"
+          },
+          {
+            "type": "table",
+            "caption": "Exemple : combien de séries de 4 derniers chiffres peuvent apparaître sur les reçus d'un foyer",
+            "headers": ["Carte", "Où elle est utilisée", "Séries de 4 chiffres possibles"],
+            "rows": [
+              ["Carte de crédit 1", "Carte physique, iPhone, Apple Watch", "3"],
+              ["Carte de débit", "Carte physique, iPhone", "2"],
+              ["Carte de crédit 2 (conjoint)", "Carte physique, téléphone Android (Google Wallet)", "2"],
+              ["**Total : 3 cartes**", "**7 façons de payer**", "**jusqu'à 7 séries différentes**"]
+            ]
+          },
+          {
+            "type": "figure",
+            "src": "/images/blog/apple-pay-4-derniers-chiffres-recu/une-carte-plusieurs-numeros-fr.png",
+            "width": 1200,
+            "height": 675,
+            "alt": "Schéma : trois cartes d'un foyer reliées à leurs appareils, soit jusqu'à sept séries de 4 derniers chiffres différentes",
+            "caption": "Trois cartes, sept façons de payer : chaque appareil peut afficher ses propres 4 derniers chiffres sur le reçu."
+          },
+          {
+            "type": "h3",
+            "text": "Les chiffres peuvent aussi changer avec le temps"
+          },
+          {
+            "type": "p",
+            "text": "Quand votre banque remplace une carte, la Banque Nationale demande d'effacer l'ancienne carte de l'app Cartes ou de Google Wallet, puis d'ajouter la nouvelle. Selon Stripe, un nouveau numéro d'appareil est créé chaque fois qu'une carte est ajoutée à un appareil, y compris quand on l'ajoute de nouveau. Les 4 chiffres d'un reçu de l'été dernier peuvent donc ne plus apparaître nulle part dans votre téléphone aujourd'hui."
+          }
+        ]
+      },
+      {
+        "heading": "Où trouver les 4 derniers chiffres de votre téléphone ou de votre montre",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Les 4 derniers chiffres de l'appareil se trouvent dans l'app de paiement de cet appareil, pas sur la carte. Apple et Google donnent ces chemins :"
+          },
+          {
+            "type": "table",
+            "caption": "Trouver les 4 derniers chiffres utilisés par l'appareil",
+            "headers": ["Appareil", "Où regarder"],
+            "rows": [
+              ["iPhone (Apple Pay)", "App Cartes : touchez la carte, puis le bouton Plus, puis Numéro de carte"],
+              ["Apple Watch", "App Cartes sur la montre : touchez la carte, faites défiler, puis Données de la carte"],
+              ["Téléphone Android (Google Wallet)", "App Google Wallet : touchez la carte utilisée, puis Plus en haut ; seuls les 4 derniers chiffres de la carte virtuelle sont affichés"]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Faites la vérification sur chaque appareil du foyer : la montre et le téléphone n'affichent pas les mêmes chiffres pour une même carte. Pour savoir sur quelle carte l'argent d'un retour revient et en combien de temps, voyez notre guide du [remboursement d'un retour](/blog/remboursement-retour-carte)."
+          }
+        ]
+      },
+      {
+        "heading": "Quand les 4 chiffres comptent : la recherche de reçu, pendant 90 jours",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Les 4 derniers chiffres comptent surtout quand vous n'avez plus le reçu : plusieurs magasins peuvent alors retrouver l'achat avec la carte, mais pendant un temps limité. Et c'est là qu'un numéro d'appareil peut tout faire échouer, puisque le magasin cherche avec les chiffres que vous lui donnez."
+          },
+          {
+            "type": "table",
+            "caption": "Recherche de reçu avec la carte : ce que disent trois politiques (vérifié le 22 décembre 2026)",
+            "headers": ["Magasin", "Ce que la politique prévoit", "Limite"],
+            "rows": [
+              ["Canadian Tire", "La recherche de reçu permet de vérifier les achats par carte de crédit ou de débit", "Dans les 90 jours suivant la date d'achat"],
+              ["Home Depot", "Les reçus des achats payés par carte de crédit, carte de débit ou chèque peuvent être retrouvés ; il faut demander une recherche de reçu", "Achats des 90 derniers jours"],
+              ["IKEA", "Recherche avec la date, le magasin, le montant exact et les 4 derniers chiffres de la carte ; IKEA prévient qu'un paiement par portefeuille numérique peut avoir d'autres 4 derniers chiffres que la carte physique (page consultée en anglais)", "Aucune limite indiquée sur la page"]
+            ]
+          },
+          {
+            "type": "h3",
+            "text": "Ce que montrent nos reçus de test"
+          },
+          {
+            "type": "p",
+            "text": "Sur un reçu réel de Canadian Tire daté du 3 mai 2026, la recherche de reçu par carte a pris fin le 1er août 2026, 90 jours plus tard. Pourtant, plusieurs articles de ce reçu ont une garantie d'un an selon la fiche du produit : par exemple, la ligne « EQ.H.R RW 4P 21 » correspond à des jambières, un gant et un bloqueur de gardien de but de hockey de ruelle Road Warrior pour jeune (59,99 $), couvert jusqu'au 3 mai 2027. Pendant les 275 jours qui suivent la fin de la recherche, les 4 chiffres de la carte n'aident plus : c'est le reçu qui prouve l'achat. Canadian Tire écrit d'ailleurs qu'un retour, un échange ou une garantie sans reçu peut être refusé."
+          },
+          {
+            "type": "p",
+            "text": "Sur un reçu réel de Home Depot du 14 septembre 2026, la fenêtre de 90 jours s'est terminée le 13 décembre 2026. Et pour un achat du Boxing Day, le 26 décembre 2026, la recherche par carte chez Canadian Tire et Home Depot ira jusqu'au 26 mars 2027 environ."
+          },
+          {
+            "type": "figure",
+            "src": "/images/blog/apple-pay-4-derniers-chiffres-recu/recherche-vs-garantie-fr.png",
+            "width": 1200,
+            "height": 675,
+            "alt": "Ligne du temps à l'échelle : recherche de reçu par carte de 90 jours contre garantie d'un an sur un reçu réel de Canadian Tire du 3 mai 2026",
+            "caption": "Un reçu réel de Canadian Tire : la carte permet de retrouver l'achat pendant 90 jours, la garantie dure 365 jours."
+          },
+          {
+            "type": "p",
+            "text": "Ce décalage n'est pas rare. Sur les 258 lignes d'articles de nos 17 reçus de test, ReFound a trouvé une garantie pour 42 lignes, alors qu'aucun de ces reçus n'imprime la garantie de l'article. Pour une garantie, c'est le reçu lui-même qu'il faut garder, pas seulement les 4 chiffres de la carte. Voyez aussi [comment savoir si un article est encore sous garantie](/blog/article-encore-sous-garantie)."
+          }
+        ]
+      },
+      {
+        "heading": "Au comptoir : comment reconnaître la bonne carte",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Pour reconnaître la bonne carte, partez des 4 chiffres du reçu et comparez-les à vos cartes physiques, puis à chaque appareil. Ensuite, apportez ce qui a payé."
+          },
+          {
+            "type": "steps",
+            "items": [
+              "Lisez les 4 derniers chiffres et le mode de paiement imprimés sur le reçu.",
+              "Comparez-les aux cartes de votre portefeuille.",
+              "S'ils ne correspondent à aucune, ouvrez l'app Cartes ou Google Wallet sur chaque téléphone et chaque montre du foyer (chemins dans le tableau plus haut).",
+              "Apportez l'appareil qui a payé. Google indique qu'on peut vous demander de tenir le téléphone près du terminal comme pour un paiement, et parfois de donner les 4 derniers chiffres de la carte virtuelle. Apple indique que certains commerçants demandent les 4 derniers chiffres du numéro de carte Apple Pay.",
+              "Si l'appareil n'est plus là (téléphone remplacé, montre perdue), la Banque Nationale indique qu'on peut aussi apporter la carte utilisée pour l'achat ; le remboursement se fait sur cette carte. La politique du magasin décide."
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "warning",
+            "title": "Un nouveau téléphone, une nouvelle carte",
+            "text": "Après un changement de téléphone ou de carte, notez tout de suite quelle carte vos anciens reçus utilisaient. Plus tard, les 4 chiffres d'un vieux reçu risquent de n'apparaître sur aucun de vos appareils."
+          }
+        ]
+      },
+      {
+        "heading": "Ce que ReFound fait pour reconnaître la carte d'un reçu",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Le reçu donne 4 chiffres, mais pas le nom de la carte ni l'appareil qui a payé. Dans ReFound, vous associez un nom aux 4 derniers chiffres de chaque carte, en indiquant s'il s'agit de la carte physique ou d'Apple Pay / Google Pay. Au comptoir, vous savez quelle carte ou quel téléphone sortir."
+          },
+          {
+            "type": "bullets",
+            "items": [
+              "**Noms de cartes** (gratuit) : un nom pour chaque série de 4 chiffres, carte physique ou Apple Pay / Google Pay.",
+              "**Mode retour** (gratuit) : ouvert depuis l'onglet Retours, il affiche le code-barres du reçu quand il a été détecté, le mode de paiement, la photo du reçu et la liste des articles, avec l'article à retourner mis en évidence.",
+              "**La date limite de retour estimée** sur chaque reçu, selon la politique générale du marchand ; les exceptions par catégorie restent dans la politique officielle.",
+              "**Les garanties** du magasin ou du fabricant, avec une date de fin, quand l'information est disponible.",
+              "**Avec ReFound Pro** (4,99 $ par mois ou 39,99 $ par an) : un rappel 3 jours avant la date limite de retour et 30 jours avant la fin d'une garantie."
+            ]
+          },
+          {
+            "type": "p",
+            "text": "ReFound ne décide pas si un magasin accepte votre retour, et le reçu original reste exigé quand la politique le demande. Pour le reste d'un retour avec votre téléphone, voyez [comment faire un retour en magasin avec son téléphone](/blog/comment-faire-retour-magasin-avec-telephone) et la page [application de retours en magasin](/application-retours-magasin)."
+          }
+        ]
+      }
+    ],
+    "faqTitle": "Questions fréquentes",
+    "faq": [
+      {
+        "q": "Pourquoi les 4 derniers chiffres changent-ils avec Apple Pay?",
+        "a": "Parce qu'Apple Pay n'utilise pas le numéro de votre carte : l'émetteur crée un numéro propre à chaque appareil (Device Account Number). L'iPhone et l'Apple Watch ont chacun le leur, et un nouveau numéro peut être créé quand vous ajoutez la carte de nouveau, par exemple après un remplacement de carte."
+      },
+      {
+        "q": "Où voir le numéro de carte Apple Pay?",
+        "a": "Sur iPhone, ouvrez l'app Cartes, touchez la carte, puis le bouton Plus et Numéro de carte : les 4 derniers chiffres du numéro de carte Apple Pay s'affichent. Sur Apple Watch, touchez la carte, faites défiler et touchez Données de la carte."
+      },
+      {
+        "q": "Le reçu affiche une carte que je n'ai pas. Est-ce une fraude?",
+        "a": "Pas forcément. Si vous avez payé avec un téléphone ou une montre, les 4 chiffres du reçu sont souvent ceux de l'appareil. Vérifiez chaque appareil du foyer dans l'app Cartes ou Google Wallet. Si aucun ne correspond et que le montant figure sur un relevé, communiquez avec l'émetteur de la carte."
+      },
+      {
+        "q": "Peut-on retourner un achat Apple Pay sans le téléphone?",
+        "a": "Ça dépend du magasin. Apple indique que certains commerçants n'exigent ni le numéro Apple Pay ni celui de la carte physique. La Banque Nationale indique qu'on peut aussi apporter la carte utilisée pour l'achat, et que le remboursement se fait sur cette carte."
+      },
+      {
+        "q": "Les 4 chiffres suffisent-ils pour retrouver un achat sans reçu?",
+        "a": "Seulement pendant un temps limité et selon le magasin : 90 jours après l'achat chez Canadian Tire et Home Depot pour une recherche de reçu par carte. IKEA demande la date, le magasin, le montant exact et les 4 derniers chiffres. Pour une garantie plus longue, gardez le reçu."
+      }
+    ],
+    "ctaTitle": "Sachez quelle carte a payé, même des mois plus tard",
+    "ctaBody": "Numérisez le reçu en rentrant et donnez un nom à ses 4 derniers chiffres pendant que vous savez encore quel appareil a payé. ReFound est gratuit sur iPhone et Android.",
+    "relatedTitle": "Pour aller plus loin",
+    "related": [
+      {
+        "label": "Remboursement d'un retour : sur quelle carte, et en combien de temps",
+        "href": "/blog/remboursement-retour-carte",
+        "desc": "Où va l'argent et les délais de Walmart, Canadian Tire, IKEA et Best Buy."
+      },
+      {
+        "label": "Retour sans reçu",
+        "href": "/blog/retour-sans-recu",
+        "desc": "Ce que permettent Canadian Tire, Home Depot, IKEA et Walmart."
+      },
+      {
+        "label": "Comprendre son reçu : les lignes abrégées",
+        "href": "/blog/comprendre-recu-lignes-abregees",
+        "desc": "Savoir ce que vous avez acheté, ligne par ligne."
+      },
+      {
+        "label": "Application de retours en magasin",
+        "href": "/application-retours-magasin",
+        "desc": "Le mode retour de ReFound au comptoir."
+      },
+      {
+        "label": "Tarifs : gratuit et ReFound Pro",
+        "href": "/tarifs",
+        "desc": "Ce qui est inclus gratuitement et dans ReFound Pro."
+      }
+    ],
+    "sourcesTitle": "Sources",
+    "sources": [
+      {
+        "label": "Apple Pay security and privacy overview (page consultée en anglais)",
+        "publisher": "Apple",
+        "url": "https://support.apple.com/en-ca/HT203027",
+        "accessed": "2026-12-22"
+      },
+      {
+        "label": "Apple Platform Security : card provisioning (Apple Watch, page consultée en anglais)",
+        "publisher": "Apple",
+        "url": "https://support.apple.com/en-ca/guide/security-pdf/sec0f005981a/web",
+        "accessed": "2026-12-22"
+      },
+      {
+        "label": "Obtenir un remboursement pour des achats effectués avec des cartes de crédit ou de débit via Apple Pay",
+        "publisher": "Apple",
+        "url": "https://support.apple.com/fr-afri/118270",
+        "accessed": "2026-12-22"
+      },
+      {
+        "label": "Modifier ou supprimer les cartes de paiement que vous utilisez avec Apple Pay",
+        "publisher": "Apple",
+        "url": "https://support.apple.com/fr-afri/118219",
+        "accessed": "2026-12-22"
+      },
+      {
+        "label": "Keep your payment info safe (cartes virtuelles, page consultée en anglais)",
+        "publisher": "Google Wallet",
+        "url": "https://support.google.com/wallet/answer/7643925?hl=en",
+        "accessed": "2026-12-22"
+      },
+      {
+        "label": "Tap to pay with your phone (retour en magasin, page consultée en anglais)",
+        "publisher": "Google Wallet",
+        "url": "https://support.google.com/wallet/answer/12060043?hl=de//",
+        "accessed": "2026-12-22"
+      },
+      {
+        "label": "Ajouter une carte de débit ou de crédit à l'application Google Wallet",
+        "publisher": "Google Wallet",
+        "url": "https://support.google.com/wallet/answer/12058983?hl=fr",
+        "accessed": "2026-12-22"
+      },
+      {
+        "label": "Do I need a receipt for returns and how are the refunds made? (page consultée en anglais)",
+        "publisher": "IKEA Canada",
+        "url": "https://www.ikea.com/ca/en/customer-service/knowledge/articles/705fe3b4-2g9c-4e65-8994-308d1cb86d28.html",
+        "accessed": "2026-12-22"
+      },
+      {
+        "label": "Returns (page consultée en anglais)",
+        "publisher": "Canadian Tire",
+        "url": "https://www.canadiantire.ca/en/customer-service/returns.html",
+        "accessed": "2026-12-22"
+      },
+      {
+        "label": "Politique de retour",
+        "publisher": "Home Depot Canada",
+        "url": "https://www.homedepot.ca/fr/accueil/service-a-la-clientele/politique-de-retour-des-marchandises.html",
+        "accessed": "2026-12-22"
+      },
+      {
+        "label": "Retourner un item acheté avec Apple Pay ou Google Pay",
+        "publisher": "Banque Nationale",
+        "url": "https://www.bnc.ca/particuliers/centre-aide/compte-bancaire/paiement-mobile/retourner-item-achete-avec-apple-pay-ou-google-pay.html",
+        "accessed": "2026-12-22"
+      },
+      {
+        "label": "Quoi faire avec Apple Pay ou Google Pay si j'ai une nouvelle carte",
+        "publisher": "Banque Nationale",
+        "url": "https://www.bnc.ca/particuliers/centre-aide/compte-bancaire/paiement-mobile/quoi-faire-avec-apple-pay-ou-google-pay-nouvelle-carte.html",
+        "accessed": "2026-12-22"
+      },
+      {
+        "label": "Comment les numéros de carte fonctionnent-ils avec Apple Pay et Google Pay?",
+        "publisher": "Stripe",
+        "url": "https://support.stripe.com/questions/how-do-card-numbers-work-with-apple-pay-and-google-pay-and-what-is-dynamic-last4?locale=fr-CA",
+        "accessed": "2026-12-22"
+      }
+    ],
+    "factCheckLabel": "Faits vérifiés le 22 décembre 2026"
+  },
+  "en": {
+    "metaTitle": "Apple Pay: last 4 digits on receipt don't match card | ReFound",
+    "metaDescription": "Last 4 digits on your receipt don't match your card? With Apple Pay or Google Pay, each device has its own number. How to find the right card for a return.",
+    "keywords": "Apple Pay last 4 digits, last 4 digits on receipt different from card, Apple Pay card number, device account number, wrong card on receipt, Google Pay last 4 digits, Google Wallet virtual card, Apple Watch card number, return Apple Pay purchase, receipt look-up card",
+    "category": "Guide",
+    "date": "December 22, 2026",
+    "readingTime": "8 min read",
+    "breadcrumb": "Apple Pay: the last 4 digits on your receipt",
+    "eyebrow": "What ReFound has learned",
+    "h1": "Apple Pay: why the last 4 digits on your receipt don't match your card",
+    "card": {
+      "title": "Apple Pay: why the last 4 digits on your receipt don't match your card",
+      "subtitle": "One card can have a number for each device. How to know which card, or which phone, to bring to the counter."
+    },
+    "coverAlt": "A payment card linked to a phone and a watch, each with its own last 4 digits, above a receipt",
+    "intro": [
+      "Short answer: when you pay with Apple Pay or Google Pay, the store doesn't get your card number. It gets a different number created for your phone or watch. So the last 4 digits printed on the receipt may belong to that device, not to the card in your wallet. To find them: the Wallet app on iPhone (the card, then More, then Card Number), Card Details on Apple Watch, or the card in Google Wallet.",
+      "In a year of building ReFound, we've found that these digits often make a return harder: the receipt says \"•••• 1234\", no card in your wallet ends in 1234, and nobody remembers which device paid. Here's why, how many numbers one card can have in a household, and how long those 4 digits actually help the store."
+    ],
+    "sections": [
+      {
+        "heading": "Why the last 4 digits on your receipt are different from your card",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The last 4 digits on the receipt are different because Apple Pay and Google Pay never send your real card number to the store. Apple explains that the card's bank or issuer creates a device-specific Device Account Number, which is encrypted, stored in a security chip in the phone or watch, never stored on Apple servers and never backed up to iCloud. In a store, that number, along with a one-time security code, is what reaches the terminal."
+          },
+          {
+            "type": "p",
+            "text": "Google does the same with what it calls a virtual card: when you pay in store, the merchant gets \"a randomly generated number that replaces your actual card number\". The virtual card is created automatically when you add an eligible card to Google Wallet."
+          },
+          {
+            "type": "callout",
+            "tone": "info",
+            "title": "Not always the same number on the receipt",
+            "text": "According to documentation from Stripe, a payment processor, Apple and Google also pass the last 4 digits of the real card to the payment system. Depending on the store's checkout system, a receipt may show the device's digits or the card's. If the digits on the receipt match none of your physical cards, check your devices."
+          }
+        ]
+      },
+      {
+        "heading": "One card, several numbers: one per device",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "One card can have as many numbers as the devices you've added it to. Apple states that cards enrolled on Apple Watch \"have their own Device Account Numbers\", separate from the iPhone's, and that nothing is copied from the first device when you add the card to a second one. On the Google Wallet website, a card's details list the virtual cards \"available on different devices\"."
+          },
+          {
+            "type": "p",
+            "text": "In a household, the count adds up fast. Here's an example built from those rules (the cards and devices are made up; the count follows Apple's and Google's pages):"
+          },
+          {
+            "type": "table",
+            "caption": "Example: how many sets of last 4 digits can show up on a household's receipts",
+            "headers": ["Card", "Where it's used", "Possible sets of 4 digits"],
+            "rows": [
+              ["Credit card 1", "Physical card, iPhone, Apple Watch", "3"],
+              ["Debit card", "Physical card, iPhone", "2"],
+              ["Credit card 2 (partner)", "Physical card, Android phone (Google Wallet)", "2"],
+              ["**Total: 3 cards**", "**7 ways to pay**", "**up to 7 different sets**"]
+            ]
+          },
+          {
+            "type": "figure",
+            "src": "/images/blog/apple-pay-4-derniers-chiffres-recu/une-carte-plusieurs-numeros-en.png",
+            "width": 1200,
+            "height": 675,
+            "alt": "Diagram: three household cards linked to their devices, for up to seven different sets of last 4 digits",
+            "caption": "Three cards, seven ways to pay: each device can print its own last 4 digits on the receipt."
+          },
+          {
+            "type": "h3",
+            "text": "The digits can also change over time"
+          },
+          {
+            "type": "p",
+            "text": "When your bank replaces a card, National Bank tells you to delete the old card from Wallet or Google Wallet, then add the new one. According to Stripe, a new device number is created every time a card is added to a device, including when it's added again. So the 4 digits on a receipt from last summer may no longer appear anywhere on your phone today."
+          }
+        ]
+      },
+      {
+        "heading": "Where to find the last 4 digits of your phone or watch",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "A device's last 4 digits are in that device's payment app, not on the card. Apple and Google give these paths:"
+          },
+          {
+            "type": "table",
+            "caption": "Finding the last 4 digits used by the device",
+            "headers": ["Device", "Where to look"],
+            "rows": [
+              ["iPhone (Apple Pay)", "Wallet app: tap the card, then the More button, then Card Number"],
+              ["Apple Watch", "Wallet app on the watch: tap the card, scroll down, then Card Details"],
+              ["Android phone (Google Wallet)", "Google Wallet app: tap the card you used, then More at the top; only the last 4 digits of the virtual card are shown"]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Check every device in the household: the watch and the phone don't show the same digits for the same card. To see which card a refund goes back to and how long it takes, read our guide to [store return refunds](/en/blog/store-return-refund-card)."
+          }
+        ]
+      },
+      {
+        "heading": "When the 4 digits matter: receipt look-up, for 90 days",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The last 4 digits matter most when you no longer have the receipt: several stores can then find the purchase from the card, but only for a limited time. That's where a device number can derail everything, since the store searches with the digits you give it."
+          },
+          {
+            "type": "table",
+            "caption": "Receipt look-up by card: what three policies say (checked December 22, 2026)",
+            "headers": ["Store", "What the policy says", "Limit"],
+            "rows": [
+              ["Canadian Tire", "Receipt look-up lets stores verify credit or debit card purchases", "Within 90 days of the date of purchase"],
+              ["Home Depot", "Receipts for purchases paid by credit card, debit card or cheque can be found; ask for a receipt look-up", "Purchases from the last 90 days"],
+              ["IKEA", "Look-up with the date, the store, the exact amount and the card's last 4 digits; IKEA warns that digital wallet payments may have different last four digits from the physical card", "No limit stated on the page"]
+            ]
+          },
+          {
+            "type": "h3",
+            "text": "What our test receipts show"
+          },
+          {
+            "type": "p",
+            "text": "On a real Canadian Tire receipt dated May 3, 2026, receipt look-up by card ended on August 1, 2026, 90 days later. Yet several items on that receipt have a one-year warranty according to the product page: for example, the line \"EQ.H.R RW 4P 21\" is a Road Warrior youth street hockey goalie set of pads, glove and blocker ($59.99), covered until May 3, 2027. For the 275 days after look-up ends, the card's 4 digits no longer help: the receipt is what proves the purchase. Canadian Tire itself says returns, exchanges or warranties on an item without a receipt may not be accepted."
+          },
+          {
+            "type": "p",
+            "text": "On a real Home Depot receipt from September 14, 2026, the 90-day window closed on December 13, 2026. And for a Boxing Day purchase on December 26, 2026, look-up by card at Canadian Tire and Home Depot runs until about March 26, 2027."
+          },
+          {
+            "type": "figure",
+            "src": "/images/blog/apple-pay-4-derniers-chiffres-recu/recherche-vs-garantie-en.png",
+            "width": 1200,
+            "height": 675,
+            "alt": "Timeline to scale: 90-day receipt look-up by card versus a one-year warranty on a real Canadian Tire receipt from May 3, 2026",
+            "caption": "A real Canadian Tire receipt: the card can find the purchase for 90 days; the warranty lasts 365 days."
+          },
+          {
+            "type": "p",
+            "text": "That gap is common. Across the 258 item lines on our 17 test receipts, ReFound found a warranty for 42 lines, even though none of those receipts prints the item's warranty. For a warranty, keep the receipt itself, not just the card's 4 digits. See also [how to tell if something is still under warranty](/en/blog/is-it-still-under-warranty)."
+          }
+        ]
+      },
+      {
+        "heading": "At the counter: how to recognize the right card",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "To recognize the right card, start from the 4 digits on the receipt and compare them with your physical cards, then with each device. Then bring whatever paid."
+          },
+          {
+            "type": "steps",
+            "items": [
+              "Read the last 4 digits and the payment method printed on the receipt.",
+              "Compare them with the cards in your wallet.",
+              "If none match, open Wallet or Google Wallet on every phone and watch in the household (paths in the table above).",
+              "Bring the device that paid. Google says you may be asked to hold the phone to the terminal as you would to pay, and sometimes to give the last 4 digits of the virtual card. Apple says some merchants ask for the last four digits of the Apple Pay card number.",
+              "If the device is gone (replaced phone, lost watch), National Bank says you can also bring the card used for the purchase; the refund goes to that card. The store's policy decides."
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "warning",
+            "title": "New phone, new card",
+            "text": "After you change phones or cards, write down right away which card your older receipts used. Later, the 4 digits on an old receipt may not appear on any of your devices."
+          }
+        ]
+      },
+      {
+        "heading": "What ReFound does to recognize a receipt's card",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The receipt gives 4 digits, but not the card's name or the device that paid. In ReFound, you give a name to the last 4 digits of each card and say whether it's the physical card or Apple Pay / Google Pay. At the counter, you know which card or phone to take out."
+          },
+          {
+            "type": "bullets",
+            "items": [
+              "**Card names** (free): a name for each set of 4 digits, physical card or Apple Pay / Google Pay.",
+              "**Return mode** (free): opened from the Returns tab, it shows the receipt's barcode when it was detected, the payment method, the receipt photo and the item list, with the item to return highlighted.",
+              "**The estimated return deadline** on every receipt, based on the merchant's general policy; category exceptions remain in the official policy.",
+              "**Warranties** from the store or the manufacturer, with an end date, when the information is available.",
+              "**With ReFound Pro** ($4.99 a month or $39.99 a year): a reminder 3 days before the return deadline and 30 days before a warranty ends."
+            ]
+          },
+          {
+            "type": "p",
+            "text": "ReFound doesn't decide whether a store accepts your return, and the original receipt is still required when a policy asks for it. For the rest of a return with your phone, see [how to return items in store with your phone](/en/blog/how-to-return-items-in-store-with-your-phone) and our [returns app](/en/returns-app) page."
+          }
+        ]
+      }
+    ],
+    "faqTitle": "Frequently asked questions",
+    "faq": [
+      {
+        "q": "Why do the last 4 digits change with Apple Pay?",
+        "a": "Because Apple Pay doesn't use your card number: the issuer creates a number specific to each device (the Device Account Number). Your iPhone and Apple Watch each have their own, and a new number may be created when you add the card again, for example after a card replacement."
+      },
+      {
+        "q": "Where do I see my Apple Pay card number?",
+        "a": "On iPhone, open Wallet, tap the card, then the More button and Card Number: the last four digits of the Apple Pay card number appear. On Apple Watch, tap the card, scroll down and tap Card Details."
+      },
+      {
+        "q": "My receipt shows a card I don't have. Is it fraud?",
+        "a": "Not necessarily. If you paid with a phone or a watch, the digits on the receipt are often the device's. Check every device in the household in Wallet or Google Wallet. If none match and the charge is on a statement, contact your card issuer."
+      },
+      {
+        "q": "Can I return an Apple Pay purchase without my phone?",
+        "a": "It depends on the store. Apple says some merchants don't require either the Apple Pay or the physical card number. National Bank says you can also bring the card used for the purchase, and the refund goes to that card."
+      },
+      {
+        "q": "Are the 4 digits enough to find a purchase without a receipt?",
+        "a": "Only for a limited time and depending on the store: 90 days after purchase at Canadian Tire and Home Depot for a receipt look-up by card. IKEA asks for the date, store, exact amount and last 4 digits. For a longer warranty, keep the receipt."
+      }
+    ],
+    "ctaTitle": "Know which card paid, even months later",
+    "ctaBody": "Scan the receipt when you get home and name its last 4 digits while you still remember which device paid. ReFound is free on iPhone and Android.",
+    "relatedTitle": "Keep reading",
+    "related": [
+      {
+        "label": "Store return refunds: which card, and how long it takes",
+        "href": "/en/blog/store-return-refund-card",
+        "desc": "Where the money goes and timelines at Walmart, Canadian Tire, IKEA and Best Buy."
+      },
+      {
+        "label": "Returns without a receipt",
+        "href": "/en/blog/return-without-receipt",
+        "desc": "What Canadian Tire, Home Depot, IKEA and Walmart allow."
+      },
+      {
+        "label": "How to read a receipt",
+        "href": "/en/blog/how-to-read-a-receipt",
+        "desc": "Know what you bought, line by line."
+      },
+      {
+        "label": "Returns app",
+        "href": "/en/returns-app",
+        "desc": "ReFound's return mode at the counter."
+      },
+      {
+        "label": "Pricing: free and ReFound Pro",
+        "href": "/en/pricing",
+        "desc": "What's free and what's in ReFound Pro."
+      }
+    ],
+    "sourcesTitle": "Sources",
+    "sources": [
+      {
+        "label": "Apple Pay security and privacy overview",
+        "publisher": "Apple",
+        "url": "https://support.apple.com/en-ca/HT203027",
+        "accessed": "2026-12-22"
+      },
+      {
+        "label": "Apple Platform Security: card provisioning (Apple Watch)",
+        "publisher": "Apple",
+        "url": "https://support.apple.com/en-ca/guide/security-pdf/sec0f005981a/web",
+        "accessed": "2026-12-22"
+      },
+      {
+        "label": "Get a refund for purchases made with credit or debit cards using Apple Pay",
+        "publisher": "Apple",
+        "url": "https://support.apple.com/en-ie/118270",
+        "accessed": "2026-12-22"
+      },
+      {
+        "label": "Change or remove the payment cards that you use with Apple Pay (page read in French)",
+        "publisher": "Apple",
+        "url": "https://support.apple.com/fr-afri/118219",
+        "accessed": "2026-12-22"
+      },
+      {
+        "label": "Keep your payment info safe (virtual cards)",
+        "publisher": "Google Wallet",
+        "url": "https://support.google.com/wallet/answer/7643925?hl=en",
+        "accessed": "2026-12-22"
+      },
+      {
+        "label": "Tap to pay with your phone (in-store returns)",
+        "publisher": "Google Wallet",
+        "url": "https://support.google.com/wallet/answer/12060043?hl=de//",
+        "accessed": "2026-12-22"
+      },
+      {
+        "label": "Do I need a receipt for returns and how are the refunds made?",
+        "publisher": "IKEA Canada",
+        "url": "https://www.ikea.com/ca/en/customer-service/knowledge/articles/705fe3b4-2g9c-4e65-8994-308d1cb86d28.html",
+        "accessed": "2026-12-22"
+      },
+      {
+        "label": "Returns",
+        "publisher": "Canadian Tire",
+        "url": "https://www.canadiantire.ca/en/customer-service/returns.html",
+        "accessed": "2026-12-22"
+      },
+      {
+        "label": "Return Policy",
+        "publisher": "Home Depot Canada",
+        "url": "https://homedepot.ca/returns",
+        "accessed": "2026-12-22"
+      },
+      {
+        "label": "Return items purchased with Apple Pay or Google Pay",
+        "publisher": "National Bank",
+        "url": "https://www.nbc.ca/personal/help-centre/bank-account/mobile-payments/return-items-purchased-applepay-googlepay.html",
+        "accessed": "2026-12-22"
+      },
+      {
+        "label": "What to do with Apple Pay or Google Pay if I have a new card (page read in French)",
+        "publisher": "National Bank",
+        "url": "https://www.bnc.ca/particuliers/centre-aide/compte-bancaire/paiement-mobile/quoi-faire-avec-apple-pay-ou-google-pay-nouvelle-carte.html",
+        "accessed": "2026-12-22"
+      },
+      {
+        "label": "How do card numbers work with Apple Pay and Google Pay, and what is dynamic last4?",
+        "publisher": "Stripe",
+        "url": "https://support.stripe.com/questions/how-do-card-numbers-work-with-apple-pay-and-google-pay-and-what-is-dynamic-last4?locale=fr-CA",
+        "accessed": "2026-12-22"
+      }
+    ],
+    "factCheckLabel": "Facts checked December 22, 2026"
+  }
+}

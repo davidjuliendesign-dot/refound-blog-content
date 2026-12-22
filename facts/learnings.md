@@ -60,6 +60,13 @@ Recalcul : `python3 -c` sur `kit/receipts.json` (lignes, `printed` ≤ 20 caract
   Voir politique-retour-canadian-tire.
 - **Deux dates à garder pour une garantie au Québec** : l'achat (reçu) et la livraison (courriel
   d'expédition ou bon de livraison), qui ne sont pas sur le même document.
+- **Une même carte peut laisser jusqu'à une série de 4 derniers chiffres par façon de payer** : Apple crée un numéro
+  propre à chaque appareil (l'Apple Watch a le sien), Google un numéro de carte virtuelle ; ex. 3 cartes sur carte physique,
+  iPhone, Apple Watch et Android = jusqu'à 7 séries différentes sur les reçus d'un foyer. Après un remplacement de carte
+  (effacer puis ajouter), un nouveau numéro d'appareil est créé. Voir apple-pay-4-derniers-chiffres-recu.
+- **La recherche de reçu par carte ne dure que 90 jours** chez Canadian Tire et Home Depot (IKEA : aucune limite indiquée),
+  alors que la garantie dure souvent plus : sur le reçu Canadian Tire du kit (3 mai 2026), recherche finie le 1er août 2026,
+  garantie d'un an jusqu'au 3 mai 2027, soit 275 jours où seul le reçu prouve l'achat (vérifié le 22 décembre 2026).
 - **Le reçu-cadeau donne presque toujours un crédit, pas un remboursement** (Apple, Best Buy : carte-cadeau
   du magasin). Voir retourner-cadeau-noel.
 
@@ -149,7 +156,7 @@ voisins (ne pas viser la même intention, y renvoyer) : /blog/comment-faire-reto
 2. Savoir ce qui est sur son reçu : les lignes abrégées décodées (79 % des lignes de nos reçus de test font
    20 caractères ou moins), exemples réels du kit. — publié : comprendre-recu-lignes-abregees (20 décembre 2026).
 3. Apple Pay et Google Pay : pourquoi les derniers chiffres sur le reçu ne sont pas ceux de votre carte, et
-   comment reconnaître la bonne carte au comptoir (vérifier chez Apple et Google ; noms de cartes dans ReFound).
+   comment reconnaître la bonne carte au comptoir (vérifier chez Apple et Google ; noms de cartes dans ReFound). — publié : apple-pay-4-derniers-chiffres-recu (22 décembre 2026).
 4. Scanner un reçu long (Costco, épicerie, rénovation) sans perdre de lignes : ce qui se perd avec une seule
    photo ; reçus longs en plusieurs parties dans ReFound.
 5. Retrouver un article acheté il y a des mois quand le reçu dit « HLT NEO WK 4LB » : chercher avec ses
