@@ -4,8 +4,8 @@
  "frPath": "/blog/retourner-cadeau-noel",
  "enPath": "/en/blog/returning-christmas-gifts",
  "datePublished": "2026-11-12T09:00:00-05:00",
- "dateModified": "2026-11-22T12:00:00-05:00",
- "lastFactCheck": "2026-11-22",
+ "dateModified": "2026-12-23T09:00:00-05:00",
+ "lastFactCheck": "2026-12-23",
  "cover": {
   "src": "/images/blog/retourner-cadeau-noel/cover.png",
   "width": 1200,
@@ -34,7 +34,7 @@
   "intro": [
    "Réponse courte : pour retourner un cadeau, il faut presque toujours une preuve d'achat : un reçu-cadeau, le reçu de la personne qui l'a offert, ou sa présence au magasin. Et le délai part de la date d'achat, pas du 25 décembre. Pour un cadeau acheté le 1er décembre 2026, il reste 16 jours après Noël chez Best Buy et Sports Experts (jusqu'au 10 janvier 2027) et 30 jours pour un article à 30 jours chez Walmart (jusqu'au 24 janvier 2027), mais seulement 6 jours pour un appareil électronique chez Canadian Tire ou un téléviseur chez Home Depot, deux magasins dont la politique de retour n'annonce aucune prolongation des Fêtes.",
    "Ce guide compare huit magasins à partir de leurs pages officielles : la vraie date limite d'un cadeau, les jours où les retours sont suspendus, ce que la personne qui reçoit le cadeau doit apporter, et ce qui la protège encore une fois le délai de retour passé.",
-   "Politiques vérifiées le 12 novembre 2026 ; Walmart, Canadian Tire et Home Depot revérifiés le 22 novembre 2026. Elles peuvent changer d'ici les Fêtes : la page du marchand et le comptoir ont le dernier mot."
+   "Politiques revérifiées le 23 décembre 2026 (Best Buy, Canadian Tire, Home Depot, IKEA, Decathlon, Costco) ; la page des Fêtes de Walmart, qui ne s'affichait pas ce jour-là, a été vérifiée le 22 novembre 2026, et celle de Sports Experts le 12 novembre. La page du marchand et le comptoir ont le dernier mot."
   ],
   "sections": [
    {
@@ -71,7 +71,7 @@
       "width": 1200,
       "height": 675,
       "alt": "Graphique à l'échelle des dates limites de retour d'un cadeau acheté le 1er décembre 2026 : 31 décembre pour l'électronique chez Canadian Tire, un téléviseur chez Home Depot et Decathlon sans compte membre ; 10 janvier 2027 chez Best Buy et Sports Experts, avec des jours sans retour les 26 et 27 décembre ; 24 janvier 2027 chez Walmart pour un article à 30 jours ; 1er mars 2027 pour la plupart des articles chez Canadian Tire et Home Depot",
-      "caption": "Calcul ReFound d'après les politiques officielles consultées les 12 et 22 novembre 2026. À l'échelle."
+      "caption": "Calcul ReFound d'après les politiques officielles consultées les 12 et 22 novembre 2026, revérifiées le 23 décembre 2026. À l'échelle."
      },
      {
       "type": "table",
@@ -160,7 +160,74 @@
       "type": "callout",
       "tone": "warning",
       "title": "Le piège : l'électronique achetée tôt",
-      "text": "Chez Canadian Tire et Home Depot, la politique de retour, revérifiée le 22 novembre 2026, n'annonce aucune prolongation des Fêtes. Un appareil électronique acheté le 1er décembre chez Canadian Tire, ou un téléviseur chez Home Depot, doit donc revenir au magasin vers le 31 décembre, six jours après Noël. Le même article acheté le 20 décembre aurait jusqu'au 19 janvier. Si un cadeau électronique risque d'être échangé, demandez au comptoir s'il y a une prolongation cette année."
+      "text": "Chez Canadian Tire et Home Depot, la politique de retour, revérifiée le 23 décembre 2026, n'annonce aucune prolongation des Fêtes. Un appareil électronique acheté le 1er décembre chez Canadian Tire, ou un téléviseur chez Home Depot, doit donc revenir au magasin vers le 31 décembre, six jours après Noël. Le même article acheté le 20 décembre aurait jusqu'au 19 janvier. Si un cadeau électronique risque d'être échangé, demandez au comptoir s'il y a une prolongation cette année. Canadian Tire précise aussi que les décorations de Noël et d'Halloween peuvent faire l'objet de restrictions de retour, et Home Depot leur applique un délai de 30 jours."
+     },
+     {
+      "type": "h3",
+      "text": "Un cadeau acheté à la dernière minute, le 23 décembre"
+     },
+     {
+      "type": "p",
+      "text": "Pour un achat fait tard en décembre, la prolongation des Fêtes ne change souvent plus rien : c'est le délai normal qui finit le plus tard. Nous avons refait le calcul pour un cadeau acheté en magasin le **23 décembre 2026**, avec les politiques revérifiées le 23 décembre 2026 (Walmart : 22 novembre ; Sports Experts : 12 novembre)."
+     },
+     {
+      "type": "table",
+      "caption": "Date limite de retour d'un cadeau acheté le 23 décembre 2026 (calcul ReFound)",
+      "headers": [
+       "Magasin",
+       "Article",
+       "Règle qui s'applique",
+       "Date limite",
+       "Jours après Noël"
+      ],
+      "rows": [
+       [
+        "Sports Experts",
+        "Tous les achats faits jusqu'au 25 décembre",
+        "Prolongation des Fêtes (sans elle : 15 jours, le 7 janvier)",
+        "10 janvier 2027",
+        "16"
+       ],
+       [
+        "Best Buy",
+        "La plupart des articles",
+        "Délai normal de 30 jours, plus tardif que le 10 janvier",
+        "22 janvier 2027",
+        "28"
+       ],
+       [
+        "Canadian Tire, Home Depot, Decathlon",
+        "Électronique (Canadian Tire), téléviseurs et décorations des Fêtes (Home Depot), achat sans compte membre (Decathlon)",
+        "30 jours",
+        "22 janvier 2027",
+        "28"
+       ],
+       [
+        "Walmart",
+        "Article à 30 jours, non ouvert",
+        "Prolongation des Fêtes",
+        "24 janvier 2027",
+        "30"
+       ],
+       [
+        "Canadian Tire, Home Depot, Costco",
+        "La plupart des articles (Costco : téléviseurs, gros électroménagers et certains appareils électroniques)",
+        "90 jours",
+        "23 mars 2027",
+        "88"
+       ],
+       [
+        "IKEA",
+        "Article ouvert / non ouvert",
+        "90 jours / 365 jours",
+        "23 mars 2027 / 23 décembre 2027",
+        "88 / 363"
+       ]
+      ]
+     },
+     {
+      "type": "p",
+      "text": "Ce que nous avons constaté en comparant ces politiques : les prolongations des Fêtes profitent surtout aux achats faits tôt. Chez Best Buy, un cadeau acheté le 23 décembre a jusqu'au 22 janvier, pas seulement jusqu'au 10 : la politique retient la plus tardive des deux dates. Chez Sports Experts, la prolongation aide encore, car le délai normal n'est que de 15 jours."
      }
     ]
    },
@@ -174,8 +241,8 @@
      {
       "type": "bullets",
       "items": [
-       "**Best Buy** : aucun retour ni échange en magasin le **26 décembre 2026**. Il reste donc 15 jours utiles entre Noël et le 10 janvier.",
-       "**Sports Experts** : aucun échange ni remboursement les **26 et 27 décembre 2026** (les 27 et 28 décembre au Nouveau-Brunswick), ni du 27 au 30 novembre, pendant le Vendredi fou. Il reste 14 jours utiles, du 28 décembre au 10 janvier."
+       "**Best Buy** : aucun retour, échange ni ajustement de prix en magasin le **26 décembre 2026**, ni le **27 décembre** dans les provinces de l'Atlantique (N.-B., T.-N.-L., N.-É., Î.-P.-É.) et à Sault Ste. Marie (Ontario). Il reste donc 15 jours utiles entre Noël et le 10 janvier (14 dans ces magasins).",
+       "**Sports Experts** : aucun échange ni remboursement les **26 et 27 décembre 2026** (les 27 et 28 décembre au Nouveau-Brunswick). Il reste 14 jours utiles, du 28 décembre au 10 janvier."
       ]
      },
      {
@@ -262,7 +329,7 @@
      },
      {
       "type": "table",
-      "caption": "Retourner un cadeau : ce que disent les pages officielles (12 novembre 2026)",
+      "caption": "Retourner un cadeau : ce que disent les pages officielles (12 novembre 2026 ; Best Buy, Home Depot et Decathlon revérifiés le 23 décembre 2026)",
       "headers": [
        "Magasin",
        "Avec un reçu-cadeau ou le reçu",
@@ -396,7 +463,7 @@
        "Repérez le délai de la catégorie : 30 jours pour l'électronique chez plusieurs marchands, pas 90.",
        "Pour un cadeau électronique acheté tôt, vérifiez s'il y a une prolongation des Fêtes. Sinon, la date limite tombera peu après Noël.",
        "Conseillez à la personne qui reçoit le cadeau de ne pas ouvrir la boîte si elle pense le retourner.",
-       "Évitez le 26 décembre chez Best Buy et les 26 et 27 décembre chez Sports Experts.",
+       "Évitez le 26 décembre chez Best Buy (aussi le 27 dans l'Atlantique et à Sault Ste. Marie) et les 26 et 27 décembre chez Sports Experts.",
        "Après le délai de retour, gardez le reçu : il servira pour la garantie."
       ]
      }
@@ -419,7 +486,7 @@
    },
    {
     "q": "Jusqu'à quand peut-on retourner un cadeau de Noël 2026 chez Best Buy?",
-    "a": "Jusqu'au 10 janvier 2027 pour un achat fait du 2 novembre au 31 décembre 2026, ou jusqu'à la fin du délai normal si c'est plus tard. Best Buy n'accepte aucun retour ni échange en magasin le 26 décembre 2026."
+    "a": "Jusqu'au 10 janvier 2027 pour un achat fait du 2 novembre au 31 décembre 2026, ou jusqu'à la fin du délai normal si c'est plus tard : un cadeau acheté le 23 décembre a donc jusqu'au 22 janvier. La prolongation exclut les appareils cellulaires et sans fil et les appareils financés par l'abonnement mensuel Best Buy. Aucun retour ni échange en magasin le 26 décembre 2026, ni le 27 dans les provinces de l'Atlantique et à Sault Ste. Marie."
    },
    {
     "q": "Jusqu'à quand peut-on retourner un cadeau acheté chez Walmart pour Noël 2026?",
@@ -427,7 +494,7 @@
    },
    {
     "q": "Peut-on retourner un cadeau le 26 décembre?",
-    "a": "Pas chez Best Buy ni chez Sports Experts, qui suspendent les retours en magasin ce jour-là (Sports Experts aussi le 27 décembre). Ailleurs, vérifiez auprès du magasin : plusieurs détaillants limitent les retours entre Noël et le jour de l'An."
+    "a": "Pas chez Best Buy ni chez Sports Experts, qui suspendent les retours en magasin ce jour-là (aussi le 27 décembre chez Sports Experts, et chez Best Buy dans les provinces de l'Atlantique et à Sault Ste. Marie). Ailleurs, vérifiez auprès du magasin : plusieurs détaillants limitent les retours entre Noël et le jour de l'An."
    }
   ],
   "ctaTitle": "Gardez la preuve d'achat de vos cadeaux",
@@ -451,13 +518,19 @@
    }
   ],
   "sourcesTitle": "Sources",
-  "factCheckLabel": "Faits vérifiés le 12 novembre 2026 (Walmart, Canadian Tire et Home Depot : 22 novembre 2026)",
+  "factCheckLabel": "Politiques revérifiées le 23 décembre 2026 (Walmart : 22 novembre 2026 ; Sports Experts : 12 novembre 2026)",
   "sources": [
    {
-    "label": "Retours ou échanges de cadeaux",
+    "label": "Retours ou échanges de cadeaux (page consultée en anglais)",
     "publisher": "Best Buy Canada",
-    "url": "https://www.bestbuy.ca/fr-ca/aide/magasinage-des-fetes-best-buy/retours-ou-echanges-de-cadeaux",
-    "accessed": "2026-11-12"
+    "url": "https://www.bestbuy.ca/en-ca/help/holiday-shopping-at-best-buy/returning-or-exchanging-gifts",
+    "accessed": "2026-12-23"
+   },
+   {
+    "label": "Retours prolongés des Fêtes (page consultée en anglais)",
+    "publisher": "Best Buy Canada",
+    "url": "https://www.bestbuy.ca/en-ca/help/holiday-shopping-at-best-buy/extended-holiday-returns",
+    "accessed": "2026-12-23"
    },
    {
     "label": "What is the time limit for a return? (page consultée en anglais)",
@@ -466,16 +539,10 @@
     "accessed": "2026-11-12"
    },
    {
-    "label": "Retours pendant le Vendredi fou et le Cyberlundi (page consultée en anglais)",
-    "publisher": "Sports Experts",
-    "url": "https://sportsexperts.zendesk.com/hc/en-ca/articles/40582265906701-Can-I-return-or-exchange-an-item-in-store-during-Black-Friday-and-Cyber-Monday-Deals",
-    "accessed": "2026-11-12"
-   },
-   {
-    "label": "Politique de retour et d'échange",
+    "label": "Politique de retour et d'échange (page consultée en anglais)",
     "publisher": "Canadian Tire",
-    "url": "https://www.canadiantire.ca/fr/customer-service/returns.html",
-    "accessed": "2026-11-22"
+    "url": "https://www.canadiantire.ca/en/customer-service/returns.html",
+    "accessed": "2026-12-23"
    },
    {
     "label": "Gift Registry (page consultée en anglais)",
@@ -487,7 +554,7 @@
     "label": "Politique de retour des marchandises",
     "publisher": "Home Depot Canada",
     "url": "https://www.homedepot.ca/fr/accueil/service-a-la-clientele/politique-de-retour-des-marchandises.html",
-    "accessed": "2026-11-22"
+    "accessed": "2026-12-23"
    },
    {
     "label": "Politique de retour standard",
@@ -505,7 +572,7 @@
     "label": "Return policy (page consultée en anglais)",
     "publisher": "IKEA Canada",
     "url": "https://www.ikea.com/ca/en/customer-service/returns-claims/return-policy",
-    "accessed": "2026-11-12"
+    "accessed": "2026-12-23"
    },
    {
     "label": "Do I need a receipt for returns? (page consultée en anglais)",
@@ -517,13 +584,13 @@
     "label": "Return and exchange policy (page consultée en anglais)",
     "publisher": "Decathlon Canada",
     "url": "https://www.decathlon.ca/en/help/returns-exchanges",
-    "accessed": "2026-11-12"
+    "accessed": "2026-12-23"
    },
    {
     "label": "Conditions et règlements de l'adhésion",
     "publisher": "Costco Canada",
     "url": "https://www.costco.ca/f/-/membership-conditions-regulations?langId=-25",
-    "accessed": "2026-11-12"
+    "accessed": "2026-12-23"
    },
    {
     "label": "Remboursements et échanges",
@@ -569,7 +636,7 @@
   "intro": [
    "Short answer: to return a gift, you almost always need proof of purchase: a gift receipt, the giver's receipt, or the giver in person at the store. And the return window starts on the purchase date, not on December 25. For a gift bought on December 1, 2026, you have 16 days after Christmas at Best Buy and Sports Experts (until January 10, 2027) and 30 days for a 30-day item at Walmart (until January 24, 2027), but only 6 days for electronics at Canadian Tire or a TV at Home Depot, two stores whose return policies announce no holiday extension.",
    "This guide compares eight retailers using their official pages: the real deadline for a gift, the days when returns are suspended, what the person who received the gift needs to bring, and what still protects them once the return window has closed.",
-   "Policies checked on November 12, 2026; Walmart, Canadian Tire and Home Depot rechecked on November 22, 2026. They may change before the holidays: the retailer's page and the service desk have the final word."
+   "Policies rechecked on December 23, 2026 (Best Buy, Canadian Tire, Home Depot, IKEA, Decathlon, Costco); Walmart's holiday page, which wouldn't load that day, was checked on November 22, 2026, and Sports Experts' on November 12. The retailer's page and the service desk have the final word."
   ],
   "sections": [
    {
@@ -606,7 +673,7 @@
       "width": 1200,
       "height": 675,
       "alt": "To-scale chart of return deadlines for a gift bought December 1, 2026: December 31 for electronics at Canadian Tire, a TV at Home Depot and Decathlon without a membership; January 10, 2027 at Best Buy and Sports Experts, with no-return days on December 26 and 27; January 24, 2027 at Walmart for a 30-day item; March 1, 2027 for most items at Canadian Tire and Home Depot",
-      "caption": "ReFound calculation based on official policies checked November 12 and 22, 2026. To scale."
+      "caption": "ReFound calculation based on official policies checked November 12 and 22, 2026, rechecked December 23, 2026. To scale."
      },
      {
       "type": "table",
@@ -695,7 +762,74 @@
       "type": "callout",
       "tone": "warning",
       "title": "The trap: electronics bought early",
-      "text": "At Canadian Tire and Home Depot, the return policy, rechecked on November 22, 2026, announces no holiday extension. An electronics item bought on December 1 at Canadian Tire, or a TV at Home Depot, therefore has to go back around December 31, six days after Christmas. The same item bought on December 20 would have until January 19. If an electronic gift might be exchanged, ask at the counter whether there's an extension this year."
+      "text": "At Canadian Tire and Home Depot, the return policy, rechecked on December 23, 2026, announces no holiday extension. An electronics item bought on December 1 at Canadian Tire, or a TV at Home Depot, therefore has to go back around December 31, six days after Christmas. The same item bought on December 20 would have until January 19. If an electronic gift might be exchanged, ask at the counter whether there's an extension this year. Canadian Tire also notes that Christmas and Halloween décor may be subject to return restrictions, and Home Depot gives holiday décor a 30-day window."
+     },
+     {
+      "type": "h3",
+      "text": "A last-minute gift bought on December 23"
+     },
+     {
+      "type": "p",
+      "text": "For a purchase made late in December, the holiday extension often no longer changes anything: the regular window ends later. We redid the calculation for a gift bought in store on **December 23, 2026**, using the policies rechecked on December 23, 2026 (Walmart: November 22; Sports Experts: November 12)."
+     },
+     {
+      "type": "table",
+      "caption": "Return deadline for a gift bought December 23, 2026 (ReFound calculation)",
+      "headers": [
+       "Store",
+       "Item",
+       "Rule that applies",
+       "Deadline",
+       "Days after Christmas"
+      ],
+      "rows": [
+       [
+        "Sports Experts",
+        "All purchases made through December 25",
+        "Holiday extension (without it: 15 days, January 7)",
+        "January 10, 2027",
+        "16"
+       ],
+       [
+        "Best Buy",
+        "Most items",
+        "Regular 30-day window, later than January 10",
+        "January 22, 2027",
+        "28"
+       ],
+       [
+        "Canadian Tire, Home Depot, Decathlon",
+        "Electronics (Canadian Tire), TVs and holiday décor (Home Depot), purchase without a member account (Decathlon)",
+        "30 days",
+        "January 22, 2027",
+        "28"
+       ],
+       [
+        "Walmart",
+        "30-day item, unopened",
+        "Holiday extension",
+        "January 24, 2027",
+        "30"
+       ],
+       [
+        "Canadian Tire, Home Depot, Costco",
+        "Most items (Costco: TVs, major appliances and some electronics)",
+        "90 days",
+        "March 23, 2027",
+        "88"
+       ],
+       [
+        "IKEA",
+        "Opened / unopened item",
+        "90 days / 365 days",
+        "March 23, 2027 / December 23, 2027",
+        "88 / 363"
+       ]
+      ]
+     },
+     {
+      "type": "p",
+      "text": "What we found comparing these policies: holiday extensions mostly help early purchases. At Best Buy, a gift bought on December 23 has until January 22, not just until the 10th: the policy uses whichever date is later. At Sports Experts, the extension still helps, because the regular window is only 15 days."
      }
     ]
    },
@@ -709,8 +843,8 @@
      {
       "type": "bullets",
       "items": [
-       "**Best Buy**: no in-store returns or exchanges on **December 26, 2026**. That leaves 15 usable days between Christmas and January 10.",
-       "**Sports Experts**: no exchanges or refunds on **December 26 and 27, 2026** (December 27 and 28 in New Brunswick), nor from November 27 to 30 during Black Friday. That leaves 14 usable days, from December 28 to January 10."
+       "**Best Buy**: no in-store returns, exchanges or price adjustments on **December 26, 2026**, nor on **December 27** in the Atlantic provinces (NB, NL, NS, PEI) and Sault Ste. Marie (Ontario). That leaves 15 usable days between Christmas and January 10 (14 at those stores).",
+       "**Sports Experts**: no exchanges or refunds on **December 26 and 27, 2026** (December 27 and 28 in New Brunswick). That leaves 14 usable days, from December 28 to January 10."
       ]
      },
      {
@@ -797,7 +931,7 @@
      },
      {
       "type": "table",
-      "caption": "Returning a gift: what the official pages say (November 12, 2026)",
+      "caption": "Returning a gift: what the official pages say (November 12, 2026; Best Buy, Home Depot and Decathlon rechecked December 23, 2026)",
       "headers": [
        "Store",
        "With a gift receipt or the receipt",
@@ -931,7 +1065,7 @@
        "Check the category's window: 30 days for electronics at several retailers, not 90.",
        "For an electronic gift bought early, check whether there's a holiday extension. Otherwise, the deadline will fall shortly after Christmas.",
        "Tell the recipient not to open the box if they think they might return it.",
-       "Avoid December 26 at Best Buy, and December 26 and 27 at Sports Experts.",
+       "Avoid December 26 at Best Buy (December 27 too in the Atlantic provinces and Sault Ste. Marie) and December 26 and 27 at Sports Experts.",
        "After the return window, keep the receipt: you'll need it for the warranty."
       ]
      }
@@ -954,7 +1088,7 @@
    },
    {
     "q": "Until when can you return a 2026 Christmas gift at Best Buy?",
-    "a": "Until January 10, 2027 for purchases made November 2 to December 31, 2026, or until the end of the regular return period if that's later. Best Buy won't accept in-store returns or exchanges on December 26, 2026."
+    "a": "Until January 10, 2027 for purchases made November 2 to December 31, 2026, or until the end of the regular return period if that's later: a gift bought on December 23 therefore has until January 22. The extension excludes cellular and wireless devices and devices financed through Best Buy Monthly Subscription. No in-store returns or exchanges on December 26, 2026, nor on December 27 in the Atlantic provinces and Sault Ste. Marie."
    },
    {
     "q": "How long do you have to return a Walmart gift bought for Christmas 2026?",
@@ -962,7 +1096,7 @@
    },
    {
     "q": "Can you return a gift on December 26?",
-    "a": "Not at Best Buy or Sports Experts, which suspend in-store returns that day (Sports Experts on December 27 too). Elsewhere, check with the store: many retailers limit returns between Christmas and New Year's Day."
+    "a": "Not at Best Buy or Sports Experts, which suspend in-store returns that day (Sports Experts on December 27 too, and Best Buy on December 27 in the Atlantic provinces and Sault Ste. Marie). Elsewhere, check with the store: many retailers limit returns between Christmas and New Year's Day."
    }
   ],
   "ctaTitle": "Keep proof of purchase for your gifts",
@@ -986,13 +1120,19 @@
    }
   ],
   "sourcesTitle": "Sources",
-  "factCheckLabel": "Facts checked November 12, 2026 (Walmart, Canadian Tire and Home Depot: November 22, 2026)",
+  "factCheckLabel": "Policies rechecked December 23, 2026 (Walmart: November 22, 2026; Sports Experts: November 12, 2026)",
   "sources": [
    {
     "label": "Returning or exchanging gifts",
     "publisher": "Best Buy Canada",
     "url": "https://www.bestbuy.ca/en-ca/help/holiday-shopping-at-best-buy/returning-or-exchanging-gifts",
-    "accessed": "2026-11-12"
+    "accessed": "2026-12-23"
+   },
+   {
+    "label": "Extended holiday returns",
+    "publisher": "Best Buy Canada",
+    "url": "https://www.bestbuy.ca/en-ca/help/holiday-shopping-at-best-buy/extended-holiday-returns",
+    "accessed": "2026-12-23"
    },
    {
     "label": "What is the time limit for a return?",
@@ -1001,16 +1141,10 @@
     "accessed": "2026-11-12"
    },
    {
-    "label": "Returns during Black Friday and Cyber Monday",
-    "publisher": "Sports Experts",
-    "url": "https://sportsexperts.zendesk.com/hc/en-ca/articles/40582265906701-Can-I-return-or-exchange-an-item-in-store-during-Black-Friday-and-Cyber-Monday-Deals",
-    "accessed": "2026-11-12"
-   },
-   {
     "label": "Return and exchange policy",
     "publisher": "Canadian Tire",
     "url": "https://www.canadiantire.ca/en/customer-service/returns.html",
-    "accessed": "2026-11-22"
+    "accessed": "2026-12-23"
    },
    {
     "label": "Gift Registry",
@@ -1022,7 +1156,7 @@
     "label": "Return Policy",
     "publisher": "Home Depot Canada",
     "url": "https://homedepot.ca/returns",
-    "accessed": "2026-11-12"
+    "accessed": "2026-12-23"
    },
    {
     "label": "Standard return policy",
@@ -1040,7 +1174,7 @@
     "label": "Return policy",
     "publisher": "IKEA Canada",
     "url": "https://www.ikea.com/ca/en/customer-service/returns-claims/return-policy",
-    "accessed": "2026-11-12"
+    "accessed": "2026-12-23"
    },
    {
     "label": "Do I need a receipt for returns and how are the refunds made?",
@@ -1052,13 +1186,13 @@
     "label": "Return and exchange policy",
     "publisher": "Decathlon Canada",
     "url": "https://www.decathlon.ca/en/help/returns-exchanges",
-    "accessed": "2026-11-12"
+    "accessed": "2026-12-23"
    },
    {
     "label": "Membership conditions and regulations",
     "publisher": "Costco Canada",
     "url": "https://www.costco.ca/membership-conditions-regulations.html",
-    "accessed": "2026-11-12"
+    "accessed": "2026-12-23"
    },
    {
     "label": "Refund and exchange",
