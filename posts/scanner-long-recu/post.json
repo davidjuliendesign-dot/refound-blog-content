@@ -1,0 +1,699 @@
+{
+  "schemaVersion": 1,
+  "slug": "scanner-long-recu",
+  "frPath": "/blog/scanner-long-recu",
+  "enPath": "/en/blog/how-to-scan-a-long-receipt",
+  "datePublished": "2026-12-24T09:00:00-05:00",
+  "dateModified": "2026-12-24T09:00:00-05:00",
+  "lastFactCheck": "2026-12-24",
+  "cover": {
+    "src": "/images/blog/scanner-long-recu/cover.png",
+    "width": 1200,
+    "height": 630
+  },
+  "assets": [
+    "cover.png",
+    "trois-photos-fr.png",
+    "trois-photos-en.png",
+    "moitie-du-bas-fr.png",
+    "moitie-du-bas-en.png"
+  ],
+  "fr": {
+    "metaTitle": "Comment scanner un long reçu sans perdre de lignes | ReFound",
+    "metaDescription": "Un long reçu d'épicerie, de Costco ou de rénovation ne tient pas sur une photo. La méthode en plusieurs photos, et ce que cachait le bas de 3 vrais reçus.",
+    "keywords": "scanner un long reçu, numériser un long reçu, photographier un long reçu, reçu trop long photo, long reçu épicerie, reçu Costco long, reçu en plusieurs photos, scanner reçu plusieurs pages, reçu trop long pour la caméra, app reçus longs, reçu rénovation",
+    "category": "Guide",
+    "date": "24 décembre 2026",
+    "readingTime": "7 min de lecture",
+    "breadcrumb": "Scanner un long reçu",
+    "eyebrow": "Ce que ReFound a appris",
+    "h1": "Comment scanner un long reçu sans perdre de lignes",
+    "card": {
+      "title": "Comment scanner un long reçu sans perdre de lignes",
+      "subtitle": "Épicerie, Costco, rénovation : la méthode en plusieurs photos, et ce que cachait le bas de 3 vrais reçus."
+    },
+    "coverAlt": "Un long reçu découpé en trois cadres de photo qui se chevauchent, puis les trois parties réunies sur un téléphone",
+    "intro": [
+      "Réponse courte : pour scanner un long reçu, prenez-le en plusieurs photos plutôt qu'en une seule, d'assez près pour que chaque ligne reste lisible. Commencez par le nom du magasin et la date, faites chevaucher chaque photo d'une ou deux lignes avec la précédente, et finissez par le total, le paiement et le code-barres. Vérifiez chaque photo avant de ranger le reçu, et gardez l'original.",
+      "Sur nos 17 reçus de test, 3 seulement ont plus de 20 lignes d'articles, mais ils portent à eux seuls 107 des 258 lignes. En regardant où se trouvent les achats qu'on voudrait un jour prouver, nous avons constaté qu'on ne peut pas deviner quelle partie d'un long reçu est la plus importante. Voici la méthode, ce que nous avons trouvé au bas de ces reçus, et ce qu'il faut absolument avoir sur la dernière photo."
+    ],
+    "sections": [
+      {
+        "heading": "Comment scanner un long reçu : la méthode en 6 étapes",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "La règle de base : la grosseur du texte décide du nombre de photos, pas la longueur du papier. Si vous devez vous reculer pour faire entrer tout le reçu, c'est qu'il faut une photo de plus."
+          },
+          {
+            "type": "steps",
+            "items": [
+              "**Déroulez le reçu à plat**, sur une surface foncée et bien éclairée. Un reçu roulé ou plié courbe les lignes du bord.",
+              "**Photo 1 : le haut.** Le nom du magasin, la date et les premières lignes d'articles. Sans eux, le reste ne prouve rien.",
+              "**Photos du milieu :** descendez en reprenant **une ou deux lignes** de la photo précédente. Ce chevauchement garantit qu'aucune ligne n'est coupée entre deux photos.",
+              "**Dernière photo : le bas.** Sous-total, taxes, total, mode de paiement (avec ses 4 derniers chiffres) et le code-barres du reçu, s'il y en a un.",
+              "**Vérifiez chaque photo** : vous devez pouvoir lire chaque ligne aussi bien qu'à l'œil nu. Une ligne floue ou dans un reflet, reprenez-la.",
+              "**Gardez l'original.** L'Office de la protection du consommateur recommande de numériser ou de photocopier les reçus sur papier thermique, parce que l'impression peut pâlir, mais aussi de garder l'original."
+            ]
+          },
+          {
+            "type": "figure",
+            "src": "/images/blog/scanner-long-recu/trois-photos-fr.png",
+            "width": 1200,
+            "height": 675,
+            "alt": "Un long reçu schématique couvert par trois cadres de photo qui se chevauchent d'une ou deux lignes : le haut avec le magasin et la date, le milieu, puis le bas avec le total, le paiement et le code-barres",
+            "caption": "Trois photos qui se chevauchent : chaque ligne apparaît au moins une fois, en gros caractères."
+          },
+          {
+            "type": "callout",
+            "tone": "info",
+            "title": "Combien de photos?",
+            "text": "Il n'y a pas de nombre magique : il dépend de la grosseur du texte et de votre téléphone. Si vous devez zoomer sur une photo pour lire une ligne, c'est qu'il en faut une de plus."
+          }
+        ]
+      },
+      {
+        "heading": "Pourquoi une seule photo d'un long reçu ne suffit pas",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Une seule photo d'un long reçu rend le texte trop petit pour être lu, par vous comme par une app. Pour faire entrer 40 lignes dans le cadre, il faut se reculer, et chaque ligne ne fait plus que quelques pixels de haut."
+          },
+          {
+            "type": "p",
+            "text": "Un scanner de documents ne règle pas ce problème : il cherche les 4 coins de la feuille, peu importe la grosseur du texte. Nous l'avons expliqué dans [scanner de documents ou app de reçus](/blog/scanner-recus-scanner-documents). Le reçu long est justement le cas où, en un an à bâtir ReFound, nous avons vu la plupart des scanners de reçus échouer."
+          },
+          {
+            "type": "p",
+            "text": "Et ces reçus ne sont pas rares : ce sont ceux de l'épicerie, des grandes surfaces et des projets de rénovation. Sur nos 17 reçus de test, les 3 reçus de plus de 20 lignes (Maxi & Cie, 44 lignes ; Walmart, 40 ; RONA+, 23) portent **107 des 258 lignes d'articles, soit 41 %**."
+          }
+        ]
+      },
+      {
+        "heading": "Ce que nous avons trouvé au bas de 3 longs reçus réels",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Sur nos trois plus longs reçus de test, la moitié du bas contient chaque fois des achats qu'on pourrait vouloir retourner ou faire réparer, mais jamais les mêmes. Une photo qui coupe le bas, ou qui le rend illisible, peut donc faire perdre presque la moitié du montant."
+          },
+          {
+            "type": "figure",
+            "src": "/images/blog/scanner-long-recu/moitie-du-bas-fr.png",
+            "width": 1200,
+            "height": 675,
+            "alt": "Trois longs reçus réels dessinés à l'échelle, une tranche par ligne : Maxi & Cie (44 lignes, 62 % du montant dans la moitié du bas, dont 2 vêtements), Walmart (40 lignes, 28 % du montant, 1 des 4 lignes avec garantie), RONA+ (23 lignes, 48 % du montant, 5 des 13 lignes avec garantie)",
+            "caption": "Calcul ReFound sur trois reçus réels de Gatineau (2026). Montant = somme des lignes d'articles, avant taxes."
+          },
+          {
+            "type": "table",
+            "caption": "Moitié du bas de nos 3 plus longs reçus de test (calcul du 24 décembre 2026)",
+            "headers": [
+              "Reçu réel",
+              "Lignes d'articles",
+              "Montant dans la moitié du bas",
+              "Ce qu'on y trouve"
+            ],
+            "rows": [
+              [
+                "Maxi & Cie (épicerie, 2 octobre 2026)",
+                "44",
+                "144,26 $ sur 231,09 $ (62 %)",
+                "la dinde (38 $) et, aux lignes 40 et 41, deux vêtements (29 $ et 16,94 $) imprimés « SW JOGGER FPRJ » et « SW HOODY FPRJ »"
+              ],
+              [
+                "Walmart (26 mai 2026)",
+                "40",
+                "88,97 $ sur 319,76 $ (28 %)",
+                "1 des 4 lignes avec une garantie trouvée ; les 3 autres (poêle, faitout, bouteille) sont en haut"
+              ],
+              [
+                "RONA+ (rénovation, 19 avril 2026)",
+                "23",
+                "212,89 $ sur 443,32 $ (48 %)",
+                "5 des 13 lignes avec une garantie trouvée, dont un panneau pour base de pavé à 58,68 $ sous garantie à vie limitée"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Trois constats en ressortent. D'abord, les achats importants ne sont pas toujours au même endroit : chez Walmart, les articles avec garantie sont surtout en haut ; chez RONA+, ils sont répartis du début à la fin. Ensuite, sur un reçu d'épicerie, les rares articles qu'on retourne vraiment, ici des vêtements, peuvent se trouver tout en bas, après la dinde et le pain. Enfin, les dernières lignes ne sont pas toujours des articles : le reçu Maxi finit par deux bons du fabricant (« BON FABR », −0,75 $ chacun), et les consignes sont imprimées juste sous la bouteille concernée."
+          },
+          {
+            "type": "callout",
+            "tone": "warning",
+            "title": "Le bas du reçu, c'est aussi la preuve",
+            "text": "Le total, le mode de paiement et le code-barres du reçu sont au bas. Chez Canadian Tire, un retour se fait avec le reçu original, et le magasin ne peut vérifier un achat payé par carte que dans les 90 jours suivant l'achat. Une dernière photo illisible, c'est la partie la plus utile au comptoir qui disparaît."
+          }
+        ]
+      },
+      {
+        "heading": "Un long reçu de rénovation sert bien après le délai de retour",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Sur un long reçu de quincaillerie, plusieurs lignes ont une garantie qui dure des années, alors que le délai de retour ne dure que quelques mois. C'est le reçu qu'il faut pouvoir relire longtemps."
+          },
+          {
+            "type": "p",
+            "text": "Sur notre reçu RONA+ du 19 avril 2026, la date limite de retour estimée était le 18 juillet 2026 (90 jours). Mais sur les mêmes 23 lignes, ReFound a trouvé un vernis sous garantie limitée de 15 ans, deux scellants à la silicone sous garantie à vie et un panneau pour base de pavé sous garantie à vie limitée. Aucune de ces garanties n'est imprimée sur le reçu. Les conditions du fabricant font foi, et elles exigent en général une preuve d'achat."
+          },
+          {
+            "type": "p",
+            "text": "Même logique pour un long reçu de grande surface qui contient un appareil électronique : au Québec, la garantie de bon fonctionnement, en vigueur depuis le 5 octobre 2026, couvre par exemple un téléphone cellulaire, une tablette ou un ordinateur pendant 3 ans et un téléviseur pendant 4 ans, à compter de la livraison. Voyez [la garantie de bon fonctionnement au Québec](/blog/garantie-bon-fonctionnement-quebec). Or le papier thermique pâlit : la copie lisible, prise le jour de l'achat, est souvent ce qui reste."
+          }
+        ]
+      },
+      {
+        "heading": "Scanner un long reçu avec Notes (iPhone) ou Google Drive (Android)",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Les outils déjà sur votre téléphone acceptent plusieurs pages : vous pouvez donc y scanner un long reçu en plusieurs photos et obtenir un seul document."
+          },
+          {
+            "type": "h3",
+            "text": "Sur iPhone : l'app Notes"
+          },
+          {
+            "type": "steps",
+            "items": [
+              "Dans une note, touchez le bouton Pièce jointe, puis **Scanner des documents**.",
+              "Cadrez le haut du reçu ; ajustez les coins, puis touchez **Conserver le scan**.",
+              "Au lieu de toucher **Terminé**, ajoutez des scans supplémentaires au document : le milieu, puis le bas.",
+              "Touchez **Terminé** quand la dernière photo montre le total et le code-barres."
+            ]
+          },
+          {
+            "type": "h3",
+            "text": "Sur Android : Google Drive"
+          },
+          {
+            "type": "steps",
+            "items": [
+              "Dans Google Drive, touchez l'icône de l'appareil photo et cadrez le haut du reçu.",
+              "Touchez **Ajouter** (le bouton +) pour chaque partie suivante.",
+              "Choisissez PDF, nommez le fichier, puis touchez **Enregistrer**."
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Depuis juin 2026, Google Drive sur Android peut aussi saisir plusieurs pages posées côte à côte dans le même cadre (sur les appareils de 8 Go de mémoire vive ou plus). C'est pratique pour une pile de petits reçus ; pour un long reçu, la limite reste la même : chaque partie doit être prise d'assez près."
+          },
+          {
+            "type": "p",
+            "text": "Le résultat est une image fidèle du papier, en plusieurs pages. Elle ne vous dit pas ce que veulent dire « SW HOODY FPRJ » ou « CER ES 5QT », ni quand finit le délai de retour : il faut encore [décoder les lignes abrégées](/blog/comprendre-recu-lignes-abregees) soi-même."
+          }
+        ]
+      },
+      {
+        "heading": "Costco, épicerie, rénovation : quoi garder quand le reçu est long",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Le bon réflexe dépend du magasin : certains gardent une copie du reçu pour vous, la plupart non."
+          },
+          {
+            "type": "bullets",
+            "items": [
+              "**Costco** : l'application Costco permet de consulter les reçus des achats en entrepôt et en ligne. Pour un membre, c'est une copie de secours. Les règles de retour sont dans [la politique de retour Costco](/blog/politique-retour-costco).",
+              "**Épicerie** : selon l'Office de la protection du consommateur, la loi n'oblige pas le commerçant à rembourser un aliment si vous avez changé d'idée ; avoir la facture et l'emballage accélère un retour. Un reçu d'épicerie peut aussi contenir des articles d'une autre politique, comme les vêtements Joe Fresh (voir [la politique de retour Joe Fresh](/blog/politique-retour-joe-fresh)) : c'est souvent la ligne qu'on cherche.",
+              "**Grande surface** : chez Walmart, presque tout se retourne dans les 90 jours avec une preuve d'achat valide, à partir de la date d'achat en magasin, sauf exceptions (30 jours pour plusieurs appareils électroniques).",
+              "**Partout au Canada** : le Bureau de la consommation rappelle que les magasins ne sont pas obligés d'accepter un retour, sauf si l'article est défectueux, et qu'un reçu est presque toujours nécessaire pour un remboursement ou un échange. Avant de compter sur une photo, voyez [si une photo de reçu est une preuve d'achat valide](/blog/photo-recu-preuve-achat)."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Scanner un long reçu dans ReFound",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Dans ReFound, un reçu long se numérise en plusieurs parties, gratuitement et sans limite, sur iPhone et Android. Vous pouvez aussi importer les photos déjà prises depuis la galerie."
+          },
+          {
+            "type": "bullets",
+            "items": [
+              "**Gratuit** : numérisation illimitée, y compris les reçus longs en plusieurs parties ; pour chaque ligne, le nom réel du produit, une image, un lien vers la fiche du marchand et la garantie, quand l'information est disponible (sur nos reçus de test, ReFound a associé un nom de produit à 215 des 258 lignes) ; date limite de retour estimée selon la politique générale du magasin ; mode retour au comptoir, avec le code-barres du reçu quand il a été détecté, d'où l'importance de la dernière photo.",
+              "**ReFound Pro** (4,99 $ par mois ou 39,99 $ par an) : rappels de retour 3 jours avant la date limite et de garantie 30 jours avant l'expiration, recherche par article (par son nom ou avec la caméra) et sauvegarde cloud. Détails sur la page [tarifs](/tarifs)."
+            ]
+          },
+          {
+            "type": "p",
+            "text": "La date limite estimée suit la politique générale du magasin, pas les exceptions par catégorie : pour un appareil électronique, vérifiez le délai propre à cette catégorie. Vous pouvez numériser les reçus de n'importe quel marchand ; l'information produit plus riche dépend du marchand et des données disponibles. Pour voir tout ce que fait l'app, consultez la page [application de reçus](/application-recus)."
+          }
+        ]
+      }
+    ],
+    "faqTitle": "Questions fréquentes",
+    "faq": [
+      {
+        "q": "Combien de photos faut-il pour un long reçu?",
+        "a": "Autant qu'il en faut pour que chaque ligne reste lisible sans zoomer, chaque photo reprenant une ou deux lignes de la précédente. Le nombre dépend de la grosseur du texte, pas seulement de la longueur du reçu."
+      },
+      {
+        "q": "Peut-on jeter le reçu papier une fois qu'il est scanné?",
+        "a": "Mieux vaut le garder. L'Office de la protection du consommateur recommande de numériser ou de photocopier les reçus sur papier thermique parce qu'ils pâlissent, mais aussi de garder l'original. Certains magasins, comme Canadian Tire, demandent le reçu original pour un retour."
+      },
+      {
+        "q": "Quelle partie d'un long reçu est la plus importante?",
+        "a": "Le haut (magasin et date) et le bas (total, paiement et code-barres du reçu) servent à prouver l'achat. Pour les articles, on ne peut pas deviner : sur nos trois plus longs reçus de test, la moitié du bas contenait de 28 % à 62 % du montant."
+      },
+      {
+        "q": "Mon reçu Costco est très long : dois-je le scanner?",
+        "a": "L'application Costco permet de consulter les reçus des achats en entrepôt et en ligne, ce qui donne une copie de secours aux membres. Scanner le reçu reste utile pour l'avoir avec vos autres reçus et retrouver les garanties de chaque article."
+      },
+      {
+        "q": "Scanner un long reçu est-il gratuit dans ReFound?",
+        "a": "Oui. La numérisation est illimitée et gratuite, y compris les reçus longs en plusieurs parties et l'import depuis la galerie, sur iPhone et Android. Les rappels, la recherche par article et la sauvegarde cloud font partie de ReFound Pro (4,99 $ par mois ou 39,99 $ par an)."
+      }
+    ],
+    "ctaTitle": "Un long reçu, lisible jusqu'à la dernière ligne",
+    "ctaBody": "Numérisez le reçu en plusieurs parties en rentrant de l'épicerie ou de la quincaillerie, pendant que l'impression est nette. ReFound est gratuit sur iPhone et Android.",
+    "relatedTitle": "Pour aller plus loin",
+    "related": [
+      {
+        "label": "Scanner ses reçus : scanner de documents ou app de reçus?",
+        "href": "/blog/scanner-recus-scanner-documents",
+        "desc": "Pourquoi le cadrage par les 4 coins rend les longs reçus illisibles."
+      },
+      {
+        "label": "Comprendre un reçu : les lignes abrégées",
+        "href": "/blog/comprendre-recu-lignes-abregees",
+        "desc": "Ce que veulent dire « CER ES 5QT » et les autres lignes coupées."
+      },
+      {
+        "label": "Photo de reçu : preuve d'achat valide?",
+        "href": "/blog/photo-recu-preuve-achat",
+        "desc": "Ce que demandent les magasins pour un retour."
+      },
+      {
+        "label": "Application de reçus",
+        "href": "/application-recus",
+        "desc": "Ce que fait ReFound avec chaque reçu, gratuit et Pro."
+      }
+    ],
+    "sourcesTitle": "Sources",
+    "factCheckLabel": "Faits vérifiés le 24 décembre 2026",
+    "sources": [
+      {
+        "label": "Scanner des documents sur votre iPhone ou iPad (Notes : Conserver le scan, ajouter des scans supplémentaires)",
+        "publisher": "Apple",
+        "url": "https://support.apple.com/fr-afri/108963",
+        "accessed": "2026-12-24"
+      },
+      {
+        "label": "Scan documents with Google Drive (Ajouter une page, PDF ou JPG ; page consultée en anglais)",
+        "publisher": "Google",
+        "url": "https://support.google.com/drive/answer/3145835?hl=en",
+        "accessed": "2026-12-24"
+      },
+      {
+        "label": "Quickly scan multiple pages in Google Drive on Android (3 juin 2026 ; page consultée en anglais)",
+        "publisher": "Google Workspace Updates",
+        "url": "https://workspaceupdates.googleblog.com/2026/06/quickly-scan-multiple-pages-in-google-Drive-on-Android.html",
+        "accessed": "2026-12-24"
+      },
+      {
+        "label": "Consumer Tips: Before Purchasing Goods (papier thermique, garder l'original ; page consultée en anglais)",
+        "publisher": "Office de la protection du consommateur",
+        "url": "https://www.opc.gouv.qc.ca/en/consumer/topic/warranties/tip-good",
+        "accessed": "2026-12-24"
+      },
+      {
+        "label": "Exchange and refund, épicerie (page consultée en anglais)",
+        "publisher": "Office de la protection du consommateur",
+        "url": "https://opc.gouv.qc.ca/en/consumer/good-service/goods/food-grocerie/exchange-refund",
+        "accessed": "2026-12-24"
+      },
+      {
+        "label": "Remboursement et échange",
+        "publisher": "Bureau de la consommation, Innovation, Sciences et Développement économique Canada",
+        "url": "https://ised-isde.canada.ca/site/bureau-consommation/fr/pratiques-commerciales-preoccupations-consommateurs/remboursement-echange",
+        "accessed": "2026-12-24"
+      },
+      {
+        "label": "Nouvelle garantie de bon fonctionnement en vigueur bientôt",
+        "publisher": "Gouvernement du Québec",
+        "url": "https://www.quebec.ca/nouvelles/actualites/details/nouvelle-garantie-de-bon-fonctionnement-en-vigueur-bientot-72462",
+        "accessed": "2026-12-24"
+      },
+      {
+        "label": "Application Costco (reçus des achats en entrepôt et en ligne)",
+        "publisher": "Costco Canada",
+        "url": "https://www.costco.ca/f/-/costco-app?langId=-25",
+        "accessed": "2026-12-24"
+      },
+      {
+        "label": "Returns (reçu original, vérification des achats par carte dans les 90 jours ; page consultée en anglais)",
+        "publisher": "Canadian Tire",
+        "url": "https://www.canadiantire.ca/en/customer-service/returns.html",
+        "accessed": "2026-12-24"
+      },
+      {
+        "label": "Politique de retour standard de Walmart Canada",
+        "publisher": "Walmart Canada",
+        "url": "https://walmart.ca/fr/help/article/politique-de-retour/ce1646b50ba449ffa27d48777e8fb459",
+        "accessed": "2026-12-24"
+      }
+    ]
+  },
+  "en": {
+    "metaTitle": "How to scan a long receipt without losing lines | ReFound",
+    "metaDescription": "A long grocery, Costco or hardware store receipt won't fit in one photo. The multi-photo method, and what the bottom half of 3 real receipts held.",
+    "keywords": "how to scan a long receipt, scan long receipt, long receipt photo, receipt too long for camera, long grocery receipt, long Costco receipt, multi-page receipt scan, scan receipt in several photos, receipt scanner app long receipts, hardware store receipt",
+    "category": "Guide",
+    "date": "December 24, 2026",
+    "readingTime": "7 min read",
+    "breadcrumb": "Scanning a long receipt",
+    "eyebrow": "What ReFound has learned",
+    "h1": "How to scan a long receipt without losing lines",
+    "card": {
+      "title": "How to scan a long receipt without losing lines",
+      "subtitle": "Groceries, Costco, home reno: the multi-photo method, and what the bottom half of 3 real receipts held."
+    },
+    "coverAlt": "A long receipt split into three overlapping photo frames, then the three parts together on a phone",
+    "intro": [
+      "Short answer: to scan a long receipt, take it in several photos instead of one, close enough that every line stays readable. Start with the store name and date, overlap each photo by one or two lines with the previous one, and finish with the total, payment and barcode. Check each photo before putting the receipt away, and keep the original.",
+      "Only 3 of our 17 test receipts have more than 20 item lines, but those 3 carry 107 of the 258 lines. When we looked at where the purchases you might need to prove someday actually sit, we found you can't guess which part of a long receipt matters most. Here's the method, what we found at the bottom of those receipts, and what the last photo absolutely has to show."
+    ],
+    "sections": [
+      {
+        "heading": "How to scan a long receipt: the 6-step method",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The basic rule: text size decides how many photos you need, not the length of the paper. If you have to step back to fit the whole receipt in, you need one more photo."
+          },
+          {
+            "type": "steps",
+            "items": [
+              "**Lay the receipt flat**, on a dark, well-lit surface. A curled or folded receipt bends the lines at the edges.",
+              "**Photo 1: the top.** The store name, the date and the first item lines. Without them, the rest proves nothing.",
+              "**Middle photos:** move down, repeating **one or two lines** from the previous photo. That overlap makes sure no line gets cut between two photos.",
+              "**Last photo: the bottom.** Subtotal, taxes, total, payment method (with its last 4 digits) and the receipt barcode, if there is one.",
+              "**Check each photo**: you should be able to read every line as well as with the naked eye. If a line is blurry or caught in glare, retake it.",
+              "**Keep the original.** Quebec's Office de la protection du consommateur recommends scanning or photocopying receipts printed on thermal paper, because the print can fade, but also keeping the original."
+            ]
+          },
+          {
+            "type": "figure",
+            "src": "/images/blog/scanner-long-recu/trois-photos-en.png",
+            "width": 1200,
+            "height": 675,
+            "alt": "A schematic long receipt covered by three photo frames that overlap by one or two lines: the top with the store and date, the middle, then the bottom with the total, payment and barcode",
+            "caption": "Three overlapping photos: every line shows up at least once, in large print."
+          },
+          {
+            "type": "callout",
+            "tone": "info",
+            "title": "How many photos?",
+            "text": "There's no magic number: it depends on the text size and your phone. If you have to zoom in on a photo to read a line, you need one more photo."
+          }
+        ]
+      },
+      {
+        "heading": "Why one photo of a long receipt isn't enough",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "A single photo of a long receipt makes the text too small to read, for you and for an app. To fit 40 lines in the frame you have to step back, and each line ends up only a few pixels tall."
+          },
+          {
+            "type": "p",
+            "text": "A document scanner doesn't solve this: it looks for the sheet's 4 corners, whatever the text size. We explained it in [receipt scanner vs document scanner](/en/blog/receipt-scanner-vs-document-scanner). In a year of building ReFound, long receipts are exactly where we've seen most receipt scanners fail."
+          },
+          {
+            "type": "p",
+            "text": "And these receipts aren't rare: they come from grocery stores, big-box stores and home reno projects. Among our 17 test receipts, the 3 with more than 20 lines (Maxi & Cie, 44 lines; Walmart, 40; RONA+, 23) carry **107 of the 258 item lines, or 41%**."
+          }
+        ]
+      },
+      {
+        "heading": "What we found at the bottom of 3 real long receipts",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "On our three longest test receipts, the bottom half always held purchases you might want to return or get repaired, but never the same kind. A photo that cuts off the bottom, or makes it unreadable, can lose close to half the amount."
+          },
+          {
+            "type": "figure",
+            "src": "/images/blog/scanner-long-recu/moitie-du-bas-en.png",
+            "width": 1200,
+            "height": 675,
+            "alt": "Three real long receipts drawn to scale, one slice per line: Maxi & Cie (44 lines, 62% of the amount in the bottom half, including 2 clothing items), Walmart (40 lines, 28% of the amount, 1 of the 4 lines with a warranty), RONA+ (23 lines, 48% of the amount, 5 of the 13 lines with a warranty)",
+            "caption": "ReFound calculation on three real receipts from Gatineau (2026). Amount = sum of item lines, before tax."
+          },
+          {
+            "type": "table",
+            "caption": "Bottom half of our 3 longest test receipts (calculated December 24, 2026)",
+            "headers": [
+              "Real receipt",
+              "Item lines",
+              "Amount in the bottom half",
+              "What's there"
+            ],
+            "rows": [
+              [
+                "Maxi & Cie (groceries, October 2, 2026)",
+                "44",
+                "$144.26 of $231.09 (62%)",
+                "the turkey ($38) and, on lines 40 and 41, two clothing items ($29 and $16.94) printed \"SW JOGGER FPRJ\" and \"SW HOODY FPRJ\""
+              ],
+              [
+                "Walmart (May 26, 2026)",
+                "40",
+                "$88.97 of $319.76 (28%)",
+                "1 of the 4 lines with a warranty found; the other 3 (frying pan, stockpot, bottle) are at the top"
+              ],
+              [
+                "RONA+ (home reno, April 19, 2026)",
+                "23",
+                "$212.89 of $443.32 (48%)",
+                "5 of the 13 lines with a warranty found, including a $58.68 paver base panel with a limited lifetime warranty"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Three things stand out. First, the important purchases aren't always in the same place: at Walmart, the items with a warranty are mostly at the top; at RONA+, they're spread from start to finish. Second, on a grocery receipt, the few items you actually return, here clothing, can be at the very bottom, after the turkey and the bread. Third, the last lines aren't always items: the Maxi receipt ends with two manufacturer coupons (\"BON FABR\", −$0.75 each), and bottle deposits are printed right under the bottle they apply to."
+          },
+          {
+            "type": "callout",
+            "tone": "warning",
+            "title": "The bottom of the receipt is also the proof",
+            "text": "The total, the payment method and the receipt barcode are at the bottom. At Canadian Tire, returns need the original receipt, and the store can only verify a card purchase within 90 days of the purchase date. An unreadable last photo means losing the part that matters most at the counter."
+          }
+        ]
+      },
+      {
+        "heading": "A long home reno receipt matters long after the return window",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "On a long hardware store receipt, several lines carry warranties that last for years, while the return window lasts a few months. That's the receipt you need to be able to read for a long time."
+          },
+          {
+            "type": "p",
+            "text": "On our RONA+ receipt from April 19, 2026, the estimated return deadline was July 18, 2026 (90 days). But on those same 23 lines, ReFound found a varnish with a 15-year limited warranty, two silicone sealants with a lifetime warranty and a paver base panel with a limited lifetime warranty. None of these warranties is printed on the receipt. The manufacturer's terms prevail, and they usually require proof of purchase."
+          },
+          {
+            "type": "p",
+            "text": "Same logic for a long big-box receipt that includes an electronic device: in Quebec, the warranty of good working order, in force since October 5, 2026, covers for example a cell phone, a tablet or a computer for 3 years and a TV for 4 years, starting from delivery. See [Quebec's warranty of good working order](/en/blog/quebec-warranty-of-good-working-order). And thermal paper fades: the readable copy taken on the day of purchase is often what's left."
+          }
+        ]
+      },
+      {
+        "heading": "Scanning a long receipt with Notes (iPhone) or Google Drive (Android)",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The tools already on your phone accept several pages, so you can scan a long receipt in several photos and get one document."
+          },
+          {
+            "type": "h3",
+            "text": "On iPhone: the Notes app"
+          },
+          {
+            "type": "steps",
+            "items": [
+              "In a note, tap the Attachment button, then **Scan Documents**.",
+              "Frame the top of the receipt; adjust the corners, then tap **Keep Scan**.",
+              "Instead of tapping **Done**, add additional scans to the document: the middle, then the bottom.",
+              "Tap **Done** when the last photo shows the total and the barcode."
+            ]
+          },
+          {
+            "type": "h3",
+            "text": "On Android: Google Drive"
+          },
+          {
+            "type": "steps",
+            "items": [
+              "In Google Drive, tap the camera icon and frame the top of the receipt.",
+              "Tap **Add** (the + button) for each following part.",
+              "Choose PDF, name the file, then tap **Save**."
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Since June 2026, Google Drive on Android can also capture several pages laid side by side in the same frame (on devices with 8 GB of RAM or more). That's handy for a stack of short receipts; for a long receipt, the limit stays the same: each part has to be taken close up."
+          },
+          {
+            "type": "p",
+            "text": "The result is a faithful image of the paper, in several pages. It won't tell you what \"SW HOODY FPRJ\" or \"CER ES 5QT\" means, or when the return window ends: you still have to [decode the abbreviated lines](/en/blog/how-to-read-a-receipt) yourself."
+          }
+        ]
+      },
+      {
+        "heading": "Costco, groceries, home reno: what to keep when the receipt is long",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The right habit depends on the store: some keep a copy of the receipt for you, most don't."
+          },
+          {
+            "type": "bullets",
+            "items": [
+              "**Costco**: the Costco app lets you view receipts for warehouse and online purchases. For a member, that's a backup copy. Return rules are in [Costco's return policy](/en/blog/costco-return-policy).",
+              "**Groceries**: according to Quebec's Office de la protection du consommateur, the law doesn't force a merchant to refund food if you changed your mind; having the invoice and packaging speeds up a return. A grocery receipt can also include items under another policy, such as Joe Fresh clothing (see [Joe Fresh's return policy](/en/blog/joe-fresh-return-policy)): often the very line you're looking for.",
+              "**Big-box stores**: at Walmart, almost anything can be returned within 90 days with valid proof of purchase, counted from the purchase date in store, with exceptions (30 days for many electronics).",
+              "**Across Canada**: the Office of Consumer Affairs notes that stores don't have to accept returns unless the item is defective, and that a receipt is almost always needed for a refund or exchange. Before counting on a photo, see [whether a receipt photo is valid proof of purchase](/en/blog/receipt-photo-proof-of-purchase)."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Scanning a long receipt in ReFound",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "In ReFound, a long receipt is scanned in several parts, free and with no limit, on iPhone and Android. You can also import photos you've already taken from your gallery."
+          },
+          {
+            "type": "bullets",
+            "items": [
+              "**Free**: unlimited scanning, including long receipts in several parts; for each line, the real product name, an image, a link to the merchant's product page and the warranty, when the information is available (on our test receipts, ReFound matched a product name to 215 of the 258 lines); an estimated return deadline based on the store's general policy; return mode at the counter, with the receipt barcode when it was detected, which is why the last photo matters.",
+              "**ReFound Pro** ($4.99 a month or $39.99 a year): return reminders 3 days before the deadline and warranty reminders 30 days before expiry, item search (by name or with the camera) and cloud backup. Details on the [pricing](/en/pricing) page."
+            ]
+          },
+          {
+            "type": "p",
+            "text": "The estimated deadline follows the store's general policy, not category exceptions: for an electronic device, check that category's own window. You can scan receipts from any merchant; richer product information depends on the merchant and the data available. To see everything the app does, visit the [receipt app](/en/receipt-app) page."
+          }
+        ]
+      }
+    ],
+    "faqTitle": "Frequently asked questions",
+    "faq": [
+      {
+        "q": "How many photos does a long receipt need?",
+        "a": "As many as it takes for every line to stay readable without zooming, each photo repeating one or two lines from the previous one. The number depends on the text size, not just the receipt's length."
+      },
+      {
+        "q": "Can I throw out the paper receipt once it's scanned?",
+        "a": "Better to keep it. Quebec's Office de la protection du consommateur recommends scanning or photocopying thermal paper receipts because they fade, but also keeping the original. Some stores, such as Canadian Tire, ask for the original receipt for a return."
+      },
+      {
+        "q": "Which part of a long receipt matters most?",
+        "a": "The top (store and date) and the bottom (total, payment and receipt barcode) prove the purchase. For the items, you can't guess: on our three longest test receipts, the bottom half held 28% to 62% of the amount."
+      },
+      {
+        "q": "My Costco receipt is very long: should I scan it?",
+        "a": "The Costco app lets you view receipts for warehouse and online purchases, which gives members a backup copy. Scanning the receipt is still useful to keep it with your other receipts and find each item's warranty."
+      },
+      {
+        "q": "Is scanning a long receipt free in ReFound?",
+        "a": "Yes. Scanning is unlimited and free, including long receipts in several parts and importing from your gallery, on iPhone and Android. Reminders, item search and cloud backup are part of ReFound Pro ($4.99 a month or $39.99 a year)."
+      }
+    ],
+    "ctaTitle": "A long receipt, readable down to the last line",
+    "ctaBody": "Scan the receipt in several parts when you get home from the grocery or hardware store, while the print is still sharp. ReFound is free on iPhone and Android.",
+    "relatedTitle": "Keep reading",
+    "related": [
+      {
+        "label": "Receipt scanner vs document scanner",
+        "href": "/en/blog/receipt-scanner-vs-document-scanner",
+        "desc": "Why framing by the 4 corners makes long receipts unreadable."
+      },
+      {
+        "label": "How to read a receipt's abbreviated lines",
+        "href": "/en/blog/how-to-read-a-receipt",
+        "desc": "What \"CER ES 5QT\" and other cut-off lines mean."
+      },
+      {
+        "label": "Is a receipt photo valid proof of purchase?",
+        "href": "/en/blog/receipt-photo-proof-of-purchase",
+        "desc": "What stores ask for at the return counter."
+      },
+      {
+        "label": "Receipt app",
+        "href": "/en/receipt-app",
+        "desc": "What ReFound does with each receipt, free and Pro."
+      }
+    ],
+    "sourcesTitle": "Sources",
+    "factCheckLabel": "Facts checked December 24, 2026",
+    "sources": [
+      {
+        "label": "How to scan documents on your iPhone or iPad (Notes: Keep Scan, add additional scans)",
+        "publisher": "Apple",
+        "url": "https://support.apple.com/108963",
+        "accessed": "2026-12-24"
+      },
+      {
+        "label": "Scan documents with Google Drive",
+        "publisher": "Google",
+        "url": "https://support.google.com/drive/answer/3145835?hl=en",
+        "accessed": "2026-12-24"
+      },
+      {
+        "label": "Quickly scan multiple pages in Google Drive on Android (June 3, 2026)",
+        "publisher": "Google Workspace Updates",
+        "url": "https://workspaceupdates.googleblog.com/2026/06/quickly-scan-multiple-pages-in-google-Drive-on-Android.html",
+        "accessed": "2026-12-24"
+      },
+      {
+        "label": "Consumer Tips: Before Purchasing Goods (thermal paper, keep the original)",
+        "publisher": "Office de la protection du consommateur (Quebec)",
+        "url": "https://www.opc.gouv.qc.ca/en/consumer/topic/warranties/tip-good",
+        "accessed": "2026-12-24"
+      },
+      {
+        "label": "Exchange and refund (groceries)",
+        "publisher": "Office de la protection du consommateur (Quebec)",
+        "url": "https://opc.gouv.qc.ca/en/consumer/good-service/goods/food-grocerie/exchange-refund",
+        "accessed": "2026-12-24"
+      },
+      {
+        "label": "Remboursement et échange (page consulted in French)",
+        "publisher": "Office of Consumer Affairs, Innovation, Science and Economic Development Canada",
+        "url": "https://ised-isde.canada.ca/site/bureau-consommation/fr/pratiques-commerciales-preoccupations-consommateurs/remboursement-echange",
+        "accessed": "2026-12-24"
+      },
+      {
+        "label": "Nouvelle garantie de bon fonctionnement en vigueur bientôt (page consulted in French)",
+        "publisher": "Government of Quebec",
+        "url": "https://www.quebec.ca/nouvelles/actualites/details/nouvelle-garantie-de-bon-fonctionnement-en-vigueur-bientot-72462",
+        "accessed": "2026-12-24"
+      },
+      {
+        "label": "Costco app (receipts for warehouse and online purchases)",
+        "publisher": "Costco Canada",
+        "url": "https://costco.ca/costco-app.html",
+        "accessed": "2026-12-24"
+      },
+      {
+        "label": "Returns (original receipt, card purchase verification within 90 days)",
+        "publisher": "Canadian Tire",
+        "url": "https://www.canadiantire.ca/en/customer-service/returns.html",
+        "accessed": "2026-12-24"
+      },
+      {
+        "label": "Walmart Canada standard return policy (page consulted in French)",
+        "publisher": "Walmart Canada",
+        "url": "https://walmart.ca/fr/help/article/politique-de-retour/ce1646b50ba449ffa27d48777e8fb459",
+        "accessed": "2026-12-24"
+      }
+    ]
+  }
+}

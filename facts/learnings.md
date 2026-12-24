@@ -41,6 +41,13 @@ Règles :
   produits du reçu Maxi & Cie finissent par « RJ », « FRJ », « FPRJ », « RQ » ou « Q » (pas les 4 lignes de consigne et
   de bons). Le reçu n'en donne pas le sens : ne pas l'inventer (calculé le 20 décembre 2026).
 
+- **Les 3 reçus de plus de 20 lignes portent 107 des 258 lignes (41 %)**, et la moitié du bas de chacun contient des achats
+  à prouver, jamais les mêmes : Maxi & Cie 144,26 $ sur 231,09 $ (62 %), dont la dinde et les 2 vêtements (lignes 40-41,
+  « SW JOGGER FPRJ », « SW HOODY FPRJ ») ; Walmart 88,97 $ sur 319,76 $ (28 %), 1 des 4 lignes avec garantie (les 3 autres
+  en haut) ; RONA+ 212,89 $ sur 443,32 $ (48 %), 5 des 13 lignes avec garantie. Moitié du bas = les floor(n/2) dernières
+  lignes ; montant = somme des lignes (= sous-total). On ne peut pas deviner quelle partie d'un long reçu compte le plus
+  (calculé le 24 décembre 2026).
+
 Recalcul : `python3 -c` sur `kit/receipts.json` (lignes, `printed` ≤ 20 caractères, `name` différent de
 `printed`, `warranty.duration` présent, écart `returnDeadline` - `date`).
 
@@ -158,7 +165,7 @@ voisins (ne pas viser la même intention, y renvoyer) : /blog/comment-faire-reto
 3. Apple Pay et Google Pay : pourquoi les derniers chiffres sur le reçu ne sont pas ceux de votre carte, et
    comment reconnaître la bonne carte au comptoir (vérifier chez Apple et Google ; noms de cartes dans ReFound). — publié : apple-pay-4-derniers-chiffres-recu (22 décembre 2026).
 4. Scanner un reçu long (Costco, épicerie, rénovation) sans perdre de lignes : ce qui se perd avec une seule
-   photo ; reçus longs en plusieurs parties dans ReFound.
+   photo ; reçus longs en plusieurs parties dans ReFound. — publié : scanner-long-recu (24 décembre 2026).
 5. Retrouver un article acheté il y a des mois quand le reçu dit « HLT NEO WK 4LB » : chercher avec ses
    propres mots, en français ou en anglais (constats de recherche ci-dessus ; recherche par article = Pro).
 6. Le retour au comptoir avec son téléphone, vu sous l'angle du code-barres du reçu : seulement si l'angle
