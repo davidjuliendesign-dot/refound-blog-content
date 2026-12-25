@@ -1,0 +1,1033 @@
+{
+  "schemaVersion": 1,
+  "slug": "retrouver-recu-achat",
+  "frPath": "/blog/retrouver-recu-achat",
+  "enPath": "/en/blog/find-receipt-for-old-purchase",
+  "datePublished": "2026-12-25T09:00:00-05:00",
+  "dateModified": "2026-12-25T09:00:00-05:00",
+  "lastFactCheck": "2026-12-25",
+  "cover": {
+    "src": "/images/blog/retrouver-recu-achat/cover.png",
+    "width": 1200,
+    "height": 630
+  },
+  "assets": [
+    "cover.png",
+    "mots-fr.png",
+    "mots-en.png",
+    "recherche-fr.png",
+    "recherche-en.png"
+  ],
+  "fr": {
+    "metaTitle": "Retrouver un reçu d'achat des mois plus tard : la méthode | ReFound",
+    "metaDescription": "Comment retrouver le reçu d'un article acheté il y a des mois : photos, courriels, compte du magasin. Et pourquoi chercher « hockey » ne trouve rien.",
+    "keywords": "retrouver un reçu, retrouver un reçu d'achat, comment retrouver un reçu, retrouver une facture, retrouver un achat, chercher un reçu, reçu introuvable, trouver un vieux reçu, retrouver reçu photos iPhone, retrouver reçu courriel Gmail, preuve d'achat garantie, application reçus recherche",
+    "category": "Guide",
+    "date": "25 décembre 2026",
+    "readingTime": "8 min de lecture",
+    "breadcrumb": "Retrouver un reçu",
+    "eyebrow": "Ce que ReFound a appris",
+    "h1": "Comment retrouver un reçu d'achat des mois plus tard",
+    "card": {
+      "title": "Comment retrouver un reçu d'achat des mois plus tard",
+      "subtitle": "Photos, courriels, compte du magasin : par où chercher, et pourquoi le nom de l'article ne trouve souvent rien."
+    },
+    "coverAlt": "Un reçu réel de Canadian Tire dont trois lignes abrégées sont des articles de hockey, et une recherche « hockey » qui donne 0 résultat",
+    "intro": [
+      "Réponse courte : pour retrouver le reçu d'un achat fait il y a des mois, cherchez d'abord ce qui est imprimé à coup sûr sur le reçu, soit le nom du magasin, la date et le total, pas le nom de l'article. Retrouvez le magasin et le mois dans votre relevé de carte, puis cherchez le reçu dans vos photos, vos courriels et le compte du magasin. Si rien ne sort, le magasin peut parfois retrouver la transaction, mais souvent seulement pendant 90 jours.",
+      "Pourquoi pas le nom de l'article? Parce que le reçu ne l'imprime presque jamais au complet. Sur nos 17 reçus de test, une recherche du mot « hockey » ne trouve aucun des 3 articles de hockey du reçu Canadian Tire, et 16 des 29 articles que nous avons cherchés avec des mots de tous les jours restent introuvables, en français comme en anglais. Voici la méthode, ce que nous avons constaté, et pourquoi un achat de mai peut encore compter en décembre."
+    ],
+    "sections": [
+      {
+        "heading": "Comment retrouver un reçu : la méthode en 5 étapes",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "La méthode la plus rapide part de ce qui est sûr (le magasin, la date, le montant) et finit par l'article. Chaque étape réduit l'endroit où chercher."
+          },
+          {
+            "type": "steps",
+            "items": [
+              "**Retrouvez le magasin et le mois.** Dans l'application de votre banque, cherchez le montant approximatif ou parcourez le mois de l'achat. Le relevé donne le nom du marchand et la date exacte. Si vous payez avec Apple Pay ou Google Pay, les 4 derniers chiffres du reçu ne sont pas ceux de votre carte : voir [pourquoi](/blog/apple-pay-4-derniers-chiffres-recu).",
+              "**Cherchez dans vos photos avec le nom du magasin ou un chiffre imprimé.** Le nom du magasin, son numéro de téléphone ou le total sont en général imprimés en clair ; l'article, rarement (section suivante).",
+              "**Cherchez dans vos courriels.** Reçus électroniques, confirmations de commande et avis de livraison : utilisez la date et le nom du magasin (recherches à copier plus bas).",
+              "**Ouvrez votre compte chez le magasin.** Certains gardent vos reçus : IKEA dans l'historique d'achats d'un compte IKEA Family connecté au moment de l'achat, Costco dans son application.",
+              "**Demandez au magasin, vite.** Chez Canadian Tire et Home Depot, la recherche d'un achat payé par carte ne remonte qu'à 90 jours. Après, voyez [comment obtenir une copie d'un reçu perdu](/blog/copie-recu-perdu)."
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "info",
+            "title": "Ce que vous cherchez, au fond",
+            "text": "Pour un retour, il faut le reçu. Pour une garantie, il faut surtout prouver la date d'achat (ou de livraison) et le magasin. Le relevé de carte donne ces deux informations, mais pas la liste des articles : c'est le reçu qui relie l'article à l'achat."
+          }
+        ]
+      },
+      {
+        "heading": "Pourquoi chercher le nom de l'article ne trouve pas le reçu",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Une recherche dans une photo ou un scan ne trouve que les mots imprimés, et le reçu imprime rarement le mot que vous tapez. Vous cherchez « hockey » ; le reçu dit « EQ.H.R RW 4P 21 ». Vous cherchez « faitout » ; il dit « CER ES 5QT »."
+          },
+          {
+            "type": "figure",
+            "src": "/images/blog/retrouver-recu-achat/mots-fr.png",
+            "width": 1200,
+            "height": 675,
+            "alt": "Cinq lignes réelles : EQ.H.R RW 4P 21 (jambières de gardien de hockey, Canadian Tire), CER ES 5QT (faitout T-fal, Walmart), CDN 18 HD <A> (monture de rouleau à peinture, Home Depot), GULVIAL bath twl 70x (serviette de bain, IKEA), SANDALS MH900 (sandales de randonnée, Decathlon) ; aucun des mots cherchés n'est imprimé sur la ligne",
+            "caption": "Cinq lignes de nos reçus de test, le produit que ReFound y a associé, et le mot qu'on taperait pour le retrouver."
+          },
+          {
+            "type": "p",
+            "text": "**Ce que nous avons constaté :** ReFound a associé un nom de produit à 215 des 258 lignes de nos 17 reçus de test. Pour 110 de ces 215 lignes, la ligne imprimée ne contient aucun mot entier de 4 lettres ou plus de ce nom. Autrement dit, pour la moitié des articles, chercher le vrai nom du produit dans le texte du reçu ne donne rien."
+          },
+          {
+            "type": "p",
+            "text": "Les raisons varient d'un magasin à l'autre : mots coupés à 2 ou 3 lettres chez Canadian Tire, sigles chez Home Depot, nom de gamme suivi d'anglais abrégé chez IKEA, un seul mot qui désigne le rayon chez Walmart (« BOUTEILLE », « SHORTS »). Pour décoder ces lignes, voyez notre guide [Comprendre son reçu : les lignes abrégées](/blog/comprendre-recu-lignes-abregees)."
+          }
+        ]
+      },
+      {
+        "heading": "Ce que nous avons constaté en cherchant 10 mots de tous les jours",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Nous avons cherché, dans le texte imprimé de nos reçus de test, 10 mots qu'on taperait vraiment pour retrouver un achat, d'abord en français, puis en anglais. Ces mots désignent 29 articles. Le mot français en trouve 11, le mot anglais 7, et l'un ou l'autre 13 : 16 articles sur 29 restent introuvables dans les deux langues."
+          },
+          {
+            "type": "figure",
+            "src": "/images/blog/retrouver-recu-achat/recherche-fr.png",
+            "width": 1200,
+            "height": 675,
+            "alt": "Tableau à points : pour 10 mots (hockey, rouleau, chaussures, patins, bâche, sandales, serviette, piles, short, gants), un point par article ; le mot français trouve 11 articles sur 29, le mot anglais 7 sur 29",
+            "caption": "Calcul ReFound du 25 décembre 2026 sur 29 articles de nos reçus de test (Québec et Ottawa, 2025-2026). Un point vert : le mot (ou son début) est imprimé sur la ligne."
+          },
+          {
+            "type": "table",
+            "caption": "Recherche d'un mot dans le texte imprimé de nos reçus de test (calcul du 25 décembre 2026)",
+            "headers": [
+              "Mot cherché (français / anglais)",
+              "Magasins",
+              "Articles trouvés en français",
+              "Articles trouvés en anglais"
+            ],
+            "rows": [
+              [
+                "hockey / hockey",
+                "Canadian Tire",
+                "0 sur 3",
+                "0 sur 3"
+              ],
+              [
+                "rouleau / roller",
+                "Home Depot",
+                "0 sur 4",
+                "0 sur 4"
+              ],
+              [
+                "chaussures / shoes",
+                "Decathlon, Sports Experts",
+                "0 sur 3",
+                "0 sur 3"
+              ],
+              [
+                "patins / skates",
+                "Decathlon",
+                "0 sur 2",
+                "0 sur 2"
+              ],
+              [
+                "bâche / tarp",
+                "Canadian Tire",
+                "0 sur 2",
+                "0 sur 2"
+              ],
+              [
+                "sandales / sandals",
+                "Decathlon",
+                "0 sur 1",
+                "1 sur 1"
+              ],
+              [
+                "serviette / towel",
+                "Decathlon, IKEA",
+                "0 sur 2",
+                "1 sur 2"
+              ],
+              [
+                "piles / batteries",
+                "Canadian Tire, RONA+",
+                "4 sur 4",
+                "0 sur 4"
+              ],
+              [
+                "short / shorts",
+                "Walmart, Costco",
+                "5 sur 6",
+                "5 sur 6"
+              ],
+              [
+                "gants / gloves",
+                "RONA+, Canadian Tire",
+                "2 sur 3",
+                "0 sur 3"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Trois constats en ressortent."
+          },
+          {
+            "type": "bullets",
+            "items": [
+              "**Le mot générique est presque toujours absent.** Personne ne cherche « Road Warrior » ou « Mercurial » ; on cherche « hockey » ou « souliers de soccer ». Le reçu imprime l'inverse : la marque ou un code, rarement le type d'article.",
+              "**Le reçu ne parle pas toujours votre langue.** Nos reçus de Decathlon et d'IKEA, à Ottawa, impriment en anglais (« SANDALS », « bath twl ») ; ceux de Canadian Tire et de RONA+, au Québec, en français (« PILE ALC AA ENR »). Chercher « sandales » ou « batteries » donne alors 0 résultat.",
+              "**Quand le mot est imprimé, la recherche marche.** « piles » trouve les 4 paquets de piles, « short » 5 des 6 shorts. Le sixième, chez Walmart, est imprimé « PANTL SPORT »."
+            ]
+          },
+          {
+            "type": "p",
+            "text": "En un an à bâtir ReFound, nous avons aussi constaté que les gens cherchent un achat avec leurs mots de tous les jours, pas avec ceux du reçu. En cherchant « article pour dormir », on s'attend à voir les oreillers. Pendant nos tests, une recherche « paint » trouvait le gallon de peinture, mais pas « peinture » : une recherche utile doit marcher dans les deux langues, et une faute de frappe (« laiterie » pour « literie ») ne doit pas mélanger les résultats."
+          }
+        ]
+      },
+      {
+        "heading": "Retrouver un reçu dans ses photos (iPhone et Android)",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Sur iPhone et sur Android, l'app de photos peut chercher le texte d'une image, mais seulement le texte qui y est imprimé. Cherchez donc ce que le reçu affiche à coup sûr : le nom du magasin, son numéro de téléphone, un montant."
+          },
+          {
+            "type": "bullets",
+            "items": [
+              "**Photos (iPhone)** : selon Apple, la recherche accepte une date (mois ou année), un lieu, un nom d'entreprise et du texte, comme une adresse courriel ou un numéro de téléphone. Le texte en direct, qui lit le texte des photos, demande un iPhone XS ou XR (ou plus récent) avec iOS 15 ou une version ultérieure.",
+              "**Google Photos** : mettez le mot entre guillemets pour trouver le texte exact dans les photos, par exemple \"CANADIAN TIRE\". Sans guillemets, les résultats ne se limitent pas au texte. La fonction « Demander à Photos » n'existe que sur mobile et demande d'activer les fonctions Gemini ; certaines fonctions ne sont pas offertes partout."
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Deux limites restent. Une photo floue ou un papier thermique pâli ne donne pas de texte à chercher. Et même une photo nette ne contient que la ligne abrégée : chercher « faitout » ne trouvera pas « CER ES 5QT »."
+          }
+        ]
+      },
+      {
+        "heading": "Retrouver un reçu dans ses courriels : 5 recherches à copier",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Dans Gmail, combinez la date et le nom du magasin plutôt que le nom de l'article. Les opérateurs ci-dessous viennent de l'aide Gmail ; remplacez les dates et le magasin par les vôtres."
+          },
+          {
+            "type": "table",
+            "caption": "Recherches Gmail pour retrouver un reçu électronique ou une commande (opérateurs de l'aide Gmail)",
+            "headers": [
+              "Ce que vous savez",
+              "À taper dans Gmail",
+              "Ce que ça fait"
+            ],
+            "rows": [
+              [
+                "Le magasin et à peu près le mois",
+                "\"Canadian Tire\" after:2026/04/25 before:2026/05/10",
+                "les courriels qui contiennent ce nom exact, reçus entre ces deux dates"
+              ],
+              [
+                "Seulement que c'était un achat",
+                "category:purchases older_than:6m",
+                "l'onglet Achats (si vous utilisez les catégories), plus vieux que 6 mois"
+              ],
+              [
+                "Un reçu en pièce jointe",
+                "has:attachment filename:pdf reçu OR receipt OR facture",
+                "les courriels avec un PDF et l'un de ces mots"
+              ],
+              [
+                "Une commande en ligne livrée",
+                "\"numéro de commande\" OR \"order number\" after:2026/05/01",
+                "les confirmations de commande depuis cette date"
+              ],
+              [
+                "Une livraison (garantie au Québec)",
+                "livraison OR livré OR delivered after:2026/05/01",
+                "les avis de livraison, utiles pour prouver la date de livraison"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Même ici, les deux langues comptent : un même magasin peut vous écrire en français ou en anglais selon votre compte. D'où les OR dans les exemples."
+          }
+        ]
+      },
+      {
+        "heading": "Le compte du magasin et la recherche au comptoir",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Certains magasins gardent vos reçus à votre place, mais seulement si vous étiez connecté ou si l'achat est récent. Vérifiez avant de vous déplacer."
+          },
+          {
+            "type": "table",
+            "caption": "Où le magasin peut retrouver un achat (pages officielles consultées le 25 décembre 2026)",
+            "headers": [
+              "Magasin",
+              "Ce que le magasin offre",
+              "La limite"
+            ],
+            "rows": [
+              [
+                "IKEA",
+                "Reçus et factures dans l'historique d'achats d'un compte IKEA Family ou IKEA Business Network",
+                "Si le compte IKEA Family n'était pas enregistré au moment de l'achat, IKEA indique que le reçu ne peut pas être récupéré"
+              ],
+              [
+                "Costco",
+                "Accès aux reçus des achats en entrepôt et en ligne dans l'application",
+                "La page ne précise pas jusqu'où remontent les reçus"
+              ],
+              [
+                "Canadian Tire",
+                "Recherche de reçu pour vérifier les achats payés par carte de crédit ou de débit",
+                "Dans les 90 jours suivant l'achat ; une pièce d'identité avec photo peut être demandée"
+              ],
+              [
+                "Home Depot",
+                "Les reçus des achats payés par crédit, débit ou chèque peuvent être retrouvés dans son système",
+                "Seulement pour les 90 derniers jours"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Pour d'autres magasins, et pour savoir quoi faire quand la recherche ne donne rien, voyez [Reçu perdu : comment obtenir une copie, magasin par magasin](/blog/copie-recu-perdu)."
+          }
+        ]
+      },
+      {
+        "heading": "Pourquoi un achat de mai compte encore en décembre",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "On cherche rarement un reçu pour un retour après plusieurs mois ; on le cherche pour une garantie. Le délai de retour est souvent fini, mais la garantie court encore, et le reçu ne l'imprime pas."
+          },
+          {
+            "type": "table",
+            "caption": "Deux reçus réels de notre kit de test : délai de retour estimé et garantie trouvée",
+            "headers": [
+              "Ligne imprimée",
+              "Produit associé par ReFound",
+              "Date limite de retour estimée",
+              "Garantie trouvée",
+              "Au 25 décembre 2026"
+            ],
+            "rows": [
+              [
+                "EQ.H.R RW 4P 21 (Canadian Tire, 3 mai 2026)",
+                "Jambières, gant et bloqueur de gardien de hockey de ruelle Road Warrior, 21 po",
+                "1er août 2026 (90 jours)",
+                "1 an, jusqu'au 3 mai 2027",
+                "retour fini, garantie en cours pour 129 jours"
+              ],
+              [
+                "CER ES 5QT (Walmart, 26 mai 2026)",
+                "T-fal Céramique Essential, faitout jumbo de 5 pintes",
+                "24 août 2026 (90 jours)",
+                "1 an, jusqu'au 26 mai 2027",
+                "retour fini, garantie en cours pour 152 jours"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Pour faire jouer ces garanties, il faut le reçu qui relie la ligne « EQ.H.R RW 4P 21 » aux jambières, et la recherche de reçu par carte de Canadian Tire est fermée depuis le 1er août 2026. La garantie est trouvée par ReFound quand l'information est disponible ; les conditions du fabricant ou du magasin font foi."
+          },
+          {
+            "type": "callout",
+            "tone": "info",
+            "title": "Au Québec : la date de livraison compte aussi",
+            "text": "Depuis le 5 octobre 2026, la garantie de bon fonctionnement couvre plusieurs électroménagers et appareils électroniques neufs, de 3 à 6 ans selon le bien (ex. 6 ans pour un réfrigérateur, 3 ans pour un cellulaire), à compter de la livraison. Québec.ca suggère de garder tout document qui indique cette date : facture, courriel de suivi ou de confirmation de livraison, bon de livraison, reçu. Voyez [la garantie de bon fonctionnement au Québec](/blog/garantie-bon-fonctionnement-quebec)."
+          },
+          {
+            "type": "p",
+            "text": "Pour vérifier si un article est encore couvert, voyez [comment savoir si un article est encore sous garantie](/blog/article-encore-sous-garantie)."
+          }
+        ]
+      },
+      {
+        "heading": "Comment ReFound aide à retrouver un article",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "ReFound associe un nom de produit plus complet aux lignes abrégées quand l'information est disponible, pour que « CER ES 5QT » devienne un faitout T-fal sur le reçu numérisé. Ce qui est gratuit et ce qui est dans ReFound Pro :"
+          },
+          {
+            "type": "table",
+            "caption": "Retrouver un achat dans ReFound (selon nos faits produit)",
+            "headers": [
+              "Ce que vous voulez faire",
+              "Gratuit",
+              "ReFound Pro (4,99 $ par mois ou 39,99 $ par an)"
+            ],
+            "rows": [
+              [
+                "Garder une copie lisible de chaque reçu, de n'importe quel magasin, y compris les longs reçus en plusieurs parties",
+                "Oui, sans limite",
+                "Oui"
+              ],
+              [
+                "Voir le nom réel du produit, son image, le lien vers sa fiche et la garantie, quand l'information est disponible",
+                "Oui",
+                "Oui"
+              ],
+              [
+                "Chercher parmi ses reçus (le reçu complet : magasin, date, montant)",
+                "Oui",
+                "Oui"
+              ],
+              [
+                "Chercher un article par son nom, ou en le montrant à la caméra (« Trouver avec la caméra »)",
+                "Non",
+                "Oui"
+              ],
+              [
+                "Recevoir un rappel 30 jours avant la fin d'une garantie, ou 3 jours avant la date limite de retour",
+                "Non",
+                "Oui"
+              ],
+              [
+                "Sauvegarde cloud",
+                "Non",
+                "Oui"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Ce que ReFound ne fait pas : il ne trouve pas un produit sur chaque ligne (sur nos reçus de test, 215 lignes sur 258 ont reçu un nom plus complet), il estime la date limite de retour selon la politique générale du magasin et non selon les exceptions par catégorie, et il ne décide jamais si un retour ou une réclamation est accepté. ReFound est offert sur iPhone et Android ; voir [l'application de reçus](/application-recus) et [les tarifs](/tarifs)."
+          }
+        ]
+      }
+    ],
+    "faqTitle": "Questions fréquentes",
+    "faq": [
+      {
+        "q": "Comment retrouver un reçu quand on ne sait plus où on a acheté l'article?",
+        "a": "Partez du relevé de carte : cherchez le montant approximatif ou le mois de l'achat dans l'application de votre banque pour retrouver le magasin et la date. Cherchez ensuite le reçu dans vos photos et vos courriels avec le nom du magasin, puis dans votre compte chez le magasin."
+      },
+      {
+        "q": "Pourquoi ma recherche dans mes photos ne trouve pas mon reçu?",
+        "a": "La recherche ne trouve que le texte imprimé, et le reçu imprime rarement le nom de l'article au complet. Sur nos reçus de test, « hockey » ne trouve aucun des 3 articles de hockey d'un reçu Canadian Tire. Cherchez plutôt le nom du magasin, son numéro de téléphone ou le total."
+      },
+      {
+        "q": "Le magasin peut-il retrouver mon reçu?",
+        "a": "Parfois, mais pas indéfiniment. Canadian Tire et Home Depot peuvent retrouver un achat payé par carte dans les 90 jours. IKEA garde les reçus dans l'historique d'un compte IKEA Family utilisé au moment de l'achat, et l'application Costco donne accès aux reçus d'entrepôt et en ligne."
+      },
+      {
+        "q": "Le relevé de carte suffit-il comme preuve d'achat?",
+        "a": "Il prouve le magasin, la date et le montant, mais pas l'article acheté. Pour un retour, le magasin demande en général le reçu ; pour une garantie, ce sont les conditions du fabricant ou du magasin qui disent quelle preuve est acceptée."
+      },
+      {
+        "q": "Faut-il chercher en français ou en anglais?",
+        "a": "Essayez les deux. Selon le magasin, le reçu imprime en français (« PILE ALC AA ENR ») ou en anglais (« SANDALS »). Sur nos reçus de test, le mot français trouve 11 articles sur 29, le mot anglais 7, et l'un ou l'autre 13."
+      }
+    ],
+    "ctaTitle": "Un achat retrouvable, même quand le reçu l'abrège",
+    "ctaBody": "Numérisez le reçu en rentrant du magasin : ReFound garde une copie lisible et y associe le nom réel du produit quand l'information est disponible. Gratuit sur iPhone et Android ; recherche par article dans ReFound Pro.",
+    "relatedTitle": "Pour aller plus loin",
+    "related": [
+      {
+        "label": "Comprendre son reçu : les lignes abrégées",
+        "href": "/blog/comprendre-recu-lignes-abregees",
+        "desc": "Ce que veulent dire « CER ES 5QT » et les autres lignes coupées."
+      },
+      {
+        "label": "Reçu perdu : obtenir une copie, magasin par magasin",
+        "href": "/blog/copie-recu-perdu",
+        "desc": "Quand vous n'avez plus aucune copie du reçu."
+      },
+      {
+        "label": "Comment savoir si un article est encore sous garantie",
+        "href": "/blog/article-encore-sous-garantie",
+        "desc": "Les trois informations à trouver, et où."
+      },
+      {
+        "label": "Application de reçus",
+        "href": "/application-recus",
+        "desc": "Ce que fait ReFound avec chaque reçu, gratuit et Pro."
+      }
+    ],
+    "sourcesTitle": "Sources",
+    "sources": [
+      {
+        "label": "Search for photos and videos on iPhone (date, lieu, nom d'entreprise, texte ; page consultée en anglais)",
+        "publisher": "Apple",
+        "url": "https://support.apple.com/en-mz/guide/iphone/iph392d77d5f/ios",
+        "accessed": "2026-12-25"
+      },
+      {
+        "label": "Copier et traduire du texte à partir de photos sur votre iPhone ou votre iPad (Texte en direct : iPhone XS ou XR, iOS 15)",
+        "publisher": "Apple",
+        "url": "https://support.apple.com/fr-afri/120004",
+        "accessed": "2026-12-25"
+      },
+      {
+        "label": "Search by people, things & places in your photos (guillemets pour le texte exact ; Demander à Photos ; page consultée en anglais)",
+        "publisher": "Google",
+        "url": "https://support.google.com/photos/answer/15235862",
+        "accessed": "2026-12-25"
+      },
+      {
+        "label": "Affiner les recherches dans Gmail (after:, before:, older_than:, has:attachment, filename:, OR, category:purchases)",
+        "publisher": "Google",
+        "url": "https://support.google.com/mail/answer/7190?hl=fr",
+        "accessed": "2026-12-25"
+      },
+      {
+        "label": "How can I find a receipt or view my purchase history? (page consultée en anglais)",
+        "publisher": "IKEA Canada",
+        "url": "https://www.ikea.com/ca/en/customer-service/knowledge/articles/ce3g6cc7-f15c-4579-864d-ec3b91869420.html",
+        "accessed": "2026-12-25"
+      },
+      {
+        "label": "Application Costco : accès aux reçus des achats en entrepôt et en ligne (page consultée en anglais)",
+        "publisher": "Costco Canada",
+        "url": "https://costco.ca/costco-app.html",
+        "accessed": "2026-12-25"
+      },
+      {
+        "label": "Returns : receipt look-up, 90 jours (page consultée en anglais)",
+        "publisher": "Canadian Tire",
+        "url": "https://www.canadiantire.ca/en/customer-service/returns.html",
+        "accessed": "2026-12-25"
+      },
+      {
+        "label": "Return Policy : reçus retrouvés dans le système pour les 90 derniers jours (page consultée en anglais)",
+        "publisher": "Home Depot Canada",
+        "url": "https://homedepot.ca/returns",
+        "accessed": "2026-12-25"
+      },
+      {
+        "label": "Des appareils qui marchent : découvrez une nouvelle garantie gratuite (13 octobre 2026)",
+        "publisher": "Gouvernement du Québec",
+        "url": "https://www.quebec.ca/nouvelles/actualites/details/des-appareils-qui-marchent-decouvrez-une-nouvelle-garantie-gratuite-72648",
+        "accessed": "2026-12-25"
+      },
+      {
+        "label": "New protections : warranty of good working order, durées par bien",
+        "publisher": "Office de la protection du consommateur",
+        "url": "https://www.opc.gouv.qc.ca/en/consumer/new-protections",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "factCheckLabel": "Faits vérifiés le 25 décembre 2026"
+  },
+  "en": {
+    "metaTitle": "How to Find a Receipt for Something You Bought Months Ago | ReFound",
+    "metaDescription": "How to find a receipt for an item you bought months ago: photos, email, store account. And why searching \"hockey\" finds nothing on the receipt.",
+    "keywords": "how to find a receipt, find a receipt, find old receipts, find receipt for purchase, lost receipt, can't find receipt, search receipts, find receipt in photos iPhone, find receipt in Gmail, proof of purchase warranty, receipt app search, Canada",
+    "category": "Guide",
+    "date": "December 25, 2026",
+    "readingTime": "8 min read",
+    "breadcrumb": "Find a receipt",
+    "eyebrow": "What ReFound learned",
+    "h1": "How to find a receipt for something you bought months ago",
+    "card": {
+      "title": "How to find a receipt for something you bought months ago",
+      "subtitle": "Photos, email, store account: where to look, and why the item's name often finds nothing."
+    },
+    "coverAlt": "A real Canadian Tire receipt where three abbreviated lines are hockey items, and a search for \"hockey\" returning 0 results",
+    "intro": [
+      "Short answer: to find the receipt for something you bought months ago, search for what is always printed on the receipt, meaning the store name, the date and the total, not the item's name. Find the store and the month on your card statement, then look for the receipt in your photos, your email and your account with the store. If nothing turns up, the store can sometimes find the transaction, but often only for 90 days.",
+      "Why not the item's name? Because the receipt almost never prints it in full. On our 17 test receipts, searching for \"hockey\" finds none of the 3 hockey items on the Canadian Tire receipt, and 16 of the 29 items we looked for with everyday words can't be found, in English or in French. Here is the method, what we found, and why a May purchase can still matter in December."
+    ],
+    "sections": [
+      {
+        "heading": "How to find a receipt: the 5-step method",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The fastest method starts with what you know for sure (the store, the date, the amount) and ends with the item. Each step narrows down where to look."
+          },
+          {
+            "type": "steps",
+            "items": [
+              "**Find the store and the month.** In your bank's app, search for the approximate amount or scroll through the month of the purchase. The statement gives the merchant's name and the exact date. If you pay with Apple Pay or Google Pay, the last 4 digits on the receipt aren't your card's: see [why](/en/blog/apple-pay-last-4-digits-receipt).",
+              "**Search your photos for the store name or a printed number.** The store name, its phone number and the total are usually printed in full; the item rarely is (next section).",
+              "**Search your email.** E-receipts, order confirmations and delivery notices: use the date and the store name (searches to copy below).",
+              "**Open your account with the store.** Some stores keep your receipts: IKEA in the purchase history of an IKEA Family account you were logged into when you bought, Costco in its app.",
+              "**Ask the store, quickly.** At Canadian Tire and Home Depot, looking up a card purchase only goes back 90 days. After that, see [how to get a copy of a lost receipt](/en/blog/lost-receipt-copy)."
+            ]
+          },
+          {
+            "type": "callout",
+            "tone": "info",
+            "title": "What you're really looking for",
+            "text": "For a return, you need the receipt. For a warranty, what matters most is proving the purchase (or delivery) date and the store. Your card statement shows both, but not the list of items: the receipt is what ties the item to the purchase."
+          }
+        ]
+      },
+      {
+        "heading": "Why searching for the item's name doesn't find the receipt",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "A search in a photo or a scan only finds printed words, and the receipt rarely prints the word you type. You search for \"hockey\"; the receipt says \"EQ.H.R RW 4P 21\". You search for \"cooker\"; it says \"CER ES 5QT\"."
+          },
+          {
+            "type": "figure",
+            "src": "/images/blog/retrouver-recu-achat/mots-en.png",
+            "width": 1200,
+            "height": 675,
+            "alt": "Five real lines: EQ.H.R RW 4P 21 (hockey goalie pads, Canadian Tire), CER ES 5QT (T-fal cooker, Walmart), CDN 18 HD <A> (paint roller cage, Home Depot), GULVIAL bath twl 70x (bath towel, IKEA), PILE ALC AA ENR (AA batteries, Canadian Tire); none of the search words is printed on the line",
+            "caption": "Five lines from our test receipts, the product ReFound matched to each, and the word you'd type to find it."
+          },
+          {
+            "type": "p",
+            "text": "**What we found:** ReFound matched a product name to 215 of the 258 lines on our 17 test receipts. For 110 of those 215 lines, the printed line contains no whole word of 4 letters or more from that name. In other words, for half the items, searching the receipt's text for the product's real name finds nothing."
+          },
+          {
+            "type": "p",
+            "text": "The reasons vary by store: words cut to 2 or 3 letters at Canadian Tire, initials at Home Depot, a range name followed by shortened English at IKEA, a single word naming the department at Walmart (\"BOUTEILLE\", \"SHORTS\"). To decode these lines, see our guide [How to read a receipt](/en/blog/how-to-read-a-receipt)."
+          }
+        ]
+      },
+      {
+        "heading": "What we found searching for 10 everyday words",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "We searched the printed text of our test receipts for 10 words people would really type to find a purchase, first in English, then in French. These words cover 29 items. The English word finds 7, the French word 11, and one or the other 13: 16 of the 29 items can't be found in either language."
+          },
+          {
+            "type": "figure",
+            "src": "/images/blog/retrouver-recu-achat/recherche-en.png",
+            "width": 1200,
+            "height": 675,
+            "alt": "Dot chart: for 10 words (hockey, roller, shoes, skates, tarp, sandals, towel, batteries, shorts, gloves), one dot per item; the English word finds 7 of 29 items, the French word 11 of 29",
+            "caption": "ReFound calculation, December 25, 2026, on 29 items from our test receipts (Quebec and Ottawa, 2025-2026). A green dot: the word (or its start) is printed on the line."
+          },
+          {
+            "type": "table",
+            "caption": "Searching the printed text of our test receipts for one word (calculation of December 25, 2026)",
+            "headers": [
+              "Search word (English / French)",
+              "Stores",
+              "Items found in English",
+              "Items found in French"
+            ],
+            "rows": [
+              [
+                "hockey / hockey",
+                "Canadian Tire",
+                "0 of 3",
+                "0 of 3"
+              ],
+              [
+                "roller / rouleau",
+                "Home Depot",
+                "0 of 4",
+                "0 of 4"
+              ],
+              [
+                "shoes / chaussures",
+                "Decathlon, Sports Experts",
+                "0 of 3",
+                "0 of 3"
+              ],
+              [
+                "skates / patins",
+                "Decathlon",
+                "0 of 2",
+                "0 of 2"
+              ],
+              [
+                "tarp / bâche",
+                "Canadian Tire",
+                "0 of 2",
+                "0 of 2"
+              ],
+              [
+                "sandals / sandales",
+                "Decathlon",
+                "1 of 1",
+                "0 of 1"
+              ],
+              [
+                "towel / serviette",
+                "Decathlon, IKEA",
+                "1 of 2",
+                "0 of 2"
+              ],
+              [
+                "batteries / piles",
+                "Canadian Tire, RONA+",
+                "0 of 4",
+                "4 of 4"
+              ],
+              [
+                "shorts / short",
+                "Walmart, Costco",
+                "5 of 6",
+                "5 of 6"
+              ],
+              [
+                "gloves / gants",
+                "RONA+, Canadian Tire",
+                "0 of 3",
+                "2 of 3"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Three findings stand out."
+          },
+          {
+            "type": "bullets",
+            "items": [
+              "**The generic word is almost always missing.** Nobody searches for \"Road Warrior\" or \"Mercurial\"; people search for \"hockey\" or \"soccer shoes\". The receipt prints the opposite: the brand or a code, rarely the type of item.",
+              "**The receipt doesn't always speak your language.** Our Decathlon and IKEA receipts, from Ottawa, print in English (\"SANDALS\", \"bath twl\"); our Canadian Tire and RONA+ receipts, from Quebec, print in French (\"PILE ALC AA ENR\"). Searching for \"batteries\" or \"sandales\" then returns 0 results.",
+              "**When the word is printed, search works.** \"piles\" finds all 4 packs of batteries, \"shorts\" 5 of the 6 shorts. The sixth, at Walmart, is printed \"PANTL SPORT\"."
+            ]
+          },
+          {
+            "type": "p",
+            "text": "In a year of building ReFound, we also found that people search for a purchase with their own everyday words, not the receipt's. Searching for \"something to sleep on\", you expect to see the pillows. During our tests, a search for \"paint\" found the gallon of paint but \"peinture\" didn't: a useful search has to work in both languages, and a typo (\"laiterie\", dairy, for \"literie\", bedding) shouldn't mix up the results."
+          }
+        ]
+      },
+      {
+        "heading": "Finding a receipt in your photos (iPhone and Android)",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "On iPhone and Android, the photos app can search the text in an image, but only the text actually printed in it. So search for what the receipt always shows: the store name, its phone number, an amount."
+          },
+          {
+            "type": "bullets",
+            "items": [
+              "**Photos (iPhone)**: according to Apple, search accepts a date (month or year), a place, a business name and text such as an email address or phone number. Live Text, which reads the text in photos, needs an iPhone XS or XR (or later) with iOS 15 or later.",
+              "**Google Photos**: put the word in quotes to find exact text in photos, for example \"CANADIAN TIRE\". Without quotes, results aren't limited to text. Ask Photos is only on mobile and requires turning on Gemini features; some features aren't available everywhere."
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Two limits remain. A blurry photo or faded thermal paper leaves no text to search. And even a sharp photo only contains the abbreviated line: searching for \"cooker\" won't find \"CER ES 5QT\"."
+          }
+        ]
+      },
+      {
+        "heading": "Finding a receipt in your email: 5 searches to copy",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "In Gmail, combine the date and the store name rather than the item's name. The operators below come from Gmail Help; replace the dates and the store with your own."
+          },
+          {
+            "type": "table",
+            "caption": "Gmail searches to find an e-receipt or an order (operators from Gmail Help)",
+            "headers": [
+              "What you know",
+              "Type in Gmail",
+              "What it does"
+            ],
+            "rows": [
+              [
+                "The store and roughly the month",
+                "\"Canadian Tire\" after:2026/04/25 before:2026/05/10",
+                "emails containing that exact name, received between those dates"
+              ],
+              [
+                "Only that it was a purchase",
+                "category:purchases older_than:6m",
+                "the Purchases tab (if you use categories), older than 6 months"
+              ],
+              [
+                "A receipt as an attachment",
+                "has:attachment filename:pdf receipt OR reçu OR invoice",
+                "emails with a PDF and one of those words"
+              ],
+              [
+                "A delivered online order",
+                "\"order number\" OR \"numéro de commande\" after:2026/05/01",
+                "order confirmations since that date"
+              ],
+              [
+                "A delivery (Quebec warranty)",
+                "delivered OR livraison OR livré after:2026/05/01",
+                "delivery notices, useful to prove the delivery date"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Both languages matter here too: the same store may email you in English or French depending on your account. Hence the ORs in the examples."
+          }
+        ]
+      },
+      {
+        "heading": "The store account and the look-up at the counter",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Some stores keep your receipts for you, but only if you were logged in or the purchase is recent. Check before you make the trip."
+          },
+          {
+            "type": "table",
+            "caption": "Where the store can find a purchase (official pages checked December 25, 2026)",
+            "headers": [
+              "Store",
+              "What the store offers",
+              "The limit"
+            ],
+            "rows": [
+              [
+                "IKEA",
+                "Receipts and invoices in the purchase history of an IKEA Family or IKEA Business Network account",
+                "If the IKEA Family account wasn't registered at the time of purchase, IKEA says the receipt can't be retrieved"
+              ],
+              [
+                "Costco",
+                "Access to receipts for in-warehouse and online purchases in the app",
+                "The page doesn't say how far back receipts go"
+              ],
+              [
+                "Canadian Tire",
+                "Receipt look-up to verify credit or debit card purchases",
+                "Within 90 days of purchase; valid photo ID may be required"
+              ],
+              [
+                "Home Depot",
+                "Receipts for purchases made with credit, debit or cheque may be located in its system",
+                "Only for the last 90 days"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "For other stores, and for what to do when the look-up finds nothing, see [Lost receipt: how to get a copy, store by store](/en/blog/lost-receipt-copy)."
+          }
+        ]
+      },
+      {
+        "heading": "Why a May purchase still matters in December",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "People rarely look for a months-old receipt to make a return; they look for it for a warranty. The return window is often over, but the warranty is still running, and the receipt doesn't print it."
+          },
+          {
+            "type": "table",
+            "caption": "Two real receipts from our test kit: estimated return deadline and warranty found",
+            "headers": [
+              "Printed line",
+              "Product matched by ReFound",
+              "Estimated return deadline",
+              "Warranty found",
+              "As of December 25, 2026"
+            ],
+            "rows": [
+              [
+                "EQ.H.R RW 4P 21 (Canadian Tire, May 3, 2026)",
+                "Road Warrior street hockey goalie pads, glove and blocker, 21 in.",
+                "August 1, 2026 (90 days)",
+                "1 year, until May 3, 2027",
+                "return over, warranty running for 129 more days"
+              ],
+              [
+                "CER ES 5QT (Walmart, May 26, 2026)",
+                "T-fal Ceramic Essential 5-quart jumbo cooker",
+                "August 24, 2026 (90 days)",
+                "1 year, until May 26, 2027",
+                "return over, warranty running for 152 more days"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "To use these warranties, you need the receipt that ties the line \"EQ.H.R RW 4P 21\" to the goalie pads, and Canadian Tire's card receipt look-up has been closed since August 1, 2026. The warranty is found by ReFound when the information is available; the manufacturer's or store's terms apply."
+          },
+          {
+            "type": "callout",
+            "tone": "info",
+            "title": "In Quebec, the delivery date matters too",
+            "text": "Since October 5, 2026, the warranty of good working order covers many new appliances and electronic devices for 3 to 6 years depending on the item (e.g. 6 years for a refrigerator, 3 years for a cell phone), starting from delivery. The Quebec government suggests keeping any document that shows this date: invoice, delivery tracking or confirmation email, delivery slip, receipt. See [Quebec's warranty of good working order](/en/blog/quebec-warranty-of-good-working-order)."
+          },
+          {
+            "type": "p",
+            "text": "To check whether an item is still covered, see [how to tell if something is still under warranty](/en/blog/is-it-still-under-warranty)."
+          }
+        ]
+      },
+      {
+        "heading": "How ReFound helps you find an item",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "ReFound matches a fuller product name to abbreviated lines when the information is available, so \"CER ES 5QT\" becomes a T-fal cooker on the scanned receipt. What's free and what's in ReFound Pro:"
+          },
+          {
+            "type": "table",
+            "caption": "Finding a purchase in ReFound (according to our product facts)",
+            "headers": [
+              "What you want to do",
+              "Free",
+              "ReFound Pro ($4.99 a month or $39.99 a year)"
+            ],
+            "rows": [
+              [
+                "Keep a readable copy of every receipt, from any store, including long receipts in several parts",
+                "Yes, unlimited",
+                "Yes"
+              ],
+              [
+                "See the product's real name, image, link to its page and warranty, when the information is available",
+                "Yes",
+                "Yes"
+              ],
+              [
+                "Search your receipts (the whole receipt: store, date, amount)",
+                "Yes",
+                "Yes"
+              ],
+              [
+                "Search for an item by name, or by showing it to the camera (\"Find with camera\")",
+                "No",
+                "Yes"
+              ],
+              [
+                "Get a reminder 30 days before a warranty ends, or 3 days before the return deadline",
+                "No",
+                "Yes"
+              ],
+              [
+                "Cloud backup",
+                "No",
+                "Yes"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "What ReFound doesn't do: it doesn't find a product for every line (on our test receipts, 215 of 258 lines got a fuller name), it estimates the return deadline from the store's general policy, not category exceptions, and it never decides whether a return or a claim will be accepted. ReFound is available on iPhone and Android; see [the receipt app](/en/receipt-app) and [pricing](/en/pricing)."
+          }
+        ]
+      }
+    ],
+    "faqTitle": "Frequently asked questions",
+    "faq": [
+      {
+        "q": "How do I find a receipt when I don't remember where I bought the item?",
+        "a": "Start with your card statement: search for the approximate amount or the month in your bank's app to find the store and the date. Then look for the receipt in your photos and email using the store name, and in your account with the store."
+      },
+      {
+        "q": "Why doesn't searching my photos find my receipt?",
+        "a": "Search only finds printed text, and receipts rarely print the item's full name. On our test receipts, \"hockey\" finds none of the 3 hockey items on a Canadian Tire receipt. Search for the store name, its phone number or the total instead."
+      },
+      {
+        "q": "Can the store find my receipt?",
+        "a": "Sometimes, but not forever. Canadian Tire and Home Depot can look up a card purchase within 90 days. IKEA keeps receipts in the history of an IKEA Family account used at the time of purchase, and the Costco app gives access to in-warehouse and online receipts."
+      },
+      {
+        "q": "Is a card statement enough as proof of purchase?",
+        "a": "It proves the store, the date and the amount, but not the item you bought. For a return, the store usually asks for the receipt; for a warranty, the manufacturer's or store's terms say what proof is accepted."
+      },
+      {
+        "q": "Should I search in English or French?",
+        "a": "Try both. Depending on the store, the receipt prints in French (\"PILE ALC AA ENR\") or English (\"SANDALS\"). On our test receipts, the English word finds 7 of 29 items, the French word 11, and one or the other 13."
+      }
+    ],
+    "ctaTitle": "A purchase you can find, even when the receipt shortens it",
+    "ctaBody": "Scan the receipt when you get home: ReFound keeps a readable copy and matches the product's real name when the information is available. Free on iPhone and Android; item search in ReFound Pro.",
+    "relatedTitle": "Keep reading",
+    "related": [
+      {
+        "label": "How to read a receipt: abbreviated lines",
+        "href": "/en/blog/how-to-read-a-receipt",
+        "desc": "What \"CER ES 5QT\" and other cut-off lines mean."
+      },
+      {
+        "label": "Lost receipt: how to get a copy, store by store",
+        "href": "/en/blog/lost-receipt-copy",
+        "desc": "When you no longer have any copy of the receipt."
+      },
+      {
+        "label": "How to tell if something is still under warranty",
+        "href": "/en/blog/is-it-still-under-warranty",
+        "desc": "The three things to find, and where."
+      },
+      {
+        "label": "Receipt app",
+        "href": "/en/receipt-app",
+        "desc": "What ReFound does with every receipt, free and Pro."
+      }
+    ],
+    "sourcesTitle": "Sources",
+    "sources": [
+      {
+        "label": "Search for photos and videos on iPhone (date, place, business name, text)",
+        "publisher": "Apple",
+        "url": "https://support.apple.com/en-mz/guide/iphone/iph392d77d5f/ios",
+        "accessed": "2026-12-25"
+      },
+      {
+        "label": "Copy and translate text from photos on your iPhone or iPad (Live Text: iPhone XS or XR, iOS 15)",
+        "publisher": "Apple",
+        "url": "https://support.apple.com/120004",
+        "accessed": "2026-12-25"
+      },
+      {
+        "label": "Search by people, things & places in your photos (quotes for exact text; Ask Photos)",
+        "publisher": "Google",
+        "url": "https://support.google.com/photos/answer/15235862",
+        "accessed": "2026-12-25"
+      },
+      {
+        "label": "Refine searches in Gmail (after:, before:, older_than:, has:attachment, filename:, OR, category:purchases)",
+        "publisher": "Google",
+        "url": "https://support.google.com/mail/answer/7190?hl=en",
+        "accessed": "2026-12-25"
+      },
+      {
+        "label": "How can I find a receipt or view my purchase history?",
+        "publisher": "IKEA Canada",
+        "url": "https://www.ikea.com/ca/en/customer-service/knowledge/articles/ce3g6cc7-f15c-4579-864d-ec3b91869420.html",
+        "accessed": "2026-12-25"
+      },
+      {
+        "label": "Costco app: access receipts for in-warehouse and online purchases",
+        "publisher": "Costco Canada",
+        "url": "https://costco.ca/costco-app.html",
+        "accessed": "2026-12-25"
+      },
+      {
+        "label": "Returns: receipt look-up within 90 days",
+        "publisher": "Canadian Tire",
+        "url": "https://www.canadiantire.ca/en/customer-service/returns.html",
+        "accessed": "2026-12-25"
+      },
+      {
+        "label": "Return Policy: receipts located in the system for the last 90 days",
+        "publisher": "Home Depot Canada",
+        "url": "https://homedepot.ca/returns",
+        "accessed": "2026-12-25"
+      },
+      {
+        "label": "Des appareils qui marchent : découvrez une nouvelle garantie gratuite (October 13, 2026; page in French)",
+        "publisher": "Government of Quebec",
+        "url": "https://www.quebec.ca/nouvelles/actualites/details/des-appareils-qui-marchent-decouvrez-une-nouvelle-garantie-gratuite-72648",
+        "accessed": "2026-12-25"
+      },
+      {
+        "label": "New protections: warranty of good working order, terms by item",
+        "publisher": "Office de la protection du consommateur",
+        "url": "https://www.opc.gouv.qc.ca/en/consumer/new-protections",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "factCheckLabel": "Facts checked December 25, 2026"
+  }
+}

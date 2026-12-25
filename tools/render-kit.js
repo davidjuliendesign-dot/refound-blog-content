@@ -411,6 +411,25 @@ const JOBS = {
         Object.assign(row('canadian-tire', 0, 'Special', 'details in store', '#5FD3AE'), { name: 'VIC Fused wood street hockey stick, youth, 40 in.' }),
         Object.assign(row('canadian-tire', 0, 'Closed', 'since August 1, 2026', 'var(--gold)'), { printed: 'Whole receipt', name: 'Return and card receipt look-up: 90 days after purchase', photo: null })],
       src: 'Data: real receipt scanned with ReFound (names translated; warranty when the information is available; manufacturer or store terms apply) · look-up: canadiantire.ca, checked Dec. 13, 2026 · calculated dates' }) },
+  // Retrouver un reçu : le mot qu'on tape pour chercher un achat n'est pas imprimé sur la ligne (5 reçus réels).
+  'retrouver-recu-achat': {
+    file: 'mots', slug: 'canadian-tire',
+    fr: () => ({ eyebrow: 'Cinq reçus réels · Canadian Tire, Walmart, Home Depot, IKEA, Decathlon', title: 'Le mot que vous tapez n’est pas celui du reçu',
+      head: ['<b>Ligne imprimée</b> → <b>produit associé par ReFound</b> → <b>mot cherché</b>', 'Aucun de ces mots n’est imprimé sur la ligne'],
+      rows: [Object.assign(row('canadian-tire', 15, '« hockey »', 'absent de la ligne', 'var(--gold)'), { name: 'Jambières, gant et bloqueur de gardien Road Warrior, 21 po' }),
+        row('walmart', 2, '« faitout »', 'absent de la ligne', 'var(--gold)'),
+        Object.assign(row('home-depot', 3, '« rouleau »', 'absent de la ligne', 'var(--gold)'), { name: 'Monture de rouleau à peinture de 18 po, dégagement rapide' }),
+        Object.assign(row('ikea', 8, '« serviette »', 'imprimé en anglais abrégé', 'var(--gold)'), { name: 'GULVIAL Serviette de bain, blanc' }),
+        Object.assign(row('decathlon', 8, '« sandales »', 'imprimé en anglais', 'var(--gold)'), { name: 'Sandales de randonnée enfant MH 900' })],
+      src: 'Données : reçus réels numérisés avec ReFound (nom du produit associé par l’app ; un nom traduit de l’anglais, trois raccourcis) · calcul du 25 décembre 2026' }),
+    en: () => ({ eyebrow: 'Five lines from four real receipts · Canadian Tire, Walmart, Home Depot, IKEA', title: 'The word you type isn’t the one on the receipt',
+      head: ['<b>Printed line</b> → <b>product matched by ReFound</b> → <b>search word</b>', 'None of these words is printed on the line'],
+      rows: [Object.assign(row('canadian-tire', 15, '“hockey”', 'not on the line', 'var(--gold)'), { name: 'Road Warrior street hockey goalie pads, glove and blocker, youth, 21 in.' }),
+        Object.assign(row('walmart', 2, '“cooker”', 'not on the line', 'var(--gold)'), { name: 'T-fal Ceramic Essential 5-quart jumbo cooker' }),
+        row('home-depot', 3, '“roller”', 'not on the line', 'var(--gold)'),
+        Object.assign(row('ikea', 8, '“towel”', 'printed as “twl”', 'var(--gold)'), { name: 'GULVIAL bath towel, white' }),
+        Object.assign(row('canadian-tire', 11, '“batteries”', 'printed in French', 'var(--gold)'), { name: 'Energizer MAX AA alkaline batteries, 24-pack' })],
+      src: 'Data: real receipts scanned with ReFound (product name matched by the app; some names translated from French) · calculation of December 25, 2026' }) },
 };
 
 (async () => {

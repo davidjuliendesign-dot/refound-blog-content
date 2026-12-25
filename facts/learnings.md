@@ -48,6 +48,17 @@ Règles :
   lignes ; montant = somme des lignes (= sous-total). On ne peut pas deviner quelle partie d'un long reçu compte le plus
   (calculé le 24 décembre 2026).
 
+- **Pour 110 des 215 lignes auxquelles ReFound a associé un nom de produit, la ligne imprimée ne contient aucun mot entier
+  de 4 lettres ou plus de ce nom** (comparaison sans accents ni majuscules) : chercher le vrai nom du produit dans le texte d'un
+  scan ne trouve rien pour la moitié des articles (calculé le 25 décembre 2026).
+- **10 mots de tous les jours cherchés dans le texte imprimé** (hockey, rouleau/roller, chaussures/shoes, patins/skates,
+  bâche/tarp, sandales/sandals, serviette/towel, piles/batteries, short/shorts, gants/gloves) désignent 29 articles : le mot
+  français en trouve 11, le mot anglais 7, l'un ou l'autre 13 ; 16 sur 29 restent introuvables dans les deux langues.
+  « hockey » : 0 des 3 articles de hockey du reçu Canadian Tire ; « rouleau »/« roller » : 0 sur 4 chez Home Depot ;
+  « piles » 4 sur 4 mais « batteries » 0 ; Decathlon et IKEA (Ottawa) impriment en anglais (« SANDALS », « bath twl »).
+  Article cible = nom du produit associé qui contient le mot ; trouvé = le mot (ou son début) est sur la ligne imprimée
+  (calculé le 25 décembre 2026).
+
 Recalcul : `python3 -c` sur `kit/receipts.json` (lignes, `printed` ≤ 20 caractères, `name` différent de
 `printed`, `warranty.duration` présent, écart `returnDeadline` - `date`).
 
@@ -167,7 +178,7 @@ voisins (ne pas viser la même intention, y renvoyer) : /blog/comment-faire-reto
 4. Scanner un reçu long (Costco, épicerie, rénovation) sans perdre de lignes : ce qui se perd avec une seule
    photo ; reçus longs en plusieurs parties dans ReFound. — publié : scanner-long-recu (24 décembre 2026).
 5. Retrouver un article acheté il y a des mois quand le reçu dit « HLT NEO WK 4LB » : chercher avec ses
-   propres mots, en français ou en anglais (constats de recherche ci-dessus ; recherche par article = Pro).
+   propres mots, en français ou en anglais (constats de recherche ci-dessus ; recherche par article = Pro). — publié : retrouver-recu-achat (25 décembre 2026).
 6. Le retour au comptoir avec son téléphone, vu sous l'angle du code-barres du reçu : seulement si l'angle
    ne recoupe pas /blog/comment-faire-retour-magasin-avec-telephone ; sinon, intégrer ce constat au pilier.
    Angle donné par David le 18 déc. 2026 : le code-barres ne contient pas l'achat, il dit au magasin où trouver
