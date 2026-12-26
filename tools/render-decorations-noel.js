@@ -66,26 +66,26 @@ const C = {
     lr: 'Retour possible', lw: 'Garantie (si la fiche du produit l’indique)', lm: 'Novembre 2027 : on ressort les lumières',
     rows: [['Home Depot', 'Décorations de fêtes · 30 jours', B, '2027-01-25', '25 janv.', 'ret'],
       ['Walmart', 'Délai général · 90 jours', B, '2027-03-26', '26 mars', 'ret'],
-      ['RONA', 'Délai général · 90 jours', B, '2027-03-26', '26 mars', 'ret'],
+      ['RONA', 'Articles des Fêtes', B, null, 'Aucun retour : vente finale après Noël', 'none'],
       ['IKEA', 'Article ouvert · 90 jours', B, '2027-03-26', '26 mars', 'ret'],
       ['IKEA', 'Neuf et non ouvert · 365 jours', B, '2027-12-26', '26 déc. 2027', 'ret'],
-      ['Canadian Tire', 'Décorations de Noël', B, null, 'Règle imprimée au bas du reçu', 'none'],
+      ['Canadian Tire', 'Articles de Noël', B, null, 'Aucun retour à partir du 18 décembre', 'none'],
       ['Garantie d’un an', 'Ex. Canadian Tire, selon la fiche', B, '2027-12-26', '26 déc. 2027', 'war']],
     axis: AX, marker: ['2027-11-15', 'Nov. 2027'],
     ticks: [['2027-01-01', 'janv. 2027'], ['2027-04-01', 'avr.'], ['2027-07-01', 'juill.'], ['2027-10-01', 'oct.'], ['2028-01-01', 'janv. 2028']],
-    src: 'Calcul ReFound d’après les politiques officielles de Home Depot, Walmart, RONA, IKEA et Canadian Tire · vérifié le 9 décembre 2026 · à l’échelle' },
+    src: 'Calcul ReFound d’après les politiques officielles de Home Depot, Walmart, RONA, IKEA et Canadian Tire · vérifié le 26 décembre 2026 · à l’échelle' },
   en: { eyebrow: 'Lights bought on sale December 26, 2026', title: 'When you unpack them, what will be left?',
     lr: 'Return accepted', lw: 'Warranty (if the product page lists one)', lm: 'November 2027: lights come out',
     rows: [['Home Depot', 'Holiday décor · 30 days', B, '2027-01-25', 'Jan 25', 'ret'],
       ['Walmart', 'General window · 90 days', B, '2027-03-26', 'Mar 26', 'ret'],
-      ['RONA', 'General window · 90 days', B, '2027-03-26', 'Mar 26', 'ret'],
+      ['RONA', 'Holiday items', B, null, 'No returns: final sale after Christmas', 'none'],
       ['IKEA', 'Opened · 90 days', B, '2027-03-26', 'Mar 26', 'ret'],
       ['IKEA', 'New and unopened · 365 days', B, '2027-12-26', 'Dec 26, 2027', 'ret'],
-      ['Canadian Tire', 'Christmas décor', B, null, 'Rule printed on the bottom of the receipt', 'none'],
+      ['Canadian Tire', 'Christmas items', B, null, 'No returns from December 18', 'none'],
       ['One-year warranty', 'E.g. Canadian Tire, per product page', B, '2027-12-26', 'Dec 26, 2027', 'war']],
     axis: AX, marker: ['2027-11-15', 'Nov 2027'],
     ticks: [['2027-01-01', 'Jan 2027'], ['2027-04-01', 'Apr'], ['2027-07-01', 'Jul'], ['2027-10-01', 'Oct'], ['2028-01-01', 'Jan 2028']],
-    src: 'ReFound calculation based on Home Depot, Walmart, RONA, IKEA and Canadian Tire official policies · checked December 9, 2026 · to scale' }
+    src: 'ReFound calculation based on Home Depot, Walmart, RONA, IKEA and Canadian Tire official policies · checked December 26, 2026 · to scale' }
 };
 
 // Couverture sans texte dépendant de la langue : guirlande lumineuse + reçu dont la moitié inférieure (la règle) est surlignée

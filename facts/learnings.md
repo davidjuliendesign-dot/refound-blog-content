@@ -85,6 +85,11 @@ Recalcul : `python3 -c` sur `kit/receipts.json` (lignes, `printed` ≤ 20 caract
 - **La recherche de reçu par carte ne dure que 90 jours** chez Canadian Tire et Home Depot (IKEA : aucune limite indiquée),
   alors que la garantie dure souvent plus : sur le reçu Canadian Tire du kit (3 mai 2026), recherche finie le 1er août 2026,
   garantie d'un an jusqu'au 3 mai 2027, soit 275 jours où seul le reçu prouve l'achat (vérifié le 22 décembre 2026).
+- **Un article de Noël acheté après Noël ne se retourne pas chez 2 des 5 magasins de notre guide des décorations**
+  (Canadian Tire : aucun retour d'articles de Noël « à partir de 7 jours avant le 25 décembre, ni à tout moment après » ;
+  RONA : articles des Fêtes à retourner au plus tard le jour de la fête, achetés après = vente finale), alors que leur délai
+  général est de 90 jours. Home Depot : 30 jours ; Walmart et IKEA : délai général (vérifié le 26 décembre 2026).
+  Voir retour-decorations-noel.
 - **Le reçu-cadeau donne presque toujours un crédit, pas un remboursement** (Apple, Best Buy : carte-cadeau
   du magasin). Voir retourner-cadeau-noel.
 
