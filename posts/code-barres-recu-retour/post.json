@@ -1,0 +1,737 @@
+{
+  "schemaVersion": 1,
+  "slug": "code-barres-recu-retour",
+  "frPath": "/blog/code-barres-recu-retour",
+  "enPath": "/en/blog/receipt-barcode-return",
+  "datePublished": "2026-12-27T09:00:00-05:00",
+  "dateModified": "2026-12-27T09:00:00-05:00",
+  "lastFactCheck": "2026-12-27",
+  "cover": {
+    "src": "/images/blog/code-barres-recu-retour/cover.png",
+    "width": 1200,
+    "height": 630
+  },
+  "assets": [
+    "cover.png",
+    "recherche-fr.png",
+    "recherche-en.png"
+  ],
+  "fr": {
+    "metaTitle": "Code-barres du reçu : ce qu'il contient et à quoi il sert | ReFound",
+    "metaDescription": "Le code-barres d'un reçu ne contient pas vos achats : il dit à la caisse où trouver la transaction. Ce que ça change pour un retour, et quand il ne suffit pas.",
+    "keywords": "code-barres reçu, code barre reçu, code-barres sur un reçu, à quoi sert le code-barres d'un reçu, que contient le code-barres d'un reçu, scanner le code-barres du reçu, retour avec code-barres, code-barres reçu téléphone, recherche de reçu, retour non vérifié, reçu effacé code-barres, preuve d'achat",
+    "category": "Guide",
+    "date": "27 décembre 2026",
+    "readingTime": "8 min de lecture",
+    "breadcrumb": "Code-barres du reçu",
+    "eyebrow": "Ce que ReFound a appris",
+    "h1": "Le code-barres du reçu : ce qu'il contient vraiment, et à quoi il sert au retour",
+    "card": {
+      "title": "Le code-barres du reçu : ce qu'il contient vraiment",
+      "subtitle": "Il ne contient pas vos achats : il dit à la caisse où trouver la transaction. Ce que ça change au comptoir de retour."
+    },
+    "coverAlt": "Un reçu dont le code-barres est relié par une flèche au système du magasin, où la transaction est retrouvée",
+    "intro": [
+      "Le code-barres imprimé au bas d'un reçu ne contient pas la liste de vos achats : il sert de référence pour que la caisse retrouve la transaction dans le système du magasin. Au retour, le caissier le scanne et c'est le système qui affiche l'achat d'origine. Si la transaction n'y est pas, le code-barres ne retrouve rien.",
+      "En un an à bâtir ReFound, nous avons constaté que beaucoup de gens croient le contraire : que tout l'achat est « dans » le code-barres. Ce détail change trois choses pour vous : pourquoi une copie du code-barres sur votre téléphone peut accélérer un retour, pourquoi elle ne marche que si elle vient du vrai reçu, et pourquoi le reste du reçu compte encore une fois le délai de retour passé."
+    ],
+    "sections": [
+      {
+        "heading": "Que contient le code-barres d'un reçu?",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Le code-barres d'un reçu sert de clé de recherche : il identifie la transaction pour que le système de caisse la retrouve. La liste des articles, les prix payés et le mode de paiement restent dans le système du magasin, pas dans les barres imprimées."
+          },
+          {
+            "type": "p",
+            "text": "C'est ce que décrivent les guides publics des logiciels de caisse. Chez SAP, le code-barres de « recherche de retour » s'imprime sur chaque reçu de vente ordinaire ; quand le caissier le scanne lors d'un retour, la caisse cherche automatiquement la transaction d'origine dans sa base de données. Chez Shopify POS, scanner le code-barres d'un reçu (avec un lecteur 2D ou la caméra de l'appareil) ouvre la commande correspondante."
+          },
+          {
+            "type": "p",
+            "text": "Ce que chaque magasin met exactement dans son code-barres n'est pas publié, et varie d'un système à l'autre. Une chose ne varie pas : le code-barres renvoie à une transaction qui doit déjà exister dans le système du magasin."
+          },
+          {
+            "type": "table",
+            "caption": "Le code-barres du reçu, en bref (selon les guides des logiciels de caisse)",
+            "headers": [
+              "Question",
+              "Réponse"
+            ],
+            "rows": [
+              [
+                "Contient-il la liste de mes achats?",
+                "Non : il permet à la caisse de retrouver la transaction, qui contient cette liste."
+              ],
+              [
+                "À quoi sert-il au retour?",
+                "À retrouver l'achat d'origine sans tout taper à la main."
+              ],
+              [
+                "Que se passe-t-il s'il ne se lit pas?",
+                "Le caissier peut entrer à la main l'information du reçu, comme le numéro de reçu."
+              ],
+              [
+                "Et si la transaction n'est pas trouvée?",
+                "Le retour devient « non vérifié » : c'est la politique du magasin qui décide."
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Que se passe-t-il quand le caissier scanne le code-barres?",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Quand le caissier scanne le code-barres du reçu, la caisse reconnaît qu'il s'agit d'un reçu et non d'un produit, cherche la transaction et, si elle la trouve, passe en mode retour avec l'achat d'origine à l'écran. Le guide d'Oracle Retail Xstore décrit ces étapes :"
+          },
+          {
+            "type": "steps",
+            "items": [
+              "Le caissier scanne le code-barres du reçu original à l'écran de retour.",
+              "La caisse reconnaît un code-barres de reçu de vente plutôt qu'un code de produit.",
+              "Si la transaction d'origine est trouvée, la caisse passe en mode retour et affiche l'information de cette transaction.",
+              "Le caissier choisit les articles retournés parmi ceux de l'achat d'origine."
+            ]
+          },
+          {
+            "type": "figure",
+            "src": "/images/blog/code-barres-recu-retour/recherche-fr.png",
+            "width": 1200,
+            "height": 675,
+            "alt": "Schéma : le code-barres du reçu est scanné, la caisse cherche la transaction dans le système du magasin ; trouvée, c'est un retour vérifié ; pas trouvée, c'est un retour non vérifié selon la politique du magasin",
+            "caption": "Le code-barres n'est qu'une clé : tout dépend de ce que le système du magasin retrouve. Sources : guides Oracle Retail Xstore, SAP, Shopify POS, consultés le 27 décembre 2026."
+          },
+          {
+            "type": "p",
+            "text": "C'est aussi pour ça que le remboursement suit l'achat d'origine : la caisse voit comment vous avez payé. Pour savoir sur quelle carte l'argent revient, et en combien de temps, voir [remboursement d'un retour](/blog/remboursement-retour-carte)."
+          }
+        ]
+      },
+      {
+        "heading": "Si la transaction n'est pas trouvée : le retour « non vérifié »",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Quand la caisse ne trouve pas la transaction, le code-barres ne sert plus à rien et le retour devient un retour « non vérifié », que le magasin accepte ou refuse selon sa politique. Le guide Oracle prévoit ce cas : le caissier peut scanner ou entrer le reçu de nouveau, ou traiter le retour comme non vérifié. Même une transaction trouvée, mais incomplète, doit passer par cette voie."
+          },
+          {
+            "type": "p",
+            "text": "Shopify parle de retour non vérifié quand il n'y a « aucune référence à une commande », par exemple pour un cadeau ou quand le magasin a changé de système de caisse."
+          },
+          {
+            "type": "p",
+            "text": "Au Canada, les politiques des grands magasins disent la même chose avec leurs mots :"
+          },
+          {
+            "type": "bullets",
+            "items": [
+              "**Canadian Tire** : retour avec reçu dans les 90 jours de l'achat ; sans reçu, un retour, un échange ou une garantie « peut ne pas être accepté ». Le magasin offre une recherche de reçu, qui vérifie les achats par carte de crédit ou de débit faits dans les 90 jours.",
+              "**Home Depot** : les reçus des achats payés par carte de crédit, carte de débit ou chèque dans les 90 derniers jours peuvent être retrouvés dans son système. Sans reçu, une pièce d'identité avec photo émise par le gouvernement est exigée, et le retour est soumis à l'approbation d'un système de vérification."
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Les détails, magasin par magasin, sont dans notre guide du [retour sans reçu](/blog/retour-sans-recu)."
+          }
+        ]
+      },
+      {
+        "heading": "Pourquoi un code-barres sur votre téléphone ne marche que s'il vient du vrai reçu",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Un code-barres affiché sur un téléphone fonctionne au comptoir pour la même raison que sur le papier : il renvoie à une transaction qui existe dans le système du magasin. Il ne crée rien. Un code-barres qui ne correspond à aucune transaction ne retrouve rien, et le retour redevient non vérifié."
+          },
+          {
+            "type": "p",
+            "text": "C'est ce que nous avons constaté en bâtissant le mode retour de ReFound : ce qui compte n'est pas l'image des barres, mais la transaction qu'elles désignent. Un code-barres n'est utile à l'écran que s'il reproduit celui qui est imprimé sur votre vrai reçu, d'où l'importance de numériser le reçu tant qu'il est net."
+          },
+          {
+            "type": "callout",
+            "tone": "warning",
+            "title": "Le magasin décide toujours",
+            "text": "Certains magasins scannent un code-barres sur un écran, d'autres demandent le reçu original. Un code-barres lisible ne garantit pas un retour : le délai, l'état de l'article et la politique du magasin s'appliquent quand même."
+          },
+          {
+            "type": "p",
+            "text": "Pour la marche à suivre au comptoir, étape par étape, voir [comment faire un retour en magasin avec son téléphone](/blog/comment-faire-retour-magasin-avec-telephone)."
+          }
+        ]
+      },
+      {
+        "heading": "Ce que le code-barres ne dit pas : produit, date limite, garantie",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Le code-barres aide le magasin à retrouver l'achat, mais il ne vous dit rien à vous : ni ce qu'est l'article, ni jusqu'à quand le retourner, ni s'il est encore sous garantie. Sur nos 17 reçus de test, 203 des 258 lignes d'articles font 20 caractères ou moins, et aucun reçu n'imprime la garantie, alors que nous en avons trouvé une pour 42 lignes."
+          },
+          {
+            "type": "p",
+            "text": "Voici quatre lignes de reçus réels de notre kit de test, avec ce que ReFound y a associé :"
+          },
+          {
+            "type": "table",
+            "caption": "Ligne imprimée → produit → garantie → date limite de retour estimée (reçus réels du kit ReFound)",
+            "headers": [
+              "Ligne du reçu",
+              "Produit associé par ReFound",
+              "Garantie trouvée",
+              "Date limite de retour estimée"
+            ],
+            "rows": [
+              [
+                "CER ES 5QT (Walmart, 26 mai 2026)",
+                "T-fal Céramique Essential, faitout jumbo de 5 pintes",
+                "Fabricant, 1 an : jusqu'au 26 mai 2027",
+                "24 août 2026"
+              ],
+              [
+                "VERNIS FINI SAT.BASE EAU 472ML (RONA+, 19 avril 2026)",
+                "Vernis à l'eau pour bois d'intérieur Saman, clair, satiné, 472 ml",
+                "Fabricant, limitée de 15 ans",
+                "18 juillet 2026"
+              ],
+              [
+                "PILE ALCALINE AA 16PK (RONA+, 19 avril 2026)",
+                "Piles AA ultra alcalines VALU+, paquet de 16",
+                "Fabricant, 5 ans",
+                "18 juillet 2026"
+              ],
+              [
+                "CDN 18 HD <A> (Home Depot, 14 septembre 2026)",
+                "Monture de rouleau à peinture de 18 po",
+                "Aucune trouvée",
+                "13 décembre 2026"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Les quatre dates limites de retour sont passées. Pour le faitout Walmart, la garantie dure encore 275 jours après la fin du délai de retour ; pour le vernis, des années. Le reçu Home Depot montre l'autre limite : 90 jours après l'achat, le 13 décembre 2026, le délai de retour général et la période où Home Depot dit pouvoir retrouver un reçu payé par carte sont tous deux terminés. Ni Home Depot ni Canadian Tire ne disent sur leur page de politique si le code-barres d'un reçu plus ancien retrouve encore la transaction : ne comptez pas là-dessus."
+          },
+          {
+            "type": "h3",
+            "text": "Après le délai de retour, le reçu redevient la preuve"
+          },
+          {
+            "type": "p",
+            "text": "Une fois le délai de retour passé, on ne parle plus de remboursement, mais de garantie : réparation, remplacement ou échange, selon la garantie du magasin ou du fabricant. Au Québec, la garantie de bon fonctionnement s'applique depuis le 5 octobre 2026 à de nombreux électroménagers et appareils électroniques neufs, à compter de la date de livraison, pour 3 à 6 ans selon le bien (par exemple 6 ans pour un réfrigérateur, 3 ans pour un ordinateur ou un cellulaire). Le gouvernement conseille de garder tout document qui indique cette date : facture, courriel de suivi ou de confirmation de livraison."
+          },
+          {
+            "type": "p",
+            "text": "Pour ces recours, c'est le reçu complet qui compte (magasin, date, article, prix), pas seulement son code-barres. Voir [la garantie de bon fonctionnement au Québec](/blog/garantie-bon-fonctionnement-quebec)."
+          }
+        ]
+      },
+      {
+        "heading": "Quand le code-barres est effacé ou illisible",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Un code-barres effacé n'empêche pas toujours de retrouver l'achat : les logiciels de caisse prévoient que le caissier entre à la main l'information du reçu. Shopify POS indique qu'on peut entrer le numéro de reçu si le scan échoue ; Square retrouve la transaction d'origine par le numéro de reçu ; Oracle prévoit la saisie manuelle de l'information du reçu."
+          },
+          {
+            "type": "bullets",
+            "items": [
+              "Gardez lisibles le nom du magasin, la date, le numéro de reçu ou de transaction et le total, pas seulement les barres.",
+              "Si le papier pâlit, prenez une photo nette du reçu entier dès maintenant : voir [reçu effacé : quoi faire](/blog/recu-efface-quoi-faire).",
+              "Si le reçu a disparu, la recherche par carte du magasin (90 jours chez Canadian Tire et Home Depot) est la seule voie : voir [obtenir une copie d'un reçu perdu](/blog/copie-recu-perdu)."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Ce que fait ReFound au comptoir de retour",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Dans ReFound, le mode retour réunit sur un écran ce que le caissier demande : le code-barres du reçu quand il a été détecté, le mode de paiement, la photo du reçu et la liste des articles. Ouvert depuis l'onglet Retours, il met en évidence l'article à retourner. C'est gratuit, sur iPhone et Android."
+          },
+          {
+            "type": "bullets",
+            "items": [
+              "**Date limite de retour estimée** sur chaque reçu, selon la politique générale du magasin (pas les exceptions par catégorie : vérifiez la politique pour l'électronique, par exemple).",
+              "**Garantie** du magasin ou du fabricant, avec sa date de fin, quand l'information est disponible.",
+              "**Noms de cartes** : un nom associé aux 4 derniers chiffres, carte physique ou Apple Pay / Google Pay, pour présenter la bonne carte (voir [pourquoi les chiffres diffèrent avec Apple Pay](/blog/apple-pay-4-derniers-chiffres-recu)).",
+              "**ReFound Pro** (4,99 $ par mois ou 39,99 $ par an) ajoute les rappels de retour (3 jours avant la date limite) et de garantie (30 jours avant la fin) : voir les [tarifs](/tarifs)."
+            ]
+          },
+          {
+            "type": "p",
+            "text": "ReFound ne décide jamais si un retour est accepté : il vous aide à présenter le bon reçu, au bon moment. Plus de détails sur l'[application pour retours en magasin](/application-retours-magasin)."
+          }
+        ]
+      }
+    ],
+    "faqTitle": "Questions fréquentes",
+    "faq": [
+      {
+        "q": "Le code-barres d'un reçu contient-il la liste de mes achats?",
+        "a": "Non. Selon les guides des logiciels de caisse, il sert à retrouver la transaction dans le système du magasin ; c'est cette transaction qui contient les articles, les prix et le mode de paiement."
+      },
+      {
+        "q": "Un magasin peut-il scanner le code-barres d'un reçu sur mon téléphone?",
+        "a": "Souvent, mais pas partout. Le code-barres affiché doit venir du vrai reçu, et la transaction doit exister dans le système du magasin. Certains magasins exigent le reçu original : vérifiez sa politique."
+      },
+      {
+        "q": "Que faire si le code-barres de mon reçu est effacé?",
+        "a": "Le caissier peut souvent entrer à la main le numéro de reçu ou de transaction. Gardez lisibles le magasin, la date, ce numéro et le total, et photographiez le reçu entier pendant qu'il est net."
+      },
+      {
+        "q": "Le code-barres prouve-t-il qu'un article est sous garantie?",
+        "a": "Non. Il ne dit rien de la garantie. Pour une réclamation, c'est le reçu complet qui sert de preuve d'achat (magasin, date, article), avec la date de livraison au Québec pour la garantie de bon fonctionnement."
+      },
+      {
+        "q": "Un retour sans code-barres est-il possible?",
+        "a": "Oui, selon la politique du magasin : avec le reçu entré à la main, par une recherche de reçu par carte (90 jours chez Canadian Tire et Home Depot), ou comme retour non vérifié, avec pièce d'identité chez Home Depot."
+      }
+    ],
+    "ctaTitle": "Le code-barres du reçu, prêt au comptoir",
+    "ctaBody": "Numérisez le reçu en rentrant du magasin, pendant qu'il est net : ReFound garde la photo, le code-barres quand il a été détecté, la date limite de retour estimée et la garantie quand l'information est disponible. Gratuit sur iPhone et Android.",
+    "relatedTitle": "Pour aller plus loin",
+    "related": [
+      {
+        "label": "Comment faire un retour en magasin avec son téléphone",
+        "href": "/blog/comment-faire-retour-magasin-avec-telephone",
+        "desc": "Les étapes au comptoir, du reçu au code-barres."
+      },
+      {
+        "label": "Retour sans reçu : Canadian Tire, Home Depot, IKEA, Walmart",
+        "href": "/blog/retour-sans-recu",
+        "desc": "Ce que chaque magasin accepte quand le reçu manque."
+      },
+      {
+        "label": "Comprendre son reçu : les lignes abrégées",
+        "href": "/blog/comprendre-recu-lignes-abregees",
+        "desc": "Ce que veulent dire « CER ES 5QT » et « CDN 18 HD <A> »."
+      },
+      {
+        "label": "Application pour retours en magasin",
+        "href": "/application-retours-magasin",
+        "desc": "Le mode retour de ReFound, gratuit."
+      }
+    ],
+    "sourcesTitle": "Sources",
+    "sources": [
+      {
+        "label": "Return Lookup bar code : recherche automatique de la transaction d'origine (page consultée en anglais)",
+        "publisher": "SAP",
+        "url": "https://help.sap.com/doc/saphelp_pos23/2.3/en-US/37/587dcf2a124208a87c0d6be99c669c/content.htm",
+        "accessed": "2026-12-27"
+      },
+      {
+        "label": "Return Transactions : scan du code-barres du reçu, transaction introuvable, retour non vérifié (page consultée en anglais)",
+        "publisher": "Oracle Retail Xstore Point of Service",
+        "url": "https://docs.oracle.com/en/industries/retail/retail-xstore-point-of-service/24.0/rpxmo/return-transactions.htm",
+        "accessed": "2026-12-27"
+      },
+      {
+        "label": "Searching and filtering orders : scanner le code-barres du reçu, numéro de reçu (page consultée en anglais)",
+        "publisher": "Shopify",
+        "url": "https://help.shopify.com/en/manual/sell-in-person/shopify-pos/order-management/search-orders",
+        "accessed": "2026-12-27"
+      },
+      {
+        "label": "Processing unverified returns and refunds on Shopify POS (page consultée en anglais)",
+        "publisher": "Shopify",
+        "url": "https://help.shopify.com/en/manual/sell-in-person/shopify-pos/order-management/unverified-returns",
+        "accessed": "2026-12-27"
+      },
+      {
+        "label": "Traiter un retour ou un échange avec Square pour les commerces de détail",
+        "publisher": "Square",
+        "url": "https://squareup.com/help/fr/fr/article/6350-process-a-return-or-exchange-with-square-for-retail",
+        "accessed": "2026-12-27"
+      },
+      {
+        "label": "Returns : 90 jours avec reçu, recherche de reçu (page consultée en anglais)",
+        "publisher": "Canadian Tire",
+        "url": "https://www.canadiantire.ca/en/customer-service/returns.html",
+        "accessed": "2026-12-27"
+      },
+      {
+        "label": "Politique de retour",
+        "publisher": "Home Depot Canada",
+        "url": "https://www.homedepot.ca/fr/accueil/service-a-la-clientele/politique-de-retour-des-marchandises.html",
+        "accessed": "2026-12-27"
+      },
+      {
+        "label": "Return Policy : recherche de reçu des 90 derniers jours, retours sans reçu (page consultée en anglais)",
+        "publisher": "Home Depot Canada",
+        "url": "https://homedepot.ca/returns",
+        "accessed": "2026-12-27"
+      },
+      {
+        "label": "Des appareils qui marchent : découvrez une nouvelle garantie gratuite",
+        "publisher": "Gouvernement du Québec",
+        "url": "https://www.quebec.ca/nouvelles/actualites/details/des-appareils-qui-marchent-decouvrez-une-nouvelle-garantie-gratuite-72648",
+        "accessed": "2026-12-27"
+      },
+      {
+        "label": "The warranty of good working order for appliances and electronic devices (durées par bien, page consultée en anglais)",
+        "publisher": "Éducaloi",
+        "url": "https://educaloi.qc.ca/en/capsules/the-warranty-of-good-working-order-for-appliances-and-electronic-devices/",
+        "accessed": "2026-12-27"
+      }
+    ],
+    "factCheckLabel": "Faits vérifiés le 27 décembre 2026"
+  },
+  "en": {
+    "metaTitle": "Receipt barcode: what it contains and how stores use it | ReFound",
+    "metaDescription": "The barcode on a receipt doesn't hold your purchase: it tells the till where to find the transaction. What that means for a return, and when it isn't enough.",
+    "keywords": "receipt barcode, barcode on receipt, what is the barcode on a receipt, what does a receipt barcode contain, scan receipt barcode for return, receipt barcode on phone, receipt lookup, unverified return, faded receipt barcode, proof of purchase",
+    "category": "Guide",
+    "date": "December 27, 2026",
+    "readingTime": "8 min read",
+    "breadcrumb": "Receipt barcode",
+    "eyebrow": "What ReFound learned",
+    "h1": "The barcode on your receipt: what it really holds, and how stores use it for returns",
+    "card": {
+      "title": "The barcode on your receipt: what it really holds",
+      "subtitle": "It doesn't contain your purchase: it tells the till where to find the transaction. What that changes at the returns counter."
+    },
+    "coverAlt": "A receipt whose barcode is linked by an arrow to the store's system, where the transaction is found",
+    "intro": [
+      "The barcode printed at the bottom of a receipt doesn't hold the list of what you bought: it's a reference the till uses to find the transaction in the store's system. At a return, the cashier scans it and the system brings up the original purchase. If the transaction isn't there, the barcode finds nothing.",
+      "In a year of building ReFound, we've found that many people believe the opposite: that the whole purchase is \"in\" the barcode. That detail changes three things for you: why a copy of the barcode on your phone can speed up a return, why it only works if it comes from the real receipt, and why the rest of the receipt still matters once the return window is over."
+    ],
+    "sections": [
+      {
+        "heading": "What does the barcode on a receipt contain?",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "A receipt barcode is a lookup key: it identifies the transaction so the point-of-sale system can find it. The list of items, the prices paid and the payment method stay in the store's system, not in the printed bars."
+          },
+          {
+            "type": "p",
+            "text": "That's what point-of-sale software guides describe. At SAP, a \"Return Lookup\" barcode prints on every regular sale receipt; when the cashier scans it during a return, the till automatically looks up the original transaction in its database. In Shopify POS, scanning a receipt barcode (with a 2D scanner or the device's camera) opens the matching order."
+          },
+          {
+            "type": "p",
+            "text": "What each store puts in its barcode isn't published, and it varies from system to system. One thing doesn't vary: the barcode points to a transaction that must already exist in the store's system."
+          },
+          {
+            "type": "table",
+            "caption": "The receipt barcode in brief (according to point-of-sale software guides)",
+            "headers": [
+              "Question",
+              "Answer"
+            ],
+            "rows": [
+              [
+                "Does it contain the list of my purchases?",
+                "No: it lets the till find the transaction, which holds that list."
+              ],
+              [
+                "What is it for at a return?",
+                "Finding the original purchase without typing everything in."
+              ],
+              [
+                "What if it won't scan?",
+                "The cashier can type in the receipt information, such as the receipt number."
+              ],
+              [
+                "What if the transaction isn't found?",
+                "The return becomes \"unverified\": the store's policy decides."
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "What happens when the cashier scans the barcode?",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "When the cashier scans the receipt barcode, the till recognizes a receipt rather than a product, looks up the transaction and, if it finds it, switches to return mode with the original purchase on screen. The Oracle Retail Xstore guide describes these steps:"
+          },
+          {
+            "type": "steps",
+            "items": [
+              "The cashier scans the barcode on the original receipt at the return screen.",
+              "The till recognizes a sale receipt barcode rather than an item identifier.",
+              "If the original transaction is found, the till switches to return mode and shows that transaction's information.",
+              "The cashier selects the returned items from the original purchase."
+            ]
+          },
+          {
+            "type": "figure",
+            "src": "/images/blog/code-barres-recu-retour/recherche-en.png",
+            "width": 1200,
+            "height": 675,
+            "alt": "Diagram: the receipt barcode is scanned and the till looks up the transaction in the store's system; found means a verified return; not found means an unverified return under the store's policy",
+            "caption": "The barcode is only a key: everything depends on what the store's system finds. Sources: Oracle Retail Xstore, SAP and Shopify POS guides, accessed December 27, 2026."
+          },
+          {
+            "type": "p",
+            "text": "That's also why the refund follows the original purchase: the till can see how you paid. For which card the money goes back to, and how long it takes, see [return refunds](/en/blog/store-return-refund-card)."
+          }
+        ]
+      },
+      {
+        "heading": "If the transaction isn't found: the \"unverified\" return",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "When the till can't find the transaction, the barcode is no longer any use and the return becomes an \"unverified\" return, which the store accepts or refuses under its policy. The Oracle guide covers this case: the cashier can scan or enter the receipt again, or process the return as unverified. Even a transaction that is found but missing data has to go that way."
+          },
+          {
+            "type": "p",
+            "text": "Shopify uses \"unverified return\" when there's \"no reference to an order\", for example a gift, or a store that switched point-of-sale systems."
+          },
+          {
+            "type": "p",
+            "text": "In Canada, major stores' policies say the same thing in their own words:"
+          },
+          {
+            "type": "bullets",
+            "items": [
+              "**Canadian Tire**: returns with a receipt within 90 days of purchase; without a receipt, returns, exchanges or warranties \"may not be accepted\". The store offers a receipt look-up, which verifies credit or debit card purchases made within 90 days.",
+              "**Home Depot**: receipts for purchases made with credit, debit or cheque within the last 90 days may be located in its system. Without a receipt, government-issued photo ID is required and the return is subject to verification system approval."
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Store-by-store details are in our guide to [returns without a receipt](/en/blog/return-without-receipt)."
+          }
+        ]
+      },
+      {
+        "heading": "Why a barcode on your phone only works if it comes from the real receipt",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "A barcode shown on a phone works at the counter for the same reason it does on paper: it points to a transaction that exists in the store's system. It creates nothing. A barcode that matches no transaction finds nothing, and the return becomes unverified again."
+          },
+          {
+            "type": "p",
+            "text": "That's what we learned building ReFound's return mode: what matters isn't the picture of the bars, it's the transaction they point to. A barcode on screen is only useful if it reproduces the one printed on your real receipt, which is why it pays to scan the receipt while it's still sharp."
+          },
+          {
+            "type": "callout",
+            "tone": "warning",
+            "title": "The store always decides",
+            "text": "Some stores scan a barcode from a screen; others ask for the original receipt. A readable barcode doesn't guarantee a return: the return window, the item's condition and the store's policy still apply."
+          },
+          {
+            "type": "p",
+            "text": "For the step-by-step at the counter, see [how to return items in store with your phone](/en/blog/how-to-return-items-in-store-with-your-phone)."
+          }
+        ]
+      },
+      {
+        "heading": "What the barcode doesn't tell you: product, return deadline, warranty",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The barcode helps the store find the purchase, but it tells you nothing: not what the item is, not when the return window ends, not whether it's still under warranty. On our 17 test receipts, 203 of the 258 item lines are 20 characters or shorter, and no receipt prints the warranty, even though we found one for 42 lines."
+          },
+          {
+            "type": "p",
+            "text": "Here are four lines from real receipts in our test kit, with what ReFound matched them to:"
+          },
+          {
+            "type": "table",
+            "caption": "Printed line → product → warranty → estimated return deadline (real receipts from the ReFound kit)",
+            "headers": [
+              "Receipt line",
+              "Product matched by ReFound",
+              "Warranty found",
+              "Estimated return deadline"
+            ],
+            "rows": [
+              [
+                "CER ES 5QT (Walmart, May 26, 2026)",
+                "T-fal Ceramic Essential 5-quart jumbo cooker",
+                "Manufacturer, 1 year: until May 26, 2027",
+                "August 24, 2026"
+              ],
+              [
+                "VERNIS FINI SAT.BASE EAU 472ML (RONA+, April 19, 2026)",
+                "Saman water-based interior wood varnish, clear, satin, 472 ml",
+                "Manufacturer, limited 15 years",
+                "July 18, 2026"
+              ],
+              [
+                "PILE ALCALINE AA 16PK (RONA+, April 19, 2026)",
+                "VALU+ ultra alkaline AA batteries, 16-pack",
+                "Manufacturer, 5 years",
+                "July 18, 2026"
+              ],
+              [
+                "CDN 18 HD <A> (Home Depot, September 14, 2026)",
+                "18 inch paint roller cage with quick release",
+                "None found",
+                "December 13, 2026"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "All four return deadlines have passed. For the Walmart cooker, the warranty runs 275 days past the end of the return window; for the varnish, years. The Home Depot receipt shows the other limit: 90 days after purchase, on December 13, 2026, both the general return window and the period in which Home Depot says it can locate a card-paid receipt ended. Neither Home Depot nor Canadian Tire says on its policy page whether the barcode on an older receipt still finds the transaction: don't count on it."
+          },
+          {
+            "type": "h3",
+            "text": "After the return window, the receipt is the proof again"
+          },
+          {
+            "type": "p",
+            "text": "Once the return window is over, it's no longer about a refund but about a warranty: repair, replacement or exchange under the store's or the manufacturer's warranty. In Quebec, the warranty of good working order has applied since October 5, 2026 to many new appliances and electronic devices, from the date of delivery, for 3 to 6 years depending on the item (for example 6 years for a refrigerator, 3 years for a computer or a cell phone). The Quebec government advises keeping any document that shows that date: invoice, tracking or delivery confirmation email."
+          },
+          {
+            "type": "p",
+            "text": "For these claims, it's the whole receipt that counts (store, date, item, price), not just its barcode. See [Quebec's warranty of good working order](/en/blog/quebec-warranty-of-good-working-order)."
+          }
+        ]
+      },
+      {
+        "heading": "When the barcode is faded or unreadable",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "A faded barcode doesn't always stop the store from finding the purchase: point-of-sale software lets the cashier type in the receipt information. Shopify POS says the receipt number can be entered by hand if scanning fails; Square finds the original transaction by receipt number; Oracle provides for manual entry of the receipt information."
+          },
+          {
+            "type": "bullets",
+            "items": [
+              "Keep the store name, date, receipt or transaction number and total readable, not just the bars.",
+              "If the paper is fading, take a sharp photo of the whole receipt now: see [faded receipt: what to do](/en/blog/faded-receipt-what-to-do).",
+              "If the receipt is gone, the store's card look-up (90 days at Canadian Tire and Home Depot) is the only way: see [getting a copy of a lost receipt](/en/blog/lost-receipt-copy)."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "What ReFound does at the returns counter",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "In ReFound, return mode puts what the cashier asks for on one screen: the receipt barcode when it was detected, the payment method, the photo of the receipt and the list of items. Opened from the Returns tab, it highlights the item you're returning. It's free, on iPhone and Android."
+          },
+          {
+            "type": "bullets",
+            "items": [
+              "**Estimated return deadline** on every receipt, based on the store's general policy (not category exceptions: check the policy for electronics, for example).",
+              "**Warranty** from the store or the manufacturer, with its end date, when the information is available.",
+              "**Card names**: a name attached to the last 4 digits, physical card or Apple Pay / Google Pay, so you hand over the right card (see [why the digits differ with Apple Pay](/en/blog/apple-pay-last-4-digits-receipt)).",
+              "**ReFound Pro** ($4.99 a month or $39.99 a year) adds return reminders (3 days before the deadline) and warranty reminders (30 days before it ends): see [pricing](/en/pricing)."
+            ]
+          },
+          {
+            "type": "p",
+            "text": "ReFound never decides whether a return is accepted: it helps you show the right receipt at the right time. More on the [in-store returns app](/en/returns-app)."
+          }
+        ]
+      }
+    ],
+    "faqTitle": "Frequently asked questions",
+    "faq": [
+      {
+        "q": "Does the barcode on a receipt contain the list of my purchases?",
+        "a": "No. According to point-of-sale software guides, it's used to find the transaction in the store's system; that transaction holds the items, the prices and the payment method."
+      },
+      {
+        "q": "Can a store scan a receipt barcode on my phone?",
+        "a": "Often, but not everywhere. The barcode on screen has to come from the real receipt, and the transaction has to exist in the store's system. Some stores require the original receipt: check the store's policy."
+      },
+      {
+        "q": "What if the barcode on my receipt has faded?",
+        "a": "The cashier can often type in the receipt or transaction number. Keep the store, date, that number and the total readable, and photograph the whole receipt while it's sharp."
+      },
+      {
+        "q": "Does the barcode prove an item is under warranty?",
+        "a": "No. It says nothing about the warranty. For a claim, the whole receipt is the proof of purchase (store, date, item), plus the delivery date in Quebec for the warranty of good working order."
+      },
+      {
+        "q": "Can I make a return without the barcode?",
+        "a": "Yes, depending on the store's policy: with the receipt typed in by hand, through a receipt look-up by card (90 days at Canadian Tire and Home Depot), or as an unverified return, with ID at Home Depot."
+      }
+    ],
+    "ctaTitle": "Your receipt barcode, ready at the counter",
+    "ctaBody": "Scan the receipt when you get home, while it's still sharp: ReFound keeps the photo, the barcode when it was detected, the estimated return deadline and the warranty when the information is available. Free on iPhone and Android.",
+    "relatedTitle": "Keep reading",
+    "related": [
+      {
+        "label": "How to return items in store with your phone",
+        "href": "/en/blog/how-to-return-items-in-store-with-your-phone",
+        "desc": "The steps at the counter, from receipt to barcode."
+      },
+      {
+        "label": "Return without a receipt: Canadian Tire, Home Depot, IKEA, Walmart",
+        "href": "/en/blog/return-without-receipt",
+        "desc": "What each store accepts when the receipt is missing."
+      },
+      {
+        "label": "How to read a receipt: abbreviated lines",
+        "href": "/en/blog/how-to-read-a-receipt",
+        "desc": "What \"CER ES 5QT\" and \"CDN 18 HD <A>\" mean."
+      },
+      {
+        "label": "In-store returns app",
+        "href": "/en/returns-app",
+        "desc": "ReFound's return mode, free."
+      }
+    ],
+    "sourcesTitle": "Sources",
+    "sources": [
+      {
+        "label": "Return Lookup bar code: automatic lookup of the original transaction",
+        "publisher": "SAP",
+        "url": "https://help.sap.com/doc/saphelp_pos23/2.3/en-US/37/587dcf2a124208a87c0d6be99c669c/content.htm",
+        "accessed": "2026-12-27"
+      },
+      {
+        "label": "Return Transactions: scanning the receipt barcode, transaction not found, unverified return",
+        "publisher": "Oracle Retail Xstore Point of Service",
+        "url": "https://docs.oracle.com/en/industries/retail/retail-xstore-point-of-service/24.0/rpxmo/return-transactions.htm",
+        "accessed": "2026-12-27"
+      },
+      {
+        "label": "Searching and filtering orders: scanning receipt barcodes, receipt number",
+        "publisher": "Shopify",
+        "url": "https://help.shopify.com/en/manual/sell-in-person/shopify-pos/order-management/search-orders",
+        "accessed": "2026-12-27"
+      },
+      {
+        "label": "Processing unverified returns and refunds on Shopify POS",
+        "publisher": "Shopify",
+        "url": "https://help.shopify.com/en/manual/sell-in-person/shopify-pos/order-management/unverified-returns",
+        "accessed": "2026-12-27"
+      },
+      {
+        "label": "Process a return or exchange with Square for Retail (page accessed in French)",
+        "publisher": "Square",
+        "url": "https://squareup.com/help/fr/fr/article/6350-process-a-return-or-exchange-with-square-for-retail",
+        "accessed": "2026-12-27"
+      },
+      {
+        "label": "Returns: 90 days with receipt, receipt look-up",
+        "publisher": "Canadian Tire",
+        "url": "https://www.canadiantire.ca/en/customer-service/returns.html",
+        "accessed": "2026-12-27"
+      },
+      {
+        "label": "Return Policy: receipt look-up for the last 90 days, non-receipted returns",
+        "publisher": "Home Depot Canada",
+        "url": "https://homedepot.ca/returns",
+        "accessed": "2026-12-27"
+      },
+      {
+        "label": "Des appareils qui marchent : découvrez une nouvelle garantie gratuite (page accessed in French)",
+        "publisher": "Government of Quebec",
+        "url": "https://www.quebec.ca/nouvelles/actualites/details/des-appareils-qui-marchent-decouvrez-une-nouvelle-garantie-gratuite-72648",
+        "accessed": "2026-12-27"
+      },
+      {
+        "label": "The warranty of good working order for appliances and electronic devices",
+        "publisher": "Éducaloi",
+        "url": "https://educaloi.qc.ca/en/capsules/the-warranty-of-good-working-order-for-appliances-and-electronic-devices/",
+        "accessed": "2026-12-27"
+      }
+    ],
+    "factCheckLabel": "Facts checked December 27, 2026"
+  }
+}

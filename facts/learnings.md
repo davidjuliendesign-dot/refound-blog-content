@@ -90,6 +90,12 @@ Recalcul : `python3 -c` sur `kit/receipts.json` (lignes, `printed` ≤ 20 caract
   RONA : articles des Fêtes à retourner au plus tard le jour de la fête, achetés après = vente finale), alors que leur délai
   général est de 90 jours. Home Depot : 30 jours ; Walmart et IKEA : délai général (vérifié le 26 décembre 2026).
   Voir retour-decorations-noel.
+- **Le code-barres d'un reçu est une clé de recherche, pas une copie de l'achat** : dans les guides publics des logiciels
+  de caisse (Oracle Retail Xstore, SAP, Shopify POS), le scanner sert à retrouver la transaction d'origine dans le système du
+  magasin ; s'il ne se lit pas, le caissier entre le numéro de reçu à la main ; si la transaction n'est pas trouvée (ou
+  incomplète), le retour devient « non vérifié ». Canadian Tire et Home Depot ne disent pas sur leur page de politique si le
+  code-barres d'un reçu de plus de 90 jours retrouve encore la transaction (vérifié le 27 décembre 2026).
+  Voir code-barres-recu-retour.
 - **Le reçu-cadeau donne presque toujours un crédit, pas un remboursement** (Apple, Best Buy : carte-cadeau
   du magasin). Voir retourner-cadeau-noel.
 
@@ -188,3 +194,5 @@ voisins (ne pas viser la même intention, y renvoyer) : /blog/comment-faire-reto
    ne recoupe pas /blog/comment-faire-retour-magasin-avec-telephone ; sinon, intégrer ce constat au pilier.
    Angle donné par David le 18 déc. 2026 : le code-barres ne contient pas l'achat, il dit au magasin où trouver
    la transaction dans son système ; ReFound reproduit ce code-barres ; un faux code-barres ne marche pas.
+   — publié : code-barres-recu-retour (27 décembre 2026 ; angle « ce que contient le code-barres » distinct de la page codée
+   sur le retour avec son téléphone, qui garde les étapes au comptoir).
