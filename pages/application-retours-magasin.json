@@ -1,0 +1,630 @@
+{
+  "note": "Contenu de la page produit Application pour retours en magasin (/application-retours-magasin, /en/returns-app). Sources : facts/product.md (18 novembre 2026), facts/learnings.md (sections 1 à 3), kit/receipts.json, politiques officielles vérifiées le 28 décembre 2026. Rédigé le 28 décembre 2026. Toute modification passe par ce fichier. Pas encore branché au site : aucune commande d'import des pages n'existe.",
+  "lastReviewed": "2026-12-28",
+  "searchTerms": {
+    "fr": {
+      "main": "application pour retours en magasin",
+      "variants": [
+        "faire un retour en magasin avec son téléphone",
+        "retour en magasin sans reçu papier",
+        "reçu sur téléphone pour un retour",
+        "date limite de retour",
+        "combien de temps pour faire un retour",
+        "rappel date limite de retour",
+        "application pour suivre ses retours",
+        "code-barres du reçu retour",
+        "politique de retour"
+      ],
+      "source": "WebSearch du 28 décembre 2026 (saisie semi-automatique Google bloquée par le réseau) : en français, « application retour magasin » ramène surtout des apps de retours pour commerçants (Shopify) ; les consommateurs écrivent plutôt « faire un retour en magasin », « sans reçu », « photo du reçu », « date limite de retour » (Protégez-Vous, Bureau de la consommation, pages de magasins). Titre actuel de la page et pages codées du site. Aucun volume de recherche connu."
+    },
+    "en": {
+      "main": "return tracker app",
+      "variants": [
+        "returns app",
+        "return reminder app",
+        "return deadline tracker",
+        "return window tracker",
+        "app to track returns",
+        "in-store returns app",
+        "return items in store with phone",
+        "digital receipt for return",
+        "how long do I have to return"
+      ],
+      "source": "WebSearch du 28 décembre 2026 : « app to track returns deadlines receipts in-store returns » et « reddit app remind me return deadline receipts » ramènent presque seulement des fiches App Store nommées Return Tracker, Return Reminder(s), Return Window, ReturnMinder, Return Radar, Return Keeper. Aucun volume de recherche connu."
+    }
+  },
+  "fr": {
+    "path": "/application-retours-magasin",
+    "metaTitle": "Application pour retours en magasin : reçu et date limite | ReFound",
+    "metaDescription": "Faire un retour en magasin avec son téléphone : ReFound montre le reçu, son code-barres quand il est détecté et la date limite. Gratuit, iPhone et Android.",
+    "h1": "Application pour retours en magasin : la date limite et le bon reçu, au comptoir",
+    "intro": "Réponse courte : ReFound est une application de reçus gratuite sur iPhone et Android qui aide à faire un retour en magasin avec son téléphone. Chaque reçu numérisé affiche sa date limite de retour estimée ; au comptoir, le mode retour montre le code-barres du reçu (quand il a été détecté), le mode de paiement, la photo du reçu et l'article à retourner. ReFound Pro (4,99 $ par mois ou 39,99 $ par an) ajoute un rappel 3 jours avant la date limite. C'est toujours le magasin qui décide si le retour est accepté.",
+    "sections": [
+      {
+        "id": "a-quoi-ca-sert",
+        "title": "À quoi sert une application pour les retours en magasin?",
+        "answer": "Elle règle les deux choses qui font rater un retour : laisser passer la date limite, et ne pas avoir la bonne preuve d'achat au comptoir. ReFound garde le reçu, affiche jusqu'à quand vous pouvez retourner l'article et regroupe ce que le caissier demande.",
+        "body": [
+          "Un retour se joue souvent sur des détails : quel article, acheté quand, payé avec quelle carte, et le reçu est-il encore lisible? Le papier ne répond qu'à une partie de ces questions, et il pâlit.",
+          "ReFound ne remplace pas la politique du magasin et ne promet pas qu'un retour sera accepté. Elle vous aide à arriver au comptoir avec la bonne information, avant la date limite."
+        ]
+      },
+      {
+        "id": "dates-limites",
+        "title": "Combien de temps pour faire un retour? Ça dépend du magasin",
+        "answer": "Sur nos reçus de test, le délai de retour estimé va de 15 jours à aucune limite selon le magasin. Un même foyer peut donc avoir, la même semaine, des retours qui expirent à des mois d'écart.",
+        "list": [
+          "15 jours chez Sports Experts pour un remboursement (30 jours pour un échange), avec le reçu, pour un article neuf, non utilisé, non porté, avec ses étiquettes et son emballage d'origine.",
+          "30 jours chez BMR, Bureau en Gros ou Reitmans, par exemple.",
+          "90 jours chez Canadian Tire, Home Depot, RONA et Walmart pour la plupart des articles.",
+          "365 jours chez IKEA pour un article neuf non ouvert, mais 90 jours pour un article ouvert, même assemblé, s'il n'a pas été utilisé.",
+          "Aucune date limite chez Tigre Géant, sur présentation du reçu (« Aucune date limite pour demander un remboursement »)."
+        ],
+        "body": [
+          "Les exceptions par catégorie raccourcissent souvent le délai : chez Canadian Tire, les trottinettes électriques et les articles électroniques doivent être retournés dans les 30 jours, au lieu de 90. C'est ce que nous avons constaté en vérifiant les politiques des magasins de notre blogue."
+        ],
+        "note": "Délais vérifiés le 28 décembre 2026 sur les pages officielles de Canadian Tire, Sports Experts, IKEA et Tigre Géant ; les autres viennent de nos articles sur chaque magasin. Les politiques changent : la page du magasin fait foi."
+      },
+      {
+        "id": "exemple",
+        "title": "Exemple réel : trois reçus du printemps, trois dates limites",
+        "answer": "Sur trois de nos reçus de test du printemps 2026, l'achat fait en dernier n'est pas celui qui expire en dernier : les chaussures achetées chez Sports Experts le 16 mai ne se retournaient plus après le 31 mai, deux mois avant l'équipement acheté chez Canadian Tire le 3 mai.",
+        "table": {
+          "headers": [
+            "Sur le reçu",
+            "Ce que ReFound affiche",
+            "Date limite de retour estimée",
+            "Après cette date"
+          ],
+          "rows": [
+            [
+              "BALAI FEUILLES ACIER 65\" (BMR, 18 avril 2026, 20,98 $)",
+              "Râteau à feuilles en acier, 24 dents, manche de 65 po en fibre de verre",
+              "18 mai 2026 (30 jours)",
+              "Garantie du fabricant d'un an trouvée"
+            ],
+            [
+              "EQ.H.R RW 4P 21 (Canadian Tire, 3 mai 2026, 59,99 $)",
+              "Équipement de gardien de but de hockey de ruelle Road Warrior, jeune, 21 po",
+              "1er août 2026 (90 jours)",
+              "Garantie d'un an, jusqu'au 3 mai 2027"
+            ],
+            [
+              "NIKE MERCURIAL VAPOR 16 ACADEM (Sports Experts, 16 mai 2026, 62,50 $)",
+              "Chaussures de soccer Mercurial Vapor 16 Academy pour surface synthétique, adulte",
+              "31 mai 2026 (15 jours pour un remboursement)",
+              "Échange possible jusqu'au 15 juin 2026 (30 jours) selon la politique ; aucune garantie trouvée"
+            ]
+          ]
+        },
+        "body": [
+          "Classer ses reçus par date d'achat ne suffit donc pas : il faut voir la date limite de chacun. C'est pourquoi ReFound l'affiche sur chaque reçu, et que l'onglet Retours regroupe les achats à retourner.",
+          "Le délai passé, le reçu sert encore : la garantie du fabricant ou du magasin peut donner droit à une réparation ou à un remplacement (pas à un remboursement), et au Québec la garantie légale s'y ajoute. Voir l'application de garanties."
+        ],
+        "note": "Reçus réels tirés de nos reçus de test (Québec, 2026). Dates calculées à partir de la date d'achat et de la politique générale de chaque magasin ; chez BMR, la politique peut varier d'un magasin à l'autre."
+      },
+      {
+        "id": "comment-ca-marche",
+        "title": "Comment faire un retour en magasin avec son téléphone, en 5 étapes",
+        "answer": "Vous numérisez le reçu en rentrant, ReFound affiche la date limite, et au comptoir vous ouvrez l'article depuis l'onglet Retours.",
+        "steps": [
+          "Photographiez le reçu dès que possible (ou importez la photo depuis votre galerie) ; un reçu long se prend en plusieurs parties.",
+          "ReFound utilise l'OCR et l'IA pour lire le reçu : magasin, date, montant et articles, avec un nom de produit plus clair quand l'information est disponible.",
+          "La date limite de retour estimée s'affiche sur le reçu, selon la politique générale du magasin.",
+          "Au magasin, ouvrez l'article dans l'onglet Retours : il est mis en évidence (« Article à retourner ») dans la liste des articles.",
+          "Le mode retour montre le code-barres du reçu (quand il a été détecté), le mode de paiement et la photo du reçu, pour le caissier."
+        ],
+        "body": [
+          "Étapes détaillées au comptoir : comment faire un retour en magasin avec son téléphone."
+        ]
+      },
+      {
+        "id": "code-barres",
+        "title": "Le code-barres du reçu sur le téléphone : ce qu'il fait vraiment",
+        "answer": "Le code-barres d'un reçu ne contient pas l'achat : il sert au magasin à retrouver la transaction dans son propre système. ReFound reproduit le code-barres déjà imprimé sur votre reçu, quand il a été détecté.",
+        "body": [
+          "C'est ce que nous avons appris en bâtissant ReFound, et ce que confirment les guides publics des logiciels de caisse : si le code ne se lit pas, le caissier peut entrer le numéro du reçu à la main ; si la transaction n'est pas trouvée, le retour devient « non vérifié ». Un faux code-barres ne fonctionne donc pas.",
+          "Sans reçu, certains magasins cherchent l'achat avec la carte de paiement, mais pas indéfiniment : chez Canadian Tire, la recherche de reçu permet de vérifier les achats par carte de crédit ou de débit faits dans les 90 jours. Détails : le code-barres du reçu."
+        ]
+      },
+      {
+        "id": "problemes",
+        "title": "Les problèmes du comptoir des retours que ReFound règle",
+        "answer": "Au comptoir, on bloque rarement sur la politique : on bloque sur une ligne illisible, une carte qu'on ne reconnaît pas ou un reçu qui ne se trouve plus.",
+        "list": [
+          "« J'ai laissé passer la date » : la date limite de retour estimée est visible sur chaque reçu ; avec ReFound Pro, un rappel arrive 3 jours avant.",
+          "« C'est laquelle, la ligne à retourner? » : 203 des 258 lignes de nos reçus de test font 20 caractères ou moins. Le nom de produit plus clair s'affiche à côté de la ligne imprimée, quand l'information est disponible.",
+          "« Avec quelle carte j'ai payé? » : avec Apple Pay ou Google Pay, les derniers chiffres imprimés sur le reçu ne sont pas ceux de la carte physique. Dans ReFound, vous donnez un nom aux 4 derniers chiffres de chaque carte et indiquez s'il s'agit de la carte physique ou d'Apple Pay / Google Pay.",
+          "« Le papier a pâli » : la copie dans l'app reste lisible si le reçu a été numérisé à temps.",
+          "« C'est mon conjoint qui va au magasin » : vous partagez le reçu (un reçu à la fois)."
+        ]
+      },
+      {
+        "id": "gratuit-ou-pro",
+        "title": "Qu'est-ce qui est gratuit pour les retours, et qu'est-ce qui est dans ReFound Pro?",
+        "answer": "Tout ce qui sert au comptoir est gratuit : date limite estimée, mode retour, noms de cartes, partage. ReFound Pro, à 4,99 $ par mois ou 39,99 $ par an, ajoute le rappel de retour, la recherche par article et la sauvegarde cloud.",
+        "table": {
+          "headers": [
+            "Fonction",
+            "Gratuit",
+            "ReFound Pro"
+          ],
+          "rows": [
+            [
+              "Numérisation de reçus de tout magasin (photo, reçus longs, galerie)",
+              "Illimitée",
+              "Illimitée"
+            ],
+            [
+              "Date limite de retour estimée sur chaque reçu",
+              "Oui",
+              "Oui"
+            ],
+            [
+              "Mode retour : code-barres (quand détecté), mode de paiement, photo, article à retourner",
+              "Oui",
+              "Oui"
+            ],
+            [
+              "Noms de cartes (carte physique ou Apple Pay / Google Pay)",
+              "Oui",
+              "Oui"
+            ],
+            [
+              "Partage d'un reçu",
+              "Oui",
+              "Oui"
+            ],
+            [
+              "Recherche parmi vos reçus (magasin, date, montant)",
+              "Oui",
+              "Oui"
+            ],
+            [
+              "Rappel de retour 3 jours avant la date limite (et de garantie 30 jours avant)",
+              "Non",
+              "Oui"
+            ],
+            [
+              "Recherche par article, par son nom ou avec « Trouver avec la caméra »",
+              "Non",
+              "Oui"
+            ],
+            [
+              "Sauvegarde cloud",
+              "Non",
+              "Oui"
+            ]
+          ]
+        },
+        "body": [
+          "Détails sur la page Tarifs."
+        ]
+      },
+      {
+        "id": "magasins",
+        "title": "Avec quels magasins ça fonctionne?",
+        "answer": "Vous pouvez numériser les reçus de n'importe quel magasin. L'information produit plus riche dépend du marchand et des données disponibles.",
+        "body": [
+          "Marchands optimisés : Canadian Tire, Walmart, RONA, Home Depot, Best Buy, Shoppers Drug Mart (Pharmaprix), Loblaws, Provigo, Staples (Bureau en Gros), Sports Experts, Canac, BMR, Costco, Dollarama, Giant Tiger (Tigre Géant) et Decathlon.",
+          "Un marchand optimisé n'implique aucun partenariat, et aucun magasin n'est obligé d'accepter un reçu sur téléphone : certains acceptent une preuve d'achat numérique, d'autres demandent l'original. Vérifiez la politique du magasin."
+        ]
+      },
+      {
+        "id": "ne-fait-pas",
+        "title": "Ce que ReFound ne fait pas pour les retours",
+        "answer": "ReFound ne décide pas si un retour est accepté et ne connaît pas les exceptions par catégorie de chaque magasin.",
+        "list": [
+          "La date limite est estimée selon la politique générale du magasin, pas selon les exceptions par catégorie (électronique, articles des Fêtes, article ouvert chez IKEA, etc.) : pour ces produits, vérifiez la politique officielle.",
+          "Le code-barres s'affiche seulement s'il a été détecté sur le reçu, et c'est le système du magasin qui retrouve (ou non) la transaction.",
+          "Pas de remises en argent, de notes de frais ni d'export comptable.",
+          "Pas de dossier partagé : on partage un reçu à la fois."
+        ]
+      },
+      {
+        "id": "confidentialite",
+        "title": "Confidentialité",
+        "answer": "Les noms de cartes s'appuient seulement sur les 4 derniers chiffres imprimés sur le reçu. Le détail de la collecte et de l'utilisation des données est dans la politique de confidentialité.",
+        "body": [
+          "ReFound utilise l'OCR et l'IA pour transformer l'information du reçu en données d'achat structurées. Comme pour toute application, lisez la politique de confidentialité pour savoir quelles données sont traitées et où."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Un magasin accepte-t-il un reçu sur mon téléphone pour un retour?",
+        "a": "Ça dépend du magasin. Certains acceptent une preuve d'achat numérique, d'autres demandent le reçu original. ReFound montre la photo du reçu et son code-barres quand il a été détecté ; c'est toujours la politique du magasin qui décide."
+      },
+      {
+        "q": "La date limite affichée tient-elle compte des exceptions, comme l'électronique?",
+        "a": "Non. ReFound estime la date limite selon la politique générale du magasin (par exemple 90 jours chez Canadian Tire), pas selon les exceptions par catégorie (30 jours pour l'électronique chez Canadian Tire). Pour ces produits, vérifiez la politique officielle."
+      },
+      {
+        "q": "Est-ce que ReFound me rappelle avant la date limite de retour?",
+        "a": "Oui, avec ReFound Pro (4,99 $ par mois ou 39,99 $ par an) : un rappel arrive 3 jours avant la date limite. La date limite estimée elle-même est visible gratuitement sur chaque reçu."
+      },
+      {
+        "q": "Le code-barres affiché par l'app fonctionne-t-il à tous les coups?",
+        "a": "Non. Il s'affiche quand il a été détecté sur votre reçu. Il sert au magasin à retrouver la transaction dans son système ; si le code ne se lit pas, le caissier peut entrer le numéro du reçu, et c'est le magasin qui décide."
+      },
+      {
+        "q": "Mon conjoint peut-il faire le retour à ma place?",
+        "a": "Vous pouvez lui partager le reçu (un reçu à la fois). Certains magasins peuvent demander la carte de paiement ou une pièce d'identité : vérifiez la politique du magasin."
+      },
+      {
+        "q": "ReFound fonctionne-t-elle sur Android?",
+        "a": "Oui. ReFound est offerte sur iPhone (App Store) et sur Android (Google Play)."
+      }
+    ],
+    "cta": {
+      "title": "Numérisez le reçu en rentrant du magasin",
+      "body": "ReFound est gratuite sur iPhone et Android. Voyez jusqu'à quand vous pouvez retourner chaque achat, et ayez le bon reçu au comptoir.",
+      "href": "/download",
+      "label": "Télécharger ReFound"
+    },
+    "links": [
+      {
+        "label": "Tarifs : gratuit ou Pro",
+        "href": "/tarifs"
+      },
+      {
+        "label": "Questions fréquentes",
+        "href": "/faq"
+      },
+      {
+        "label": "Télécharger ReFound",
+        "href": "/download"
+      },
+      {
+        "label": "Application de reçus",
+        "href": "/application-recus"
+      },
+      {
+        "label": "Application de garanties",
+        "href": "/application-garanties"
+      },
+      {
+        "label": "Comment faire un retour en magasin avec son téléphone",
+        "href": "/blog/comment-faire-retour-magasin-avec-telephone"
+      },
+      {
+        "label": "Comment suivre ses dates limites de retour",
+        "href": "/blog/suivre-dates-limites-retour"
+      },
+      {
+        "label": "Le code-barres du reçu : ce qu'il contient vraiment",
+        "href": "/blog/code-barres-recu-retour"
+      },
+      {
+        "label": "Apple Pay : pourquoi les 4 derniers chiffres ne sont pas ceux de votre carte",
+        "href": "/blog/apple-pay-4-derniers-chiffres-recu"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Politique de retour",
+        "publisher": "Canadian Tire",
+        "url": "https://www.canadiantire.ca/fr/service-a-la-clientele/retour.html",
+        "accessed": "2026-12-28"
+      },
+      {
+        "label": "Returns (receipt look-up, page consultée en anglais)",
+        "publisher": "Canadian Tire",
+        "url": "https://www.canadiantire.ca/en/customer-service/returns.html",
+        "accessed": "2026-12-28"
+      },
+      {
+        "label": "Retour et échange en magasin pour achats effectués en ligne et en magasin",
+        "publisher": "Sports Experts (centre d'aide)",
+        "url": "https://sportsexperts.zendesk.com/hc/fr/articles/37481885552269-Retour-et-%C3%A9change-en-magasin-pour-achats-effectu%C3%A9s-en-ligne-et-en-magasin",
+        "accessed": "2026-12-28"
+      },
+      {
+        "label": "Politique de retour",
+        "publisher": "IKEA Canada",
+        "url": "https://www.ikea.com/ca/fr/customer-service/returns-claims/return-policy/",
+        "accessed": "2026-12-28"
+      },
+      {
+        "label": "Politiques",
+        "publisher": "Tigre Géant",
+        "url": "https://help.gianttiger.com/fr-FR/politiques-108612",
+        "accessed": "2026-12-28"
+      }
+    ]
+  },
+  "en": {
+    "path": "/en/returns-app",
+    "metaTitle": "Return Tracker App for In-Store Returns and Deadlines | ReFound",
+    "metaDescription": "Return items in store with your phone: ReFound shows your receipt, its barcode when detected and the return deadline. Free on iPhone and Android.",
+    "h1": "Returns app: track return deadlines and show the right receipt in store",
+    "intro": "Short answer: ReFound is a free receipt app for iPhone and Android that helps you return items in store with your phone. Every scanned receipt shows its estimated return deadline; at the counter, return mode shows the receipt barcode (when it was detected), the payment method, the receipt photo and the item to return. ReFound Pro ($4.99 a month or $39.99 a year) adds a reminder 3 days before the deadline. The store always decides whether a return is accepted.",
+    "sections": [
+      {
+        "id": "what-its-for",
+        "title": "What does a returns app do?",
+        "answer": "It solves the two things that ruin a return: missing the deadline, and not having the right proof of purchase at the counter. ReFound keeps the receipt, shows how long you have to return the item and groups what the cashier asks for.",
+        "body": [
+          "A return often comes down to details: which item, bought when, paid with which card, and is the receipt still readable? Paper answers only some of these questions, and it fades.",
+          "ReFound doesn't replace the store's policy and doesn't promise a return will be accepted. It helps you get to the counter with the right information, before the deadline."
+        ]
+      },
+      {
+        "id": "return-windows",
+        "title": "How long do you have to return something? It depends on the store",
+        "answer": "On our test receipts, the estimated return window ranges from 15 days to no limit depending on the store. One household can have returns that expire months apart from purchases made the same week.",
+        "list": [
+          "15 days at Sports Experts for a refund (30 days for an exchange), with the receipt, for a new, unused, unworn item with its tags and original packaging.",
+          "30 days at BMR, Staples or Reitmans, for example.",
+          "90 days at Canadian Tire, Home Depot, RONA and Walmart for most items.",
+          "365 days at IKEA for a new, unopened item, but 90 days for an opened item, even assembled, if it's unused.",
+          "No time limit at Giant Tiger with the sales receipt (\"satisfaction guaranteed or your money cheerfully refunded with the presentation of sales receipt—no time limit\")."
+        ],
+        "body": [
+          "Category exceptions often shorten the window: at Canadian Tire, e-scooters and electronics have 30 days instead of 90. That's what we found while checking the policies of the stores on our blog."
+        ],
+        "note": "Windows checked on December 28, 2026 on the official Canadian Tire, Sports Experts, IKEA and Giant Tiger pages; the others come from our article on each store. Policies change: the store's page prevails."
+      },
+      {
+        "id": "example",
+        "title": "Real example: three spring receipts, three return deadlines",
+        "answer": "On three of our spring 2026 test receipts, the last purchase isn't the last to expire: the shoes bought at Sports Experts on May 16 could no longer be refunded after May 31, two months before the gear bought at Canadian Tire on May 3.",
+        "table": {
+          "headers": [
+            "On the receipt",
+            "What ReFound shows",
+            "Estimated return deadline",
+            "After that date"
+          ],
+          "rows": [
+            [
+              "BALAI FEUILLES ACIER 65\" (BMR, April 18, 2026, $20.98)",
+              "Steel leaf rake, 24 tines, 65-in. fibreglass handle",
+              "May 18, 2026 (30 days)",
+              "1-year manufacturer warranty found"
+            ],
+            [
+              "EQ.H.R RW 4P 21 (Canadian Tire, May 3, 2026, $59.99)",
+              "Road Warrior street hockey goalie set, youth, 21 in.",
+              "August 1, 2026 (90 days)",
+              "1-year warranty, until May 3, 2027"
+            ],
+            [
+              "NIKE MERCURIAL VAPOR 16 ACADEM (Sports Experts, May 16, 2026, $62.50)",
+              "Mercurial Vapor 16 Academy adult turf soccer shoes",
+              "May 31, 2026 (15 days for a refund)",
+              "Exchange possible until June 15, 2026 (30 days) under the policy; no warranty found"
+            ]
+          ]
+        },
+        "body": [
+          "Sorting receipts by purchase date isn't enough: you need to see each one's deadline. That's why ReFound shows it on every receipt, and the Returns tab groups the purchases to return.",
+          "Once the window has passed, the receipt still matters: the manufacturer's or store's warranty may cover a repair or replacement (not a refund), and in Quebec the legal warranty adds to it. See the warranty tracker app."
+        ],
+        "note": "Real receipts from our test receipts (Quebec, 2026). Dates calculated from the purchase date and each store's general policy; at BMR, the policy can vary from store to store."
+      },
+      {
+        "id": "how-it-works",
+        "title": "How to return items in store with your phone, in 5 steps",
+        "answer": "You scan the receipt when you get home, ReFound shows the deadline, and at the counter you open the item from the Returns tab.",
+        "steps": [
+          "Snap the receipt as soon as you can (or import the photo from your gallery); a long receipt is captured in several parts.",
+          "ReFound uses OCR and AI to read the receipt: store, date, amount and items, with a clearer product name when the information is available.",
+          "The estimated return deadline appears on the receipt, based on the store's general policy.",
+          "At the store, open the item from the Returns tab: it's highlighted (\"Item to return\") in the list of items.",
+          "Return mode shows the receipt barcode (when it was detected), the payment method and the receipt photo, for the cashier."
+        ],
+        "body": [
+          "Detailed counter steps: how to return items in store with your phone."
+        ]
+      },
+      {
+        "id": "barcode",
+        "title": "The receipt barcode on your phone: what it really does",
+        "answer": "A receipt barcode doesn't hold the purchase: the store uses it to find the transaction in its own system. ReFound reproduces the barcode already printed on your receipt, when it was detected.",
+        "body": [
+          "That's what we learned building ReFound, and what public point-of-sale guides confirm: if the code doesn't scan, the cashier can key in the receipt number; if the transaction isn't found, the return becomes \"unverified\". A fake barcode doesn't work.",
+          "Without a receipt, some stores look up the purchase with the payment card, but not forever: at Canadian Tire, receipt look-up verifies credit or debit card purchases within 90 days of the date of purchase. Details: the receipt barcode."
+        ]
+      },
+      {
+        "id": "problems",
+        "title": "The return-counter problems ReFound solves",
+        "answer": "At the counter, people rarely get stuck on the policy: they get stuck on an unreadable line, a card they don't recognize or a receipt they can't find.",
+        "list": [
+          "\"I missed the date\": the estimated return deadline is shown on every receipt; with ReFound Pro, a reminder arrives 3 days before.",
+          "\"Which line is the item?\": 203 of the 258 lines on our test receipts are 20 characters or fewer. A clearer product name appears next to the printed line, when the information is available.",
+          "\"Which card did I pay with?\": with Apple Pay or Google Pay, the last digits printed on the receipt aren't those of the physical card. In ReFound, you name the last 4 digits of each card and say whether it's the physical card or Apple Pay / Google Pay.",
+          "\"The paper faded\": the copy in the app stays readable if the receipt was scanned in time.",
+          "\"My partner is going to the store\": you share the receipt (one receipt at a time)."
+        ]
+      },
+      {
+        "id": "free-or-pro",
+        "title": "What's free for returns, and what's in ReFound Pro?",
+        "answer": "Everything you need at the counter is free: estimated deadline, return mode, card names, sharing. ReFound Pro, at $4.99 a month or $39.99 a year, adds the return reminder, item search and cloud backup.",
+        "table": {
+          "headers": [
+            "Feature",
+            "Free",
+            "ReFound Pro"
+          ],
+          "rows": [
+            [
+              "Scanning receipts from any store (photo, long receipts, gallery)",
+              "Unlimited",
+              "Unlimited"
+            ],
+            [
+              "Estimated return deadline on every receipt",
+              "Yes",
+              "Yes"
+            ],
+            [
+              "Return mode: barcode (when detected), payment method, photo, item to return",
+              "Yes",
+              "Yes"
+            ],
+            [
+              "Card names (physical card or Apple Pay / Google Pay)",
+              "Yes",
+              "Yes"
+            ],
+            [
+              "Sharing a receipt",
+              "Yes",
+              "Yes"
+            ],
+            [
+              "Searching your receipts (store, date, amount)",
+              "Yes",
+              "Yes"
+            ],
+            [
+              "Return reminder 3 days before the deadline (and warranty reminder 30 days before)",
+              "No",
+              "Yes"
+            ],
+            [
+              "Item search, by name or with \"Find with camera\"",
+              "No",
+              "Yes"
+            ],
+            [
+              "Cloud backup",
+              "No",
+              "Yes"
+            ]
+          ]
+        },
+        "body": [
+          "Details on the Pricing page."
+        ]
+      },
+      {
+        "id": "stores",
+        "title": "Which stores does it work with?",
+        "answer": "You can scan receipts from any store. Richer product information depends on the merchant and the data available.",
+        "body": [
+          "Optimized merchants: Canadian Tire, Walmart, RONA, Home Depot, Best Buy, Shoppers Drug Mart (Pharmaprix), Loblaws, Provigo, Staples (Bureau en Gros), Sports Experts, Canac, BMR, Costco, Dollarama, Giant Tiger (Tigre Géant) and Decathlon.",
+          "An optimized merchant doesn't mean a partnership, and no store has to accept a receipt on a phone: some accept digital proof of purchase, others ask for the original. Check the store's policy."
+        ]
+      },
+      {
+        "id": "doesnt-do",
+        "title": "What ReFound doesn't do for returns",
+        "answer": "ReFound doesn't decide whether a return is accepted and doesn't know each store's category exceptions.",
+        "list": [
+          "The deadline is estimated from the store's general policy, not from category exceptions (electronics, holiday items, opened items at IKEA, etc.): for those products, check the official policy.",
+          "The barcode appears only if it was detected on the receipt, and it's the store's system that finds (or doesn't find) the transaction.",
+          "No cash back, expense reports or accounting exports.",
+          "No shared folder: you share one receipt at a time."
+        ]
+      },
+      {
+        "id": "privacy",
+        "title": "Privacy",
+        "answer": "Card names rely only on the last 4 digits printed on the receipt. Details on how data is collected and used are in the privacy policy.",
+        "body": [
+          "ReFound uses OCR and AI to turn receipt information into structured purchase data. As with any app, read the privacy policy to learn what data is processed and where."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Will a store accept a receipt on my phone for a return?",
+        "a": "It depends on the store. Some accept digital proof of purchase, others ask for the original receipt. ReFound shows the receipt photo and its barcode when it was detected; the store's policy always decides."
+      },
+      {
+        "q": "Does the deadline shown account for exceptions like electronics?",
+        "a": "No. ReFound estimates the deadline from the store's general policy (for example 90 days at Canadian Tire), not from category exceptions (30 days for electronics at Canadian Tire). For those products, check the official policy."
+      },
+      {
+        "q": "Does ReFound remind me before the return deadline?",
+        "a": "Yes, with ReFound Pro ($4.99 a month or $39.99 a year): a reminder arrives 3 days before the deadline. The estimated deadline itself is shown for free on every receipt."
+      },
+      {
+        "q": "Does the barcode shown in the app always work?",
+        "a": "No. It appears when it was detected on your receipt. The store uses it to find the transaction in its system; if the code doesn't scan, the cashier can key in the receipt number, and the store decides."
+      },
+      {
+        "q": "Can my partner make the return for me?",
+        "a": "You can share the receipt with them (one receipt at a time). Some stores may ask for the payment card or ID: check the store's policy."
+      },
+      {
+        "q": "Does ReFound work on Android?",
+        "a": "Yes. ReFound is available on iPhone (App Store) and Android (Google Play)."
+      }
+    ],
+    "cta": {
+      "title": "Scan the receipt when you get home from the store",
+      "body": "ReFound is free on iPhone and Android. See how long you have to return each purchase, and have the right receipt at the counter.",
+      "href": "/en/download",
+      "label": "Download ReFound"
+    },
+    "links": [
+      {
+        "label": "Pricing: free or Pro",
+        "href": "/en/pricing"
+      },
+      {
+        "label": "Frequently asked questions",
+        "href": "/en/faq"
+      },
+      {
+        "label": "Download ReFound",
+        "href": "/en/download"
+      },
+      {
+        "label": "Receipt app",
+        "href": "/en/receipt-app"
+      },
+      {
+        "label": "Warranty tracker app",
+        "href": "/en/warranty-tracker-app"
+      },
+      {
+        "label": "How to return items in store with your phone",
+        "href": "/en/blog/how-to-return-items-in-store-with-your-phone"
+      },
+      {
+        "label": "How to keep track of return deadlines",
+        "href": "/en/blog/track-return-deadlines"
+      },
+      {
+        "label": "The barcode on your receipt: what it really holds",
+        "href": "/en/blog/receipt-barcode-return"
+      },
+      {
+        "label": "Apple Pay: why the last 4 digits on your receipt don't match your card",
+        "href": "/en/blog/apple-pay-last-4-digits-receipt"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Returns",
+        "publisher": "Canadian Tire",
+        "url": "https://www.canadiantire.ca/en/customer-service/returns.html",
+        "accessed": "2026-12-28"
+      },
+      {
+        "label": "Return policy for in-store purchases",
+        "publisher": "Sports Experts",
+        "url": "https://sportsexperts.ca/en-CA/faq/return-policy-instore-purchases",
+        "accessed": "2026-12-28"
+      },
+      {
+        "label": "Return policy",
+        "publisher": "IKEA Canada",
+        "url": "https://www.ikea.com/ca/en/customer-service/returns-claims/return-policy",
+        "accessed": "2026-12-28"
+      },
+      {
+        "label": "Policies",
+        "publisher": "Giant Tiger",
+        "url": "https://help.gianttiger.com/en-US/policies-108612",
+        "accessed": "2026-12-28"
+      }
+    ]
+  }
+}

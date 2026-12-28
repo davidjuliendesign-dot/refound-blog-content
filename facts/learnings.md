@@ -59,6 +59,12 @@ Règles :
   Article cible = nom du produit associé qui contient le mot ; trouvé = le mot (ou son début) est sur la ligne imprimée
   (calculé le 25 décembre 2026).
 
+- **L'achat fait en dernier n'expire pas forcément en dernier** : sur 3 reçus du printemps 2026, BMR (18 avril, 30 jours) expire
+  le 18 mai, Sports Experts (16 mai, 15 jours pour un remboursement) le 31 mai, Canadian Tire (3 mai, 90 jours) le 1er août ;
+  les chaussures achetées en dernier ne se remboursaient plus deux mois avant l'équipement acheté 13 jours plus tôt. Trier ses
+  reçus par date d'achat ne montre pas quel retour presse (calculé le 28 décembre 2026 ; délais Sports Experts et Canadian Tire
+  vérifiés le même jour sur leurs pages officielles). Voir pages/application-retours-magasin.json.
+
 Recalcul : `python3 -c` sur `kit/receipts.json` (lignes, `printed` ≤ 20 caractères, `name` différent de
 `printed`, `warranty.duration` présent, écart `returnDeadline` - `date`).
 
