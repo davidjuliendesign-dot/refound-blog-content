@@ -1,0 +1,875 @@
+{
+  "schemaVersion": 1,
+  "slug": "recus-google-wallet",
+  "frPath": "/blog/recus-google-wallet",
+  "enPath": "/en/blog/google-wallet-receipts",
+  "datePublished": "2026-12-29T09:00:00-05:00",
+  "dateModified": "2026-12-29T09:00:00-05:00",
+  "lastFactCheck": "2026-12-29",
+  "cover": {
+    "src": "/images/blog/recus-google-wallet/cover.png",
+    "width": 1200,
+    "height": 630
+  },
+  "assets": [
+    "cover.png",
+    "garantie-fr.png",
+    "garantie-en.png"
+  ],
+  "fr": {
+    "metaTitle": "Scanner ses reçus dans Google Wallet : assez pour un retour? | ReFound",
+    "metaDescription": "Google Wallet scanne les reçus papier, Apple Cartes suit certaines commandes : ce que ça garde, et ce qu'il faut de plus pour un retour ou une garantie.",
+    "keywords": "Google Wallet reçus, scanner reçu Google Wallet, scanner ses reçus Google Wallet, Google Wallet reçu papier, Apple Wallet reçus, app Cartes reçus, reçus Apple Pay, garder ses reçus sur son téléphone, application reçus Android, reçu numérique retour magasin, preuve d'achat garantie, reçus Québec",
+    "category": "Comparatif",
+    "date": "29 décembre 2026",
+    "readingTime": "8 min de lecture",
+    "breadcrumb": "Reçus dans Google Wallet",
+    "eyebrow": "Garder ses reçus",
+    "h1": "Scanner ses reçus dans Google Wallet (ou Apple Cartes) : est-ce assez pour un retour ou une garantie?",
+    "card": {
+      "title": "Scanner ses reçus dans Google Wallet : assez pour un retour?",
+      "subtitle": "Ce que Google Wallet et Apple Cartes gardent vraiment, et les trois choses qu'il faut encore savoir au comptoir ou pour une garantie."
+    },
+    "coverAlt": "Un téléphone avec des cartes de paiement à côté d'un reçu papier dont une ligne est surlignée et reliée à un bouclier de garantie",
+    "intro": [
+      "Oui, Google Wallet peut maintenant scanner un reçu papier : Google l'a annoncé dans la mise à jour 26.40 des services Google Play, le 12 octobre 2026. Sur iPhone, l'app Cartes (Apple Wallet) ne scanne pas de reçus papier : elle suit les commandes de certains achats Apple Pay faits dans des apps ou des sites participants. Dans les deux cas, vous gardez une copie de l'achat. Pour un retour ou une garantie, il faut en plus savoir trois choses que le reçu n'imprime presque jamais : ce qu'est l'article, jusqu'à quand le retourner et jusqu'à quand il est couvert.",
+      "Voici ce que Google et Apple écrivent eux-mêmes sur ces fonctions (au 29 décembre 2026), ce que ReFound a constaté sur ses reçus de test et un tableau pour choisir selon votre téléphone."
+    ],
+    "sections": [
+      {
+        "heading": "Google Wallet peut-il scanner les reçus?",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Oui. Dans les notes de version des services système Google, la version 26.40 des services Google Play (12 octobre 2026) dit : « With the new update to Wallet, you can now scan to add receipts » (avec la nouvelle mise à jour de Wallet, vous pouvez maintenant scanner pour ajouter des reçus). C'est la seule phrase officielle de Google sur ce sujet que nous avons trouvée : au 29 décembre 2026, nous n'avons trouvé dans l'aide de Google Wallet aucune page qui explique ce que l'app lit sur le reçu, combien de temps elle le garde ni dans quels pays la fonction est offerte."
+          },
+          {
+            "type": "p",
+            "text": "Ce qu'on en sait de plus vient de la presse techno. Selon Android Authority (9 novembre 2026), on touche **+**, puis **Everything else**, on scanne le reçu en gardant tout le papier dans le cadre (ou on choisit une image de la galerie) ; Wallet enregistre le total, l'heure, chaque article, les taxes et les rabais, garde l'image et permet de chercher par magasin ou par article. Le même article prévient que pour un retour ou une réclamation de garantie, le reçu original peut encore être exigé."
+          },
+          {
+            "type": "h3",
+            "text": "Et au Canada?"
+          },
+          {
+            "type": "p",
+            "text": "Google Wallet est offert au Canada (le pays figure dans la liste de Google), mais Google ne dit pas si le scan de reçus y est déjà arrivé. Le plus simple : mettez à jour l'app et touchez **+** pour voir si l'option apparaît. Autre détail utile : le suivi des commandes en ligne dans Google Wallet, qui lit vos courriels Gmail, est réservé aux États-Unis selon Google."
+          }
+        ]
+      },
+      {
+        "heading": "Et sur iPhone : l'app Cartes (Apple Wallet) garde-t-elle les reçus?",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Pas les reçus papier. La page d'Apple « Suivre les commandes et les achats dans l'app Cartes d'Apple » parle de suivre « les commandes de certains achats effectués via Apple Pay », à partir d'« une app ou d'un site web participant », sur iOS 16 ou plus récent, et précise que « le suivi des commandes peut ne pas être disponible pour toutes les commandes ». Elle ne parle pas des reçus imprimés à la caisse d'un magasin."
+          },
+          {
+            "type": "p",
+            "text": "L'app Cartes peut aussi afficher l'historique des transactions d'une carte de débit ou de crédit, mais seulement chez les émetteurs admissibles, qui varient selon le pays (iOS 17.1 ou plus récent). Une transaction prouve qu'un montant a été payé chez un marchand ; elle ne dit pas quel article vous avez acheté."
+          },
+          {
+            "type": "p",
+            "text": "Un piège à connaître : avec Apple Pay, ni Apple ni l'appareil n'envoient le vrai numéro de votre carte au marchand. Les 4 derniers chiffres imprimés sur le reçu ne sont donc souvent pas ceux de votre carte physique, ce qui complique la recherche d'un reçu au comptoir. Nous l'expliquons dans [Apple Pay : pourquoi les 4 derniers chiffres du reçu ne sont pas ceux de votre carte](/blog/apple-pay-4-derniers-chiffres-recu). Pour un reçu papier sur iPhone, il reste la photo, le scan de l'app Notes ([ce qu'un scanner de documents fait et ne fait pas](/blog/scanner-recus-scanner-documents)) ou une application de reçus."
+          }
+        ]
+      },
+      {
+        "heading": "Ce qu'un reçu scanné doit vous dire au comptoir des retours",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Une copie du reçu ne vaut que par ce qui est imprimé dessus. Au comptoir, cinq informations comptent, et le papier n'en donne clairement que deux."
+          },
+          {
+            "type": "table",
+            "caption": "Ce qu'il faut savoir au comptoir, et où le trouver",
+            "headers": [
+              "À savoir",
+              "Sur le reçu?",
+              "Pourquoi ça compte"
+            ],
+            "rows": [
+              [
+                "La preuve d'achat",
+                "Oui",
+                "Canadian Tire prévient que les retours, échanges ou garanties sur un article sans reçu pourraient ne pas être acceptés"
+              ],
+              [
+                "La bonne carte",
+                "Oui, mais les 4 chiffres peuvent être ceux d'Apple Pay ou de Google Pay",
+                "La recherche de reçu par carte de Canadian Tire ne vaut que pour les achats de 90 jours ou moins"
+              ],
+              [
+                "Ce qu'est l'article",
+                "Rarement en clair",
+                "Sur nos reçus de test, 79 % des lignes font 20 caractères ou moins (ex. « CER ES 5QT »)"
+              ],
+              [
+                "La date limite de retour",
+                "Presque jamais",
+                "De 15 jours à aucune limite selon le magasin, et 30 jours pour l'électronique chez Canadian Tire au lieu de 90"
+              ],
+              [
+                "La garantie",
+                "Non, sur aucun de nos 17 reçus",
+                "Elle dure souvent bien plus longtemps que le délai de retour"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Le code-barres du reçu aide aussi au retour, mais seulement parce qu'il permet au magasin de retrouver la transaction dans son système : voyez [ce que contient vraiment le code-barres du reçu](/blog/code-barres-recu-retour)."
+          }
+        ]
+      },
+      {
+        "heading": "Ce que nous avons constaté : des mois plus tard, c'est la garantie qui compte",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Quelques mois après l'achat, le délai de retour est presque toujours fini, et ce qui reste à faire valoir, c'est la garantie. Sur nos 17 reçus de test (des reçus réels de Québec et d'Ottawa, 2025-2026), ReFound a trouvé une garantie à durée connue pour 32 lignes. Au 29 décembre 2026, 30 de ces 32 articles sont encore couverts, pour 512,20 $ d'achats, et le délai de retour estimé de chacun des 30 est déjà passé. Aucun de ces reçus n'imprime la garantie de l'article."
+          },
+          {
+            "type": "figure",
+            "src": "/images/blog/recus-google-wallet/garantie-fr.png",
+            "width": 1200,
+            "height": 675,
+            "alt": "Ligne du temps de six articles de reçus réels : un délai de retour court en doré, fini entre mai et août 2026, puis une garantie en émeraude qui dure jusqu'en 2027, jusqu'en 2041 ou à vie, avec une ligne au 29 décembre 2026",
+            "caption": "Six lignes de reçus réels : le retour est fini depuis des mois, la garantie court encore. Délais selon la politique générale de chaque magasin ; garanties associées par ReFound ; calculé le 29 décembre 2026."
+          },
+          {
+            "type": "table",
+            "caption": "Six lignes de nos reçus de test, au 29 décembre 2026",
+            "headers": [
+              "Ligne imprimée",
+              "Produit associé par ReFound",
+              "Fin du retour estimée",
+              "Garantie (fabricant)",
+              "Couvert jusqu'au"
+            ],
+            "rows": [
+              [
+                "BALAI FEUILLES ACIER 65\" (BMR)",
+                "Râteau à feuilles en acier, 24 dents, manche de 65 po",
+                "18 mai 2026",
+                "1 an",
+                "18 avril 2027"
+              ],
+              [
+                "VERNIS FINI SAT.BASE EAU 472ML (RONA+)",
+                "Vernis à l'eau pour bois d'intérieur Saman, satiné",
+                "18 juillet 2026",
+                "Limitée de 15 ans",
+                "19 avril 2041"
+              ],
+              [
+                "PANNEAU PR BASE PAVE NR 24X36 (RONA+)",
+                "Panneau pour base de pavé Brock, 24 x 36 po",
+                "18 juillet 2026",
+                "À vie limitée",
+                "Aucune date de fin"
+              ],
+              [
+                "EQ.H.R RW 4P 21 (Canadian Tire)",
+                "Jambières, gant et bloqueur de gardien de hockey de ruelle Road Warrior",
+                "1er août 2026",
+                "1 an",
+                "3 mai 2027"
+              ],
+              [
+                "CER ES 5QT (Walmart)",
+                "Faitout T-fal Céramique Essential, 5 pintes",
+                "24 août 2026",
+                "1 an",
+                "26 mai 2027"
+              ],
+              [
+                "POT 14 VERT BOREAL GAVIN (RONA)",
+                "Pot à fleurs Garant Gavin, 14 po",
+                "29 août 2026",
+                "1 an",
+                "31 mai 2027"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Ce que ça veut dire pour un reçu gardé dans Google Wallet, dans la galerie ou dans un tiroir : la copie prouve l'achat, mais elle ne vous dit pas que le faitout est couvert jusqu'au 26 mai 2027, ni que « CER ES 5QT » est un faitout. Il faut aller chercher la garantie ailleurs (boîte, site du fabricant) et la noter quelque part. La recherche bute au même endroit : pour 110 des 215 lignes auxquelles ReFound a associé un nom de produit, la ligne imprimée ne contient aucun mot entier de 4 lettres ou plus de ce nom. Faites le test avec votre outil : cherchez « faitout » ou « vernis » et voyez ce qui sort. Nos constats sur la recherche sont dans [comment retrouver un reçu d'achat des mois plus tard](/blog/retrouver-recu-achat)."
+          },
+          {
+            "type": "callout",
+            "tone": "info",
+            "title": "Les délais de ce tableau",
+            "text": "Ce sont les délais de retour généraux des magasins (30 jours chez BMR, 90 jours chez Canadian Tire, RONA et Walmart). Une catégorie peut avoir un délai plus court : vérifiez toujours la politique du magasin pour votre article."
+          }
+        ]
+      },
+      {
+        "heading": "Google Wallet, Apple Cartes, photo ou application de reçus : le comparatif",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Le bon outil dépend de ce que vous voulez en faire. Pour seulement garder une copie, Google Wallet (si l'option est offerte sur votre téléphone) ou une photo suffit. Pour un retour ou une garantie, il faut aussi le produit, la date limite et la garantie."
+          },
+          {
+            "type": "table",
+            "caption": "Ce que chaque option fait, selon les pages officielles (29 décembre 2026)",
+            "headers": [
+              "Critère",
+              "Google Wallet (Android)",
+              "App Cartes (iPhone)",
+              "Photo dans la galerie",
+              "ReFound (iPhone et Android)"
+            ],
+            "rows": [
+              [
+                "Reçu papier de n'importe quel magasin",
+                "Oui, selon Google (« scan to add receipts »)",
+                "Non mentionné par Apple",
+                "Oui",
+                "Oui, numérisation illimitée et gratuite"
+              ],
+              [
+                "Commandes en ligne",
+                "Depuis Gmail, aux États-Unis seulement",
+                "Certains achats Apple Pay, apps et sites participants",
+                "Non",
+                "ReFound part d'une photo ou d'une image du reçu"
+              ],
+              [
+                "Reçu long en plusieurs photos",
+                "Non précisé par Google",
+                "Sans objet",
+                "Plusieurs photos séparées",
+                "Oui, en plusieurs parties"
+              ],
+              [
+                "Vrai nom du produit",
+                "Non précisé par Google",
+                "Détails de commande fournis par le marchand",
+                "Non, la ligne reste abrégée",
+                "Oui, quand l'information est disponible"
+              ],
+              [
+                "Date limite de retour",
+                "Non mentionnée par Google",
+                "Non mentionnée par Apple",
+                "Non",
+                "Estimée selon la politique générale du magasin"
+              ],
+              [
+                "Garantie et date de fin",
+                "Non mentionnée par Google",
+                "Non mentionnée par Apple",
+                "Non",
+                "Oui, quand l'information est disponible"
+              ],
+              [
+                "Rappels avant la fin",
+                "Non mentionnés",
+                "Non mentionnés",
+                "Non",
+                "ReFound Pro : retour 3 jours avant, garantie 30 jours avant"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "« Non précisé » ou « non mentionné » veut dire que Google ou Apple ne l'écrit pas sur ses pages officielles au 29 décembre 2026, pas que la fonction n'existe pas : ces apps changent souvent. Vérifiez dans la vôtre."
+          }
+        ]
+      },
+      {
+        "heading": "Au Québec : gardez aussi la preuve de la date de livraison",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Au Québec, la garantie de bon fonctionnement s'applique aux biens achetés le 5 octobre 2026 ou après, et elle compte « à compter de la livraison du bien », selon l'Office de la protection du consommateur. Elle dure 6 ans pour une cuisinière, un réfrigérateur, un congélateur, un climatiseur ou une thermopompe, 5 ans pour une laveuse, une sécheuse ou un lave-vaisselle, 4 ans pour un téléviseur et 3 ans pour un ordinateur, une console de jeu, un cellulaire ou une tablette."
+          },
+          {
+            "type": "p",
+            "text": "L'Office suggère de garder tout document qui montre la date de livraison : facture, courriel de suivi ou de confirmation de livraison, bon de livraison ou reçu. Pour un appareil livré, c'est donc souvent deux documents : le reçu (dans Wallet, la galerie ou une app) et le courriel de livraison. Le détail est dans notre guide de la [garantie de bon fonctionnement](/blog/garantie-bon-fonctionnement-quebec)."
+          }
+        ]
+      },
+      {
+        "heading": "Ce que ReFound fait, et ce qu'il ne fait pas",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "ReFound est une application de reçus pour iPhone et Android, pensée pour les retours et les garanties. Vous photographiez le reçu papier (les reçus longs en plusieurs parties) ou vous l'importez depuis la galerie, de n'importe quel magasin."
+          },
+          {
+            "type": "bullets",
+            "items": [
+              "**Gratuit** : numérisation illimitée ; nom réel du produit, image, lien vers la fiche du marchand et garantie quand l'information est disponible ; date limite de retour estimée sur chaque reçu ; mode retour au comptoir (code-barres du reçu quand il a été détecté, mode de paiement, photo du reçu, liste des articles) ; noms de cartes pour reconnaître la carte physique ou Apple Pay / Google Pay ; partage d'un reçu ; recherche par magasin, date ou montant.",
+              "**ReFound Pro** (4,99 $ par mois ou 39,99 $ par an) : rappels de retour (3 jours avant la date limite) et de garantie (30 jours avant la fin), recherche par article (par son nom ou avec la caméra) et sauvegarde cloud.",
+              "**Ce que ReFound ne fait pas** : il ne décide pas si un retour est accepté (c'est le magasin), il ne connaît pas les délais par catégorie de produit, il ne surveille pas les rappels de produits et ce n'est ni une app de remises en argent ni une app de notes de frais."
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Dans tous les cas, gardez aussi le reçu original pour une garantie : c'est souvent lui que le fabricant ou le magasin demande. Les prix et le détail des forfaits sont sur la page [tarifs](/tarifs) ; l'app est présentée sur [application de reçus](/application-recus) et [application de garanties](/application-garanties)."
+          }
+        ]
+      },
+      {
+        "heading": "Avant de jeter un reçu papier : la vérification",
+        "blocks": [
+          {
+            "type": "steps",
+            "items": [
+              "Scannez-le le jour même, pendant que l'encre est nette (Google Wallet, Notes, photo ou ReFound).",
+              "Vérifiez que toutes les lignes sont lisibles sur la copie, jusqu'au total et au code-barres.",
+              "Notez à côté ce qu'est chaque article important : la ligne imprimée est souvent abrégée.",
+              "Notez la date limite de retour selon la politique du magasin, et le délai plus court de la catégorie s'il y en a un.",
+              "Notez la garantie et sa date de fin (boîte, site du fabricant) ; au Québec, gardez aussi la preuve de livraison.",
+              "Gardez l'original des achats couverts par une garantie, à l'abri de la chaleur et de la lumière."
+            ]
+          }
+        ]
+      }
+    ],
+    "faqTitle": "Questions fréquentes",
+    "faq": [
+      {
+        "q": "Google Wallet scanne-t-il les reçus au Canada?",
+        "a": "Google a annoncé le scan de reçus dans Wallet avec la version 26.40 des services Google Play (12 octobre 2026), sans dire dans quels pays. Google Wallet est offert au Canada : mettez l'app à jour et touchez + pour voir si l'option apparaît sur votre téléphone."
+      },
+      {
+        "q": "Un reçu gardé dans Google Wallet est-il accepté pour un retour?",
+        "a": "C'est le magasin qui décide. Canadian Tire, par exemple, écrit que les retours sans reçu pourraient ne pas être acceptés et que sa recherche de reçu par carte ne vaut que pour 90 jours. Apportez le reçu original quand vous l'avez, et demandez au magasin s'il accepte une copie."
+      },
+      {
+        "q": "Apple Wallet garde-t-il les reçus de mes achats Apple Pay en magasin?",
+        "a": "Selon Apple, l'app Cartes suit les commandes de certains achats Apple Pay faits dans des apps ou des sites participants. La page d'Apple ne parle pas des reçus imprimés en magasin : pour ceux-là, il faut une photo, un scan ou une application de reçus."
+      },
+      {
+        "q": "Faut-il garder le reçu papier après l'avoir scanné?",
+        "a": "Pour un achat couvert par une garantie, oui : le fabricant ou le magasin peut demander l'original. Pour un petit achat sans garantie, une copie lisible suffit souvent une fois le délai de retour passé."
+      },
+      {
+        "q": "ReFound est-il gratuit?",
+        "a": "Oui pour l'essentiel : numérisation illimitée, produit et garantie quand l'information est disponible, date limite de retour estimée et mode retour. ReFound Pro (4,99 $ par mois ou 39,99 $ par an) ajoute les rappels, la recherche par article et la sauvegarde cloud."
+      }
+    ],
+    "ctaTitle": "Le reçu, le produit et la garantie au même endroit",
+    "ctaBody": "Numérisez le reçu en rentrant du magasin : ReFound garde la copie, le vrai nom du produit et la garantie quand l'information est disponible, et la date limite de retour estimée. Gratuit sur iPhone et Android.",
+    "relatedTitle": "Pour aller plus loin",
+    "related": [
+      {
+        "label": "Scanner ses reçus : pourquoi un scanner de documents ne suffit pas",
+        "href": "/blog/scanner-recus-scanner-documents",
+        "desc": "Ce qu'un scan de type document perd sur un reçu."
+      },
+      {
+        "label": "Apple Pay : les 4 derniers chiffres du reçu",
+        "href": "/blog/apple-pay-4-derniers-chiffres-recu",
+        "desc": "Pourquoi ce ne sont pas ceux de votre carte."
+      },
+      {
+        "label": "Retrouver un reçu d'achat des mois plus tard",
+        "href": "/blog/retrouver-recu-achat",
+        "desc": "La méthode en 5 étapes, et pourquoi le mot cherché n'est pas sur le reçu."
+      },
+      {
+        "label": "Application de garanties",
+        "href": "/application-garanties",
+        "desc": "Garder la preuve d'achat prête pour la garantie."
+      }
+    ],
+    "sourcesTitle": "Sources",
+    "sources": [
+      {
+        "label": "Notes de version des services système Google : services Google Play v26.40 (12 octobre 2026), « you can now scan to add receipts » (page consultée en anglais)",
+        "publisher": "Google",
+        "url": "https://support.google.com/product-documentation/answer/14343500?hl=en",
+        "accessed": "2026-12-29"
+      },
+      {
+        "label": "Afficher et suivre vos commandes en ligne dans Google Wallet : fonction offerte aux États-Unis seulement (page consultée en anglais)",
+        "publisher": "Google",
+        "url": "https://support.google.com/wallet/answer/17143660?hl=en",
+        "accessed": "2026-12-29"
+      },
+      {
+        "label": "Pays pris en charge pour Google Wallet (page consultée en anglais)",
+        "publisher": "Google",
+        "url": "https://support.google.com/wallet/answer/12060037?hl=en",
+        "accessed": "2026-12-29"
+      },
+      {
+        "label": "How to set up Google Wallet receipt scanning (9 novembre 2026)",
+        "publisher": "Android Authority",
+        "url": "https://www.androidauthority.com/how-to-set-up-google-wallet-receipt-scanning-3732455/",
+        "accessed": "2026-12-29"
+      },
+      {
+        "label": "Suivre les commandes et les achats dans l'app Cartes d'Apple",
+        "publisher": "Apple",
+        "url": "https://support.apple.com/fr-afri/105065",
+        "accessed": "2026-12-29"
+      },
+      {
+        "label": "Consulter le solde de votre compte et l'historique des transactions dans l'app Cartes",
+        "publisher": "Apple",
+        "url": "https://support.apple.com/fr-lu/111117",
+        "accessed": "2026-12-29"
+      },
+      {
+        "label": "Apple Pay security and privacy overview : le numéro de carte n'est pas envoyé au marchand (page consultée en anglais)",
+        "publisher": "Apple",
+        "url": "https://support.apple.com/en-ca/HT203027",
+        "accessed": "2026-12-29"
+      },
+      {
+        "label": "Returns : 90 jours avec reçu, 30 jours pour l'électronique, recherche de reçu de 90 jours (page consultée en anglais)",
+        "publisher": "Canadian Tire",
+        "url": "https://canadiantire.ca/en/customer-service/returns.html",
+        "accessed": "2026-12-29"
+      },
+      {
+        "label": "Nouvelles protections : garantie de bon fonctionnement, durées et départ à la livraison",
+        "publisher": "Office de la protection du consommateur",
+        "url": "https://www.opc.gouv.qc.ca/en/consumer/new-protections",
+        "accessed": "2026-12-29"
+      },
+      {
+        "label": "Des appareils qui marchent : découvrez une nouvelle garantie gratuite (13 octobre 2026)",
+        "publisher": "Gouvernement du Québec",
+        "url": "https://www.quebec.ca/nouvelles/actualites/details/des-appareils-qui-marchent-decouvrez-une-nouvelle-garantie-gratuite-72648",
+        "accessed": "2026-12-29"
+      }
+    ],
+    "factCheckLabel": "Faits vérifiés le 29 décembre 2026"
+  },
+  "en": {
+    "metaTitle": "Google Wallet receipt scanning: enough for returns? | ReFound",
+    "metaDescription": "Google Wallet now scans paper receipts and Apple Wallet tracks some orders. What they keep, and what you still need for a return or a warranty claim in Canada.",
+    "keywords": "Google Wallet receipts, Google Wallet receipt scanning, scan receipts Google Wallet, add receipt to Google Wallet, Apple Wallet receipts, Apple Pay receipts, keep receipts on phone, receipt app Android, digital receipt return, proof of purchase warranty, receipts Canada, Quebec",
+    "category": "Comparison",
+    "date": "December 29, 2026",
+    "readingTime": "8 min read",
+    "breadcrumb": "Receipts in Google Wallet",
+    "eyebrow": "Keeping receipts",
+    "h1": "Google Wallet receipt scanning (and Apple Wallet): is it enough for a return or a warranty?",
+    "card": {
+      "title": "Google Wallet receipt scanning: enough for a return?",
+      "subtitle": "What Google Wallet and Apple Wallet actually keep, and the three things you still need at the counter or for a warranty."
+    },
+    "coverAlt": "A phone with payment cards next to a paper receipt with one highlighted line linked to a warranty shield",
+    "intro": [
+      "Yes, Google Wallet can now scan a paper receipt: Google announced it in Google Play services update 26.40 on October 12, 2026. On iPhone, Apple Wallet doesn't scan paper receipts: it tracks orders for some Apple Pay purchases made in participating apps or websites. Either way you keep a copy of the purchase. For a return or a warranty claim you also need three things a receipt almost never prints: what the item is, when the return window closes, and how long it's covered.",
+      "Here is what Google and Apple say about these features themselves (as of December 29, 2026), what ReFound found on its test receipts, and a table to choose by phone."
+    ],
+    "sections": [
+      {
+        "heading": "Can Google Wallet scan receipts?",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Yes. Google's system services release notes for Google Play services v26.40 (October 12, 2026) say: \"With the new update to Wallet, you can now scan to add receipts.\" That is the only official Google sentence on the subject we found: as of December 29, 2026, we found no page in Google Wallet Help explaining what the app reads on the receipt, how long it keeps it, or which countries have the feature."
+          },
+          {
+            "type": "p",
+            "text": "The rest comes from tech press. According to Android Authority (November 9, 2026), you tap **+**, then **Everything else**, and scan the receipt with the whole paper in frame (or pick an image from your gallery); Wallet records the total, the time, each item, taxes and discounts, keeps the image, and lets you search by store or item. The same article warns that for product returns or warranty claims, an original receipt may still be needed."
+          },
+          {
+            "type": "h3",
+            "text": "What about Canada?"
+          },
+          {
+            "type": "p",
+            "text": "Google Wallet is available in Canada (it's on Google's list), but Google doesn't say whether receipt scanning has reached it yet. The simplest check: update the app and tap **+** to see if the option appears. Also worth knowing: online order tracking in Google Wallet, which reads your Gmail, is US-only according to Google."
+          }
+        ]
+      },
+      {
+        "heading": "On iPhone: does Apple Wallet keep receipts?",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Not paper receipts. Apple's page \"Track orders and purchases in Apple Wallet\" describes tracking \"select Apple Pay purchases\" from \"a participating app or website\" on iOS 16 or later, and says tracking \"might not be available on all orders.\" It doesn't mention receipts printed at a store's till."
+          },
+          {
+            "type": "p",
+            "text": "Apple Wallet can also show transaction history for a debit or credit card, but only from eligible issuers, which vary by country (iOS 17.1 or later). A transaction proves an amount was paid to a merchant; it doesn't say which item you bought."
+          },
+          {
+            "type": "p",
+            "text": "One trap: with Apple Pay, neither Apple nor your device sends your actual card number to the merchant. The last 4 digits printed on the receipt are often not your physical card's, which complicates a receipt look-up at the counter. We explain it in [Apple Pay: why the last 4 digits on your receipt don't match your card](/en/blog/apple-pay-last-4-digits-receipt). For a paper receipt on iPhone, that leaves a photo, a Notes scan ([what a document scanner does and doesn't do](/en/blog/receipt-scanner-vs-document-scanner)) or a receipt app."
+          }
+        ]
+      },
+      {
+        "heading": "What a scanned receipt needs to tell you at the returns counter",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "A copy of a receipt is only as good as what's printed on it. Five things matter at the counter, and the paper only gives two of them clearly."
+          },
+          {
+            "type": "table",
+            "caption": "What you need at the counter, and where to find it",
+            "headers": [
+              "You need",
+              "On the receipt?",
+              "Why it matters"
+            ],
+            "rows": [
+              [
+                "Proof of purchase",
+                "Yes",
+                "At Canadian Tire, \"returns, exchanges or warranties on an item without a receipt may not be accepted\""
+              ],
+              [
+                "The right card",
+                "Yes, but the 4 digits may be Apple Pay's or Google Pay's",
+                "Canadian Tire's card receipt look-up only covers purchases within 90 days"
+              ],
+              [
+                "What the item is",
+                "Rarely in plain words",
+                "On our test receipts, 79% of lines are 20 characters or fewer (e.g. \"CER ES 5QT\")"
+              ],
+              [
+                "The return deadline",
+                "Almost never",
+                "From 15 days to no limit depending on the store, and 30 days for electronics at Canadian Tire instead of 90"
+              ],
+              [
+                "The warranty",
+                "No, on none of our 17 receipts",
+                "It often lasts far longer than the return window"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "The receipt barcode also helps with a return, but only because it lets the store find the transaction in its own system: see [what the receipt barcode really holds](/en/blog/receipt-barcode-return)."
+          }
+        ]
+      },
+      {
+        "heading": "What we found: months later, the warranty is what counts",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "A few months after a purchase, the return window is almost always over, and what's left to claim is the warranty. On our 17 test receipts (real receipts from Quebec and Ottawa, 2025-2026), ReFound found a warranty with a known length for 32 lines. As of December 29, 2026, 30 of those 32 items are still covered, worth $512.20 of purchases, and the estimated return window of every one of the 30 has already closed. None of these receipts prints the item's warranty."
+          },
+          {
+            "type": "figure",
+            "src": "/images/blog/recus-google-wallet/garantie-en.png",
+            "width": 1200,
+            "height": 675,
+            "alt": "Timeline of six items from real receipts: a short return window in gold that ended between May and August 2026, then a warranty in green lasting into 2027, to 2041 or for life, with a line at December 29, 2026",
+            "caption": "Six real receipt lines: the return ended months ago, the warranty is still running. Windows per each store's general policy; warranties matched by ReFound; calculated December 29, 2026."
+          },
+          {
+            "type": "table",
+            "caption": "Six lines from our test receipts, as of December 29, 2026",
+            "headers": [
+              "Printed line",
+              "Product matched by ReFound",
+              "Estimated return end",
+              "Warranty (manufacturer)",
+              "Covered until"
+            ],
+            "rows": [
+              [
+                "BALAI FEUILLES ACIER 65\" (BMR)",
+                "Steel leaf rake, 24 tines, 65-in handle",
+                "May 18, 2026",
+                "1 year",
+                "April 18, 2027"
+              ],
+              [
+                "VERNIS FINI SAT.BASE EAU 472ML (RONA+)",
+                "Saman water-based interior wood varnish, satin",
+                "July 18, 2026",
+                "15-year limited",
+                "April 19, 2041"
+              ],
+              [
+                "PANNEAU PR BASE PAVE NR 24X36 (RONA+)",
+                "Brock paver base panel, 24 x 36 in",
+                "July 18, 2026",
+                "Limited lifetime",
+                "No end date"
+              ],
+              [
+                "EQ.H.R RW 4P 21 (Canadian Tire)",
+                "Road Warrior street hockey goalie pads, glove and blocker",
+                "August 1, 2026",
+                "1 year",
+                "May 3, 2027"
+              ],
+              [
+                "CER ES 5QT (Walmart)",
+                "T-fal Ceramic Essential 5-quart Dutch oven",
+                "August 24, 2026",
+                "1 year",
+                "May 26, 2027"
+              ],
+              [
+                "POT 14 VERT BOREAL GAVIN (RONA)",
+                "Garant Gavin 14-in planter",
+                "August 29, 2026",
+                "1 year",
+                "May 31, 2027"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "What this means for a receipt kept in Google Wallet, your gallery or a drawer: the copy proves the purchase, but it doesn't tell you the Dutch oven is covered until May 26, 2027, or that \"CER ES 5QT\" is a Dutch oven. You have to find the warranty elsewhere (box, manufacturer's site) and write it down somewhere. Search hits the same wall: for 110 of the 215 lines ReFound matched to a product name, the printed line doesn't contain a single whole word of 4 letters or more from that name. Try it in your own tool: search \"Dutch oven\" or \"varnish\" and see what comes up. Our search findings are in [how to find a receipt for something you bought months ago](/en/blog/find-receipt-for-old-purchase)."
+          },
+          {
+            "type": "callout",
+            "tone": "info",
+            "title": "About the windows in this table",
+            "text": "These are the stores' general return windows (30 days at BMR, 90 days at Canadian Tire, RONA and Walmart). A product category can have a shorter window: always check the store's policy for your item."
+          }
+        ]
+      },
+      {
+        "heading": "Google Wallet, Apple Wallet, a photo or a receipt app: the comparison",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The right tool depends on what you want to do with the receipt. To just keep a copy, Google Wallet (if the option is on your phone) or a photo is enough. For a return or a warranty, you also need the product, the deadline and the warranty."
+          },
+          {
+            "type": "table",
+            "caption": "What each option does, per official pages (December 29, 2026)",
+            "headers": [
+              "Feature",
+              "Google Wallet (Android)",
+              "Apple Wallet (iPhone)",
+              "Photo in your gallery",
+              "ReFound (iPhone and Android)"
+            ],
+            "rows": [
+              [
+                "Paper receipt from any store",
+                "Yes, per Google (\"scan to add receipts\")",
+                "Not mentioned by Apple",
+                "Yes",
+                "Yes, unlimited and free scanning"
+              ],
+              [
+                "Online orders",
+                "From Gmail, US only",
+                "Select Apple Pay purchases, participating apps and sites",
+                "No",
+                "ReFound starts from a photo or image of the receipt"
+              ],
+              [
+                "Long receipt in several photos",
+                "Not specified by Google",
+                "Not applicable",
+                "Separate photos",
+                "Yes, in several parts"
+              ],
+              [
+                "Real product name",
+                "Not specified by Google",
+                "Order details provided by the merchant",
+                "No, the line stays abbreviated",
+                "Yes, when the information is available"
+              ],
+              [
+                "Return deadline",
+                "Not mentioned by Google",
+                "Not mentioned by Apple",
+                "No",
+                "Estimated from the store's general policy"
+              ],
+              [
+                "Warranty and end date",
+                "Not mentioned by Google",
+                "Not mentioned by Apple",
+                "No",
+                "Yes, when the information is available"
+              ],
+              [
+                "Reminders before the end",
+                "Not mentioned",
+                "Not mentioned",
+                "No",
+                "ReFound Pro: return 3 days before, warranty 30 days before"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "\"Not specified\" or \"not mentioned\" means Google or Apple doesn't say so on its official pages as of December 29, 2026, not that the feature doesn't exist: these apps change often. Check yours."
+          }
+        ]
+      },
+      {
+        "heading": "In Quebec: also keep proof of the delivery date",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "In Quebec, the warranty of good working order applies to goods bought on or after October 5, 2026, and it runs from delivery of the item, according to the Office de la protection du consommateur. It lasts 6 years for a stove, refrigerator, freezer, air conditioner or heat pump, 5 years for a washer, dryer or dishwasher, 4 years for a TV and 3 years for a computer, game console, cell phone or tablet."
+          },
+          {
+            "type": "p",
+            "text": "The government suggests keeping any document that shows the delivery date: invoice, tracking or delivery confirmation email, delivery slip or receipt. For a delivered appliance, that's often two documents: the receipt (in Wallet, your gallery or an app) and the delivery email. Details are in our guide to the [warranty of good working order](/en/blog/quebec-warranty-of-good-working-order)."
+          }
+        ]
+      },
+      {
+        "heading": "What ReFound does, and doesn't do",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "ReFound is a receipt app for iPhone and Android, built for returns and warranties. You take a photo of the paper receipt (long receipts in several parts) or import it from your gallery, from any store."
+          },
+          {
+            "type": "bullets",
+            "items": [
+              "**Free**: unlimited scanning; real product name, image, link to the merchant's product page and warranty when the information is available; estimated return deadline on every receipt; counter return mode (the receipt barcode when it was detected, payment method, receipt photo, item list); card names to tell your physical card from Apple Pay / Google Pay; sharing a receipt; search by store, date or amount.",
+              "**ReFound Pro** ($4.99 a month or $39.99 a year): return reminders (3 days before the deadline) and warranty reminders (30 days before it ends), item search (by name or with the camera) and cloud backup.",
+              "**What ReFound doesn't do**: it doesn't decide whether a return is accepted (the store does), it doesn't know category-specific return windows, it doesn't monitor product recalls, and it's neither a cash-back app nor an expense-report app."
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Either way, keep the original receipt for a warranty too: it's often what the manufacturer or store asks for. Prices and plan details are on the [pricing](/en/pricing) page; the app is described on [receipt app](/en/receipt-app) and [warranty tracker app](/en/warranty-tracker-app)."
+          }
+        ]
+      },
+      {
+        "heading": "Before you throw away a paper receipt: the check",
+        "blocks": [
+          {
+            "type": "steps",
+            "items": [
+              "Scan it the same day, while the print is sharp (Google Wallet, Notes, a photo or ReFound).",
+              "Check that every line is readable on the copy, down to the total and the barcode.",
+              "Write down what each important item is: the printed line is often abbreviated.",
+              "Note the return deadline from the store's policy, and the shorter category window if there is one.",
+              "Note the warranty and its end date (box, manufacturer's site); in Quebec, also keep proof of delivery.",
+              "Keep the original for purchases under warranty, away from heat and light."
+            ]
+          }
+        ]
+      }
+    ],
+    "faqTitle": "Frequently asked questions",
+    "faq": [
+      {
+        "q": "Does Google Wallet receipt scanning work in Canada?",
+        "a": "Google announced receipt scanning in Wallet with Google Play services v26.40 (October 12, 2026) without saying which countries get it. Google Wallet is available in Canada: update the app and tap + to see whether the option appears on your phone."
+      },
+      {
+        "q": "Is a receipt saved in Google Wallet accepted for a return?",
+        "a": "The store decides. Canadian Tire, for example, says returns without a receipt may not be accepted and that its card receipt look-up only covers 90 days. Bring the original receipt when you have it, and ask the store whether it accepts a copy."
+      },
+      {
+        "q": "Does Apple Wallet keep receipts for my in-store Apple Pay purchases?",
+        "a": "According to Apple, Apple Wallet tracks orders for select Apple Pay purchases made in participating apps or websites. Apple's page doesn't mention receipts printed in store: for those you need a photo, a scan or a receipt app."
+      },
+      {
+        "q": "Should I keep the paper receipt after scanning it?",
+        "a": "For a purchase under warranty, yes: the manufacturer or store may ask for the original. For a small purchase without a warranty, a readable copy is often enough once the return window has passed."
+      },
+      {
+        "q": "Is ReFound free?",
+        "a": "Yes for the essentials: unlimited scanning, product and warranty when the information is available, estimated return deadline and return mode. ReFound Pro ($4.99 a month or $39.99 a year) adds reminders, item search and cloud backup."
+      }
+    ],
+    "ctaTitle": "The receipt, the product and the warranty in one place",
+    "ctaBody": "Scan the receipt when you get home: ReFound keeps the copy, the real product name and the warranty when the information is available, and the estimated return deadline. Free on iPhone and Android.",
+    "relatedTitle": "Keep reading",
+    "related": [
+      {
+        "label": "Receipt scanner vs document scanner",
+        "href": "/en/blog/receipt-scanner-vs-document-scanner",
+        "desc": "What a document-style scan loses on a receipt."
+      },
+      {
+        "label": "Apple Pay: the last 4 digits on your receipt",
+        "href": "/en/blog/apple-pay-last-4-digits-receipt",
+        "desc": "Why they aren't your card's."
+      },
+      {
+        "label": "Find a receipt for something you bought months ago",
+        "href": "/en/blog/find-receipt-for-old-purchase",
+        "desc": "The 5-step method, and why the word you search isn't on the receipt."
+      },
+      {
+        "label": "Warranty tracker app",
+        "href": "/en/warranty-tracker-app",
+        "desc": "Keep your proof of purchase ready for the warranty."
+      }
+    ],
+    "sourcesTitle": "Sources",
+    "sources": [
+      {
+        "label": "Google system services release notes: Google Play services v26.40 (October 12, 2026), \"you can now scan to add receipts\"",
+        "publisher": "Google",
+        "url": "https://support.google.com/product-documentation/answer/14343500?hl=en",
+        "accessed": "2026-12-29"
+      },
+      {
+        "label": "View & track your online orders in Google Wallet: US only",
+        "publisher": "Google",
+        "url": "https://support.google.com/wallet/answer/17143660?hl=en",
+        "accessed": "2026-12-29"
+      },
+      {
+        "label": "Supported countries for Google Wallet",
+        "publisher": "Google",
+        "url": "https://support.google.com/wallet/answer/12060037?hl=en",
+        "accessed": "2026-12-29"
+      },
+      {
+        "label": "How to set up Google Wallet receipt scanning (November 9, 2026)",
+        "publisher": "Android Authority",
+        "url": "https://www.androidauthority.com/how-to-set-up-google-wallet-receipt-scanning-3732455/",
+        "accessed": "2026-12-29"
+      },
+      {
+        "label": "Track orders and purchases in Apple Wallet",
+        "publisher": "Apple",
+        "url": "https://support.apple.com/en-in/105065",
+        "accessed": "2026-12-29"
+      },
+      {
+        "label": "View your account balance and transaction history in Apple Wallet (page viewed in French)",
+        "publisher": "Apple",
+        "url": "https://support.apple.com/fr-lu/111117",
+        "accessed": "2026-12-29"
+      },
+      {
+        "label": "Apple Pay security and privacy overview: your card number isn't sent to the merchant",
+        "publisher": "Apple",
+        "url": "https://support.apple.com/en-ca/HT203027",
+        "accessed": "2026-12-29"
+      },
+      {
+        "label": "Returns: 90 days with a receipt, 30 days for electronics, 90-day receipt look-up",
+        "publisher": "Canadian Tire",
+        "url": "https://canadiantire.ca/en/customer-service/returns.html",
+        "accessed": "2026-12-29"
+      },
+      {
+        "label": "New protections: warranty of good working order, durations and start at delivery",
+        "publisher": "Office de la protection du consommateur",
+        "url": "https://www.opc.gouv.qc.ca/en/consumer/new-protections",
+        "accessed": "2026-12-29"
+      },
+      {
+        "label": "Des appareils qui marchent : découvrez une nouvelle garantie gratuite (October 13, 2026, page viewed in French)",
+        "publisher": "Gouvernement du Québec",
+        "url": "https://www.quebec.ca/nouvelles/actualites/details/des-appareils-qui-marchent-decouvrez-une-nouvelle-garantie-gratuite-72648",
+        "accessed": "2026-12-29"
+      }
+    ],
+    "factCheckLabel": "Facts checked December 29, 2026"
+  }
+}

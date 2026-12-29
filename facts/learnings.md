@@ -65,6 +65,14 @@ Règles :
   reçus par date d'achat ne montre pas quel retour presse (calculé le 28 décembre 2026 ; délais Sports Experts et Canadian Tire
   vérifiés le même jour sur leurs pages officielles). Voir pages/application-retours-magasin.json.
 
+- **Des mois après l'achat, c'est la garantie qui reste** : 32 lignes du kit ont une garantie associée à durée connue (sans
+  « Aucune » ni « Voir détails ») ; au 29 décembre 2026, 30 d'entre elles sont encore couvertes, pour 512,20 $ d'achats (BMR,
+  Bureau en Gros, Canadian Tire, RONA, RONA+, Walmart), et le délai de retour estimé de chacune de ces 30 est passé (les 2 autres :
+  stylo OtterBox, 1 an fini en juin 2026 ; nettoyant BBQ, 90 jours). Ex. « CER ES 5QT » (Walmart) : retour fini le 24 août 2026,
+  garantie d'un an jusqu'au 26 mai 2027 ; « VERNIS FINI SAT.BASE EAU 472ML » (RONA+) : retour fini le 18 juillet 2026, garantie
+  limitée de 15 ans. Fin de garantie = date d'achat + durée ; « à vie » = encore couvert (calculé le 29 décembre 2026).
+  Voir recus-google-wallet.
+
 Recalcul : `python3 -c` sur `kit/receipts.json` (lignes, `printed` ≤ 20 caractères, `name` différent de
 `printed`, `warranty.duration` présent, écart `returnDeadline` - `date`).
 
