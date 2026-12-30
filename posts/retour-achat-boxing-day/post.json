@@ -4,8 +4,8 @@
   "frPath": "/blog/retour-achat-boxing-day",
   "enPath": "/en/blog/boxing-day-returns",
   "datePublished": "2026-12-15T09:00:00-05:00",
-  "dateModified": "2026-12-15T09:00:00-05:00",
-  "lastFactCheck": "2026-12-15",
+  "dateModified": "2026-12-30T09:00:00-05:00",
+  "lastFactCheck": "2026-12-30",
   "cover": {
     "src": "/images/blog/retour-achat-boxing-day/cover.png",
     "width": 1200,
@@ -33,7 +33,7 @@
     "coverAlt": "Un sac d'achat avec une étiquette de solde, un calendrier au 26 décembre, un reçu avec une ligne surlignée et trois pastilles : 30, 90 et 365",
     "intro": [
       "Un article acheté le samedi 26 décembre 2026 suit en général le délai de retour **normal** du magasin, pas sa prolongation des Fêtes. Chez Walmart et Sports Experts, la prolongation vise les achats faits jusqu'au 25 décembre. Chez Best Buy, elle couvre le 26 décembre, mais elle finit le 10 janvier, plus tôt que le délai normal de 30 jours. Concrètement : un article à 30 jours se retourne jusqu'au **25 janvier 2027**, un article à 90 jours jusqu'au **26 mars 2027**.",
-      "Nous avons appliqué la politique officielle de huit magasins à un même achat fait en magasin le 26 décembre, vérifiée le 15 décembre 2026. Vous trouverez aussi les jours où le retour est impossible, ce qui ne se retourne pas du tout, et ce qui protège encore l'article une fois le délai passé."
+      "Nous avons appliqué la politique officielle de huit magasins à un même achat fait en magasin le 26 décembre, vérifiée le 15 décembre et revérifiée le 30 décembre 2026. Cette version corrige la première sur un point : chez Canadian Tire et RONA, un article de Noël acheté le 26 décembre ne se retourne pas du tout. Vous trouverez aussi ce qui ne se retourne pas, les jours où les retours étaient suspendus, et ce qui protège encore l'article une fois le délai passé."
     ],
     "sections": [
       {
@@ -47,7 +47,7 @@
             "type": "bullets",
             "items": [
               "**Walmart** : la politique des Fêtes vise les articles non ouverts achetés entre le 1er novembre et le 25 décembre qui ont un délai de 30 jours. Un téléviseur ou une console achetés le 26 décembre gardent donc le délai normal de 30 jours : retour jusqu'au **25 janvier 2027**.",
-              "**Sports Experts** : les achats du 26 octobre au 25 décembre 2026 se retournent jusqu'au 10 janvier 2027. À partir du 26 décembre, la politique normale revient : remboursement dans les **15 jours** ou échange dans les **30 jours**, avec le reçu. Un achat du 26 décembre se rembourse donc jusqu'au 10 janvier et s'échange jusqu'au 25 janvier.",
+              "**Sports Experts** : les achats du 26 octobre au 25 décembre 2026 se retournent jusqu'au 10 janvier 2027. À partir du 26 décembre, la politique normale revient : remboursement dans les **15 jours** ou échange dans les **30 jours**, avec une preuve d'achat valide. Un achat du 26 décembre se rembourse donc jusqu'au 10 janvier et s'échange jusqu'au 25 janvier.",
               "**Best Buy** : les achats du 2 novembre au 31 décembre 2026 se retournent jusqu'au 10 janvier 2027, ou jusqu'à la fin de la période de retour standard de l'article si elle est plus tardive. Pour un article à 30 jours acheté le 26 décembre, la date standard, le 25 janvier, est plus tardive : c'est elle qui compte."
             ]
           },
@@ -55,7 +55,7 @@
             "type": "callout",
             "tone": "info",
             "title": "Chez Walmart, un jour d'écart, un jour de différence",
-            "text": "Une console non ouverte achetée le 24 décembre profite de la prolongation des Fêtes de Walmart (le 24 janvier 2027, selon la page vérifiée le 22 novembre 2026). La même console achetée le 26 décembre n'y a pas droit, mais son délai normal de 30 jours va jusqu'au 25 janvier. Pour un achat de dernière minute ou du Boxing Day, la prolongation ne change presque rien : c'est surtout pour les achats de novembre qu'elle compte."
+            "text": "Une console non ouverte achetée le 24 décembre profite de la prolongation des Fêtes de Walmart (le 24 janvier 2027, selon la page revérifiée le 30 décembre 2026). La même console achetée le 26 décembre n'y a pas droit, mais son délai normal de 30 jours va jusqu'au 25 janvier. Pour un achat de dernière minute ou du Boxing Day, la prolongation ne change presque rien : c'est surtout pour les achats de novembre qu'elle compte."
           }
         ]
       },
@@ -68,7 +68,7 @@
           },
           {
             "type": "table",
-            "caption": "Achat en magasin le samedi 26 décembre 2026 : date limite de retour selon la politique officielle (vérifiée le 15 décembre 2026)",
+            "caption": "Achat en magasin le samedi 26 décembre 2026 : date limite de retour selon la politique officielle (revérifiée le 30 décembre 2026)",
             "headers": [
               "Magasin",
               "Article",
@@ -79,7 +79,7 @@
               [
                 "Sports Experts",
                 "Tous les articles",
-                "Remboursement 15 jours, échange 30 jours, avec reçu",
+                "Remboursement 15 jours, échange 30 jours, avec preuve d'achat",
                 "10 janvier 2027 (remboursement), 25 janvier 2027 (échange)"
               ],
               [
@@ -143,6 +143,12 @@
                 "26 décembre 2027"
               ],
               [
+                "Canadian Tire, RONA",
+                "Articles de Noël et des Fêtes",
+                "Aucun retour d'un article de Noël acheté après Noël",
+                "Aucune (vente finale)"
+              ],
+              [
                 "Home Depot",
                 "Électroménagers",
                 "Aucun retour (dommages à signaler dans les 48 heures suivant la livraison)",
@@ -165,35 +171,35 @@
         ]
       },
       {
-        "heading": "Le 26 décembre, certains magasins ne font aucun retour",
+        "heading": "Les 26 et 27 décembre, certains magasins n'ont fait aucun retour",
         "blocks": [
           {
             "type": "p",
-            "text": "Oui : le jour du Boxing Day, Best Buy et Sports Experts suspendent les retours en magasin. Si vous comptiez rapporter un cadeau en profitant des soldes, attendez quelques jours."
+            "text": "Oui : le jour du Boxing Day, Best Buy et Sports Experts ont suspendu les retours en magasin. Ces pauses sont terminées : la politique habituelle s'applique de nouveau, et elles ne raccourcissent pas votre délai, qui part toujours de la date d'achat."
           },
           {
             "type": "bullets",
             "items": [
-              "**Best Buy** : aucun retour, échange ni ajustement de prix dans tous les magasins le **26 décembre**. Dans les provinces de l'Atlantique et à Sault Ste. Marie (Ontario), la pause a lieu le 27 décembre.",
+              "**Best Buy** : aucun retour, échange ni ajustement de prix dans tous les magasins le **26 décembre 2026**. Au Nouveau-Brunswick, à Terre-Neuve-et-Labrador, en Nouvelle-Écosse, à l'Île-du-Prince-Édouard et à Sault Ste. Marie (Ontario), la pause avait lieu le 27 décembre.",
               "**Sports Experts** : aucun échange ni remboursement les **26 et 27 décembre 2026** (les 27 et 28 décembre au Nouveau-Brunswick)."
             ]
           },
           {
             "type": "p",
-            "text": "Le Bureau de la consommation du gouvernement fédéral le signale aussi : « bon nombre de détaillants limitent les retours entre le Lendemain de Noël et le jour de l'An ». Avant de vous déplacer avec un retour pendant cette semaine-là, vérifiez la politique de votre magasin. Pour les ajustements de prix après une baisse au Boxing Day, voyez notre guide de l'[ajustement de prix](/blog/ajustement-de-prix)."
+            "text": "Le Bureau de la consommation du gouvernement fédéral le signale aussi : « bon nombre de détaillants limitent les retours entre le Lendemain de Noël et le jour de l'An ». Jusqu'au jour de l'An, vérifiez la politique de votre magasin avant de vous déplacer avec un retour. Pour les ajustements de prix après une baisse au Boxing Day, voyez notre guide de l'[ajustement de prix](/blog/ajustement-de-prix)."
           }
         ]
       },
       {
-        "heading": "Au Québec, les magasins peuvent ouvrir dès 6 h le 26 décembre 2026",
+        "heading": "Au Québec, les magasins pouvaient ouvrir dès 6 h le 26 décembre 2026",
         "blocks": [
           {
             "type": "p",
-            "text": "En 2026, la plupart des commerces québécois peuvent ouvrir le 26 décembre entre 6 h et 21 h, grâce à un projet pilote du gouvernement. L'an dernier, le 26 décembre 2025, l'ouverture n'était permise que de 13 h à 21 h."
+            "text": "En 2026, la plupart des commerces québécois pouvaient ouvrir le 26 décembre entre 6 h et 21 h, grâce à un projet pilote du gouvernement. L'année précédente, le 26 décembre 2025, l'ouverture n'était permise que de 13 h à 21 h."
           },
           {
             "type": "p",
-            "text": "Le projet pilote, en vigueur « à partir du 11 mars 2026 et pour une période d'un an », permet aux commerces non alimentaires d'ouvrir de 6 h à 21 h. La page du gouvernement sur les jours fériés, mise à jour le 23 novembre 2026, l'applique au lendemain de Noël : « Projet pilote : ouverture entre 6 h et 21 h ». L'ouverture reste un choix du commerçant : vérifiez les heures de votre magasin."
+            "text": "Le projet pilote, en vigueur « à partir du 11 mars 2026 et pour une période d'un an », permet aux commerces non alimentaires d'ouvrir de 6 h à 21 h. La page du gouvernement sur les jours fériés, mise à jour le 23 novembre 2026, l'applique au lendemain de Noël : « Projet pilote : ouverture entre 6 h et 21 h ». L'ouverture restait un choix du commerçant."
           },
           {
             "type": "p",
@@ -211,11 +217,18 @@
           {
             "type": "bullets",
             "items": [
-              "**Canadian Tire** : les articles en liquidation font partie des articles « pas remboursables ni échangeables », avec les cartes-cadeaux, la peinture teintée et les sièges d'auto. Les décorations de Noël « peuvent être soumises à des restrictions de retour » : la règle est imprimée sur la moitié inférieure du reçu.",
+              "**Canadian Tire** : les articles en liquidation, en vente finale ou vendus tels quels font partie des articles « pas remboursables ni échangeables », avec notamment les cartes-cadeaux et les sièges d'auto pour enfants. Et la politique ajoute une exception des Fêtes : « Les articles de Noël ne peuvent pas être retournés à partir de 7 jours avant le 25 décembre, ni à tout moment après cette date. » Une décoration achetée le 26 décembre ne se retourne donc pas.",
+              "**RONA** : « Les articles des Fêtes doivent être retournés au plus tard le jour de la fête (p. ex., Noël). Les articles achetés après la fête sont des ventes finales, et aucun retour ne sera accepté » (notre traduction de la page consultée en anglais).",
               "**Walmart** : la politique des Fêtes précise que les exceptions de vente finale s'appliquent toujours.",
               "**Home Depot** : « Les électroménagers ne peuvent être retournés. » Inspectez-les à la livraison et signalez un dommage dans les 48 heures.",
               "**Best Buy** : la prolongation des Fêtes exclut les articles non retournables, les appareils sans fil et ceux financés par l'abonnement mensuel."
             ]
+          },
+          {
+            "type": "callout",
+            "tone": "info",
+            "title": "Ce que nous avons constaté",
+            "text": "En revérifiant les politiques de cinq magasins pour notre guide des [décorations de Noël](/blog/retour-decorations-noel), nous avons constaté que deux d'entre eux, Canadian Tire et RONA, ne reprennent aucun article de Noël acheté après Noël, alors que leur délai général est de 90 jours. Le 26 décembre, une guirlande en solde et un outil achetés dans la même transaction n'ont donc pas du tout le même délai, et le reçu ne le dit pas."
           },
           {
             "type": "p",
@@ -307,7 +320,7 @@
             "type": "callout",
             "tone": "warning",
             "title": "La date estimée suit la politique générale du magasin",
-            "text": "ReFound estime la date limite selon la politique générale de chaque magasin (par exemple 90 jours chez Walmart ou Canadian Tire), pas selon les exceptions par catégorie. Pour l'électronique achetée au Boxing Day, fiez-vous au 25 janvier 2027 du tableau ci-dessus. Les rappels de retour (3 jours avant la date estimée) et de garantie (30 jours avant l'expiration) font partie de [ReFound Pro](/tarifs)."
+            "text": "ReFound estime la date limite selon la politique générale de chaque magasin (par exemple 90 jours chez Walmart ou Canadian Tire), pas selon les exceptions par catégorie. Pour l'électronique achetée au Boxing Day, fiez-vous au 25 janvier 2027 du tableau ci-dessus. Pour un article de Noël acheté chez Canadian Tire ou RONA, l'app affiche aussi le délai général de 90 jours, alors que ces magasins ne le reprennent pas. Les rappels de retour (3 jours avant la date estimée) et de garantie (30 jours avant l'expiration) font partie de [ReFound Pro](/tarifs)."
           },
           {
             "type": "p",
@@ -316,16 +329,16 @@
         ]
       },
       {
-        "heading": "Avant et après vos achats du Boxing Day : la liste rapide",
+        "heading": "Après vos achats du Boxing Day : la liste rapide",
         "blocks": [
           {
             "type": "steps",
             "items": [
-              "Avant de payer, cherchez « vente finale » ou « liquidation » sur l'étiquette ou en caisse.",
+              "Cherchez « vente finale » ou « liquidation » sur l'étiquette ou le reçu : ces articles peuvent n'avoir aucun délai de retour.",
               "Pour l'électronique, notez le 25 janvier 2027 : c'est la date limite la plus courante.",
-              "Ne prévoyez aucun retour le 26 décembre chez Best Buy, ni les 26 et 27 décembre chez Sports Experts.",
+              "Une décoration de Noël achetée le 26 décembre chez Canadian Tire ou RONA ne se retourne pas : seule une garantie peut encore servir si elle est défectueuse.",
               "Gardez la boîte et l'emballage jusqu'à la date limite : plusieurs politiques exigent un article non ouvert.",
-              "Numérisez le reçu le jour même, avant qu'il pâlisse, et gardez la confirmation de livraison pour un appareil livré.",
+              "Numérisez le reçu dès que possible, avant qu'il pâlisse, et gardez la confirmation de livraison pour un appareil livré.",
               "Après le délai, gardez la preuve d'achat : elle sert à la garantie du fabricant et, au Québec, à la garantie de bon fonctionnement."
             ]
           }
@@ -343,12 +356,16 @@
         "a": "Pas chez Walmart ni chez Sports Experts, dont les prolongations visent les achats faits jusqu'au 25 décembre. Chez Best Buy, elle couvre les achats jusqu'au 31 décembre, mais elle finit le 10 janvier 2027 ; pour la plupart des articles, le délai normal de 30 jours (25 janvier) est plus long."
       },
       {
-        "q": "Peut-on faire un retour le 26 décembre?",
-        "a": "Pas chez Best Buy, qui ne fait aucun retour, échange ni ajustement de prix le 26 décembre (le 27 dans les provinces de l'Atlantique et à Sault Ste. Marie), ni chez Sports Experts les 26 et 27 décembre 2026. Ailleurs, vérifiez la politique de votre magasin."
+        "q": "Peut-on retourner une décoration de Noël achetée au Boxing Day?",
+        "a": "Pas chez Canadian Tire ni chez RONA, qui ne reprennent aucun article de Noël acheté après Noël (vérifié le 30 décembre 2026). Chez Home Depot, les décorations des fêtes ont 30 jours (25 janvier 2027) ; chez Walmart, c'est le délai général. Détails dans notre guide des [décorations de Noël](/blog/retour-decorations-noel)."
       },
       {
-        "q": "À quelle heure ouvrent les magasins le 26 décembre 2026 au Québec?",
-        "a": "Un projet pilote permet aux commerces d'ouvrir entre 6 h et 21 h le 26 décembre 2026, alors que c'était de 13 h à 21 h en 2025. Chaque commerçant choisit ses heures dans cette plage."
+        "q": "Pouvait-on faire un retour le 26 décembre?",
+        "a": "Pas chez Best Buy, qui n'a fait aucun retour, échange ni ajustement de prix le 26 décembre 2026 (le 27 dans les provinces de l'Atlantique et à Sault Ste. Marie), ni chez Sports Experts les 26 et 27 décembre 2026. Ces pauses sont terminées et ne raccourcissent pas le délai, qui part de la date d'achat."
+      },
+      {
+        "q": "Les magasins pouvaient-ils ouvrir tôt le 26 décembre 2026 au Québec?",
+        "a": "Oui : un projet pilote permettait aux commerces d'ouvrir entre 6 h et 21 h le 26 décembre 2026, alors que c'était de 13 h à 21 h en 2025. Chaque commerçant choisissait ses heures dans cette plage."
       }
     ],
     "ctaTitle": "Numérisez vos reçus du Boxing Day en rentrant",
@@ -359,6 +376,11 @@
         "label": "Retourner un cadeau de Noël",
         "href": "/blog/retourner-cadeau-noel",
         "desc": "Reçu-cadeau et dates limites des achats faits avant Noël."
+      },
+      {
+        "label": "Retourner des décorations de Noël",
+        "href": "/blog/retour-decorations-noel",
+        "desc": "Canadian Tire, RONA, Home Depot : les règles des articles des Fêtes."
       },
       {
         "label": "Retourner un article en solde",
@@ -379,64 +401,76 @@
     "sourcesTitle": "Sources",
     "sources": [
       {
-        "label": "Holiday Return Policy (page consultée en anglais)",
+        "label": "Politique de retour pour les Fêtes",
         "publisher": "Walmart Canada",
-        "url": "https://www.walmart.ca/en/help/article/holiday-return-policy/ec288f81bac241389fd290e4c76fb6e3",
-        "accessed": "2026-12-15"
+        "url": "https://www.walmart.ca/fr/help/article/politique-de-retour-pour-les-fetes/1d51ced8477d49f8ad460f34b7aa14f0",
+        "accessed": "2026-12-30"
       },
       {
         "label": "Politique de retour standard",
         "publisher": "Walmart Canada",
         "url": "https://walmart.ca/fr/help/article/politique-de-retour/ce1646b50ba449ffa27d48777e8fb459",
-        "accessed": "2026-12-15"
+        "accessed": "2026-12-30"
       },
       {
         "label": "Extended Holiday Returns (page consultée en anglais)",
         "publisher": "Best Buy Canada",
         "url": "https://www.bestbuy.ca/en-ca/help/holiday-shopping-at-best-buy/extended-holiday-returns",
-        "accessed": "2026-12-15"
+        "accessed": "2026-12-30"
       },
       {
         "label": "In-store Return and Exchange (page consultée en anglais)",
         "publisher": "Sports Experts",
-        "url": "https://sportsexperts.zendesk.com/hc/en-ca/sections/37481609796365-In-store-Return-and-Exchange-for-online-and-in-store-purchases",
-        "accessed": "2026-12-15"
+        "url": "https://sportsexperts.zendesk.com/hc/en-ca/articles/37481885552269-In-store-Return-and-Exchange-for-online-and-in-store-purchases",
+        "accessed": "2026-12-30"
       },
       {
         "label": "Politique de retour et d'échange",
         "publisher": "Canadian Tire",
         "url": "https://www.canadiantire.ca/fr/customer-service/returns.html",
-        "accessed": "2026-12-15"
+        "accessed": "2026-12-26"
+      },
+      {
+        "label": "Return policy (page consultée en anglais)",
+        "publisher": "Canadian Tire",
+        "url": "https://www.canadiantire.ca/en/customer-service/returns.html",
+        "accessed": "2026-12-30"
+      },
+      {
+        "label": "Returns and refunds (page consultée en anglais)",
+        "publisher": "RONA",
+        "url": "https://rona.ca/en/returns-and-refunds",
+        "accessed": "2026-12-30"
       },
       {
         "label": "Politique de retour des marchandises",
         "publisher": "Home Depot Canada",
         "url": "https://www.homedepot.ca/fr/accueil/service-a-la-clientele/politique-de-retour-des-marchandises.html",
-        "accessed": "2026-12-15"
+        "accessed": "2026-12-30"
       },
       {
-        "label": "Conditions et règlements de l'adhésion",
+        "label": "Membership Conditions and Regulations (page consultée en anglais)",
         "publisher": "Costco Canada",
-        "url": "https://www.costco.ca/f/-/membership-conditions-regulations?langId=-25",
-        "accessed": "2026-12-15"
+        "url": "https://www.costco.ca/f/-/membership-conditions-regulations/",
+        "accessed": "2026-12-30"
       },
       {
         "label": "Return policy (page consultée en anglais)",
         "publisher": "IKEA Canada",
         "url": "https://www.ikea.com/ca/en/customer-service/returns-claims/return-policy",
-        "accessed": "2026-12-15"
+        "accessed": "2026-12-30"
       },
       {
         "label": "Return and exchange policy (page consultée en anglais)",
         "publisher": "Decathlon Canada",
         "url": "https://www.decathlon.ca/en/help/returns-exchanges",
-        "accessed": "2026-12-15"
+        "accessed": "2026-12-30"
       },
       {
         "label": "Remboursements et échanges",
         "publisher": "Bureau de la consommation, Gouvernement du Canada",
         "url": "https://ised-isde.canada.ca/site/bureau-consommation/fr/pratiques-commerciales-preoccupations-consommateurs/remboursement-echange",
-        "accessed": "2026-12-15"
+        "accessed": "2026-12-30"
       },
       {
         "label": "Heures d'ouverture des commerces : jours fériés",
@@ -469,7 +503,7 @@
         "accessed": "2026-12-15"
       }
     ],
-    "factCheckLabel": "Faits vérifiés le 15 décembre 2026"
+    "factCheckLabel": "Faits vérifiés le 30 décembre 2026"
   },
   "en": {
     "metaTitle": "Returning Boxing Day 2026 Purchases: Deadlines by Store | ReFound",
@@ -488,7 +522,7 @@
     "coverAlt": "A shopping bag with a sale tag, a calendar showing December 26, a receipt with one highlighted line and three badges: 30, 90 and 365",
     "intro": [
       "An item bought on Saturday, December 26, 2026 usually follows the store's **regular** return window, not its holiday extension. At Walmart and Sports Experts, the extension covers purchases made up to December 25. At Best Buy, it does cover December 26, but it ends January 10, earlier than the regular 30 days. In practice: a 30-day item can be returned until **January 25, 2027**, and a 90-day item until **March 26, 2027**.",
-      "We applied the official policy of eight stores to the same in-store purchase made on December 26, checked on December 15, 2026. You'll also find the days when returns aren't possible, what can't be returned at all, and what still protects the item once the window has closed."
+      "We applied the official policy of eight stores to the same in-store purchase made on December 26, checked on December 15 and rechecked on December 30, 2026. This version corrects the first one on one point: at Canadian Tire and RONA, a Christmas item bought on December 26 can't be returned at all. You'll also find what can't be returned, the days when returns were paused, and what still protects the item once the window has closed."
     ],
     "sections": [
       {
@@ -502,7 +536,7 @@
             "type": "bullets",
             "items": [
               "**Walmart**: the holiday policy covers \"unopened items purchased between November 1 and December 25, with a 30-day return window.\" A TV or console bought on December 26 keeps the regular 30 days: return by **January 25, 2027**.",
-              "**Sports Experts**: purchases from October 26 to December 25, 2026 can be returned until January 10, 2027. From December 26, the standard policy applies again: refund within **15 days** or exchange within **30 days**, with the receipt. A December 26 purchase can be refunded until January 10 and exchanged until January 25.",
+              "**Sports Experts**: purchases from October 26 to December 25, 2026 can be returned until January 10, 2027. From December 26, the standard policy applies again: refund within **15 days** or exchange within **30 days**, with valid proof of purchase. A December 26 purchase can be refunded until January 10 and exchanged until January 25.",
               "**Best Buy**: purchases from November 2 to December 31, 2026 can be returned until January 10, 2027 \"or the standard return period of the item, whichever is later.\" For a 30-day item bought on December 26, the standard date, January 25, is later, so that's the one that applies."
             ]
           },
@@ -510,7 +544,7 @@
             "type": "callout",
             "tone": "info",
             "title": "At Walmart, one day apart, one day different",
-            "text": "An unopened console bought on December 24 gets Walmart's holiday extension (January 24, 2027, per the page we checked on November 22, 2026). The same console bought on December 26 doesn't, but its regular 30-day window runs to January 25. For last-minute or Boxing Day purchases, the extension barely changes anything: it matters mostly for November purchases."
+            "text": "An unopened console bought on December 24 gets Walmart's holiday extension (January 24, 2027, per the page we rechecked on December 30, 2026). The same console bought on December 26 doesn't, but its regular 30-day window runs to January 25. For last-minute or Boxing Day purchases, the extension barely changes anything: it matters mostly for November purchases."
           }
         ]
       },
@@ -523,7 +557,7 @@
           },
           {
             "type": "table",
-            "caption": "In-store purchase on Saturday, December 26, 2026: return deadline under the official policy (checked December 15, 2026)",
+            "caption": "In-store purchase on Saturday, December 26, 2026: return deadline under the official policy (rechecked December 30, 2026)",
             "headers": [
               "Store",
               "Item",
@@ -534,7 +568,7 @@
               [
                 "Sports Experts",
                 "All items",
-                "Refund 15 days, exchange 30 days, with receipt",
+                "Refund 15 days, exchange 30 days, with proof of purchase",
                 "January 10, 2027 (refund), January 25, 2027 (exchange)"
               ],
               [
@@ -598,8 +632,14 @@
                 "December 26, 2027"
               ],
               [
+                "Canadian Tire, RONA",
+                "Christmas and holiday items",
+                "No returns on Christmas items bought after Christmas",
+                "None (final sale)"
+              ],
+              [
                 "Home Depot",
-                "Appliances",
+                "Major appliances",
                 "No returns (report damage within 48 hours of delivery)",
                 "None"
               ]
@@ -620,35 +660,35 @@
         ]
       },
       {
-        "heading": "On December 26, some stores process no returns",
+        "heading": "On December 26 and 27, some stores processed no returns",
         "blocks": [
           {
             "type": "p",
-            "text": "Yes: on Boxing Day, Best Buy and Sports Experts suspend in-store returns. If you planned to bring back a gift while shopping the sales, wait a few days."
+            "text": "Yes: on Boxing Day, Best Buy and Sports Experts paused in-store returns. Those pauses are over: the usual policy applies again, and they don't shorten your window, which still runs from the purchase date."
           },
           {
             "type": "bullets",
             "items": [
-              "**Best Buy**: no returns, exchanges or price adjustments at any store on **December 26**. In the Atlantic provinces and Sault Ste. Marie (Ontario), the pause falls on December 27.",
+              "**Best Buy**: no returns, exchanges or price adjustments at any store on **December 26, 2026**. In New Brunswick, Newfoundland and Labrador, Nova Scotia, Prince Edward Island and Sault Ste. Marie (Ontario), the pause fell on December 27.",
               "**Sports Experts**: no exchanges or refunds on **December 26 and 27, 2026** (December 27 and 28 in New Brunswick)."
             ]
           },
           {
             "type": "p",
-            "text": "The federal Office of Consumer Affairs also notes that many retailers limit returns between Boxing Day and New Year's Day. Before heading out with a return that week, check your store's policy. For price adjustments after a Boxing Day price drop, see our [price adjustment guide](/en/blog/price-adjustment-after-purchase)."
+            "text": "The federal Office of Consumer Affairs also notes that many retailers limit returns between Boxing Day and New Year's Day. Until New Year's Day, check your store's policy before heading out with a return. For price adjustments after a Boxing Day price drop, see our [price adjustment guide](/en/blog/price-adjustment-after-purchase)."
           }
         ]
       },
       {
-        "heading": "In Quebec, stores can open at 6 a.m. on December 26, 2026",
+        "heading": "In Quebec, stores could open at 6 a.m. on December 26, 2026",
         "blocks": [
           {
             "type": "p",
-            "text": "In 2026, most Quebec stores may open on December 26 between 6 a.m. and 9 p.m., under a government pilot project. Last year, on December 26, 2025, opening was only allowed from 1 p.m. to 9 p.m."
+            "text": "In 2026, most Quebec stores could open on December 26 between 6 a.m. and 9 p.m., under a government pilot project. The year before, on December 26, 2025, opening was only allowed from 1 p.m. to 9 p.m."
           },
           {
             "type": "p",
-            "text": "The pilot project, in effect from March 11, 2026 for one year, lets non-food stores open from 6 a.m. to 9 p.m. The Quebec government's statutory holidays page, updated November 23, 2026, applies it to December 26: pilot project, opening between 6 a.m. and 9 p.m. (page consulted in French). Opening is up to each retailer, so check your store's hours."
+            "text": "The pilot project, in effect from March 11, 2026 for one year, lets non-food stores open from 6 a.m. to 9 p.m. The Quebec government's statutory holidays page, updated November 23, 2026, applies it to December 26: pilot project, opening between 6 a.m. and 9 p.m. (page consulted in French). Opening was up to each retailer."
           },
           {
             "type": "p",
@@ -666,11 +706,18 @@
           {
             "type": "bullets",
             "items": [
-              "**Canadian Tire**: clearance items are among the items that are neither refundable nor exchangeable, along with gift cards, tinted paint and car seats. Christmas decorations may be subject to return restrictions: the rule is printed on the bottom half of the receipt.",
+              "**Canadian Tire**: clearance, final sale and as-is merchandise are among the items that are neither refundable nor exchangeable, along with gift cards and infant and child car seats, among others. The policy also has a holiday exception: “Christmas items are not eligible for return 7 days prior to, or any time after, December 25th.” A decoration bought on December 26 can't be returned.",
+              "**RONA**: “Holiday items must be returned on or before the day of the holiday (e.g., Christmas). Items purchased after the holiday are final sales, and no returns will be accepted.”",
               "**Walmart**: the holiday policy states that final sale exceptions still apply.",
-              "**Home Depot**: appliances cannot be returned. Inspect them on delivery and report damage within 48 hours.",
+              "**Home Depot**: “major appliances are non-returnable”. Inspect them on delivery and report damage within 48 hours.",
               "**Best Buy**: the holiday extension excludes non-returnable items, wireless devices and devices financed through its monthly subscription."
             ]
+          },
+          {
+            "type": "callout",
+            "tone": "info",
+            "title": "What we found",
+            "text": "When we rechecked five stores' policies for our [Christmas decorations guide](/en/blog/returning-christmas-decorations), we found that two of them, Canadian Tire and RONA, take back no Christmas item bought after Christmas, even though their general window is 90 days. On December 26, a discounted garland and a tool bought in the same transaction don't have the same deadline at all, and the receipt doesn't say so."
           },
           {
             "type": "p",
@@ -762,7 +809,7 @@
             "type": "callout",
             "tone": "warning",
             "title": "The estimated date follows the store's general policy",
-            "text": "ReFound estimates the deadline from each store's general policy (for example, 90 days at Walmart or Canadian Tire), not from category exceptions. For electronics bought on Boxing Day, rely on the January 25, 2027 date in the table above. Return reminders (3 days before the estimated date) and warranty reminders (30 days before expiry) are part of [ReFound Pro](/en/pricing)."
+            "text": "ReFound estimates the deadline from each store's general policy (for example, 90 days at Walmart or Canadian Tire), not from category exceptions. For electronics bought on Boxing Day, rely on the January 25, 2027 date in the table above. For a Christmas item bought at Canadian Tire or RONA, the app also shows the general 90-day window, even though these stores won't take it back. Return reminders (3 days before the estimated date) and warranty reminders (30 days before expiry) are part of [ReFound Pro](/en/pricing)."
           },
           {
             "type": "p",
@@ -771,16 +818,16 @@
         ]
       },
       {
-        "heading": "Before and after Boxing Day shopping: the quick checklist",
+        "heading": "After your Boxing Day shopping: the quick checklist",
         "blocks": [
           {
             "type": "steps",
             "items": [
-              "Before paying, look for \"final sale\" or \"clearance\" on the tag or at the checkout.",
+              "Look for \"final sale\" or \"clearance\" on the tag or receipt: those items may have no return window at all.",
               "For electronics, note January 25, 2027: it's the most common deadline.",
-              "Don't plan a return on December 26 at Best Buy, or on December 26 and 27 at Sports Experts.",
+              "A Christmas decoration bought on December 26 at Canadian Tire or RONA can't be returned: only a warranty can still help if it's defective.",
               "Keep the box and packaging until the deadline: several policies require an unopened item.",
-              "Scan the receipt the same day, before it fades, and keep the delivery confirmation for anything delivered.",
+              "Scan the receipt as soon as you can, before it fades, and keep the delivery confirmation for anything delivered.",
               "After the window closes, keep the proof of purchase: you'll need it for the manufacturer's warranty and, in Quebec, the warranty of good working order."
             ]
           }
@@ -798,12 +845,16 @@
         "a": "Not at Walmart or Sports Experts, whose extensions cover purchases made up to December 25. At Best Buy, the extension covers purchases up to December 31 but ends January 10, 2027; for most items, the regular 30-day window (January 25) is longer."
       },
       {
-        "q": "Can you make a return on December 26?",
-        "a": "Not at Best Buy, which processes no returns, exchanges or price adjustments on December 26 (December 27 in the Atlantic provinces and Sault Ste. Marie), and not at Sports Experts on December 26 and 27, 2026. Elsewhere, check your store's policy."
+        "q": "Can you return a Christmas decoration bought on Boxing Day?",
+        "a": "Not at Canadian Tire or RONA, which take back no Christmas item bought after Christmas (checked December 30, 2026). At Home Depot, holiday décor has 30 days (January 25, 2027); at Walmart, the general window applies. Details in our [Christmas decorations guide](/en/blog/returning-christmas-decorations)."
       },
       {
-        "q": "What time do Quebec stores open on December 26, 2026?",
-        "a": "A pilot project lets stores open between 6 a.m. and 9 p.m. on December 26, 2026, compared with 1 p.m. to 9 p.m. in 2025. Each retailer sets its own hours within that range."
+        "q": "Could you make a return on December 26?",
+        "a": "Not at Best Buy, which processed no returns, exchanges or price adjustments on December 26, 2026 (December 27 in the Atlantic provinces and Sault Ste. Marie), and not at Sports Experts on December 26 and 27, 2026. Those pauses are over and don't shorten the window, which runs from the purchase date."
+      },
+      {
+        "q": "Could Quebec stores open early on December 26, 2026?",
+        "a": "Yes: a pilot project let stores open between 6 a.m. and 9 p.m. on December 26, 2026, compared with 1 p.m. to 9 p.m. in 2025. Each retailer chose its own hours within that range."
       }
     ],
     "ctaTitle": "Scan your Boxing Day receipts when you get home",
@@ -814,6 +865,11 @@
         "label": "Returning Christmas gifts",
         "href": "/en/blog/returning-christmas-gifts",
         "desc": "Gift receipts and deadlines for purchases made before Christmas."
+      },
+      {
+        "label": "Returning Christmas decorations",
+        "href": "/en/blog/returning-christmas-decorations",
+        "desc": "Canadian Tire, RONA, Home Depot: the rules for holiday items."
       },
       {
         "label": "Returning sale items",
@@ -834,64 +890,70 @@
     "sourcesTitle": "Sources",
     "sources": [
       {
-        "label": "Holiday Return Policy",
+        "label": "Holiday return policy (consulted in French)",
         "publisher": "Walmart Canada",
-        "url": "https://www.walmart.ca/en/help/article/holiday-return-policy/ec288f81bac241389fd290e4c76fb6e3",
-        "accessed": "2026-12-15"
+        "url": "https://www.walmart.ca/fr/help/article/politique-de-retour-pour-les-fetes/1d51ced8477d49f8ad460f34b7aa14f0",
+        "accessed": "2026-12-30"
       },
       {
-        "label": "Walmart Canada Standard Return Policy",
+        "label": "Standard return policy (consulted in French)",
         "publisher": "Walmart Canada",
-        "url": "https://www.walmart.ca/en/help/article/walmart-canada-standard-return-policy/6657a60d5a3f4e6cbd1409330b680562",
-        "accessed": "2026-12-15"
+        "url": "https://walmart.ca/fr/help/article/politique-de-retour/ce1646b50ba449ffa27d48777e8fb459",
+        "accessed": "2026-12-30"
       },
       {
         "label": "Extended Holiday Returns",
         "publisher": "Best Buy Canada",
         "url": "https://www.bestbuy.ca/en-ca/help/holiday-shopping-at-best-buy/extended-holiday-returns",
-        "accessed": "2026-12-15"
+        "accessed": "2026-12-30"
       },
       {
         "label": "In-store Return and Exchange",
         "publisher": "Sports Experts",
-        "url": "https://sportsexperts.zendesk.com/hc/en-ca/sections/37481609796365-In-store-Return-and-Exchange-for-online-and-in-store-purchases",
-        "accessed": "2026-12-15"
+        "url": "https://sportsexperts.zendesk.com/hc/en-ca/articles/37481885552269-In-store-Return-and-Exchange-for-online-and-in-store-purchases",
+        "accessed": "2026-12-30"
       },
       {
-        "label": "Return and exchange policy (consulted in French)",
+        "label": "Return policy",
         "publisher": "Canadian Tire",
-        "url": "https://www.canadiantire.ca/fr/customer-service/returns.html",
-        "accessed": "2026-12-15"
+        "url": "https://www.canadiantire.ca/en/customer-service/returns.html",
+        "accessed": "2026-12-30"
       },
       {
-        "label": "Return policy (consulted in French)",
+        "label": "Returns and refunds",
+        "publisher": "RONA",
+        "url": "https://rona.ca/en/returns-and-refunds",
+        "accessed": "2026-12-30"
+      },
+      {
+        "label": "Return policy",
         "publisher": "Home Depot Canada",
-        "url": "https://www.homedepot.ca/fr/accueil/service-a-la-clientele/politique-de-retour-des-marchandises.html",
-        "accessed": "2026-12-15"
+        "url": "https://homedepot.ca/returns",
+        "accessed": "2026-12-30"
       },
       {
         "label": "Membership Conditions and Regulations",
         "publisher": "Costco Canada",
-        "url": "https://www.costco.ca/f/-/membership-conditions-regulations?langId=-24",
-        "accessed": "2026-12-15"
+        "url": "https://www.costco.ca/f/-/membership-conditions-regulations/",
+        "accessed": "2026-12-30"
       },
       {
         "label": "Return policy",
         "publisher": "IKEA Canada",
         "url": "https://www.ikea.com/ca/en/customer-service/returns-claims/return-policy",
-        "accessed": "2026-12-15"
+        "accessed": "2026-12-30"
       },
       {
         "label": "Return and exchange policy",
         "publisher": "Decathlon Canada",
         "url": "https://www.decathlon.ca/en/help/returns-exchanges",
-        "accessed": "2026-12-15"
+        "accessed": "2026-12-30"
       },
       {
-        "label": "Refunds and exchanges (consulted in French)",
+        "label": "Refund and exchange",
         "publisher": "Office of Consumer Affairs, Government of Canada",
-        "url": "https://ised-isde.canada.ca/site/bureau-consommation/fr/pratiques-commerciales-preoccupations-consommateurs/remboursement-echange",
-        "accessed": "2026-12-15"
+        "url": "https://ised-isde.canada.ca/site/office-consumer-affairs/en/business-practices-and-consumer-concerns/refund-and-exchange",
+        "accessed": "2026-12-30"
       },
       {
         "label": "Store opening hours on statutory holidays (in French)",
@@ -924,6 +986,6 @@
         "accessed": "2026-12-15"
       }
     ],
-    "factCheckLabel": "Facts checked December 15, 2026"
+    "factCheckLabel": "Facts checked December 30, 2026"
   }
 }
