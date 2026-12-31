@@ -1,0 +1,961 @@
+{
+  "schemaVersion": 1,
+  "slug": "organiser-ses-recus",
+  "frPath": "/blog/organiser-ses-recus",
+  "enPath": "/en/blog/how-to-organize-receipts",
+  "datePublished": "2026-12-31T09:00:00-05:00",
+  "dateModified": "2026-12-31T09:00:00-05:00",
+  "lastFactCheck": "2026-12-31",
+  "cover": {
+    "src": "/images/blog/organiser-ses-recus/cover.png",
+    "width": 1200,
+    "height": 630
+  },
+  "assets": [
+    "cover.png",
+    "piles-fr.png",
+    "piles-en.png"
+  ],
+  "fr": {
+    "metaTitle": "Comment organiser ses reçus pour les retours et garanties | ReFound",
+    "metaDescription": "Classez vos reçus par date limite de retour, puis par fin de garantie : la méthode des 3 piles, testée sur 17 vrais reçus au 1er janvier 2027.",
+    "keywords": "organiser ses reçus, comment organiser ses reçus, classer ses reçus, ranger ses reçus, trier ses reçus, quels reçus garder, reçus de garantie, cartable de garanties, reçus papier ou numériques, ménage des papiers janvier, date limite de retour, garantie légale Québec, application reçus",
+    "category": "Guide pratique",
+    "date": "31 décembre 2026",
+    "readingTime": "8 min de lecture",
+    "breadcrumb": "Organiser ses reçus",
+    "eyebrow": "Garder ses reçus",
+    "h1": "Comment organiser ses reçus : par date limite, pas par date d'achat",
+    "card": {
+      "title": "Comment organiser ses reçus (la méthode des 3 piles)",
+      "subtitle": "Classer par mois ou par magasin ne dit pas quel reçu presse. Nous avons trié nos 17 reçus de test par prochaine échéance : voici ce que ça donne."
+    },
+    "coverAlt": "Trois bacs à reçus côte à côte, avec un onglet doré, un onglet vert et un onglet gris, et des reçus papier dans chacun",
+    "intro": [
+      "Pour organiser ses reçus, le plus utile est de les classer selon la prochaine date qui compte : d'abord la date limite de retour, puis la fin de la garantie. Cela donne trois piles : « retour encore possible », « retour fini, garantie en cours » et « aucune date connue ». Classer par mois d'achat ou par magasin aide à retrouver un reçu, mais ne dit pas lequel presse.",
+      "Nous avons appliqué cette méthode à nos 17 reçus de test (17 magasins, Québec et Ottawa, 2025-2026) en date du 1er janvier 2027 : 4 reçus permettent encore un retour, 6 ne servent plus qu'à une garantie, et 7 n'ont plus aucune date connue. Voici comment faire le même tri chez vous, en papier ou sur votre téléphone, et ce qu'il ne faut pas jeter trop vite."
+    ],
+    "sections": [
+      {
+        "heading": "Pourquoi classer ses reçus par date d'achat ne suffit pas",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Parce que chaque magasin a son propre délai de retour, le reçu le plus récent n'est pas forcément celui qui expire en dernier. Un classement par date d'achat (une enveloppe par mois, un dossier par année) remet les reçus dans l'ordre où vous les avez reçus, pas dans l'ordre où ils cessent de servir."
+          },
+          {
+            "type": "p",
+            "text": "Sur trois reçus réels du printemps 2026, l'achat fait en dernier n'est pas celui qui expire en dernier :"
+          },
+          {
+            "type": "table",
+            "caption": "Trois reçus réels du printemps 2026 : l'ordre d'achat n'est pas l'ordre des dates limites",
+            "headers": [
+              "Magasin",
+              "Date d'achat",
+              "Délai de retour",
+              "Date limite"
+            ],
+            "rows": [
+              [
+                "BMR",
+                "18 avril 2026",
+                "30 jours (délai estimé)",
+                "18 mai 2026"
+              ],
+              [
+                "Canadian Tire",
+                "3 mai 2026",
+                "90 jours",
+                "1er août 2026"
+              ],
+              [
+                "Sports Experts",
+                "16 mai 2026",
+                "15 jours pour un remboursement (30 jours pour un échange)",
+                "31 mai 2026"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Les chaussures achetées en dernier chez Sports Experts ne se remboursaient plus dès le 31 mai, deux mois avant l'équipement acheté 13 jours plus tôt chez Canadian Tire. Les délais de Canadian Tire (90 jours) et de Sports Experts (15 jours pour un remboursement, 30 pour un échange) viennent de leurs pages officielles. Pour BMR, 30 jours est le délai estimé : en magasin, BMR indique que le délai et les conditions de retour peuvent varier selon le marchand BMR, et conseille de communiquer avec le magasin."
+          },
+          {
+            "type": "callout",
+            "tone": "info",
+            "title": "Ce que nous avons constaté",
+            "text": "Trier ses reçus par date d'achat ne montre pas quel retour presse. Ce qui compte, c'est la date limite de chaque reçu, et elle dépend du magasin : de 15 jours à aucune limite sur nos reçus de test."
+          }
+        ]
+      },
+      {
+        "heading": "Comment organiser ses reçus en 3 piles",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "La méthode tient en trois piles (trois enveloppes, trois dossiers ou trois albums), chacune triée par la date qui décide de son sort. Elle marche aussi bien avec du papier qu'avec des photos."
+          },
+          {
+            "type": "steps",
+            "items": [
+              "**Pile 1, « retour encore possible »** : les reçus dont la date limite de retour n'est pas passée. Écrivez cette date en haut du reçu (ou dans le nom de la photo) et gardez la plus proche sur le dessus.",
+              "**Pile 2, « retour fini, garantie en cours »** : les reçus d'un article qui a encore une garantie connue (magasin ou fabricant). Notez la date de fin de la garantie, pas la date d'achat.",
+              "**Pile 3, « aucune date connue »** : les reçus dont le retour est fini et dont aucun article n'a de garantie connue. Ce n'est pas la pile « à jeter » : voyez plus bas ce qu'il faut vérifier.",
+              "**Une fois par mois**, faites passer les reçus d'une pile à l'autre : un reçu de la pile 1 dont la date est passée va dans la pile 2 s'il reste une garantie, sinon dans la pile 3.",
+              "**Pour un électroménager ou un appareil électronique acheté au Québec**, agrafez la preuve de livraison au reçu : la garantie de bon fonctionnement se calcule à partir de la livraison."
+            ]
+          },
+          {
+            "type": "p",
+            "text": "La date limite à noter est celle de la politique du magasin pour votre article : certaines catégories ont un délai plus court que le délai général, comme l'électronique chez Canadian Tire (30 jours au lieu de 90). Notre guide pour [suivre ses dates limites de retour](/blog/suivre-dates-limites-retour) donne les exceptions des grands magasins."
+          }
+        ]
+      },
+      {
+        "heading": "Ce que nous avons constaté en triant nos 17 reçus de test au 1er janvier 2027",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Sur nos 17 reçus de test, 4 permettent encore un retour au 1er janvier 2027, 6 ne servent plus qu'à une garantie et 7 n'ont plus de date connue. Nous avons fait le tri avec les politiques officielles vérifiées le 31 décembre 2026 et les garanties que ReFound a associées aux articles (fin de la garantie = date d'achat + durée)."
+          },
+          {
+            "type": "figure",
+            "src": "/images/blog/organiser-ses-recus/piles-fr.png",
+            "width": 1200,
+            "height": 675,
+            "alt": "Trois colonnes : 4 reçus avec un retour encore possible (Tigre Géant, Costco, IKEA, Decathlon), 6 reçus avec une garantie en cours (BMR, Canadian Tire, Walmart, RONA, Bureau en Gros, RONA+) et 7 reçus sans date connue",
+            "caption": "Nos 17 reçus de test triés en trois piles au 1er janvier 2027. Délais : politiques officielles vérifiées le 31 décembre 2026 ; garanties associées par ReFound."
+          },
+          {
+            "type": "h3",
+            "text": "Pile 1 : 4 reçus, mais 2 sous condition"
+          },
+          {
+            "type": "bullets",
+            "items": [
+              "**Tigre Géant** (juillet 2026) : « Aucune date limite », avec le reçu.",
+              "**Costco** (juillet 2026) : Costco garantit votre satisfaction sur chaque produit et ne fixe un délai de 90 jours que pour une liste d'articles (téléviseurs, gros électroménagers, ordinateurs, téléphones cellulaires, etc.). Aucun article de ce reçu (savon à vaisselle, craquelins, vêtements, couches) n'est dans cette liste.",
+              "**IKEA** (6 septembre 2026) : jusqu'au 6 septembre 2027 pour un article neuf et non ouvert (365 jours). Un article ouvert se reprend dans les 90 jours : pour ce reçu, c'était fini le 5 décembre 2026.",
+              "**Decathlon** (14 juin 2026) : jusqu'au 14 juin 2027 seulement pour un membre (365 jours). Sans compte membre, le délai est de 30 jours : fini depuis le 14 juillet 2026."
+            ]
+          },
+          {
+            "type": "h3",
+            "text": "Pile 2 : 6 reçus gardés pour 30 articles"
+          },
+          {
+            "type": "p",
+            "text": "Six reçus n'offrent plus de retour, mais 30 de leurs articles ont encore une garantie connue, pour 512,20 $ d'achats : BMR (jusqu'au 18 avril 2027), Canadian Tire (3 mai 2027), Walmart (26 mai 2027), RONA (31 mai 2027), Bureau en Gros et RONA+. Le plus vieux est un reçu Bureau en Gros de juin 2025 : son retour a fini en juillet 2025, mais il porte un étui à crayons garanti à vie et un ensemble LEGO garanti 2 ans, jusqu'au 19 juin 2027. Sur le reçu RONA+ d'avril 2026, le vernis « VERNIS FINI SAT.BASE EAU 472ML » a une garantie limitée de 15 ans."
+          },
+          {
+            "type": "h3",
+            "text": "Pile 3 : 7 reçus sans date connue"
+          },
+          {
+            "type": "p",
+            "text": "Dollarama, Home Depot, Maxi & Cie, Metro, Princess Auto, Reitmans et Sports Experts : le délai de retour est passé et aucun article n'a de garantie connue. Le reçu Home Depot (outils de peinture, septembre 2026) est un bon exemple de reçu à ne pas jeter trop vite : son retour a fini le 13 décembre 2026, mais une monture de rouleau ou un applicateur sont des biens durables, protégés au Québec par la garantie légale (voir plus bas)."
+          }
+        ]
+      },
+      {
+        "heading": "Un reçu se range selon l'article qui dure le plus longtemps",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Un reçu va dans la pile de son article le mieux protégé, même si c'est le seul. Sur un long reçu, la plupart des lignes cessent de compter après le délai de retour, mais une seule ligne avec garantie suffit pour garder tout le reçu."
+          },
+          {
+            "type": "table",
+            "caption": "Sur nos reçus de test, quelques lignes décident du classement de tout le reçu",
+            "headers": [
+              "Reçu",
+              "Lignes d'articles",
+              "Lignes avec garantie en cours au 1er janvier 2027",
+              "La garantie qui dure le plus longtemps"
+            ],
+            "rows": [
+              [
+                "Walmart (mai 2026)",
+                "40",
+                "4 (70,38 $ sur 319,76 $)",
+                "1 an, jusqu'au 26 mai 2027 (ex. « CER ES 5QT », faitout T-fal)"
+              ],
+              [
+                "Canadian Tire (mai 2026)",
+                "17",
+                "9",
+                "1 an, jusqu'au 3 mai 2027 (ex. « EQ.H.R RW 4P 21 », équipement de gardien de but)"
+              ],
+              [
+                "RONA+ (avril 2026)",
+                "23",
+                "12",
+                "À vie (calfeutrants DAP, panneau pour pavé) ; 15 ans pour le vernis"
+              ],
+              [
+                "Bureau en Gros (juin 2025)",
+                "18",
+                "2",
+                "À vie (étui à crayons) ; LEGO jusqu'au 19 juin 2027"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Aucun de ces reçus n'imprime la garantie de ses articles : sur nos 258 lignes de reçus de test, 42 ont une garantie trouvée, et aucune n'est écrite sur le papier. Pour savoir dans quelle pile ranger un reçu, il faut donc chercher la garantie de chaque article important (fiche du produit, emballage, site du fabricant). Notre guide [Comment savoir si un article est encore sous garantie](/blog/article-encore-sous-garantie) explique où la trouver."
+          }
+        ]
+      },
+      {
+        "heading": "Papier, photos ou application : où ranger chaque pile",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Le papier seul est la façon la plus fragile de ranger la pile 2, celle qui dure le plus longtemps. L'Office de la protection du consommateur (OPC) recommande de numériser ou de photocopier les documents imprimés sur papier thermique, comme les reçus de caisse, parce que l'impression peut devenir illisible avec le temps, tout en gardant l'original."
+          },
+          {
+            "type": "table",
+            "caption": "Quatre façons de ranger ses reçus, comparées pour les retours et les garanties",
+            "headers": [
+              "Méthode",
+              "Résiste au papier qui pâlit",
+              "Montre la date limite de retour",
+              "Range par échéance",
+              "Retrouve un article par son nom"
+            ],
+            "rows": [
+              [
+                "Enveloppes ou cartable",
+                "Non",
+                "Si vous l’écrivez",
+                "Oui, à la main",
+                "Non"
+              ],
+              [
+                "Photos dans la galerie",
+                "Oui",
+                "Non",
+                "Non (ordre des photos)",
+                "Seulement les mots imprimés"
+              ],
+              [
+                "Dossier sur le téléphone ou dans le nuage",
+                "Oui",
+                "Si vous la mettez dans le nom du fichier",
+                "Oui, avec un nom de fichier qui commence par la date",
+                "Seulement les mots imprimés"
+              ],
+              [
+                "Application de reçus",
+                "Oui",
+                "Selon l'app",
+                "Selon l'app",
+                "Selon l'app"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Une astuce simple pour un dossier de photos : nommez chaque fichier avec la date qui compte, puis le magasin (ex. « 2027-05-03 garantie Canadian Tire »). Les fichiers se trient alors tout seuls par échéance. Pour un long reçu, gardez toutes les photos ensemble : notre guide pour [scanner un long reçu](/blog/scanner-long-recu) montre comment ne perdre aucune ligne."
+          },
+          {
+            "type": "p",
+            "text": "La recherche dans une photo ne trouve que les mots imprimés. Sur nos reçus de test, pour 110 des 215 lignes auxquelles ReFound a associé un nom de produit, la ligne imprimée ne contient aucun mot entier de 4 lettres ou plus de ce nom. Voir [comment retrouver un reçu d'achat des mois plus tard](/blog/retrouver-recu-achat)."
+          }
+        ]
+      },
+      {
+        "heading": "Après le délai de retour : ce qu’il faut garder pour une garantie au Québec",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Au Québec, un reçu peut rester utile longtemps après le délai de retour, même sans garantie du fabricant. Selon l'OPC, la garantie légale prévoit qu'un bien doit pouvoir servir à un usage normal pendant une durée raisonnable ; la loi ne précise pas cette durée, et cette garantie s'applique automatiquement, même si le commerçant prétend qu'aucune garantie ne s'applique. L'OPC conseille de conserver les documents pertinents pour faciliter vos démarches."
+          },
+          {
+            "type": "p",
+            "text": "Depuis le 5 octobre 2026, certains appareils neufs ont aussi une garantie de bon fonctionnement, dont la durée se calcule à partir de la livraison du bien :"
+          },
+          {
+            "type": "table",
+            "caption": "Garantie de bon fonctionnement au Québec (biens neufs achetés ou loués depuis le 5 octobre 2026), selon l'OPC",
+            "headers": [
+              "Bien",
+              "Durée à partir de la livraison"
+            ],
+            "rows": [
+              [
+                "Cuisinière, réfrigérateur, congélateur, climatiseur, thermopompe",
+                "6 ans"
+              ],
+              [
+                "Laveuse, sécheuse, lave-vaisselle",
+                "5 ans"
+              ],
+              [
+                "Téléviseur",
+                "4 ans"
+              ],
+              [
+                "Ordinateur portable ou de bureau, console de jeu vidéo, téléphone cellulaire, tablette électronique",
+                "3 ans"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Pour ces biens, l'OPC suggère de conserver votre facture et tout document indiquant la date de livraison, et de photocopier ou photographier les documents papier, car ils risquent de devenir illisibles avec le temps. Ces deux documents vont ensemble dans la pile 2. Détails : [garantie de bon fonctionnement au Québec](/blog/garantie-bon-fonctionnement-quebec)."
+          },
+          {
+            "type": "callout",
+            "tone": "warning",
+            "title": "La garantie ne prolonge pas le délai de retour",
+            "text": "Une garantie donne droit à une réparation, un remplacement ou un échange si l'article est défectueux. Elle ne permet pas de rapporter un article qui fonctionne : pour un bien non défectueux, l'OPC rappelle que la loi n'oblige pas le commerçant à accepter votre demande ; s'il a une politique d'échange et de remboursement, il doit en respecter les règles."
+          }
+        ]
+      },
+      {
+        "heading": "Le ménage de janvier : avant de jeter un reçu de la pile 3",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Janvier est un bon moment pour faire le tri, avec les achats des Fêtes. Avant de jeter un reçu, vérifiez trois choses :"
+          },
+          {
+            "type": "bullets",
+            "items": [
+              "**Un délai des Fêtes est-il encore ouvert?** Chez Sports Experts, les achats faits entre le 26 octobre et le 25 décembre 2026 peuvent être échangés ou remboursés jusqu'au 10 janvier 2027, même si les 15 jours sont passés.",
+              "**Avez-vous encore une autre preuve?** Canadian Tire et Home Depot peuvent retrouver un achat payé par carte de crédit ou de débit, mais seulement dans les 90 jours. Après, le reçu est souvent la seule preuve.",
+              "**Est-ce un bien durable?** Un outil, un meuble ou un appareil reste couvert au Québec par la garantie légale pendant une durée raisonnable. Gardez une copie du reçu. Un reçu d'épicerie dont le délai est passé a rarement encore un usage pour un retour."
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Pour les durées selon le type d'achat (et les reçus à garder pour l'impôt), voyez [combien de temps garder ses reçus](/blog/combien-de-temps-garder-recus)."
+          }
+        ]
+      },
+      {
+        "heading": "Comment ReFound aide à organiser ses reçus",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "ReFound fait une partie de ce tri à votre place. Vous numérisez le reçu (de n'importe quel magasin, sans limite, y compris les reçus longs en plusieurs parties ou une photo de la galerie), et l'app affiche sur chaque reçu une date limite de retour estimée, ainsi que le vrai nom du produit et sa garantie quand l'information est disponible, avec la date de fin calculée."
+          },
+          {
+            "type": "bullets",
+            "items": [
+              "**Gratuit** : numérisation illimitée, date limite de retour estimée, garanties quand l'information est disponible, onglet Retours et mode retour au comptoir (code-barres du reçu quand il a été détecté, mode de paiement, photo du reçu, liste des articles), recherche parmi ses reçus par magasin, date ou montant, partage d'un reçu à la fois. iPhone et Android.",
+              "**ReFound Pro** (4,99 $ par mois ou 39,99 $ par an) : tous les rappels (retour 3 jours avant la date limite, garantie 30 jours avant l'expiration), recherche par article par son nom ou avec la caméra, et sauvegarde cloud."
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Deux limites à connaître. La date limite est estimée selon la politique générale du magasin, pas selon les exceptions par catégorie : vérifiez la politique pour l'électronique ou les articles des Fêtes. Et ReFound n'est pas une app de comptabilité : pas de notes de frais ni d'export comptable. Plus de détails sur l'[application de reçus](/application-recus), l'[application de garanties](/application-garanties) et les [tarifs](/tarifs)."
+          }
+        ]
+      }
+    ],
+    "faqTitle": "Questions fréquentes",
+    "faq": [
+      {
+        "q": "Faut-il classer ses reçus par mois ou par magasin?",
+        "a": "Les deux aident à retrouver un reçu, mais aucun ne montre lequel presse. Classez plutôt par la prochaine date qui compte : la date limite de retour, puis la fin de la garantie. Vous pouvez garder le mois ou le magasin dans le nom du fichier pour la recherche."
+      },
+      {
+        "q": "Peut-on jeter le reçu papier après l’avoir pris en photo?",
+        "a": "L'OPC recommande de numériser ou de photocopier les reçus sur papier thermique, mais aussi de garder l'original. Pour un retour, chaque magasin fixe ce qu'il accepte comme preuve d'achat : voir [photo de reçu : est-ce une preuve d'achat?](/blog/photo-recu-preuve-achat)."
+      },
+      {
+        "q": "Quels reçus garder le plus longtemps?",
+        "a": "Ceux d'un article qui a une garantie en cours (magasin ou fabricant), et au Québec ceux des biens durables, couverts par la garantie légale pendant une durée raisonnable. Pour un électroménager ou un appareil électronique acheté depuis le 5 octobre 2026, gardez aussi la preuve de livraison."
+      },
+      {
+        "q": "Un reçu peut-il servir après la fin du délai de retour?",
+        "a": "Oui, pour une garantie : sur nos 17 reçus de test, 6 reçus dont le retour est fini portent encore 30 articles avec une garantie connue au 1er janvier 2027, pour 512,20 $ d'achats. Une garantie donne droit à une réparation, un remplacement ou un échange, pas au remboursement d'un article qui fonctionne."
+      },
+      {
+        "q": "ReFound est-il gratuit?",
+        "a": "Oui : la numérisation, la date limite de retour estimée, les garanties quand l'information est disponible et le mode retour sont gratuits sur iPhone et Android. Les rappels, la recherche par article et la sauvegarde cloud sont dans ReFound Pro (4,99 $ par mois ou 39,99 $ par an)."
+      }
+    ],
+    "ctaTitle": "Vos reçus rangés par la date qui compte",
+    "ctaBody": "Numérisez vos reçus en rentrant du magasin : ReFound affiche la date limite de retour estimée et la garantie quand l'information est disponible, pour savoir quel reçu presse. Gratuit sur iPhone et Android.",
+    "relatedTitle": "Pour aller plus loin",
+    "related": [
+      {
+        "label": "Combien de temps garder ses reçus",
+        "href": "/blog/combien-de-temps-garder-recus",
+        "desc": "Les durées selon le type d'achat."
+      },
+      {
+        "label": "Suivre ses dates limites de retour",
+        "href": "/blog/suivre-dates-limites-retour",
+        "desc": "Les exceptions par catégorie des grands magasins."
+      },
+      {
+        "label": "Comment conserver ses reçus pour les garanties",
+        "href": "/blog/comment-conserver-recus-garanties",
+        "desc": "Garder la preuve d'achat jusqu'au jour d'une réclamation."
+      },
+      {
+        "label": "Application de garanties",
+        "href": "/application-garanties",
+        "desc": "Votre preuve d'achat, prête pour la garantie."
+      }
+    ],
+    "sourcesTitle": "Sources",
+    "factCheckLabel": "Faits vérifiés le 31 décembre 2026",
+    "sources": [
+      {
+        "label": "Conserver les documents pertinents (papier thermique : numériser ou photocopier, garder l'original)",
+        "publisher": "Office de la protection du consommateur",
+        "url": "https://www.opc.gouv.qc.ca/consommateur/sujet/garanties/conseil-bien/conserver-documents-pertinents/",
+        "accessed": "2026-12-31"
+      },
+      {
+        "label": "Garanties : garantie légale, durée raisonnable, conserver les documents pertinents",
+        "publisher": "Office de la protection du consommateur",
+        "url": "https://www.opc.gouv.qc.ca/garanties",
+        "accessed": "2026-12-31"
+      },
+      {
+        "label": "Garantie de bon fonctionnement sur certains électroménagers et appareils électroniques (depuis le 5 octobre 2026, durées à partir de la livraison)",
+        "publisher": "Office de la protection du consommateur",
+        "url": "https://www.opc.gouv.qc.ca/consommateur/sujet/garanties/bon-fonctionnement/electromenager-electronique",
+        "accessed": "2026-12-31"
+      },
+      {
+        "label": "Garantie de bon fonctionnement : conserver la facture et la preuve de la date de livraison",
+        "publisher": "Office de la protection du consommateur",
+        "url": "https://www.opc.gouv.qc.ca/en/garantie-bon-fonctionnement",
+        "accessed": "2026-12-31"
+      },
+      {
+        "label": "Échange et remboursement d'un bien non défectueux",
+        "publisher": "Office de la protection du consommateur",
+        "url": "https://www.opc.gouv.qc.ca/consommateur/sujet/echange/remboursement/bien/bien-non-defectueux",
+        "accessed": "2026-12-31"
+      },
+      {
+        "label": "Politique de retour : 90 jours, recherche de reçu par carte dans les 90 jours, 30 jours pour l'électronique (page consultée en anglais)",
+        "publisher": "Canadian Tire",
+        "url": "https://www.canadiantire.ca/en/customer-service/returns.html",
+        "accessed": "2026-12-31"
+      },
+      {
+        "label": "Politique de retour des marchandises : 90 jours, recherche de reçu",
+        "publisher": "Home Depot Canada",
+        "url": "https://www.homedepot.ca/fr/accueil/service-a-la-clientele/politique-de-retour-des-marchandises.html",
+        "accessed": "2026-12-31"
+      },
+      {
+        "label": "Retour et échange en magasin : 15 jours (retours), 30 jours (échanges), achats du 26 octobre au 25 décembre 2026 jusqu'au 10 janvier 2027",
+        "publisher": "Sports Experts",
+        "url": "https://sportsexperts.zendesk.com/hc/fr/articles/37481885552269-Retour-et-%C3%A9change-en-magasin-pour-achats-effectu%C3%A9s-en-ligne-et-en-magasin",
+        "accessed": "2026-12-31"
+      },
+      {
+        "label": "FAQ : en magasin, le délai et les conditions de retour peuvent varier selon le marchand BMR",
+        "publisher": "BMR",
+        "url": "https://www.bmr.ca/fr/faq",
+        "accessed": "2026-12-31"
+      },
+      {
+        "label": "Politique de retour : 365 jours (article neuf non ouvert), 90 jours (article ouvert)",
+        "publisher": "IKEA Canada",
+        "url": "https://www.ikea.com/ca/fr/customer-service/returns-claims/return-policy/",
+        "accessed": "2026-12-31"
+      },
+      {
+        "label": "Conditions et règlements d'adhésion : garantie de satisfaction, 90 jours pour certains articles",
+        "publisher": "Costco Canada",
+        "url": "https://www.costco.ca/f/-/membership-conditions-regulations?langId=-25",
+        "accessed": "2026-12-31"
+      },
+      {
+        "label": "Retours et échanges : 365 jours pour les membres, 30 jours sans compte membre (page consultée en anglais)",
+        "publisher": "Decathlon Canada",
+        "url": "https://www.decathlon.ca/en/help/returns-exchanges",
+        "accessed": "2026-12-31"
+      },
+      {
+        "label": "Politique de retour : aucune date limite",
+        "publisher": "Tigre Géant",
+        "url": "https://help.gianttiger.com/fr-FR/politique-de-retour-92495",
+        "accessed": "2026-12-31"
+      }
+    ]
+  },
+  "en": {
+    "metaTitle": "How to Organize Receipts for Returns and Warranties | ReFound",
+    "metaDescription": "Sort receipts by return deadline, then by warranty end date: the 3-pile method, tested on 17 real receipts on January 1, 2027.",
+    "keywords": "how to organize receipts, organize receipts at home, file receipts, sort receipts, which receipts to keep, warranty receipts, warranty binder, paper vs digital receipts, return deadline, Quebec legal warranty, receipt app Canada",
+    "category": "How-to guide",
+    "date": "December 31, 2026",
+    "readingTime": "8 min read",
+    "breadcrumb": "Organize receipts",
+    "eyebrow": "Keeping receipts",
+    "h1": "How to organize receipts: by deadline, not by purchase date",
+    "card": {
+      "title": "How to organize receipts (the 3-pile method)",
+      "subtitle": "Filing by month or by store doesn't tell you which receipt is urgent. We sorted our 17 test receipts by their next deadline: here's what we found."
+    },
+    "coverAlt": "Three receipt trays side by side, with a gold tab, a green tab and a grey tab, and paper receipts in each",
+    "intro": [
+      "The most useful way to organize receipts is by the next date that matters: first the return deadline, then the end of the warranty. That gives you three piles: \"return still possible\", \"return over, warranty running\" and \"no known date\". Filing by purchase month or by store helps you find a receipt, but it doesn't tell you which one is urgent.",
+      "We applied this method to our 17 test receipts (17 stores, Quebec and Ottawa, 2025-2026) as of January 1, 2027: 4 receipts still allow a return, 6 are only useful for a warranty, and 7 have no known date left. Here's how to do the same sort at home, on paper or on your phone, and what not to throw out too soon."
+    ],
+    "sections": [
+      {
+        "heading": "Why filing receipts by purchase date isn't enough",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Because every store has its own return window, your most recent receipt isn't necessarily the last to expire. Filing by purchase date (one envelope per month, one folder per year) puts receipts in the order you got them, not in the order they stop being useful."
+          },
+          {
+            "type": "p",
+            "text": "On three real receipts from spring 2026, the last purchase isn't the last to expire:"
+          },
+          {
+            "type": "table",
+            "caption": "Three real receipts from spring 2026: purchase order isn't deadline order",
+            "headers": [
+              "Store",
+              "Purchase date",
+              "Return window",
+              "Deadline"
+            ],
+            "rows": [
+              [
+                "BMR",
+                "April 18, 2026",
+                "30 days (estimated)",
+                "May 18, 2026"
+              ],
+              [
+                "Canadian Tire",
+                "May 3, 2026",
+                "90 days",
+                "August 1, 2026"
+              ],
+              [
+                "Sports Experts",
+                "May 16, 2026",
+                "15 days for a refund (30 days for an exchange)",
+                "May 31, 2026"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "The shoes bought last at Sports Experts could no longer be refunded after May 31, two months before the gear bought 13 days earlier at Canadian Tire. The Canadian Tire (90 days) and Sports Experts (15 days for a refund, 30 for an exchange) windows come from their official pages. For BMR, 30 days is an estimate: for in-store purchases, BMR says return times and conditions may vary by BMR merchant, and suggests contacting the store."
+          },
+          {
+            "type": "callout",
+            "tone": "info",
+            "title": "What we found",
+            "text": "Sorting receipts by purchase date doesn't show which return is urgent. What matters is each receipt's deadline, and that depends on the store: from 15 days to no limit on our test receipts."
+          }
+        ]
+      },
+      {
+        "heading": "How to organize receipts in 3 piles",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The method comes down to three piles (three envelopes, three folders or three albums), each sorted by the date that decides its fate. It works with paper as well as with photos."
+          },
+          {
+            "type": "steps",
+            "items": [
+              "**Pile 1, \"return still possible\"**: receipts whose return deadline hasn't passed. Write that date at the top of the receipt (or in the photo's name) and keep the closest one on top.",
+              "**Pile 2, \"return over, warranty running\"**: receipts for an item that still has a known warranty (store or manufacturer). Write down when the warranty ends, not the purchase date.",
+              "**Pile 3, \"no known date\"**: receipts whose return window is over and where no item has a known warranty. This is not the \"throw out\" pile: see below for what to check.",
+              "**Once a month**, move receipts between piles: a pile-1 receipt whose date has passed goes to pile 2 if a warranty is left, otherwise to pile 3.",
+              "**For an appliance or electronic device bought in Quebec**, staple the proof of delivery to the receipt: the warranty of good working order is calculated from delivery."
+            ]
+          },
+          {
+            "type": "p",
+            "text": "The deadline to write down is the store's policy for your item: some categories have a shorter window than the general one, like electronics at Canadian Tire (30 days instead of 90). Our guide to [tracking return deadlines](/en/blog/track-return-deadlines) lists the major stores' exceptions."
+          }
+        ]
+      },
+      {
+        "heading": "What we found sorting our 17 test receipts on January 1, 2027",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Of our 17 test receipts, 4 still allow a return on January 1, 2027, 6 are only useful for a warranty and 7 have no known date left. We sorted them using official policies checked on December 31, 2026 and the warranties ReFound matched to the items (warranty end = purchase date + length)."
+          },
+          {
+            "type": "figure",
+            "src": "/images/blog/organiser-ses-recus/piles-en.png",
+            "width": 1200,
+            "height": 675,
+            "alt": "Three columns: 4 receipts where a return is still possible (Giant Tiger, Costco, IKEA, Decathlon), 6 receipts with a warranty running (BMR, Canadian Tire, Walmart, RONA, Staples, RONA+) and 7 receipts with no known date",
+            "caption": "Our 17 test receipts sorted into three piles on January 1, 2027. Windows: official policies checked December 31, 2026; warranties matched by ReFound."
+          },
+          {
+            "type": "h3",
+            "text": "Pile 1: 4 receipts, 2 of them with conditions"
+          },
+          {
+            "type": "bullets",
+            "items": [
+              "**Giant Tiger** (July 2026): \"no time limit\", with the sales receipt.",
+              "**Costco** (July 2026): Costco guarantees your satisfaction on every product it sells and only sets a 90-day limit for a list of items (televisions, major appliances, computers, cell phones and more). None of the items on this receipt (dish soap, pretzel crisps, clothing, diapers) is on that list.",
+              "**IKEA** (September 6, 2026): until September 6, 2027 for a new, unopened item (365 days). Opened items are taken back within 90 days: for this receipt, that ended on December 5, 2026.",
+              "**Decathlon** (June 14, 2026): until June 14, 2027 for members only (365 days). Without a member account, the window is 30 days: over since July 14, 2026."
+            ]
+          },
+          {
+            "type": "h3",
+            "text": "Pile 2: 6 receipts kept for 30 items"
+          },
+          {
+            "type": "p",
+            "text": "Six receipts no longer allow a return, but 30 of their items still have a known warranty, worth $512.20 of purchases: BMR (until April 18, 2027), Canadian Tire (May 3, 2027), Walmart (May 26, 2027), RONA (May 31, 2027), Staples (Bureau en Gros) and RONA+. The oldest is a Staples receipt from June 2025: its return window ended in July 2025, but it carries a pencil case with a lifetime warranty and a LEGO set with a 2-year warranty, until June 19, 2027. On the April 2026 RONA+ receipt, the varnish printed \"VERNIS FINI SAT.BASE EAU 472ML\" has a 15-year limited warranty."
+          },
+          {
+            "type": "h3",
+            "text": "Pile 3: 7 receipts with no known date"
+          },
+          {
+            "type": "p",
+            "text": "Dollarama, Home Depot, Maxi & Cie, Metro, Princess Auto, Reitmans and Sports Experts: the return window is over and no item has a known warranty. The Home Depot receipt (painting tools, September 2026) is a good example of one not to throw out too soon: its return window ended on December 13, 2026, but a roller cage or an edger are durable goods, covered in Quebec by the legal warranty (see below)."
+          }
+        ]
+      },
+      {
+        "heading": "File a receipt by the item that lasts longest",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "A receipt goes in the pile of its best-protected item, even if it's the only one. On a long receipt, most lines stop mattering after the return window, but one line with a warranty is enough to keep the whole receipt."
+          },
+          {
+            "type": "table",
+            "caption": "On our test receipts, a few lines decide where the whole receipt goes",
+            "headers": [
+              "Receipt",
+              "Item lines",
+              "Lines with a warranty running on January 1, 2027",
+              "Longest warranty"
+            ],
+            "rows": [
+              [
+                "Walmart (May 2026)",
+                "40",
+                "4 ($70.38 of $319.76)",
+                "1 year, until May 26, 2027 (e.g. \"CER ES 5QT\", T-fal Dutch oven)"
+              ],
+              [
+                "Canadian Tire (May 2026)",
+                "17",
+                "9",
+                "1 year, until May 3, 2027 (e.g. \"EQ.H.R RW 4P 21\", goalie gear)"
+              ],
+              [
+                "RONA+ (April 2026)",
+                "23",
+                "12",
+                "Lifetime (DAP sealants, paver base panel); 15 years for the varnish"
+              ],
+              [
+                "Staples (June 2025)",
+                "18",
+                "2",
+                "Lifetime (pencil case); LEGO until June 19, 2027"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "None of these receipts prints its items' warranties: of our 258 test receipt lines, 42 have a warranty found, and none is written on the paper. To know which pile a receipt belongs in, you have to look up the warranty of each item that matters (product page, packaging, manufacturer's site). Our guide [How to tell if an item is still under warranty](/en/blog/is-it-still-under-warranty) explains where to find it."
+          }
+        ]
+      },
+      {
+        "heading": "Paper, photos or an app: where to keep each pile",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Paper alone is the most fragile way to keep pile 2, the one that lasts longest. Quebec's Office de la protection du consommateur (OPC) recommends that you scan or photocopy documents printed on thermal paper, such as cash register receipts, because the original printing could become illegible, and that you keep the original copy."
+          },
+          {
+            "type": "table",
+            "caption": "Four ways to keep receipts, compared for returns and warranties",
+            "headers": [
+              "Method",
+              "Survives fading paper",
+              "Shows the return deadline",
+              "Sorts by deadline",
+              "Finds an item by name"
+            ],
+            "rows": [
+              [
+                "Envelopes or a binder",
+                "No",
+                "If you write it",
+                "Yes, by hand",
+                "No"
+              ],
+              [
+                "Photos in your camera roll",
+                "Yes",
+                "No",
+                "No (photo order)",
+                "Only printed words"
+              ],
+              [
+                "Folder on your phone or in the cloud",
+                "Yes",
+                "If you put it in the file name",
+                "Yes, with a file name that starts with the date",
+                "Only printed words"
+              ],
+              [
+                "Receipt app",
+                "Yes",
+                "Depends on the app",
+                "Depends on the app",
+                "Depends on the app"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "A simple trick for a photo folder: name each file with the date that matters, then the store (e.g. \"2027-05-03 warranty Canadian Tire\"). The files then sort themselves by deadline. For a long receipt, keep all the photos together: our guide to [scanning a long receipt](/en/blog/how-to-scan-a-long-receipt) shows how not to lose a line."
+          },
+          {
+            "type": "p",
+            "text": "Searching a photo only finds the printed words. On our test receipts, for 110 of the 215 lines ReFound matched to a product name, the printed line contains no whole word of 4 letters or more from that name. See [how to find a receipt for an old purchase](/en/blog/find-receipt-for-old-purchase)."
+          }
+        ]
+      },
+      {
+        "heading": "After the return window: what to keep for a warranty in Quebec",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "In Quebec, a receipt can stay useful long after the return window, even without a manufacturer's warranty. According to the OPC, the legal warranty provides that goods must be usable in normal use for a reasonable length of time; the law doesn't set that length, and the warranty applies automatically, even if the merchant claims no warranty applies. The OPC advises keeping the relevant documents to make your claim easier."
+          },
+          {
+            "type": "p",
+            "text": "Since October 5, 2026, some new devices also have a warranty of good working order (the OPC's English pages call it the performance warranty), calculated from the item's delivery date:"
+          },
+          {
+            "type": "table",
+            "caption": "Quebec warranty of good working order (new goods bought or leased as of October 5, 2026), according to the OPC",
+            "headers": [
+              "Goods",
+              "Length from delivery"
+            ],
+            "rows": [
+              [
+                "Stove, refrigerator, freezer, air conditioner, heat pump",
+                "6 years"
+              ],
+              [
+                "Washing machine, dryer, dishwasher",
+                "5 years"
+              ],
+              [
+                "Television",
+                "4 years"
+              ],
+              [
+                "Laptop or desktop computer, video game console, cell phone, electronic tablet",
+                "3 years"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "For these goods, the OPC suggests keeping your invoice and any document showing the delivery date, and photocopying or photographing paper documents, since they may become illegible over time. Both documents go together in pile 2. Details: [Quebec warranty of good working order](/en/blog/quebec-warranty-of-good-working-order)."
+          },
+          {
+            "type": "callout",
+            "tone": "warning",
+            "title": "A warranty doesn't extend the return window",
+            "text": "A warranty entitles you to a repair, replacement or exchange if the item is defective. It doesn't let you bring back an item that works: for a non-defective item, the OPC notes that the law does not require merchants to grant your request; if they have an exchange and refund policy, they must abide by its rules."
+          }
+        ]
+      },
+      {
+        "heading": "The January clean-out: before throwing out a pile-3 receipt",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "January is a good time to sort, with the holiday purchases. Before throwing out a receipt, check three things:"
+          },
+          {
+            "type": "bullets",
+            "items": [
+              "**Is a holiday window still open?** At Sports Experts, purchases made between October 26 and December 25, 2026 may be exchanged or refunded until January 10, 2027, even if the 15 days are over.",
+              "**Do you still have another proof?** Canadian Tire and Home Depot can look up a purchase paid by credit or debit card, but only within 90 days. After that, the receipt is often the only proof.",
+              "**Is it a durable good?** A tool, a piece of furniture or an appliance stays covered in Quebec by the legal warranty for a reasonable length of time. Keep a copy of the receipt. A grocery receipt past its return window rarely has any use left for a return."
+            ]
+          },
+          {
+            "type": "p",
+            "text": "For how long to keep receipts by type of purchase (and receipts for taxes), see [how long to keep receipts](/en/blog/how-long-to-keep-receipts)."
+          }
+        ]
+      },
+      {
+        "heading": "How ReFound helps organize receipts",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "ReFound does part of this sorting for you. You scan the receipt (from any store, unlimited, including long receipts in several parts or a photo from your camera roll), and the app shows an estimated return deadline on each receipt, along with the product's real name and its warranty when the information is available, with the calculated end date."
+          },
+          {
+            "type": "bullets",
+            "items": [
+              "**Free**: unlimited scanning, estimated return deadline, warranties when the information is available, Returns tab and counter return mode (the receipt's barcode when it was detected, payment method, receipt photo, list of items), search through your receipts by store, date or amount, sharing one receipt at a time. iPhone and Android.",
+              "**ReFound Pro** ($4.99 a month or $39.99 a year): all reminders (return 3 days before the deadline, warranty 30 days before it expires), item search by name or with the camera, and cloud backup."
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Two limits to know. The deadline is estimated from the store's general policy, not from category exceptions: check the policy for electronics or holiday items. And ReFound isn't an accounting app: no expense reports or accounting export. More on the [receipt app](/en/receipt-app), the [warranty tracker app](/en/warranty-tracker-app) and [pricing](/en/pricing)."
+          }
+        ]
+      }
+    ],
+    "faqTitle": "Frequently asked questions",
+    "faq": [
+      {
+        "q": "Should I file receipts by month or by store?",
+        "a": "Both help you find a receipt, but neither shows which one is urgent. File by the next date that matters instead: the return deadline, then the warranty end date. You can keep the month or store in the file name for searching."
+      },
+      {
+        "q": "Can I throw out the paper receipt after taking a photo?",
+        "a": "The OPC recommends scanning or photocopying thermal-paper receipts, but also keeping the original. For a return, each store decides what it accepts as proof of purchase: see [is a receipt photo proof of purchase?](/en/blog/receipt-photo-proof-of-purchase)."
+      },
+      {
+        "q": "Which receipts should I keep the longest?",
+        "a": "Those for an item with a warranty still running (store or manufacturer), and in Quebec those for durable goods, covered by the legal warranty for a reasonable length of time. For an appliance or electronic device bought since October 5, 2026, also keep the proof of delivery."
+      },
+      {
+        "q": "Is a receipt still useful after the return window?",
+        "a": "Yes, for a warranty: of our 17 test receipts, 6 whose return window is over still carry 30 items with a known warranty on January 1, 2027, worth $512.20 of purchases. A warranty gives you a repair, replacement or exchange, not a refund for an item that works."
+      },
+      {
+        "q": "Is ReFound free?",
+        "a": "Yes: scanning, the estimated return deadline, warranties when the information is available and return mode are free on iPhone and Android. Reminders, item search and cloud backup are in ReFound Pro ($4.99 a month or $39.99 a year)."
+      }
+    ],
+    "ctaTitle": "Your receipts, sorted by the date that matters",
+    "ctaBody": "Scan your receipts when you get home: ReFound shows the estimated return deadline and the warranty when the information is available, so you know which receipt is urgent. Free on iPhone and Android.",
+    "relatedTitle": "Further reading",
+    "related": [
+      {
+        "label": "How long to keep receipts",
+        "href": "/en/blog/how-long-to-keep-receipts",
+        "desc": "How long, by type of purchase."
+      },
+      {
+        "label": "Track return deadlines",
+        "href": "/en/blog/track-return-deadlines",
+        "desc": "The major stores' category exceptions."
+      },
+      {
+        "label": "How to keep receipts for warranties",
+        "href": "/en/blog/how-to-keep-receipts-for-warranties",
+        "desc": "Keep proof of purchase until the day you claim."
+      },
+      {
+        "label": "Warranty tracker app",
+        "href": "/en/warranty-tracker-app",
+        "desc": "Your proof of purchase, ready for the warranty."
+      }
+    ],
+    "sourcesTitle": "Sources",
+    "factCheckLabel": "Facts checked December 31, 2026",
+    "sources": [
+      {
+        "label": "Consumer Tips: Before Purchasing Goods (thermal paper: scan or photocopy, keep the original)",
+        "publisher": "Office de la protection du consommateur",
+        "url": "https://www.opc.gouv.qc.ca/en/consumer/topic/warranties/tip-good",
+        "accessed": "2026-12-31"
+      },
+      {
+        "label": "Legal warranties: goods must serve for normal use for a reasonable period of time",
+        "publisher": "Office de la protection du consommateur",
+        "url": "https://www.opc.gouv.qc.ca/en/consumer/good-service/goods/electronic/warranty/legal-warranties",
+        "accessed": "2026-12-31"
+      },
+      {
+        "label": "Performance warranty on certain appliances and electronic devices (as of October 5, 2026, length from delivery)",
+        "publisher": "Office de la protection du consommateur",
+        "url": "https://www.opc.gouv.qc.ca/en/consumer/topic/warranties/performance/appliance-electronic",
+        "accessed": "2026-12-31"
+      },
+      {
+        "label": "Warranty of good working order: keep the invoice and proof of the delivery date (page consulted in French)",
+        "publisher": "Office de la protection du consommateur",
+        "url": "https://www.opc.gouv.qc.ca/en/garantie-bon-fonctionnement",
+        "accessed": "2026-12-31"
+      },
+      {
+        "label": "Exchanging or refunding a non-defective good",
+        "publisher": "Office de la protection du consommateur",
+        "url": "https://www.opc.gouv.qc.ca/en/consumer/topic/exchanging-layaways/refunding/goods/non-defective-good/",
+        "accessed": "2026-12-31"
+      },
+      {
+        "label": "Return policy: 90 days, card receipt look-up within 90 days, 30 days for electronics",
+        "publisher": "Canadian Tire",
+        "url": "https://www.canadiantire.ca/en/customer-service/returns.html",
+        "accessed": "2026-12-31"
+      },
+      {
+        "label": "Return policy: 90 days, receipt look-up",
+        "publisher": "Home Depot Canada",
+        "url": "https://homedepot.ca/returns",
+        "accessed": "2026-12-31"
+      },
+      {
+        "label": "In-store return and exchange: 15 days (returns), 30 days (exchanges), purchases Oct. 26 to Dec. 25, 2026 until Jan. 10, 2027",
+        "publisher": "Sports Experts",
+        "url": "https://sportsexperts.zendesk.com/hc/en-ca/articles/37481885552269-In-store-Return-and-Exchange-for-online-and-in-store-purchases",
+        "accessed": "2026-12-31"
+      },
+      {
+        "label": "FAQ: in store, return times and conditions may vary by BMR merchant (page consulted in French)",
+        "publisher": "BMR",
+        "url": "https://www.bmr.ca/fr/faq",
+        "accessed": "2026-12-31"
+      },
+      {
+        "label": "Return policy: 365 days (new, unopened), 90 days (opened)",
+        "publisher": "IKEA Canada",
+        "url": "https://www.ikea.com/ca/en/customer-service/returns-claims/return-policy",
+        "accessed": "2026-12-31"
+      },
+      {
+        "label": "Membership Conditions & Regulations: satisfaction guarantee, 90 days for certain items",
+        "publisher": "Costco Canada",
+        "url": "https://www.costco.ca/f/-/membership-conditions-regulations?langId=-24",
+        "accessed": "2026-12-31"
+      },
+      {
+        "label": "Returns and exchanges: 365 days for members, 30 days without a member account",
+        "publisher": "Decathlon Canada",
+        "url": "https://www.decathlon.ca/en/help/returns-exchanges",
+        "accessed": "2026-12-31"
+      },
+      {
+        "label": "Return policy: no time limit",
+        "publisher": "Giant Tiger",
+        "url": "https://help.gianttiger.com/en-US/policies-108612",
+        "accessed": "2026-12-31"
+      }
+    ]
+  }
+}

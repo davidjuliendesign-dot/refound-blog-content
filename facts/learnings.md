@@ -73,6 +73,15 @@ Règles :
   limitée de 15 ans. Fin de garantie = date d'achat + durée ; « à vie » = encore couvert (calculé le 29 décembre 2026).
   Voir recus-google-wallet.
 
+- **Triés au 1er janvier 2027 par prochaine échéance, nos 17 reçus font 3 piles** : 4 permettent encore un retour (Tigre Géant :
+  aucune date limite ; Costco : aucun délai publié pour ces articles ; IKEA : article neuf non ouvert seulement, jusqu'au 6 sept. 2027 ;
+  Decathlon : membres seulement, jusqu'au 14 juin 2027), 6 ne servent plus qu'à une garantie (BMR, Bureau en Gros, Canadian Tire, RONA,
+  RONA+, Walmart : 30 articles, 512,20 $), 7 n'ont plus de date connue (Dollarama, Home Depot, Maxi & Cie, Metro, Princess Auto, Reitmans,
+  Sports Experts). Un reçu se garde pour son article le mieux protégé : Walmart, 40 lignes gardées pour 4 (70,38 $ sur 319,76 $) ;
+  Bureau en Gros de juin 2025, retour fini en juillet 2025, encore utile pour un étui garanti à vie et un LEGO jusqu'au 19 juin 2027.
+  Délais : politiques officielles vérifiées le 31 décembre 2026 ; IKEA ouvert = 90 jours, Decathlon sans compte = 30 jours
+  (calculé le 31 décembre 2026). Voir organiser-ses-recus.
+
 Recalcul : `python3 -c` sur `kit/receipts.json` (lignes, `printed` ≤ 20 caractères, `name` différent de
 `printed`, `warranty.duration` présent, écart `returnDeadline` - `date`).
 
