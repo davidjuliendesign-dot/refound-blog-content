@@ -119,6 +119,14 @@ Recalcul : `python3 -c` sur `kit/receipts.json` (lignes, `printed` ≤ 20 caract
   incomplète), le retour devient « non vérifié ». Canadian Tire et Home Depot ne disent pas sur leur page de politique si le
   code-barres d'un reçu de plus de 90 jours retrouve encore la transaction (vérifié le 27 décembre 2026).
   Voir code-barres-recu-retour.
+- **La garantie d'un fabricant suit l'acheteur, la loi du Québec suit le bien** : Apple (« à compter de la date de l'achat au détail
+  par l'utilisateur final initial »), Samsung (« date of purchase by the original purchaser ») et Nintendo (12 mois à compter de la date
+  d'achat, pour l'acheteur original) comptent la garantie à partir de l'achat par l'acheteur initial, pas du jour où un cadeau est offert ;
+  pour corriger une date de couverture, Apple demande un reçu qui montre le prix et un numéro de facture, alors qu'un cadeau Apple ne
+  communique pas sa valeur au destinataire. Au Québec, la LPC permet au « consommateur acquéreur subséquent du bien » d'exercer des recours
+  contre le fabricant (art. 53 et 54) et, selon l'OPC, la garantie de bon fonctionnement « suit » le bien (art. 38.6). Sur le kit, 5 articles
+  du genre qu'on offre (LEGO, étui à crayons, équipement de gardien, bouteille Minecraft, faitout) sont encore garantis au 1er janvier 2027,
+  retour fini pour les 5 (vérifié le 1er janvier 2027). Voir garantie-cadeau-sans-recu.
 - **Le reçu-cadeau donne presque toujours un crédit, pas un remboursement** (Apple, Best Buy : carte-cadeau
   du magasin). Voir retourner-cadeau-noel.
 

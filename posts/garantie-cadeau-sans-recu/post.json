@@ -1,0 +1,847 @@
+{
+  "schemaVersion": 1,
+  "slug": "garantie-cadeau-sans-recu",
+  "frPath": "/blog/garantie-cadeau-sans-recu",
+  "enPath": "/en/blog/gift-warranty-without-receipt",
+  "datePublished": "2027-01-01T09:00:00-05:00",
+  "dateModified": "2027-01-01T09:00:00-05:00",
+  "lastFactCheck": "2027-01-01",
+  "cover": {
+    "src": "/images/blog/garantie-cadeau-sans-recu/cover.png",
+    "width": 1200,
+    "height": 630
+  },
+  "assets": [
+    "cover.png",
+    "preuves-fr.png",
+    "preuves-en.png"
+  ],
+  "fr": {
+    "metaTitle": "Garantie d'un cadeau sans reçu : comment la faire valoir | ReFound",
+    "metaDescription": "Un cadeau brisé est souvent encore garanti, mais la garantie part de l'achat et demande le reçu de l'acheteur. Reçu-cadeau, Québec, 5 vrais exemples.",
+    "keywords": "garantie cadeau sans reçu, garantie d'un cadeau, cadeau défectueux garantie, cadeau brisé après Noël, reçu-cadeau garantie, preuve d'achat cadeau, garantie sans facture, réclamer la garantie d'un cadeau, garantie transférable, garantie fabricant acheteur initial, garantie légale Québec, garantie de bon fonctionnement",
+    "category": "Guide pratique",
+    "date": "1er janvier 2027",
+    "readingTime": "8 min de lecture",
+    "breadcrumb": "Garantie d'un cadeau",
+    "eyebrow": "Garanties",
+    "h1": "Garantie d'un cadeau sans reçu : comment la faire valoir",
+    "card": {
+      "title": "Garantie d'un cadeau sans reçu : quoi faire",
+      "subtitle": "La garantie part de l'achat et demande la preuve de l'acheteur. Ce que disent Apple, Samsung, Nintendo et la loi du Québec, avec 5 vrais reçus."
+    },
+    "coverAlt": "Une boîte-cadeau reliée par un ruban à un reçu resté de l'autre côté, avec un bouclier de garantie entre les deux",
+    "intro": [
+      "Un cadeau défectueux est souvent encore couvert par la garantie du fabricant, même après le délai de retour. Mais cette garantie compte à partir de l'achat, pas du jour où vous avez reçu le cadeau, et elle demande une preuve d'achat que seule la personne qui a acheté possède. Le reçu-cadeau sert surtout au retour : pour une garantie, demandez une copie du reçu original, ou que l'acheteur fasse la demande avec vous.",
+      "Au Québec, la loi va plus loin : elle permet à un « consommateur acquéreur subséquent du bien » d'exercer ses recours contre le fabricant, et la garantie de bon fonctionnement, selon l'Office de la protection du consommateur, « suit » le bien. Voici ce que disent les garanties d'Apple, de Samsung et de Nintendo, ce qu'un reçu-cadeau ne montre pas, et cinq articles tirés de nos reçus de test qui sont encore garantis aujourd'hui alors que leur retour est fini depuis des mois."
+    ],
+    "sections": [
+      {
+        "heading": "Un cadeau défectueux est-il encore couvert par la garantie?",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Oui, dans la plupart des cas : la garantie est attachée à l'achat du produit, pas à la personne qui l'utilise. Ce qui bloque, c'est rarement la garantie elle-même ; c'est la preuve. La personne qui a reçu le cadeau a le produit, la boîte et parfois un reçu-cadeau. Le reçu original, la carte de paiement et le courriel de commande sont chez la personne qui a acheté."
+          },
+          {
+            "type": "p",
+            "text": "Les magasins le disent clairement. Chez Walmart, « votre reçu de caisse constitue votre garantie ». Canadian Tire prévient que les retours, les échanges ou les garanties sur un article sans reçu peuvent ne pas être acceptés (page consultée en anglais). Le Bureau de la consommation du Canada rappelle qu'une réclamation demande les renseignements sur la garantie et les reçus de vente originaux."
+          },
+          {
+            "type": "p",
+            "text": "Il faut aussi distinguer deux choses. Le **retour** permet de rapporter un cadeau qui ne plaît pas, dans un délai court, souvent avec un reçu-cadeau (voir notre guide pour [retourner un cadeau](/blog/retourner-cadeau-noel)). La **garantie** sert quand le cadeau brise ou ne fonctionne pas : elle dure plus longtemps, mais elle donne une réparation, un remplacement ou un échange, pas un remboursement."
+          },
+          {
+            "type": "callout",
+            "tone": "info",
+            "title": "Certaines garanties visent l'acheteur initial",
+            "text": "Le bureau de protection du consommateur du Manitoba prévient que certaines garanties limitent leur protection à l'acheteur d'origine, et conseille de demander au vendeur sa politique sur les cadeaux (page en anglais). Lisez les conditions de la garantie du produit avant de jeter quoi que ce soit."
+          }
+        ]
+      },
+      {
+        "heading": "La garantie compte à partir de l'achat, pas de Noël",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "La garantie d'un fabricant commence à la date d'achat par l'acheteur initial, pas au jour où le cadeau est déballé. Les trois fabricants que nous avons vérifiés l'écrivent presque de la même façon :"
+          },
+          {
+            "type": "table",
+            "caption": "Point de départ et preuve demandée (pages officielles consultées le 1er janvier 2027)",
+            "headers": [
+              "Fabricant",
+              "Point de départ de la garantie",
+              "Ce qui est demandé"
+            ],
+            "rows": [
+              [
+                "Apple",
+                "« un (1) an à compter de la date de l'achat au détail par l'utilisateur final initial »",
+                "Apple « peut exiger » la preuve d'achat ; pour corriger une date de couverture, le reçu doit montrer l'appareil, la date d'achat, un numéro de facture, le prix, le revendeur et, s'il y a lieu, le numéro de série"
+              ],
+              [
+                "Samsung",
+                "La période commence à la date d'achat par l'acheteur original (page en anglais)",
+                "Avoir en main le numéro de modèle, le numéro de série et la date d'achat pour appeler le service à la clientèle"
+              ],
+              [
+                "Nintendo (consoles)",
+                "12 mois à compter de la date d'achat, pour l'acheteur original (page en anglais)",
+                "La date d'achat enregistrée à la caisse, ou une preuve que le produit a été acheté dans les 12 derniers mois"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Concrètement, un cadeau acheté le 27 novembre 2026 avec une garantie d'un an est couvert jusqu'au 27 novembre 2027, pas jusqu'au 25 décembre 2027. À Noël, 28 jours de garantie étaient déjà passés (notre calcul). Pour un cadeau acheté tôt, l'écart est bien plus grand : c'est ce que montrent nos reçus de test, plus bas."
+          },
+          {
+            "type": "p",
+            "text": "Vous ne connaissez pas la date d'achat? C'est justement l'information qu'il faut demander à la personne qui a offert le cadeau. Notre guide pour [savoir si un article est encore sous garantie](/blog/article-encore-sous-garantie) explique où la trouver sur le produit et chez le fabricant."
+          }
+        ]
+      },
+      {
+        "heading": "Le reçu-cadeau suffit-il pour la garantie?",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Pas toujours : le reçu-cadeau est fait pour le retour, et il cache souvent ce qu'une garantie demande. Il sert à rapporter l'article au magasin sans révéler le prix. Chez Best Buy, un article retourné avec un reçu-cadeau est remboursé sur une carte-cadeau Best Buy ; sans reçu-cadeau, la personne qui a acheté peut venir en magasin confirmer ses renseignements (page consultée en anglais)."
+          },
+          {
+            "type": "p",
+            "text": "Pour une garantie, la preuve doit souvent montrer plus. Apple, qui ne communique pas la valeur d'un cadeau au destinataire « sauf en cas de retour ou d'échange », demande un reçu qui indique le prix et un numéro de facture quand il faut corriger la date de couverture d'un appareil. Nintendo demande de prouver la date d'achat. Un reçu-cadeau sans prix peut donc ne pas suffire : vérifiez auprès du fabricant avant de compter dessus."
+          },
+          {
+            "type": "figure",
+            "src": "/images/blog/garantie-cadeau-sans-recu/preuves-fr.png",
+            "width": 1200,
+            "height": 675,
+            "alt": "Deux colonnes : ce que la personne qui a reçu le cadeau possède (produit, numéro de série, boîte, reçu-cadeau sans prix) et ce que la personne qui a acheté possède (reçu original avec date, prix et numéro, carte de paiement, courriel de commande ou de livraison), reliées à ce que demandent Apple, Samsung, Nintendo et la garantie de bon fonctionnement",
+            "caption": "Qui a quelle preuve : la garantie demande surtout ce qui est resté chez l'acheteur. Sources : Apple, Samsung, Nintendo, OPC, consultés le 1er janvier 2027."
+          }
+        ]
+      },
+      {
+        "heading": "Ce que nous avons constaté sur nos reçus de test",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Sur nos 17 reçus de test, les articles qui se donnent souvent en cadeau ont une garantie qui dure bien après leur délai de retour, et aucun reçu ne l'imprime. Voici cinq lignes réelles, telles qu'imprimées, avec le produit que ReFound leur a associé et la garantie trouvée :"
+          },
+          {
+            "type": "table",
+            "caption": "Cinq articles de nos reçus de test, au 1er janvier 2027 (garantie associée par ReFound ; fin = date d'achat + durée)",
+            "headers": [
+              "Ligne imprimée",
+              "Produit",
+              "Achat",
+              "Retour estimé fini le",
+              "Garantie (fabricant)"
+            ],
+            "rows": [
+              [
+                "LEGO Creator Araigné (Bureau en Gros)",
+                "LEGO Creator 3-in-1 Spider (31114)",
+                "19 juin 2025",
+                "19 juillet 2025",
+                "2 ans, jusqu'au 19 juin 2027"
+              ],
+              [
+                "BTS Lenny étui à cra (Bureau en Gros)",
+                "Étui à crayons ZIPIT Lenny",
+                "19 juin 2025",
+                "19 juillet 2025",
+                "À vie"
+              ],
+              [
+                "EQ.H.R RW 4P 21 (Canadian Tire)",
+                "Jambières, gant et bloqueur de gardien de but de hockey de ruelle",
+                "3 mai 2026",
+                "1er août 2026",
+                "1 an, jusqu'au 3 mai 2027"
+              ],
+              [
+                "BOUTEILLE (Walmart)",
+                "Bouteille inox Minecraft Zak Designs, 13,5 oz",
+                "26 mai 2026",
+                "24 août 2026",
+                "1 an, jusqu'au 26 mai 2027"
+              ],
+              [
+                "CER ES 5QT (Walmart)",
+                "Faitout T-fal Céramique Essential, 5 pintes",
+                "26 mai 2026",
+                "24 août 2026",
+                "1 an, jusqu'au 26 mai 2027"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Les cinq sont encore garantis aujourd'hui, et les cinq ne se retournent plus depuis des mois. Si l'un d'eux avait été offert, la personne qui l'utilise aurait eu le jouet ou la bouteille, mais pas la ligne « EQ.H.R RW 4P 21 » ni « BOUTEILLE », qui ne disent même pas ce qui a été acheté. Sur l'ensemble du kit, 42 lignes sur 258 ont une garantie trouvée, alors qu'aucun de ces reçus n'imprime la garantie de l'article ; au 29 décembre 2026, 30 lignes étaient encore couvertes, pour 512,20 $ d'achats, toutes après la fin de leur délai de retour."
+          },
+          {
+            "type": "p",
+            "text": "Autre constat : plus un cadeau est acheté tôt, plus sa garantie est entamée le jour où on le déballe. Le LEGO acheté en juin 2025 et offert à Noël 2026 n'aurait eu que 176 jours de garantie devant lui sur 730 (notre calcul)."
+          }
+        ]
+      },
+      {
+        "heading": "Au Québec : la loi suit le bien, pas seulement l'acheteur",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Au Québec, certaines garanties de la loi peuvent être exercées par la personne qui obtient le bien après le premier acheteur. La Loi sur la protection du consommateur parle du « consommateur acquéreur subséquent du bien » : il peut exercer contre le fabricant le recours pour vice caché (article 53) et les recours fondés sur les articles 37, 38 et 39 (bien apte à son usage, durée raisonnable, pièces et réparation), par l'article 54."
+          },
+          {
+            "type": "p",
+            "text": "La garantie de bon fonctionnement va dans le même sens. Elle s'applique aux biens neufs achetés ou loués à partir du 5 octobre 2026, à compter de la livraison, et selon l'Office de la protection du consommateur, elle « suit » le bien : le fabricant et le commerçant doivent la respecter pour un consommateur qui l'achète usagé, tant qu'elle est en vigueur (article 38.6)."
+          },
+          {
+            "type": "table",
+            "caption": "Garantie de bon fonctionnement (Québec, biens neufs achetés ou loués à partir du 5 octobre 2026)",
+            "headers": [
+              "Bien",
+              "Durée à compter de la livraison"
+            ],
+            "rows": [
+              [
+                "Ordinateur portable ou de bureau, console de jeu vidéo, téléphone cellulaire, tablette électronique",
+                "3 ans"
+              ],
+              [
+                "Téléviseur",
+                "4 ans"
+              ],
+              [
+                "Laveuse, sécheuse, lave-vaisselle",
+                "5 ans"
+              ],
+              [
+                "Cuisinière, réfrigérateur, congélateur, climatiseur, thermopompe",
+                "6 ans"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "La loi ne nomme pas les cadeaux : si votre situation n'est pas claire, l'Office de la protection du consommateur peut vous renseigner. Pour prouver la date de livraison, Québec.ca suggère de garder tout document qui l'indique : facture, courriel de confirmation ou de suivi de livraison, bon de livraison ou reçu. Vous pouvez vous adresser au commerçant ou au fabricant, à votre choix, et le commerçant ne peut pas exiger que vous passiez par le fabricant. Détails dans notre guide de la [garantie de bon fonctionnement](/blog/garantie-bon-fonctionnement-quebec)."
+          },
+          {
+            "type": "callout",
+            "tone": "warning",
+            "title": "La garantie ne prolonge pas le retour",
+            "text": "Une garantie, même légale, ne vous donne pas le droit de rapporter un cadeau qui ne plaît pas. Elle sert quand le bien est défectueux ou ne dure pas une durée raisonnable, et le recours est la réparation, le remplacement ou l'échange selon le cas."
+          }
+        ]
+      },
+      {
+        "heading": "Cadeau brisé sans reçu : quoi faire, dans l'ordre",
+        "blocks": [
+          {
+            "type": "steps",
+            "items": [
+              "**Vérifiez si le retour est encore possible.** Avec un reçu-cadeau, un échange peut être plus simple qu'une garantie, si le délai n'est pas passé. Les délais par magasin sont dans notre guide pour [retourner un cadeau](/blog/retourner-cadeau-noel).",
+              "**Trouvez la garantie du produit.** Regardez la boîte, le guide d'utilisation ou la fiche du produit chez le fabricant : le reçu ne l'indique presque jamais.",
+              "**Demandez à la personne qui a offert le cadeau une copie du reçu original** (photo ou courriel de commande), pas seulement le reçu-cadeau. Si elle préfère ne pas montrer le prix, elle peut faire la demande elle-même ou venir avec vous ; un reçu dont le prix est caché risque de ne pas suffire chez certains fabricants.",
+              "**Si le reçu est perdu**, la personne qui a acheté peut demander une recherche de reçu avec sa carte : chez Canadian Tire, elle vaut pour les achats par carte de crédit ou de débit faits dans les 90 jours. Notre guide pour [obtenir une copie d'un reçu perdu](/blog/copie-recu-perdu) détaille les autres options.",
+              "**Contactez le fabricant** avec le numéro de modèle, le numéro de série et la date d'achat, ou apportez le produit au magasin : chez Walmart, on apporte le reçu au magasin le plus proche pour une garantie du fabricant.",
+              "**Au Québec, gardez la preuve de livraison** pour la garantie de bon fonctionnement, et adressez-vous au commerçant ou au fabricant. Notre guide de [réclamation de garantie](/blog/reclamation-garantie) explique quoi apporter et quoi faire en cas de refus."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Vous offrez un cadeau? Gardez la preuve pour l'autre",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "La personne qui offre un cadeau garde, sans le savoir, la garantie de quelqu'un d'autre pendant des années. Quelques gestes à l'achat règlent la plupart des problèmes :"
+          },
+          {
+            "type": "bullets",
+            "items": [
+              "Demandez un reçu-cadeau pour le retour, **et gardez le reçu original** pour la garantie.",
+              "Gardez le courriel de commande et de livraison d'un achat en ligne : au Québec, la garantie de bon fonctionnement part de la livraison.",
+              "Numérisez le reçu en rentrant, avant que le papier thermique pâlisse.",
+              "Après le délai de retour, quand le prix n'a plus d'importance, envoyez une copie du reçu à la personne qui utilise le cadeau."
+            ]
+          },
+          {
+            "type": "p",
+            "text": "C'est là que ReFound aide. Vous numérisez le reçu gratuitement, même un long reçu en plusieurs photos ; ReFound associe un nom de produit aux lignes abrégées et affiche la date limite de retour estimée (selon la politique générale du magasin, pas les exceptions par catégorie) et la garantie, quand l'information est disponible. Vous pouvez ensuite partager ce reçu avec la personne qui a reçu le cadeau (on partage un reçu à la fois). Avec ReFound Pro (4,99 $ par mois ou 39,99 $ par an), un rappel arrive 30 jours avant la fin d'une garantie. Voir notre page sur [l'application de garanties](/application-garanties) et nos [tarifs](/tarifs)."
+          }
+        ]
+      }
+    ],
+    "faqTitle": "Questions fréquentes",
+    "faq": [
+      {
+        "q": "Peut-on faire réparer un cadeau sous garantie sans le reçu?",
+        "a": "Souvent, il faut une preuve d'achat datée, et c'est la personne qui a acheté qui l'a. Demandez-lui une copie du reçu original ou du courriel de commande. Sans aucune preuve, le magasin ou le fabricant peut refuser : Canadian Tire prévient que les garanties sur un article sans reçu peuvent ne pas être acceptées."
+      },
+      {
+        "q": "Le reçu-cadeau sert-il de preuve d'achat pour la garantie?",
+        "a": "Pas toujours. Le reçu-cadeau est fait pour le retour et cache le prix. Certains fabricants demandent un reçu qui montre le prix, la date et un numéro de facture, comme Apple pour corriger une date de couverture. Vérifiez auprès du fabricant, et gardez le reçu original."
+      },
+      {
+        "q": "La garantie d'un cadeau commence-t-elle le jour où on le reçoit?",
+        "a": "Non. La garantie du fabricant compte à partir de la date d'achat par l'acheteur initial (Apple, Samsung, Nintendo l'écrivent ainsi). Au Québec, la garantie de bon fonctionnement part de la livraison du bien, pas du jour où il est offert."
+      },
+      {
+        "q": "La garantie est-elle transférable à la personne qui reçoit le cadeau?",
+        "a": "Ça dépend de la garantie : certaines limitent la protection à l'acheteur d'origine. Au Québec, la loi permet au « consommateur acquéreur subséquent du bien » d'exercer certains recours contre le fabricant, et la garantie de bon fonctionnement suit le bien. Lisez les conditions du fabricant, et renseignez-vous auprès de l'Office de la protection du consommateur en cas de doute."
+      },
+      {
+        "q": "Faut-il montrer le prix d'un cadeau pour une réclamation de garantie?",
+        "a": "Parfois. Si la personne qui a offert le cadeau ne veut pas montrer le prix, elle peut faire la demande elle-même ou vous accompagner. Une fois le délai de retour passé, partager une copie complète du reçu est souvent le plus simple."
+      }
+    ],
+    "ctaTitle": "Le reçu du cadeau, prêt le jour où il brise",
+    "ctaBody": "Numérisez le reçu original en rentrant du magasin : ReFound garde la preuve d'achat, affiche la garantie quand l'information est disponible, et vous pouvez partager le reçu avec la personne qui a reçu le cadeau. Gratuit sur iPhone et Android.",
+    "relatedTitle": "Pour aller plus loin",
+    "related": [
+      {
+        "label": "Retourner un cadeau",
+        "href": "/blog/retourner-cadeau-noel",
+        "desc": "Reçu-cadeau, délais et jours sans retour."
+      },
+      {
+        "label": "Réclamation de garantie",
+        "href": "/blog/reclamation-garantie",
+        "desc": "À qui s'adresser et quoi apporter."
+      },
+      {
+        "label": "Garantie de bon fonctionnement au Québec",
+        "href": "/blog/garantie-bon-fonctionnement-quebec",
+        "desc": "Durées et preuves à garder."
+      },
+      {
+        "label": "Partager un reçu avec sa famille",
+        "href": "/blog/partager-recu-conjoint-famille",
+        "desc": "Quand la personne qui a le reçu n'est pas celle qui a le produit."
+      },
+      {
+        "label": "Application de reçus pour familles",
+        "href": "/application-recus-famille",
+        "desc": "Les reçus d'un foyer, retrouvés par tous."
+      }
+    ],
+    "sourcesTitle": "Sources",
+    "factCheckLabel": "Faits vérifiés le 1er janvier 2027",
+    "sources": [
+      {
+        "label": "Garantie limitée d'un (1) an d'Apple (Canada) : durée, acheteur initial, preuve d'achat, résidents du Québec",
+        "publisher": "Apple",
+        "url": "https://www.apple.com/legal/warranty/products/warranty-canada-french.html",
+        "accessed": "2027-01-01"
+      },
+      {
+        "label": "Apple One (1) Year Limited Warranty (Canada, page en anglais)",
+        "publisher": "Apple",
+        "url": "https://www.apple.com/legal/warranty/products/warranty-canada-english.html",
+        "accessed": "2027-01-01"
+      },
+      {
+        "label": "Mettre à jour sa preuve d'achat : ce que le reçu doit indiquer (page en anglais)",
+        "publisher": "Apple",
+        "url": "https://support.apple.com/102261",
+        "accessed": "2027-01-01"
+      },
+      {
+        "label": "Cadeaux : la valeur du cadeau n'est pas communiquée au destinataire",
+        "publisher": "Apple (Canada)",
+        "url": "https://www.apple.com/ca_smb_fr/shop/help/gifting",
+        "accessed": "2027-01-01"
+      },
+      {
+        "label": "What is covered in your warranty (page en anglais)",
+        "publisher": "Samsung Canada",
+        "url": "https://www.samsung.com/ca/support/warranty/",
+        "accessed": "2027-01-01"
+      },
+      {
+        "label": "Warranty and Service Information (États-Unis et Canada, page en anglais)",
+        "publisher": "Nintendo",
+        "url": "https://nintendo.com/consumer/manuals/warrantyinfo.jsp",
+        "accessed": "2027-01-01"
+      },
+      {
+        "label": "Returning or Exchanging Gifts (page en anglais)",
+        "publisher": "Best Buy Canada",
+        "url": "https://www.bestbuy.ca/en-ca/help/holiday-shopping-at-best-buy/returning-or-exchanging-gifts",
+        "accessed": "2027-01-01"
+      },
+      {
+        "label": "Returns (retours, garanties sans reçu, recherche de reçu de 90 jours ; page en anglais)",
+        "publisher": "Canadian Tire",
+        "url": "https://www.canadiantire.ca/en/customer-service/returns.html",
+        "accessed": "2027-01-01"
+      },
+      {
+        "label": "Garanties (« Votre reçu de caisse constitue votre garantie »)",
+        "publisher": "Walmart Canada",
+        "url": "https://www.walmart.ca/fr/help/article/garanties/631efb5a8baf431f8c2cb5e5196f5213",
+        "accessed": "2027-01-01"
+      },
+      {
+        "label": "Garanties",
+        "publisher": "Bureau de la consommation, Gouvernement du Canada",
+        "url": "https://ised-isde.canada.ca/site/bureau-consommation/fr/marche-daujourdhui/garanties",
+        "accessed": "2027-01-01"
+      },
+      {
+        "label": "Warranties and Guarantees (page en anglais)",
+        "publisher": "Consumer Protection Office, Manitoba",
+        "url": "https://gov.mb.ca/cca/cpo/warranties.html",
+        "accessed": "2027-01-01"
+      },
+      {
+        "label": "Loi sur la protection du consommateur (RLRQ, c. P-40.1), art. 38.6, 53 et 54",
+        "publisher": "LégisQuébec",
+        "url": "https://legisquebec.gouv.qc.ca/fr/pdf/lc/P-40.1.pdf",
+        "accessed": "2027-01-01"
+      },
+      {
+        "label": "New protections : garantie de bon fonctionnement (durées, livraison, la garantie suit le bien ; page en anglais)",
+        "publisher": "Office de la protection du consommateur",
+        "url": "https://www.opc.gouv.qc.ca/en/consumer/new-protections",
+        "accessed": "2027-01-01"
+      },
+      {
+        "label": "Legal Warranties That Apply to All Goods (le commerçant ne peut pas exiger qu'on passe par le fabricant ; page en anglais)",
+        "publisher": "Office de la protection du consommateur",
+        "url": "https://www.opc.gouv.qc.ca/en/consumer/topic/warranties/applying-warranty/application-legal-warranties/",
+        "accessed": "2027-01-01"
+      },
+      {
+        "label": "Des appareils qui marchent : découvrez une nouvelle garantie gratuite (documents qui indiquent la date de livraison)",
+        "publisher": "Gouvernement du Québec",
+        "url": "https://www.quebec.ca/nouvelles/actualites/details/des-appareils-qui-marchent-decouvrez-une-nouvelle-garantie-gratuite-72648",
+        "accessed": "2027-01-01"
+      },
+      {
+        "label": "La garantie de bon fonctionnement des électroménagers et appareils électroniques",
+        "publisher": "Éducaloi",
+        "url": "https://educaloi.qc.ca/capsules/la-garantie-de-bon-fonctionnement-des-electromenagers-et-appareils-electroniques/",
+        "accessed": "2027-01-01"
+      }
+    ]
+  },
+  "en": {
+    "metaTitle": "Warranty on a Gift Without a Receipt: What to Do | ReFound",
+    "metaDescription": "A broken gift is often still under warranty, but the warranty starts at purchase and needs the buyer's receipt. Gift receipts, Quebec law, 5 real examples.",
+    "keywords": "warranty on a gift without receipt, gift warranty, warranty for a gifted item, defective gift no receipt, broken gift after Christmas, gift receipt warranty, proof of purchase gift, warranty original purchaser, transferable warranty, Quebec legal warranty, warranty of good working order",
+    "category": "How-to guide",
+    "date": "January 1, 2027",
+    "readingTime": "8 min read",
+    "breadcrumb": "Gift warranty",
+    "eyebrow": "Warranties",
+    "h1": "Warranty on a Gift Without a Receipt: How to Make It Count",
+    "card": {
+      "title": "Warranty on a gift without a receipt: what to do",
+      "subtitle": "The warranty starts at purchase and needs the buyer's proof. What Apple, Samsung, Nintendo and Quebec law say, with 5 real receipts."
+    },
+    "coverAlt": "A gift box tied by a ribbon to a receipt left on the other side, with a warranty shield between them",
+    "intro": [
+      "A defective gift is often still covered by the manufacturer's warranty, even after the return window. But that warranty counts from the purchase, not from the day you received the gift, and it asks for proof of purchase that only the buyer has. A gift receipt is mainly for returns: for a warranty, ask for a copy of the original receipt, or have the buyer make the claim with you.",
+      "In Quebec, the law goes further: it lets a “consommateur acquéreur subséquent du bien” (a consumer who later acquires the good) use its remedies against the manufacturer, and according to the Office de la protection du consommateur, the warranty of good working order “follows” the good. Here is what Apple, Samsung and Nintendo warranties say, what a gift receipt doesn't show, and five items from our test receipts that are still under warranty today although their return window closed months ago."
+    ],
+    "sections": [
+      {
+        "heading": "Is a defective gift still covered by the warranty?",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Yes, in most cases: the warranty is tied to the purchase of the product, not to the person using it. What gets in the way is rarely the warranty itself; it's the proof. The person who received the gift has the product, the box and sometimes a gift receipt. The original receipt, the payment card and the order email are with the person who bought it."
+          },
+          {
+            "type": "p",
+            "text": "Stores say so plainly. Walmart says your cash register receipt is your warranty (page read in French). At Canadian Tire, “returns, exchanges or warranties on an item without a receipt may not be accepted.” The Office of Consumer Affairs of Canada reminds you that a claim needs the warranty information and the original sales receipts."
+          },
+          {
+            "type": "p",
+            "text": "Two things need to be kept apart. A **return** lets you bring back a gift you don't like, within a short window, often with a gift receipt (see our guide to [returning gifts](/en/blog/returning-christmas-gifts)). A **warranty** is for when the gift breaks or doesn't work: it lasts longer, but it gives a repair, a replacement or an exchange, not a refund."
+          },
+          {
+            "type": "callout",
+            "tone": "info",
+            "title": "Some warranties cover the original purchaser only",
+            "text": "Manitoba's Consumer Protection Office warns that some warranties limit protection to the original purchaser, and suggests asking the salesperson for the store's policy on gifts. Read the product's warranty terms before throwing anything out."
+          }
+        ]
+      },
+      {
+        "heading": "The warranty counts from the purchase, not from Christmas",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "A manufacturer's warranty starts on the original purchaser's date of purchase, not on the day the gift is unwrapped. The three manufacturers we checked word it almost the same way:"
+          },
+          {
+            "type": "table",
+            "caption": "Start date and proof requested (official pages read on January 1, 2027)",
+            "headers": [
+              "Manufacturer",
+              "When the warranty starts",
+              "What is asked for"
+            ],
+            "rows": [
+              [
+                "Apple",
+                "“one (1) year from the date of original retail purchase by the end-user purchaser”",
+                "Apple “may require” proof of purchase; to correct a coverage date, the receipt must show the device, purchase date, an invoice number, the price, the reseller and, where applicable, the serial number"
+              ],
+              [
+                "Samsung",
+                "The period “commences upon the date of purchase by the original purchaser”",
+                "Have the model number, serial number and date of purchase ready when calling customer care"
+              ],
+              [
+                "Nintendo (consoles)",
+                "“twelve (12) months from the date of purchase”, for the original purchaser",
+                "The purchase date registered at point of sale, or proof that the product was bought within the last 12 months"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "In practice, a gift bought on November 27, 2026 with a one-year warranty is covered until November 27, 2027, not December 25, 2027. By Christmas, 28 days of warranty were already gone (our calculation). For a gift bought early, the gap is much wider: our test receipts show it below."
+          },
+          {
+            "type": "p",
+            "text": "Don't know the purchase date? That's exactly what to ask the person who gave you the gift. Our guide on [how to tell if something is still under warranty](/en/blog/is-it-still-under-warranty) explains where to find it on the product and with the manufacturer."
+          }
+        ]
+      },
+      {
+        "heading": "Is a gift receipt enough for a warranty claim?",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Not always: a gift receipt is made for returns, and it often hides what a warranty asks for. It lets you bring the item back without revealing the price. At Best Buy, an item returned with a gift receipt is refunded on a Best Buy gift card; without a gift receipt, the gift giver can come in-store to confirm their information."
+          },
+          {
+            "type": "p",
+            "text": "For a warranty, the proof often has to show more. Apple, which doesn't share a gift's value with the recipient except for a return or exchange (page read in French), asks for a receipt showing the price and an invoice number when a device's coverage date needs correcting. Nintendo asks you to prove the purchase date. A gift receipt without a price may therefore not be enough: check with the manufacturer before counting on it."
+          },
+          {
+            "type": "figure",
+            "src": "/images/blog/garantie-cadeau-sans-recu/preuves-en.png",
+            "width": 1200,
+            "height": 675,
+            "alt": "Two columns: what the gift recipient has (product, serial number, box, gift receipt without price) and what the buyer has (original receipt with date, price and number, payment card, order or delivery email), linked to what Apple, Samsung, Nintendo and the warranty of good working order ask for",
+            "caption": "Who holds which proof: a warranty mostly asks for what stayed with the buyer. Sources: Apple, Samsung, Nintendo, OPC, read January 1, 2027."
+          }
+        ]
+      },
+      {
+        "heading": "What we found on our test receipts",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "On our 17 test receipts, the kind of items people often give as gifts have a warranty that lasts well past their return window, and no receipt prints it. Here are five real lines, as printed, with the product ReFound matched to them and the warranty found:"
+          },
+          {
+            "type": "table",
+            "caption": "Five items from our test receipts, as of January 1, 2027 (warranty matched by ReFound; end = purchase date + length)",
+            "headers": [
+              "Printed line",
+              "Product",
+              "Purchase",
+              "Estimated return ended",
+              "Warranty (manufacturer)"
+            ],
+            "rows": [
+              [
+                "LEGO Creator Araigné (Staples)",
+                "LEGO Creator 3-in-1 Spider (31114)",
+                "June 19, 2025",
+                "July 19, 2025",
+                "2 years, until June 19, 2027"
+              ],
+              [
+                "BTS Lenny étui à cra (Staples)",
+                "ZIPIT Lenny pencil case",
+                "June 19, 2025",
+                "July 19, 2025",
+                "Lifetime"
+              ],
+              [
+                "EQ.H.R RW 4P 21 (Canadian Tire)",
+                "Street hockey goalie pads, glove and blocker",
+                "May 3, 2026",
+                "August 1, 2026",
+                "1 year, until May 3, 2027"
+              ],
+              [
+                "BOUTEILLE (Walmart)",
+                "Zak Designs Minecraft stainless bottle, 13.5 oz",
+                "May 26, 2026",
+                "August 24, 2026",
+                "1 year, until May 26, 2027"
+              ],
+              [
+                "CER ES 5QT (Walmart)",
+                "T-fal Ceramic Essential 5-quart Dutch oven",
+                "May 26, 2026",
+                "August 24, 2026",
+                "1 year, until May 26, 2027"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "All five are still under warranty today, and none of them can be returned anymore. Had one been a gift, the person using it would have the toy or the bottle, but not the line “EQ.H.R RW 4P 21” or “BOUTEILLE”, which don't even say what was bought. Across the whole kit, 42 of 258 lines have a warranty found, yet none of these receipts prints an item's warranty; on December 29, 2026, 30 lines were still covered, for $512.20 of purchases, all past their return window."
+          },
+          {
+            "type": "p",
+            "text": "Another finding: the earlier a gift is bought, the more of its warranty is used up by the day it's unwrapped. The LEGO bought in June 2025 and given at Christmas 2026 would have had only 176 of its 730 warranty days left (our calculation)."
+          }
+        ]
+      },
+      {
+        "heading": "In Quebec: the law follows the good, not just the buyer",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "In Quebec, some legal warranties can be used by the person who gets the good after the first buyer. The Consumer Protection Act refers to the “consommateur acquéreur subséquent du bien” (subsequent purchaser): they can use the latent-defect remedy against the manufacturer (section 53) and the remedies based on sections 37, 38 and 39 (fitness for use, reasonable durability, parts and repairs), through section 54."
+          },
+          {
+            "type": "p",
+            "text": "The warranty of good working order points the same way. It applies to new goods bought or leased on or after October 5, 2026, from delivery, and according to the Office de la protection du consommateur, it “follows” the good: the manufacturer and the merchant must honour it for a consumer who buys it used, while it is still in force (section 38.6)."
+          },
+          {
+            "type": "table",
+            "caption": "Warranty of good working order (Quebec, new goods bought or leased on or after October 5, 2026)",
+            "headers": [
+              "Good",
+              "Length from delivery"
+            ],
+            "rows": [
+              [
+                "Laptop or desktop computer, game console, cell phone, tablet",
+                "3 years"
+              ],
+              [
+                "Television",
+                "4 years"
+              ],
+              [
+                "Washer, dryer, dishwasher",
+                "5 years"
+              ],
+              [
+                "Stove, refrigerator, freezer, air conditioner, heat pump",
+                "6 years"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "The law doesn't mention gifts: if your situation isn't clear, the Office de la protection du consommateur can help. To prove the delivery date, Québec.ca suggests keeping any document that shows it: invoice, delivery confirmation or tracking email, delivery slip or receipt. You can go to the merchant or the manufacturer, your choice, and the merchant cannot require you to deal with the manufacturer. Details in our guide to the [warranty of good working order](/en/blog/quebec-warranty-of-good-working-order)."
+          },
+          {
+            "type": "callout",
+            "tone": "warning",
+            "title": "A warranty doesn't extend the return window",
+            "text": "A warranty, even a legal one, doesn't let you bring back a gift you don't like. It applies when the good is defective or doesn't last a reasonable time, and the remedy is a repair, replacement or exchange, depending on the case."
+          }
+        ]
+      },
+      {
+        "heading": "Broken gift, no receipt: what to do, in order",
+        "blocks": [
+          {
+            "type": "steps",
+            "items": [
+              "**Check whether a return is still possible.** With a gift receipt, an exchange may be simpler than a warranty claim, if the window hasn't closed. Store windows are in our guide to [returning gifts](/en/blog/returning-christmas-gifts).",
+              "**Find the product's warranty.** Look at the box, the user guide or the manufacturer's product page: the receipt almost never shows it.",
+              "**Ask the gift giver for a copy of the original receipt** (a photo or the order email), not just the gift receipt. If they'd rather not show the price, they can make the claim themselves or come with you; a receipt with the price hidden may not be enough for some manufacturers.",
+              "**If the receipt is lost**, the buyer can ask for a receipt look-up with their card: at Canadian Tire, it works for credit or debit card purchases within 90 days. Our guide to [getting a copy of a lost receipt](/en/blog/lost-receipt-copy) covers other options.",
+              "**Contact the manufacturer** with the model number, serial number and purchase date, or bring the product to the store: at Walmart, you bring the receipt to the nearest store for a manufacturer's warranty.",
+              "**In Quebec, keep the proof of delivery** for the warranty of good working order, and go to the merchant or the manufacturer. Our [warranty claim guide](/en/blog/how-to-make-a-warranty-claim) explains what to bring and what to do if you're turned down."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Giving a gift? Keep the proof for them",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Whoever gives a gift is, without knowing it, holding someone else's warranty for years. A few habits at purchase solve most problems:"
+          },
+          {
+            "type": "bullets",
+            "items": [
+              "Ask for a gift receipt for the return, **and keep the original receipt** for the warranty.",
+              "Keep the order and delivery emails for an online purchase: in Quebec, the warranty of good working order starts at delivery.",
+              "Scan the receipt when you get home, before the thermal paper fades.",
+              "Once the return window has passed and the price no longer matters, send a copy of the receipt to the person using the gift."
+            ]
+          },
+          {
+            "type": "p",
+            "text": "That's where ReFound helps. You scan the receipt for free, even a long receipt in several photos; ReFound matches a product name to abbreviated lines and shows the estimated return deadline (based on the store's general policy, not category exceptions) and the warranty, when the information is available. You can then share that receipt with the person who received the gift (one receipt at a time). With ReFound Pro ($4.99 a month or $39.99 a year), a reminder comes 30 days before a warranty ends. See our [warranty tracker app](/en/warranty-tracker-app) page and [pricing](/en/pricing)."
+          }
+        ]
+      }
+    ],
+    "faqTitle": "Frequently asked questions",
+    "faq": [
+      {
+        "q": "Can I get a gift repaired under warranty without the receipt?",
+        "a": "You usually need dated proof of purchase, and the buyer has it. Ask them for a copy of the original receipt or the order email. With no proof at all, the store or manufacturer can refuse: at Canadian Tire, warranties on an item without a receipt “may not be accepted.”"
+      },
+      {
+        "q": "Does a gift receipt count as proof of purchase for a warranty?",
+        "a": "Not always. A gift receipt is made for returns and hides the price. Some manufacturers ask for a receipt that shows the price, date and an invoice number, as Apple does to correct a coverage date. Check with the manufacturer, and keep the original receipt."
+      },
+      {
+        "q": "Does a gift's warranty start on the day I receive it?",
+        "a": "No. A manufacturer's warranty counts from the original purchaser's date of purchase (Apple, Samsung and Nintendo word it this way). In Quebec, the warranty of good working order starts at delivery of the good, not on the day it's given."
+      },
+      {
+        "q": "Does the warranty transfer to the person who receives the gift?",
+        "a": "It depends on the warranty: some limit protection to the original purchaser. In Quebec, the law lets a subsequent purchaser (“consommateur acquéreur subséquent du bien”) use some remedies against the manufacturer, and the warranty of good working order follows the good. Read the manufacturer's terms, and ask the Office de la protection du consommateur if in doubt."
+      },
+      {
+        "q": "Do I have to show the gift's price for a warranty claim?",
+        "a": "Sometimes. If the gift giver doesn't want to show the price, they can make the claim themselves or come with you. Once the return window has passed, sharing a full copy of the receipt is often simplest."
+      }
+    ],
+    "ctaTitle": "The gift's receipt, ready the day it breaks",
+    "ctaBody": "Scan the original receipt when you get home: ReFound keeps the proof of purchase, shows the warranty when the information is available, and you can share the receipt with the person who received the gift. Free on iPhone and Android.",
+    "relatedTitle": "Keep reading",
+    "related": [
+      {
+        "label": "Returning gifts",
+        "href": "/en/blog/returning-christmas-gifts",
+        "desc": "Gift receipts, windows and no-return days."
+      },
+      {
+        "label": "How to make a warranty claim",
+        "href": "/en/blog/how-to-make-a-warranty-claim",
+        "desc": "Who to contact and what to bring."
+      },
+      {
+        "label": "Quebec warranty of good working order",
+        "href": "/en/blog/quebec-warranty-of-good-working-order",
+        "desc": "Lengths and proof to keep."
+      },
+      {
+        "label": "Share a receipt with your family",
+        "href": "/en/blog/share-receipt-with-partner-family",
+        "desc": "When the person with the receipt isn't the one with the product."
+      },
+      {
+        "label": "Family receipt app",
+        "href": "/en/family-receipt-app",
+        "desc": "A household's receipts, findable by everyone."
+      }
+    ],
+    "sourcesTitle": "Sources",
+    "factCheckLabel": "Facts checked on January 1, 2027",
+    "sources": [
+      {
+        "label": "Apple One (1) Year Limited Warranty (Canada, French)",
+        "publisher": "Apple",
+        "url": "https://www.apple.com/legal/warranty/products/warranty-canada-french.html",
+        "accessed": "2027-01-01"
+      },
+      {
+        "label": "Apple One (1) Year Limited Warranty (Canada)",
+        "publisher": "Apple",
+        "url": "https://www.apple.com/legal/warranty/products/warranty-canada-english.html",
+        "accessed": "2027-01-01"
+      },
+      {
+        "label": "Update your proof of purchase: what the receipt must show",
+        "publisher": "Apple",
+        "url": "https://support.apple.com/102261",
+        "accessed": "2027-01-01"
+      },
+      {
+        "label": "Gifting: the gift's value is not shared with the recipient (French page)",
+        "publisher": "Apple (Canada)",
+        "url": "https://www.apple.com/ca_smb_fr/shop/help/gifting",
+        "accessed": "2027-01-01"
+      },
+      {
+        "label": "What is covered in your warranty",
+        "publisher": "Samsung Canada",
+        "url": "https://www.samsung.com/ca/support/warranty/",
+        "accessed": "2027-01-01"
+      },
+      {
+        "label": "Warranty and Service Information (U.S. and Canada)",
+        "publisher": "Nintendo",
+        "url": "https://nintendo.com/consumer/manuals/warrantyinfo.jsp",
+        "accessed": "2027-01-01"
+      },
+      {
+        "label": "Returning or Exchanging Gifts",
+        "publisher": "Best Buy Canada",
+        "url": "https://www.bestbuy.ca/en-ca/help/holiday-shopping-at-best-buy/returning-or-exchanging-gifts",
+        "accessed": "2027-01-01"
+      },
+      {
+        "label": "Returns (warranties without a receipt, 90-day receipt look-up)",
+        "publisher": "Canadian Tire",
+        "url": "https://www.canadiantire.ca/en/customer-service/returns.html",
+        "accessed": "2027-01-01"
+      },
+      {
+        "label": "Warranties (French page)",
+        "publisher": "Walmart Canada",
+        "url": "https://www.walmart.ca/fr/help/article/garanties/631efb5a8baf431f8c2cb5e5196f5213",
+        "accessed": "2027-01-01"
+      },
+      {
+        "label": "Warranties (French page)",
+        "publisher": "Bureau de la consommation, Gouvernement du Canada",
+        "url": "https://ised-isde.canada.ca/site/bureau-consommation/fr/marche-daujourdhui/garanties",
+        "accessed": "2027-01-01"
+      },
+      {
+        "label": "Warranties and Guarantees",
+        "publisher": "Consumer Protection Office, Manitoba",
+        "url": "https://gov.mb.ca/cca/cpo/warranties.html",
+        "accessed": "2027-01-01"
+      },
+      {
+        "label": "Consumer Protection Act (CQLR, c. P-40.1), ss. 38.6, 53 and 54 (French)",
+        "publisher": "LégisQuébec",
+        "url": "https://legisquebec.gouv.qc.ca/fr/pdf/lc/P-40.1.pdf",
+        "accessed": "2027-01-01"
+      },
+      {
+        "label": "New protections: warranty of good working order",
+        "publisher": "Office de la protection du consommateur",
+        "url": "https://www.opc.gouv.qc.ca/en/consumer/new-protections",
+        "accessed": "2027-01-01"
+      },
+      {
+        "label": "Legal Warranties That Apply to All Goods",
+        "publisher": "Office de la protection du consommateur",
+        "url": "https://www.opc.gouv.qc.ca/en/consumer/topic/warranties/applying-warranty/application-legal-warranties/",
+        "accessed": "2027-01-01"
+      },
+      {
+        "label": "New free warranty: documents showing the delivery date (French page)",
+        "publisher": "Gouvernement du Québec",
+        "url": "https://www.quebec.ca/nouvelles/actualites/details/des-appareils-qui-marchent-decouvrez-une-nouvelle-garantie-gratuite-72648",
+        "accessed": "2027-01-01"
+      },
+      {
+        "label": "The warranty of good working order for appliances and electronic devices (French page)",
+        "publisher": "Éducaloi",
+        "url": "https://educaloi.qc.ca/capsules/la-garantie-de-bon-fonctionnement-des-electromenagers-et-appareils-electroniques/",
+        "accessed": "2027-01-01"
+      }
+    ]
+  }
+}
