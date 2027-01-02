@@ -4,8 +4,8 @@
   "frPath": "/blog/politique-retour-walmart",
   "enPath": "/en/blog/walmart-return-policy",
   "datePublished": "2026-11-04T09:00:00-05:00",
-  "dateModified": "2026-11-18T18:00:00-05:00",
-  "lastFactCheck": "2026-11-04",
+  "dateModified": "2027-01-02T09:00:00-05:00",
+  "lastFactCheck": "2027-01-02",
   "cover": {
     "src": "/images/blog/politique-retour-walmart/cover.png",
     "width": 1200,
@@ -37,8 +37,8 @@
     "coverAlt": "Reçu stylisé avec des délais de retour de 14, 30 et 90 jours et la date du 24 janvier 2027",
     "intro": [
       "Réponse courte : chez Walmart Canada, presque tout article acheté avec une preuve d'achat valide peut être retourné ou remplacé dans les **90 jours**. L'électronique grand public (téléviseurs, ordinateurs, consoles, cellulaires déverrouillés, écouteurs…) et l'optique ont **30 jours**, et les cellulaires à contrat postpayé, **14 jours**.",
-      "Pour les Fêtes 2026, Walmart prolonge le délai des articles non ouverts achetés du 1er novembre au 25 décembre qui ont un délai de 30 jours : ils peuvent être retournés jusqu'au **24 janvier 2027**. Ce guide calcule, date par date, ce que ça change vraiment, et montre ce qui protège encore un téléviseur ou une console une fois le délai de retour passé.",
-      "Politique vérifiée sur walmart.ca le 4 novembre 2026. Elle peut changer : en cas de doute, la page officielle et votre magasin ont le dernier mot."
+      "Noël est passé : un article **non ouvert** acheté du 1er novembre au 25 décembre 2026, qui a normalement un délai de 30 jours, peut encore être retourné jusqu'au **24 janvier 2027**, selon la page des Fêtes de Walmart revérifiée le 2 janvier 2027. Un achat fait depuis le 26 décembre (Boxing Day compris) suit les délais normaux. Ce guide calcule, date par date, ce que ça change, et montre ce qui protège encore un téléviseur ou une console une fois le délai de retour passé.",
+      "Politique vérifiée sur walmart.ca le 4 novembre 2026, puis revérifiée le 2 janvier 2027. Elle peut changer : en cas de doute, la page officielle et votre magasin ont le dernier mot."
     ],
     "sections": [
       {
@@ -118,15 +118,15 @@
         ]
       },
       {
-        "heading": "Retours des Fêtes 2026 : jusqu'au 24 janvier 2027",
+        "heading": "Retours après les Fêtes 2026 : jusqu'au 24 janvier 2027",
         "blocks": [
           {
             "type": "p",
-            "text": "Les articles non ouverts achetés du 1er novembre au 25 décembre 2026 qui ont normalement un délai de 30 jours peuvent être retournés jusqu'au **24 janvier 2027**, avec une preuve d'achat. La prolongation vise les articles vendus par Walmart et ceux des vendeurs du Marché électronique expédiés par Walmart."
+            "text": "Les articles non ouverts achetés du 1er novembre au 25 décembre 2026 qui ont normalement un délai de retour de 30 jours peuvent être retournés jusqu'au **24 janvier 2027**, avec une preuve d'achat valide. La prolongation vise les articles vendus par Walmart et ceux des vendeurs du Marché électronique expédiés par Walmart. Au 2 janvier 2027, il reste donc 22 jours."
           },
           {
             "type": "p",
-            "text": "Trois exclusions sont prévues : les articles vendus **et** expédiés par un vendeur du Marché électronique, les appareils sans fil à contrat postpayé, et les articles en vente finale."
+            "text": "Trois exclusions sont prévues : les articles vendus **et** expédiés par un vendeur du Marché électronique, les appareils sans fil à forfait postpayé, et les articles en vente finale."
           },
           {
             "type": "h3",
@@ -142,11 +142,11 @@
             "width": 1200,
             "height": 675,
             "alt": "Calendrier des délais de retour Walmart pour des achats des Fêtes 2026 : un téléviseur acheté le 1er novembre passe d'un retour au 1er décembre au 24 janvier ; une tablette achetée le 24 décembre gagne un seul jour ; un jouet garde son délai de 90 jours ; un cellulaire à contrat reste à 14 jours",
-            "caption": "Délais calculés par ReFound à partir de la politique de walmart.ca, vérifiée le 4 novembre 2026. Articles non ouverts, achetés en magasin."
+            "caption": "Délais calculés par ReFound à partir de la politique de walmart.ca, vérifiée le 4 novembre 2026 et revérifiée le 2 janvier 2027. Articles non ouverts, achetés en magasin."
           },
           {
             "type": "table",
-            "caption": "Dates limites de retour calculées pour des achats chez Walmart à l'automne 2026",
+            "caption": "Dates limites de retour calculées pour des achats chez Walmart pendant les Fêtes 2026",
             "headers": [
               "Achat",
               "Délai normal",
@@ -189,12 +189,24 @@
                 "11 décembre 2026",
                 "Exclu",
                 "Aucun"
+              ],
+              [
+                "Écouteurs, 26 décembre (Boxing Day)",
+                "25 janvier 2027",
+                "Non applicable (achat après le 25 décembre)",
+                "Aucun"
+              ],
+              [
+                "Jouet (90 jours), 26 décembre",
+                "26 mars 2027",
+                "Non applicable",
+                "Aucun"
               ]
             ]
           },
           {
             "type": "p",
-            "text": "Deux conclusions pratiques. D'abord, un cadeau électronique acheté tôt en novembre profite le plus de la prolongation ; un achat de dernière minute n'y gagne presque rien. Ensuite, la prolongation exige un article **non ouvert** : une console déballée le 25 décembre ne bénéficie pas de cette règle."
+            "text": "Trois conclusions pratiques. D'abord, un cadeau électronique acheté tôt en novembre profite le plus de la prolongation ; un achat de dernière minute n'y gagne presque rien. Ensuite, la prolongation exige un article **non ouvert** : une console déballée le 25 décembre ne bénéficie pas de cette règle, et son délai normal de 30 jours est peut-être déjà passé. Enfin, un article électronique acheté le 26 décembre garde son délai normal de 30 jours : le 25 janvier 2027, un jour après la fin de la prolongation."
           },
           {
             "type": "callout",
@@ -327,6 +339,12 @@
             "text": "« CER ES 5QT » ne dit ni la marque ni qu'il s'agit d'un faitout T-fal garanti un an. ReFound garde la ligne imprimée et y associe, quand l'information est disponible, le produit nommé et sa garantie, avec sa date de fin. Ce sont les conditions du fabricant qui font foi. C'est un exemple réel : l'identification dépend du produit et des données disponibles."
           },
           {
+            "type": "callout",
+            "tone": "info",
+            "title": "Ce que nous avons constaté",
+            "text": "Sur le reçu réel Walmart de 40 lignes de nos reçus de test, ReFound a trouvé une garantie pour 4 articles seulement (70,38 $ sur 319,76 $). Ce sont pourtant ces 4 lignes qui rendent le reçu encore utile en 2027 : le retour a pris fin le 24 août 2026. Sur l'ensemble de nos reçus de test, 30 des 32 lignes qui ont une garantie de durée connue étaient encore couvertes le 29 décembre 2026, et le délai de retour de chacune était déjà passé. Un reçu se garde pour son article le mieux protégé, pas pour sa date d'achat."
+          },
+          {
             "type": "h3",
             "text": "La garantie de bon fonctionnement au Québec"
           },
@@ -395,7 +413,7 @@
             "items": [
               "Retrouvez la preuve d'achat : reçu papier pour un achat en magasin, historique d'achats ou courriel de reçu pour une commande en ligne.",
               "Repérez le délai de l'article : 90 jours, 30 jours pour l'électronique et l'optique, 14 jours pour un cellulaire à contrat.",
-              "Pour un achat du 1er novembre au 25 décembre, vérifiez si la prolongation au 24 janvier 2027 s'applique : article non ouvert, délai normal de 30 jours.",
+              "Pour un achat du 1er novembre au 25 décembre 2026, vérifiez si la prolongation jusqu'au 24 janvier 2027 s'applique : article non ouvert, délai normal de 30 jours. Un achat du 26 décembre ou après suit les délais normaux.",
               "Vérifiez qui a vendu l'article sur Walmart.ca : Walmart ou un vendeur du Marché électronique.",
               "Apportez la carte de paiement utilisée, surtout si vous avez payé par débit.",
               "Pour un gros article acheté en ligne, organisez une collecte au lieu de vous déplacer."
@@ -425,7 +443,11 @@
       },
       {
         "q": "Jusqu'à quand peut-on retourner un cadeau acheté chez Walmart pour les Fêtes 2026?",
-        "a": "Un article non ouvert acheté du 1er novembre au 25 décembre 2026 qui a un délai de 30 jours peut être retourné jusqu'au 24 janvier 2027. Les articles à 90 jours gardent leur délai normal, qui est plus long."
+        "a": "Un article non ouvert acheté du 1er novembre au 25 décembre 2026 qui a un délai de 30 jours peut être retourné jusqu'au 24 janvier 2027, avec une preuve d'achat. Les articles à 90 jours gardent leur délai normal, qui est plus long. Les cellulaires à forfait postpayé, les articles vendus et expédiés par un vendeur du Marché électronique et les ventes finales sont exclus."
+      },
+      {
+        "q": "Un achat du Boxing Day chez Walmart profite-t-il de la prolongation des Fêtes?",
+        "a": "Non. La prolongation vise les achats du 1er novembre au 25 décembre. Un article acheté le 26 décembre suit le délai normal : 30 jours pour l'électronique (jusqu'au 25 janvier 2027 pour un achat en magasin) et 90 jours pour la plupart des autres articles (jusqu'au 26 mars 2027)."
       },
       {
         "q": "Walmart accepte-t-il les retours sans reçu?",
@@ -462,19 +484,19 @@
         "label": "Politique de retour standard de Walmart Canada",
         "publisher": "Walmart Canada",
         "url": "https://walmart.ca/fr/help/article/politique-de-retour/ce1646b50ba449ffa27d48777e8fb459",
-        "accessed": "2026-11-04"
+        "accessed": "2027-01-02"
       },
       {
-        "label": "Holiday Return Policy (page consultée en anglais)",
+        "label": "Politique de retour pendant les Fêtes",
         "publisher": "Walmart Canada",
-        "url": "https://www.walmart.ca/en/help/article/holiday-return-policy/ec288f81bac241389fd290e4c76fb6e3",
-        "accessed": "2026-11-04"
+        "url": "https://www.walmart.ca/fr/help/article/politique-de-retour-pendant-les-fetes/1d51ced8477d49f8ad460f34b7aa14f0",
+        "accessed": "2027-01-02"
       },
       {
         "label": "Politique de retour du Marché électronique",
         "publisher": "Walmart Canada",
         "url": "https://www.walmart.ca/fr/help/article/politique-de-retour-du-marche-electronique/6d9705b4b87e4afa9c747337a55ffe8b",
-        "accessed": "2026-11-04"
+        "accessed": "2027-01-02"
       },
       {
         "label": "Refund timelines (en anglais)",
@@ -498,7 +520,7 @@
         "label": "Nouvelle garantie de bon fonctionnement en vigueur bientôt",
         "publisher": "Gouvernement du Québec",
         "url": "https://www.quebec.ca/nouvelles/actualites/details/nouvelle-garantie-de-bon-fonctionnement-en-vigueur-bientot-72462",
-        "accessed": "2026-11-04"
+        "accessed": "2027-01-02"
       },
       {
         "label": "Avis sur la garantie légale et la garantie de bon fonctionnement",
@@ -507,7 +529,7 @@
         "accessed": "2026-11-04"
       }
     ],
-    "factCheckLabel": "Faits vérifiés le 4 novembre 2026"
+    "factCheckLabel": "Faits vérifiés le 2 janvier 2027"
   },
   "en": {
     "metaTitle": "Walmart Canada Return Policy: Time Limits & 2026 Holidays | ReFound",
@@ -526,8 +548,8 @@
     "coverAlt": "Stylized receipt showing 14, 30 and 90-day return windows and the date January 24, 2027",
     "intro": [
       "Short answer: at Walmart Canada, almost anything bought with a valid proof of purchase can be returned or exchanged within **90 days**. Consumer electronics (TVs, laptops, consoles, unlocked phones, headphones…) and optical items have **30 days**, and contract post-paid phones have **14 days**.",
-      "For the 2026 holidays, Walmart extends the window for unopened items bought from November 1 to December 25 that have a 30-day window: they can be returned until **January 24, 2027**. This guide works out, date by date, what that really changes, and shows what still protects a TV or a console once the return window has closed.",
-      "Policy checked on walmart.ca on November 4, 2026. It can change: when in doubt, the official page and your store have the final say."
+      "Christmas is over: an **unopened** item bought from November 1 to December 25, 2026 that normally has a 30-day window can still be returned until **January 24, 2027**, according to Walmart's holiday page rechecked on January 2, 2027. A purchase made on or after December 26 (Boxing Day included) follows the regular windows. This guide works out, date by date, what that changes, and shows what still protects a TV or a console once the return window has closed.",
+      "Policy checked on walmart.ca on November 4, 2026, and rechecked on January 2, 2027. It can change: when in doubt, the official page and your store have the final say."
     ],
     "sections": [
       {
@@ -607,11 +629,11 @@
         ]
       },
       {
-        "heading": "2026 holiday returns: until January 24, 2027",
+        "heading": "Returns after the 2026 holidays: until January 24, 2027",
         "blocks": [
           {
             "type": "p",
-            "text": "Unopened items bought from November 1 to December 25, 2026 that normally have a 30-day return window can be returned until **January 24, 2027**, with proof of purchase. The extension covers items sold by Walmart and Marketplace items fulfilled by Walmart."
+            "text": "Unopened items bought from November 1 to December 25, 2026 that normally have a 30-day return window can be returned until **January 24, 2027**, with a valid proof of purchase. The extension covers items sold by Walmart and Marketplace items fulfilled by Walmart. As of January 2, 2027, that leaves 22 days."
           },
           {
             "type": "p",
@@ -631,11 +653,11 @@
             "width": 1200,
             "height": 675,
             "alt": "Calendar of Walmart return deadlines for 2026 holiday purchases: a TV bought November 1 moves from a December 1 deadline to January 24; a tablet bought December 24 gains only one day; a toy keeps its 90-day window; a contract phone stays at 14 days",
-            "caption": "Deadlines calculated by ReFound from the walmart.ca policy, checked November 4, 2026. Unopened items bought in store."
+            "caption": "Deadlines calculated by ReFound from the walmart.ca policy, checked November 4, 2026 and rechecked January 2, 2027. Unopened items bought in store."
           },
           {
             "type": "table",
-            "caption": "Calculated return deadlines for Walmart purchases in fall 2026",
+            "caption": "Calculated return deadlines for Walmart purchases over the 2026 holidays",
             "headers": [
               "Purchase",
               "Regular deadline",
@@ -678,12 +700,24 @@
                 "December 11, 2026",
                 "Excluded",
                 "None"
+              ],
+              [
+                "Headphones, December 26 (Boxing Day)",
+                "January 25, 2027",
+                "Not applicable (bought after December 25)",
+                "None"
+              ],
+              [
+                "Toy (90 days), December 26",
+                "March 26, 2027",
+                "Not applicable",
+                "None"
               ]
             ]
           },
           {
             "type": "p",
-            "text": "Two practical takeaways. First, an electronics gift bought early in November gets the most out of the extension; a last-minute purchase gains almost nothing. Second, the extension requires an **unopened** item: a console unwrapped on December 25 doesn't qualify under this rule."
+            "text": "Three practical takeaways. First, an electronics gift bought early in November gets the most out of the extension; a last-minute purchase gains almost nothing. Second, the extension requires an **unopened** item: a console unwrapped on December 25 doesn't qualify under this rule, and its regular 30-day window may already be over. Third, an electronics item bought on December 26 keeps its regular 30-day window: January 25, 2027, one day after the extension ends."
           },
           {
             "type": "callout",
@@ -816,6 +850,12 @@
             "text": "\"CER ES 5QT\" gives neither the brand nor the fact that it's a T-fal cooker with a one-year warranty. ReFound keeps the printed line and attaches, when the information is available, the named product and its warranty, with its end date. The manufacturer's terms apply. This is a real example: identification depends on the product and the data available."
           },
           {
+            "type": "callout",
+            "tone": "info",
+            "title": "What we found",
+            "text": "On the real 40-line Walmart receipt in our test receipts, ReFound found a warranty for only 4 items ($70.38 of $319.76). Yet those 4 lines are what keep the receipt useful in 2027: the return window ended on August 24, 2026. Across all our test receipts, 30 of the 32 lines with a warranty of known length were still covered on December 29, 2026, and every one of them was already past its return window. You keep a receipt for its best-protected item, not for its purchase date."
+          },
+          {
             "type": "h3",
             "text": "Quebec's warranty of good working order"
           },
@@ -884,7 +924,7 @@
             "items": [
               "Find your proof of purchase: the paper receipt for an in-store purchase, your purchase history or receipt email for an online order.",
               "Check the item's window: 90 days, 30 days for electronics and optical, 14 days for a contract phone.",
-              "For a purchase between November 1 and December 25, check whether the January 24, 2027 extension applies: unopened item, regular 30-day window.",
+              "For a purchase between November 1 and December 25, 2026, check whether the extension to January 24, 2027 applies: unopened item, regular 30-day window. A purchase on or after December 26 follows the regular windows.",
               "Check who sold the item on Walmart.ca: Walmart or a Marketplace seller.",
               "Bring the card you paid with, especially if you paid by debit.",
               "For a large item bought online, schedule a pickup instead of going to the store."
@@ -913,8 +953,12 @@
         "a": "Most items can be returned or exchanged within 90 days with a valid proof of purchase. Consumer electronics and optical items have 30 days, and contract post-paid phones have 14 days."
       },
       {
-        "q": "Until when can you return a Walmart holiday gift in 2026?",
-        "a": "An unopened item bought between November 1 and December 25, 2026 that has a 30-day window can be returned until January 24, 2027. Items with a 90-day window keep their regular, longer window."
+        "q": "Until when can you return a Walmart holiday gift from 2026?",
+        "a": "An unopened item bought between November 1 and December 25, 2026 that has a 30-day window can be returned until January 24, 2027, with proof of purchase. Items with a 90-day window keep their regular, longer window. Post-paid wireless devices, items sold and shipped by Marketplace sellers, and final sale items are excluded."
+      },
+      {
+        "q": "Does a Boxing Day purchase at Walmart get the holiday extension?",
+        "a": "No. The extension covers purchases from November 1 to December 25. An item bought on December 26 follows the regular window: 30 days for electronics (until January 25, 2027 for an in-store purchase) and 90 days for most other items (until March 26, 2027)."
       },
       {
         "q": "Does Walmart accept returns without a receipt?",
@@ -951,13 +995,13 @@
         "label": "Walmart Canada Standard Return Policy",
         "publisher": "Walmart Canada",
         "url": "https://www.walmart.ca/en/help/article/walmart-canada-standard-return-policy/6657a60d5a3f4e6cbd1409330b680562",
-        "accessed": "2026-11-04"
+        "accessed": "2027-01-02"
       },
       {
-        "label": "Holiday Return Policy",
+        "label": "Politique de retour pendant les Fêtes (page consulted in French)",
         "publisher": "Walmart Canada",
-        "url": "https://www.walmart.ca/en/help/article/holiday-return-policy/ec288f81bac241389fd290e4c76fb6e3",
-        "accessed": "2026-11-04"
+        "url": "https://www.walmart.ca/fr/help/article/politique-de-retour-pendant-les-fetes/1d51ced8477d49f8ad460f34b7aa14f0",
+        "accessed": "2027-01-02"
       },
       {
         "label": "Walmart Canada Marketplace Return Policy",
@@ -987,7 +1031,7 @@
         "label": "Nouvelle garantie de bon fonctionnement en vigueur bientôt (French)",
         "publisher": "Government of Quebec",
         "url": "https://www.quebec.ca/nouvelles/actualites/details/nouvelle-garantie-de-bon-fonctionnement-en-vigueur-bientot-72462",
-        "accessed": "2026-11-04"
+        "accessed": "2027-01-02"
       },
       {
         "label": "The warranty of good working order for appliances and electronic devices",
@@ -996,6 +1040,6 @@
         "accessed": "2026-11-04"
       }
     ],
-    "factCheckLabel": "Facts checked November 4, 2026"
+    "factCheckLabel": "Facts checked January 2, 2027"
   }
 }
